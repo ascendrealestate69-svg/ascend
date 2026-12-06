@@ -25,16 +25,24 @@ const ld = (o) => `<script type="application/ld+json">${JSON.stringify(o).replac
 
 // ---------- keyword dictionaries ----------
 const AREAS = [
-  { re: /المقطم|mokattam/i, ar: 'المقطم', en: 'mokattam' },
-  { re: /مستقبل|mostakbal/i, ar: 'مستقبل سيتي', en: 'mostakbal-city' },
-  { re: /مدينتي|madinaty/i, ar: 'مدينتي', en: 'madinaty' },
-  { re: /العاصمة|new administrative|new capital/i, ar: 'العاصمة الإدارية الجديدة', en: 'new-capital' },
-  { re: /زايد|zayed/i, ar: 'الشيخ زايد', en: 'sheikh-zayed' },
-  { re: /أكتوبر|اكتوبر|october/i, ar: '6 أكتوبر', en: '6th-of-october' },
-  { re: /الساحل|north coast/i, ar: 'الساحل الشمالي', en: 'north-coast' },
-  { re: /الإسكندرية|الاسكندرية|alexandria/i, ar: 'الإسكندرية', en: 'alexandria' },
-  { re: /التجمع|القاهرة الجديدة|new cairo|fifth settlement/i, ar: 'التجمع الخامس', en: 'new-cairo' },
+  { re: /المقطم|mokattam/i, ar: 'المقطم', en: 'mokattam', q: 'المقطم' },
+  { re: /مستقبل|mostakbal/i, ar: 'مستقبل سيتي', en: 'mostakbal-city', q: 'مستقبل' },
+  { re: /مدينتي|madinaty/i, ar: 'مدينتي', en: 'madinaty', q: 'مدينتي' },
+  { re: /العاصمة|new administrative|new capital/i, ar: 'العاصمة الإدارية الجديدة', en: 'new-capital', q: 'العاصمة' },
+  { re: /زايد|zayed/i, ar: 'الشيخ زايد', en: 'sheikh-zayed', q: 'زايد' },
+  { re: /أكتوبر|اكتوبر|october/i, ar: '6 أكتوبر', en: '6th-of-october', q: 'أكتوبر|اكتوبر' },
+  { re: /الساحل|north coast/i, ar: 'الساحل الشمالي', en: 'north-coast', q: 'الساحل|رأس الحكمة|العلمين' },
+  { re: /الإسكندرية|الاسكندرية|alexandria/i, ar: 'الإسكندرية', en: 'alexandria', q: 'الإسكندرية|الاسكندرية' },
+  { re: /التجمع|القاهرة الجديدة|new cairo|fifth settlement/i, ar: 'التجمع الخامس', en: 'new-cairo', q: 'التجمع' },
 ];
+// Extra areas offered in the homepage search box (beyond areas that have listings).
+const SEARCH_AREAS = [
+  { ar: 'القاهرة الجديدة (كل المناطق)', q: 'التجمع|القاهرة الجديدة|مستقبل|مدينتي' },
+  { ar: 'الشروق', q: 'الشروق' }, { ar: 'مدينة نصر', q: 'مدينة نصر' }, { ar: 'المعادي', q: 'المعادي' },
+  { ar: 'حدائق أكتوبر', q: 'حدائق أكتوبر' }, { ar: 'رأس الحكمة', q: 'رأس الحكمة' }, { ar: 'العلمين الجديدة', q: 'العلمين' },
+  { ar: 'العين السخنة', q: 'السخنة' }, { ar: 'الجونة والغردقة', q: 'الجونة|الغردقة' },
+];
+const YEAR = new Date().getFullYear();
 const COMPOUNDS = [
   [/hyde park one|هايد بارك وان/, 'هايد بارك وان', 'hyde-park-one'],
   [/hyde park|هايد بارك/, 'هايد بارك نيو كايرو', 'hyde-park-new-cairo'],
@@ -277,7 +285,7 @@ ${ld(listing)}
 }
 
 // ---------- hub pages ----------
-const hub = ({ dir, h1, title, desc, intro, list, trail, links }) => {
+const hub = ({ dir, h1, title, desc, intro, list, trail, links, extra = '', faq = [] }) => {
   fs.mkdirSync(path.join(OUT_DIR, dir), { recursive: true });
   const canonical = `${SITE}/${OUT_DIR}/${dir}/`;
   const itemList = { '@context': 'https://schema.org', '@type': 'ItemList', name: h1, itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: urlOf(p), name: seoTitleOf(p) })) };
@@ -292,13 +300,97 @@ ${links ? `<div class="flex flex-wrap gap-2 mb-6">${links}</div>` : ''}
 <div class="grid gap-4 md:grid-cols-3">
 ${list.map(card).join('\n')}
 </div>
+${extra}
+${faq.length ? `<section class="border-t border-white/10 pt-8 mt-10">
+<h2 class="text-xl font-bold mb-4">أسئلة شائعة</h2>
+${faq.map((f) => `<details class="border border-white/10 rounded-xl p-4 mb-3"><summary class="font-bold cursor-pointer">${esc(f.q)}</summary><p class="mt-3 text-white/80 leading-8">${esc(f.a)}</p></details>`).join('\n')}
+</section>` : ''}
 </main>
 ${footer()}
 ${ld(itemList)}
+${faq.length ? ld({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }) : ''}
 </body>
 </html>
 `);
   return canonical;
+};
+
+
+const pre = (c) => /mall|business-park|hacienda/.test(c.en) ? '' : 'كمبوند ';
+// ---------- keyword content for hub pages ----------
+const linesWith = (list, mark) => {
+  const out = [];
+  for (const p of list) for (const l of String(p.description || '').split('\n')) {
+    const t = plain(l);
+    if (t.startsWith(mark)) { const v = plain(t.slice(mark.length)); if (v && !out.includes(v)) out.push(v); }
+  }
+  return out;
+};
+const priceRows = (list, keyOf) => {
+  const m = new Map();
+  for (const p of list) {
+    const k = keyOf(p); if (!m.has(k)) m.set(k, { n: 0, min: Infinity, amin: Infinity, amax: 0 });
+    const r = m.get(k); r.n++; r.min = Math.min(r.min, Number(p.price) || Infinity);
+    if (p.area) { r.amin = Math.min(r.amin, Number(p.area)); r.amax = Math.max(r.amax, Number(p.area)); }
+  }
+  return [...m.entries()].sort((x, y) => x[1].min - y[1].min);
+};
+const sizeTxt = (r) => r.amax ? (r.amin === r.amax ? `${r.amin} م²` : `${r.amin}–${r.amax} م²`) : '—';
+const table = (head1, rows) => `<div class="overflow-x-auto"><table class="w-full text-sm border border-white/10 rounded-xl">
+<thead><tr class="bg-white/5"><th class="p-3 text-right">${esc(head1)}</th><th class="p-3 text-right">المساحات</th><th class="p-3 text-right">عدد العروض</th><th class="p-3 text-right">السعر يبدأ من</th></tr></thead>
+<tbody>${rows.map(([k, r]) => `<tr class="border-t border-white/10"><td class="p-3">${k}</td><td class="p-3">${sizeTxt(r)}</td><td class="p-3">${r.n}</td><td class="p-3 g font-bold">${money(r.min)} جنيه</td></tr>`).join('')}</tbody></table></div>`;
+const tags = (arr) => `<div class="flex flex-wrap gap-2">${[...new Set(arr)].map((t) => `<span class="bg-white/5 rounded-full px-3 py-1 text-xs text-white/70">${esc(t)}</span>`).join('')}</div>`;
+const strip = (t) => t.replace(/^ليه [^؟]*؟\s*/, '').replace(/^الموقع:\s*/, '');
+
+const compoundContent = (c, kp) => {
+  const about = linesWith(c.list, '🏡').map(strip);
+  const loc = linesWith(c.list, '📍').map(strip);
+  const pay = linesWith(c.list, '💳');
+  const rows = priceRows(c.list, (p) => kindOf(p).ar);
+  const name = c.ar;
+  const rtm = c.list.some((p) => payOf(p) === 'استلام فوري');
+  const min = Math.min(...c.list.map((p) => Number(p.price) || Infinity));
+  const faq = [
+    { q: `كام أسعار ${kp} في ${name} ${YEAR}؟`, a: rows.map(([k, r]) => `${k} ${sizeTxt(r) !== '—' ? sizeTxt(r) + ' ' : ''}يبدأ من ${money(r.min)} جنيه`).join('، ') + '. الأسعار تبدأ من وقابلة للتغيير حسب المتاح.' },
+    { q: `فين موقع ${name}؟ (${name} لوكيشن)`, a: loc[0] || `${name} في ${c.area.ar}.` },
+    pay.length ? { q: `إيه أنظمة السداد في ${name}؟`, a: pay.slice(0, 3).join(' — ') } : null,
+    { q: `إيه أنواع الوحدات المتاحة للبيع في ${name}؟`, a: rows.map(([k, r]) => `${k} (${r.n} عرض)`).join('، ') + '.' },
+    { q: `هل فيه وحدات استلام فوري في ${name}؟`, a: rtm ? `أيوه، فيه وحدات استلام فوري متاحة في ${name}.` : `العروض المتاحة حاليًا في ${name} تحت الإنشاء بأنظمة تقسيط؛ تواصل معنا لمعرفة أقرب ميعاد استلام.` },
+    { q: `أرخص وحدة للبيع في ${name} بكام؟`, a: `أقل سعر متاح حاليًا في ${name} يبدأ من ${money(min)} جنيه.` },
+  ].filter(Boolean);
+  const kws = [`${pre(c)}${name}`, `أسعار ${name} ${YEAR}`, `${kp} للبيع في ${name}`, `${name} لوكيشن`, `موقع ${name}`, `${name} ${c.area.ar}`, `${name} بالتقسيط`, `مساحات ${name}`, `أنظمة سداد ${name}`, ...rows.map(([k]) => `${k} للبيع في ${name}`), rtm ? `${name} استلام فوري` : `${name} تحت الإنشاء`];
+  const extra = `<section class="border-t border-white/10 pt-8 mt-10 leading-8">
+${about.length ? `<h2 class="text-xl font-bold mb-3">عن ${esc(pre(c) + name)}</h2><p class="text-white/80 mb-6">${esc(about[0])}</p>` : ''}
+${loc.length ? `<h2 class="text-xl font-bold mb-3">موقع ${esc(name)}</h2><p class="text-white/80 mb-6">${esc(loc[0])}</p>` : ''}
+<h2 class="text-xl font-bold mb-3">أسعار ${esc(kp)} في ${esc(name)} ${YEAR}</h2>
+${table('نوع الوحدة', rows)}
+${pay.length ? `<h2 class="text-xl font-bold mt-8 mb-3">أنظمة السداد في ${esc(name)}</h2><ul class="list-disc pr-6 text-white/80">${pay.slice(0, 4).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+<h2 class="text-lg font-bold mt-8 mb-3">عمليات بحث مرتبطة بـ ${esc(name)}</h2>
+${tags(kws)}
+</section>`;
+  return { extra, faq };
+};
+
+const areaContent = (a, kp, cs) => {
+  const rowsK = priceRows(a.list, (p) => kindOf(p).ar);
+  const rowsC = priceRows(a.list, (p) => { const c = compoundOf(p); return c ? `<a class="g hover:underline" href="/${OUT_DIR}/${c.en}/">${esc(c.ar)}</a>` : 'وحدات أخرى'; });
+  const min = Math.min(...a.list.map((p) => Number(p.price) || Infinity));
+  const cheapest = a.list.find((p) => Number(p.price) === min);
+  const faq = [
+    { q: `كام أسعار ${kp} للبيع في ${a.ar} ${YEAR}؟`, a: rowsK.map(([k, r]) => `${k} يبدأ من ${money(r.min)} جنيه`).join('، ') + '.' },
+    { q: `إيه أرخص عقار للبيع في ${a.ar} دلوقتي؟`, a: cheapest ? `${seoTitleOf(cheapest)} بسعر يبدأ من ${money(min)} جنيه.` : '' },
+    cs.length ? { q: `إيه أشهر الكمبوندات اللي فيها وحدات للبيع في ${a.ar}؟`, a: cs.map((c) => `${c.ar} (${c.list.length} عرض)`).join('، ') + '.' } : null,
+    { q: `هل فيه ${kp} بالتقسيط في ${a.ar}؟`, a: `أيوه، أغلب العروض في ${a.ar} بمقدمات تبدأ من نسب بسيطة وأقساط على سنين طويلة حسب خطة كل مطور.` },
+  ].filter((f) => f && f.a);
+  const kws = [`${kp} للبيع في ${a.ar}`, `شقق للبيع في ${a.ar} بالتقسيط`, `عقارات للبيع في ${a.ar}`, `أسعار العقارات في ${a.ar} ${YEAR}`, `كمبوندات ${a.ar}`, ...rowsK.map(([k]) => `${k} للبيع في ${a.ar}`), ...cs.map((c) => `${c.ar} ${a.ar}`)];
+  const extra = `<section class="border-t border-white/10 pt-8 mt-10 leading-8">
+<h2 class="text-xl font-bold mb-3">أسعار العقارات في ${esc(a.ar)} ${YEAR} حسب نوع الوحدة</h2>
+${table('نوع الوحدة', rowsK)}
+${cs.length ? `<h2 class="text-xl font-bold mt-8 mb-3">أسعار الكمبوندات في ${esc(a.ar)}</h2>${table('الكمبوند', rowsC)}` : ''}
+<h2 class="text-lg font-bold mt-8 mb-3">عمليات بحث مرتبطة بـ ${esc(a.ar)}</h2>
+${tags(kws)}
+</section>`;
+  return { extra, faq };
 };
 
 const hubUrls = [];
@@ -308,7 +400,9 @@ for (const a of areas.values()) {
   const kp = kindsPhrase(a.list);
   const cs = [...compounds.values()].filter((c) => c.area.en === a.en);
   const min = Math.min(...a.list.map((p) => Number(p.price) || Infinity));
+  const ac = areaContent(a, kp, cs);
   hubUrls.push(hub({
+    extra: ac.extra, faq: ac.faq,
     dir: a.en,
     h1: `${kp} للبيع في ${a.ar} بالتقسيط`,
     title: cut(`${kp} للبيع في ${a.ar} بالتقسيط`, 64) + ` | ${BRAND}`,
@@ -320,11 +414,12 @@ for (const a of areas.values()) {
   }));
 }
 
-const pre = (c) => /mall|business-park|hacienda/.test(c.en) ? '' : 'كمبوند ';
 for (const c of compounds.values()) {
   const kp = kindsPhrase(c.list);
   const min = Math.min(...c.list.map((p) => Number(p.price) || Infinity));
+  const cc = compoundContent(c, kp);
   hubUrls.push(hub({
+    extra: cc.extra, faq: cc.faq,
     dir: c.en,
     h1: `${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`,
     title: (((t) => t.length <= 64 ? t : `${kp} للبيع في ${pre(c)}${c.ar}`)(`${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`)) + ` | ${BRAND}`,
@@ -370,6 +465,26 @@ ${urls.map((u, i) => `  <url>
   </url>`).join('\n')}
 </urlset>
 `);
+
+
+// ---------- homepage search box: all areas + robust matching ----------
+if (fs.existsSync('index.html')) {
+  let home = fs.readFileSync('index.html', 'utf8');
+  const before = home;
+  const count = (q) => props.filter((p) => q.split('|').some((k) => String(p.location || '').includes(k))).length;
+  const withList = [...areas.values()].sort((x, y) => y.list.length - x.list.length);
+  const opt = (v, t) => `<option value="${esc(v)}">${esc(t)}</option>`;
+  const extraAreas = SEARCH_AREAS.map((s2) => ({ ...s2, n: count(s2.q) }));
+  const cityOpts = [opt('all', 'جميع المناطق'),
+    `<optgroup label="مناطق فيها عروض متاحة">`, ...withList.map((a) => opt(a.q, `${a.ar} (${a.list.length})`)), ...extraAreas.filter((x) => x.n).map((x) => opt(x.q, `${x.ar} (${x.n})`)), `</optgroup>`,
+    `<optgroup label="مناطق أخرى">`, ...extraAreas.filter((x) => !x.n).map((x) => opt(x.q, x.ar)), `</optgroup>`].join('\n');
+  home = home.replace(/(<select id="filter-city"[^>]*>)[\s\S]*?(<\/select>)/, `$1\n${cityOpts}\n$2`);
+  const leadOpts = [...withList.map((a) => opt(a.ar, a.ar)), ...SEARCH_AREAS.map((x) => opt(x.ar, x.ar))].join('\n');
+  home = home.replace(/(<select id="leadArea"[^>]*>)[\s\S]*?(<\/select>)/, `$1\n${leadOpts}\n$2`);
+  home = home.split("item.location.split(' - ')[0]").join('item.location');
+  home = home.split("itemCity.includes(city.toLocaleLowerCase())").join("city.split('|').some((c) => itemCity.includes(c.trim().toLocaleLowerCase()))");
+  if (home !== before) fs.writeFileSync('index.html', home);
+}
 
 // ---------- homepage title + description ----------
 if (fs.existsSync('index.html')) {
