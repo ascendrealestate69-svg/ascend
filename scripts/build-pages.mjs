@@ -56,7 +56,8 @@ const COMPOUNDS = [
   [/icity october|icity أكتوبر/, 'ماونتن فيو آي سيتي أكتوبر', 'mountain-view-icity-october'],
   [/icity/, 'ماونتن فيو آي سيتي', 'mountain-view-icity'],
   [/mountain view ras el hekma|ماونتن فيو رأس الحكمة/, 'ماونتن فيو رأس الحكمة', 'mountain-view-ras-el-hekma'],
-  [/creek view/, 'ماونتن فيو كريك فيو', 'mountain-view-creek-view'],
+  [/creek view|كريك فيو/, 'ماونتن فيو كريك فيو', 'mountain-view-creek-view'],
+  [/mountain view 1\.1|ماونتن فيو 1\.1|crown palace|كراون بالاس/, 'ماونتن فيو 1.1', 'mountain-view-1-1'],
   [/mountain view|ماونتن فيو|crown palace/, 'ماونتن فيو', 'mountain-view'],
   [/patio town|باتيو/, 'الباتيو تاون لافيستا', 'el-patio-town'],
   [/privado|بريفادو/, 'بريفادو مدينتي', 'privado-madinaty'],
@@ -68,6 +69,7 @@ const KINDS = [
   { re: /عياد|clinic/i, ar: 'عيادة', pl: 'عيادات', en: 'clinic' },
   { re: /مكتب|مكاتب|office/i, ar: 'مكتب إداري', pl: 'مكاتب إدارية', en: 'office' },
   { re: /شاليه|chalet/i, ar: 'شاليه', pl: 'شاليهات', en: 'chalet' },
+  { re: /آي فيلا|ivilla/i, ar: 'آي فيلا', pl: 'آي فيلا', en: 'ivilla' },
   { re: /توين|twin/i, ar: 'توين هاوس', pl: 'توين هاوس', en: 'twin-house' },
   { re: /تاون|townhouse|town house/i, ar: 'تاون هاوس', pl: 'تاون هاوس', en: 'townhouse' },
 ];
