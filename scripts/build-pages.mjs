@@ -14,8 +14,44 @@ const HOME_TITLE = 'Ascend Real Estate | شقق وفيلات ومحلات للب
 const OLD_HOME_TITLE = 'Ascend Real Estate | الوساطة والعقارات الفاخرة';
 const HOME_DESC = 'Ascend Real Estate وسيط عقاري معتمد: شقق وفيلات وشاليهات ومحلات ومكاتب للبيع بالتقسيط في التجمع الخامس والمقطم و6 أكتوبر والشيخ زايد والعاصمة الإدارية والساحل الشمالي من هايد بارك وبالم هيلز وماونتن فيو والغنيم.';
 
+// Business registration (from the commercial register extract and the tax card).
+const BIZ = {
+  nameAr: 'أسيند للتسويق العقاري', nameEn: 'Ascend Real Estate', owner: 'أحمد محمد عبدالله السندبيسي',
+  cr: '35257', crOffice: 'مكتب سجل تجاري منوف المميز', crDate: '2025-07-15', tax: '773-567-054',
+  activity: 'الأنشطة العقارية على أساس رسوم أو عقود (كود النشاط 6820)',
+  regAddress: 'برج الحسام – شارع المحطة – الدور الرابع – منوف – المنوفية',
+  office: 'التجمع الخامس – القاهرة الجديدة', email: 'sales@ascendrealestates.com',
+};
+const INDEXNOW_KEY = 'a5c3e1f0b9d84e27a6f1c2d3e4b5a697';
+const RAW_IMG = 'https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/';
+// Serve listing photos from the site's own domain (and a compressed WebP copy when one was built).
+const img = (u) => {
+  u = String(u || '');
+  if (!u.startsWith(RAW_IMG)) return u;
+  const name = u.slice(RAW_IMG.length);
+  const webp = 'images/w/' + name.replace(/\.(jpe?g|png)$/i, '.webp');
+  return fs.existsSync(webp) ? `${SITE}/${webp}` : `${SITE}/images/${name}`;
+};
+
 const props = JSON.parse(fs.readFileSync('properties.json', 'utf8'));
 const today = new Date().toISOString().slice(0, 10);
+
+// Compressed WebP copies of listing photos (only when the workflow installed sharp).
+{
+  let sharp = null;
+  try { sharp = (await import('sharp')).default; } catch { sharp = null; }
+  if (sharp) {
+    fs.mkdirSync('images/w', { recursive: true });
+    const names = new Set(props.flatMap((p) => [p.img, ...(p.images || [])]).filter((u) => String(u || '').startsWith(RAW_IMG)).map((u) => u.slice(RAW_IMG.length)));
+    let made = 0;
+    for (const name of names) {
+      const src = 'images/' + name, out = 'images/w/' + name.replace(/\.(jpe?g|png)$/i, '.webp');
+      if (fs.existsSync(out) || !fs.existsSync(src)) continue;
+      try { await sharp(src).rotate().resize({ width: 1280, withoutEnlargement: true }).webp({ quality: 78 }).toFile(out); made++; } catch (e) { console.warn('webp failed', name, e.message); }
+    }
+    console.log(`WebP: ${made} new images.`);
+  }
+}
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const plain = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
@@ -176,6 +212,7 @@ const head = (title, desc, canonical, image) => `<!DOCTYPE html>
 ${image ? `<meta property="og:image" content="${esc(image)}">` : ''}
 <meta property="og:site_name" content="Ascend Real Estate">
 <meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
 <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
 <style>body{font-family:'Cairo',sans-serif;background:#0b0f0d;color:#e8ece9}.g{color:#22e584}.bg-g{background:#22e584}</style>
@@ -183,19 +220,20 @@ ${image ? `<meta property="og:image" content="${esc(image)}">` : ''}
 
 const nav = `<header class="border-b border-white/10"><div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
 <a href="/" class="text-2xl font-bold g">ASCEND</a>
-<nav class="flex gap-4 text-sm"><a href="/" class="hover:underline">الرئيسية</a><a href="/${OUT_DIR}/" class="hover:underline">عقارات للبيع</a></nav>
+<nav class="flex gap-4 text-sm"><a href="/" class="hover:underline">الرئيسية</a><a href="/${OUT_DIR}/" class="hover:underline">عقارات للبيع</a><a href="/about/" class="hover:underline">من نحن</a></nav>
 </div></header>`;
 
 const footer = (extra = '') => `<footer class="border-t border-white/10 mt-12"><div class="max-w-5xl mx-auto px-4 py-6 text-sm text-white/60 leading-7">
 ${extra}
 <p>Ascend Real Estate · <a href="tel:+${PHONE}" class="hover:underline">01004104887</a> · <a href="mailto:sales@ascendrealestates.com" class="hover:underline">sales@ascendrealestates.com</a></p>
+<p>${BIZ.nameAr} · سجل تجاري ${BIZ.cr} (${BIZ.crOffice}) · رقم التسجيل الضريبي ${BIZ.tax} · <a href="/about/" class="hover:underline">من نحن</a></p>
 </div></footer>`;
 
 const crumbs = (items) => `<nav class="text-sm text-white/60 mb-4" aria-label="breadcrumb">${items.map((it, i) => i < items.length - 1 ? `<a href="${it.href}" class="hover:underline">${esc(it.name)}</a> › ` : `<span>${esc(it.name)}</span>`).join('')}</nav>
 ${ld({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, item: SITE + it.href })) })}`;
 
 const card = (p) => `<a href="/${OUT_DIR}/${slugOf(p)}.html" class="block rounded-xl border border-white/10 overflow-hidden hover:border-white/30">
-<img src="${esc(p.img || (p.images || [])[0] || '')}" alt="${esc(seoTitleOf(p))}" class="w-full h-48 object-cover" loading="lazy">
+<img src="${esc(img(p.img || (p.images || [])[0] || ''))}" alt="${esc(seoTitleOf(p))}" class="w-full h-48 object-cover" loading="lazy">
 <div class="p-4"><h3 class="font-bold mb-1">${esc(seoTitleOf(p))}</h3><p class="text-sm text-white/60">${esc(p.location)}</p><p class="g font-bold mt-2">يبدأ من ${money(p.price)} جنيه</p></div></a>`;
 
 const kindsPhrase = (list) => {
@@ -206,6 +244,7 @@ const kindsPhrase = (list) => {
 
 // ---------- clean output dir ----------
 fs.mkdirSync(OUT_DIR, { recursive: true });
+const PREV_FILES = [...(fs.existsSync(OUT_DIR) ? fs.readdirSync(OUT_DIR) : []), 'ivilla-for-sale-new-cairo-mountain-view-1-1-245m-1792617970371.html'];
 for (const f of fs.readdirSync(OUT_DIR)) fs.rmSync(path.join(OUT_DIR, f), { recursive: true, force: true });
 
 // ---------- groupings ----------
@@ -222,7 +261,7 @@ for (const p of props) {
 
 // ---------- property pages ----------
 for (const p of props) {
-  const images = (Array.isArray(p.images) && p.images.length ? p.images : [p.img]).filter(Boolean);
+  const images = (Array.isArray(p.images) && p.images.length ? p.images : [p.img]).filter(Boolean).map(img);
   const seo = seoTitleOf(p);
   const a = areaOf(p), c = compoundOf(p);
   const title = `${seo} | ${BRAND}`;
@@ -296,7 +335,7 @@ const hub = ({ dir, h1, title, desc, intro, list, trail, links, extra = '', faq 
   fs.mkdirSync(path.join(OUT_DIR, dir), { recursive: true });
   const canonical = `${SITE}/${OUT_DIR}/${dir}/`;
   const itemList = { '@context': 'https://schema.org', '@type': 'ItemList', name: h1, itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: urlOf(p), name: seoTitleOf(p) })) };
-  fs.writeFileSync(path.join(OUT_DIR, dir, 'index.html'), `${head(title, desc, canonical, list[0]?.img)}
+  fs.writeFileSync(path.join(OUT_DIR, dir, 'index.html'), `${head(title, desc, canonical, img(list[0]?.img))}
 <body>
 ${nav}
 <main class="max-w-5xl mx-auto px-4 py-8">
@@ -446,7 +485,7 @@ ${a.list.slice(0, 6).map(card).join('\n')}
 ${a.list.length > 6 ? `<p class="mt-3"><a href="/${OUT_DIR}/${a.en}/" class="g hover:underline">كل العروض في ${esc(a.ar)} (${a.list.length})</a></p>` : ''}
 </section>`).join('\n');
 const areaChips = [...areas.values()].map((a) => chip(`/${OUT_DIR}/${a.en}/`, `عقارات للبيع في ${a.ar}`)).join('');
-fs.writeFileSync(path.join(OUT_DIR, 'index.html'), `${head(`شقق وفيلات ومحلات للبيع بالتقسيط في مصر | ${BRAND}`, 'عقارات للبيع بالتقسيط واستلام فوري في التجمع الخامس والمقطم و6 أكتوبر والشيخ زايد والعاصمة الإدارية والساحل الشمالي من هايد بارك وبالم هيلز وماونتن فيو والغنيم.', `${SITE}/${OUT_DIR}/`, props[0]?.img)}
+fs.writeFileSync(path.join(OUT_DIR, 'index.html'), `${head(`شقق وفيلات ومحلات للبيع بالتقسيط في مصر | ${BRAND}`, 'عقارات للبيع بالتقسيط واستلام فوري في التجمع الخامس والمقطم و6 أكتوبر والشيخ زايد والعاصمة الإدارية والساحل الشمالي من هايد بارك وبالم هيلز وماونتن فيو والغنيم.', `${SITE}/${OUT_DIR}/`, img(props[0]?.img))}
 <body>
 ${nav}
 <main class="max-w-5xl mx-auto px-4 py-8">
@@ -460,8 +499,76 @@ ${footer()}
 </html>
 `);
 
+// ---------- stale listing pages (slug changed, e.g. area corrected) -> redirect ----------
+{
+  const current = new Map(props.map((p) => [String(p.id), slugOf(p)]));
+  for (const f of PREV_FILES) {
+    const m = f.match(/-(\d+)\.html$/);
+    if (!m || !current.has(m[1])) continue;
+    const slug = current.get(m[1]);
+    const file = path.join(OUT_DIR, f);
+    if (f === slug + '.html' || fs.existsSync(file)) continue;
+    const to = `${SITE}/${OUT_DIR}/${slug}.html`;
+    fs.writeFileSync(file, `<!DOCTYPE html><html lang="ar"><head><meta charset="UTF-8"><title>Ascend</title><link rel="canonical" href="${to}"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0; url=${to}"></head><body><a href="${to}">${to}</a></body></html>\n`);
+  }
+}
+
+// ---------- organisation schema + about page ----------
+const ORG = {
+  '@context': 'https://schema.org', '@type': 'RealEstateAgent', '@id': `${SITE}/#org`,
+  name: BIZ.nameEn, alternateName: [BIZ.nameAr, 'Ascend', 'اسيند العقارية'], url: `${SITE}/`,
+  image: img(props[0]?.img) || undefined,
+  telephone: '+' + PHONE, email: BIZ.email, priceRange: 'EGP',
+  founder: { '@type': 'Person', name: BIZ.owner },
+  taxID: BIZ.tax,
+  identifier: [{ '@type': 'PropertyValue', propertyID: 'السجل التجاري – ' + BIZ.crOffice, value: BIZ.cr }, { '@type': 'PropertyValue', propertyID: 'رقم التسجيل الضريبي', value: BIZ.tax }],
+  address: { '@type': 'PostalAddress', streetAddress: 'برج الحسام، شارع المحطة، الدور الرابع', addressLocality: 'منوف', addressRegion: 'المنوفية', addressCountry: 'EG' },
+  areaServed: [...areas.values()].map((a) => a.ar),
+  knowsAbout: ['شقق للبيع بالتقسيط', 'فيلات للبيع', 'شاليهات الساحل الشمالي', 'محلات ومكاتب للبيع', ...[...compounds.values()].slice(0, 12).map((c) => c.ar)],
+};
+fs.mkdirSync('about', { recursive: true });
+const aboutTitle = `من نحن – ${BIZ.nameAr} (Ascend Real Estate) | سجل تجاري ${BIZ.cr}`;
+const aboutDesc = `${BIZ.nameAr} وسيط عقاري مسجل بالسجل التجاري رقم ${BIZ.cr} ورقم تسجيل ضريبي ${BIZ.tax}. عروض رسمية من المطورين في التجمع الخامس والمقطم و6 أكتوبر والعاصمة والساحل الشمالي.`;
+fs.writeFileSync('about/index.html', `${head(aboutTitle, aboutDesc, `${SITE}/about/`, img(props[0]?.img))}
+<body>
+${nav}
+<main class="max-w-5xl mx-auto px-4 py-8 leading-8">
+${crumbs([{ name: 'الرئيسية', href: '/' }, { name: 'من نحن', href: '/about/' }])}
+<h1 class="text-2xl md:text-3xl font-bold mb-4">من نحن – ${esc(BIZ.nameAr)} (Ascend Real Estate)</h1>
+<p class="mb-4">Ascend Real Estate منشأة وساطة وتسويق عقاري مسجلة رسميًا في مصر، بيديرها ${esc(BIZ.owner)}. بنعرض وحدات المطورين بأسعارهم وخطط سدادهم الرسمية، وبنساعدك تقارن بين المشروعات وتختار الوحدة المناسبة لميزانيتك.</p>
+<h2 class="text-xl font-bold mt-8 mb-3">البيانات الرسمية للمنشأة</h2>
+<table class="w-full text-sm border border-white/10 mb-6"><tbody>
+<tr class="border-b border-white/10"><th class="text-right p-3 w-56">الاسم التجاري</th><td class="p-3">${esc(BIZ.nameAr)} – Ascend Realstate</td></tr>
+<tr class="border-b border-white/10"><th class="text-right p-3">صاحب المنشأة</th><td class="p-3">${esc(BIZ.owner)}</td></tr>
+<tr class="border-b border-white/10"><th class="text-right p-3">رقم السجل التجاري</th><td class="p-3">${BIZ.cr} – ${esc(BIZ.crOffice)}</td></tr>
+<tr class="border-b border-white/10"><th class="text-right p-3">تاريخ القيد</th><td class="p-3">15 يوليو 2025</td></tr>
+<tr class="border-b border-white/10"><th class="text-right p-3">رقم التسجيل الضريبي</th><td class="p-3">${BIZ.tax} – مصلحة الضرائب المصرية</td></tr>
+<tr class="border-b border-white/10"><th class="text-right p-3">النشاط</th><td class="p-3">${esc(BIZ.activity)}</td></tr>
+<tr class="border-b border-white/10"><th class="text-right p-3">المقر المسجل</th><td class="p-3">${esc(BIZ.regAddress)}</td></tr>
+<tr><th class="text-right p-3">التواصل</th><td class="p-3"><a href="tel:+${PHONE}" class="g">01004104887</a> · <a href="mailto:${BIZ.email}" class="g">${BIZ.email}</a></td></tr>
+</tbody></table>
+<h2 class="text-xl font-bold mt-8 mb-3">بنشتغل إزاي</h2>
+<ul class="list-disc pr-6 mb-6">
+<li>الأسعار والمساحات وخطط السداد في إعلاناتنا مأخوذة من عروض وقوائم المطورين الرسمية.</li>
+<li>الصور من المواد الرسمية للمطور، وكل صورة خاصة بالوحدة أو المشروع المعروض بس.</li>
+<li>الأسعار "تبدأ من" وبتتأكد وقت الحجز حسب المتاح.</li>
+</ul>
+<h2 class="text-xl font-bold mt-8 mb-3">المناطق اللي بنغطيها</h2>
+<div class="flex flex-wrap gap-2 mb-6">${[...areas.values()].map((a) => chip(`/${OUT_DIR}/${a.en}/`, `عقارات للبيع في ${a.ar}`)).join('')}</div>
+<h2 class="text-xl font-bold mt-8 mb-3">المشروعات</h2>
+<div class="flex flex-wrap gap-2 mb-6">${[...compounds.values()].map((c) => chip(`/${OUT_DIR}/${c.en}/`, c.ar)).join('')}</div>
+</main>
+${footer()}
+${ld({ ...ORG, '@type': 'RealEstateAgent' })}
+</body>
+</html>
+`);
+
+// ---------- IndexNow key file ----------
+fs.writeFileSync(`${INDEXNOW_KEY}.txt`, INDEXNOW_KEY);
+
 // ---------- sitemap ----------
-const urls = [`${SITE}/`, `${SITE}/${OUT_DIR}/`, ...hubUrls, ...props.map(urlOf)];
+const urls = [`${SITE}/`, `${SITE}/${OUT_DIR}/`, ...hubUrls, `${SITE}/about/`, ...props.map(urlOf)];
 fs.writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u, i) => `  <url>
@@ -505,5 +612,58 @@ if (fs.existsSync('index.html')) {
   }
   if (home !== before) fs.writeFileSync('index.html', home);
 }
+
+// ---------- homepage: head tags, crawlable listings, hub links, trust block ----------
+if (fs.existsSync('index.html')) {
+  let home = fs.readFileSync('index.html', 'utf8');
+  const before = home;
+  const between = (h, tag, body, fallback) => {
+    const re = new RegExp(`<!--${tag}-->[\\s\\S]*?<!--/${tag}-->`);
+    const block = `<!--${tag}-->${body}<!--/${tag}-->`;
+    return re.test(h) ? h.replace(re, () => block) : fallback(h, block);
+  };
+  const ogImg = img(props[props.length - 1]?.img || props[0]?.img);
+  const headTags = `
+<link rel="canonical" href="${SITE}/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ascend Real Estate">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="${esc(HOME_TITLE)}">
+<meta property="og:description" content="${esc(HOME_DESC)}">
+<meta property="og:url" content="${SITE}/">
+${ogImg ? `<meta property="og:image" content="${esc(ogImg)}">` : ''}
+<meta name="twitter:card" content="summary_large_image">
+${ld(ORG)}
+${ld({ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#website`, url: `${SITE}/`, name: 'Ascend Real Estate', inLanguage: 'ar', publisher: { '@id': `${SITE}/#org` } })}
+`;
+  home = between(home, 'seo-head', headTags, (h, b) => h.replace('</head>', `${b}\n</head>`));
+  const latest = [...props].reverse().slice(0, 12);
+  const gridCards = latest.map((p) => `<a href="/${OUT_DIR}/${slugOf(p)}.html" class="block rounded-2xl overflow-hidden border border-ascend-cardBorder bg-ascend-card">
+<img src="${esc(img(p.img || (p.images || [])[0]))}" alt="${esc(seoTitleOf(p))}" class="w-full h-48 object-cover" loading="lazy" width="400" height="192">
+<div class="p-4 text-right"><h3 class="font-bold text-white text-sm leading-6">${esc(seoTitleOf(p))}</h3><p class="text-ascend-muted text-xs mt-1">${esc(p.location)}</p><p class="text-ascend-green font-bold mt-2">يبدأ من ${money(p.price)} جنيه</p></div></a>`).join('\n');
+  const placeholder = '<p class="col-span-full py-12 text-center text-ascend-muted">جاري تحميل العقارات المنشورة...</p>';
+  home = between(home, 'seo-grid', `\n${gridCards}\n`, (h, b) => h.includes(placeholder) ? h.replace(placeholder, b) : h);
+  const areaLinks = [...areas.values()].sort((x, y) => y.list.length - x.list.length).map((a) => `<a href="/${OUT_DIR}/${a.en}/" class="px-3 py-2 rounded-full border border-ascend-cardBorder hover:border-ascend-green text-sm">عقارات للبيع في ${esc(a.ar)} (${a.list.length})</a>`).join('\n');
+  const compLinks = [...compounds.values()].sort((x, y) => y.list.length - x.list.length).map((c) => `<a href="/${OUT_DIR}/${c.en}/" class="px-3 py-2 rounded-full border border-ascend-cardBorder hover:border-ascend-green text-sm">${esc(c.ar)}</a>`).join('\n');
+  const hubsBlock = `
+<section id="browse" class="py-16 border-t border-ascend-cardBorder" dir="rtl">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-right">
+<h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-6">تصفح العقارات حسب المنطقة والمشروع</h2>
+<div class="flex flex-wrap gap-2 mb-8">${areaLinks}</div>
+<h3 class="text-xl font-bold text-white mb-4">المشروعات والكمبوندات</h3>
+<div class="flex flex-wrap gap-2 mb-8">${compLinks}</div>
+<p class="mb-8"><a href="/${OUT_DIR}/" class="text-ascend-green font-bold">كل العقارات للبيع ←</a></p>
+<div class="rounded-2xl border border-ascend-cardBorder p-5 text-sm text-ascend-muted leading-7">
+<strong class="text-white">${esc(BIZ.nameAr)} – منشأة مسجلة رسميًا:</strong> سجل تجاري رقم ${BIZ.cr} (${esc(BIZ.crOffice)}) · رقم التسجيل الضريبي ${BIZ.tax} · النشاط: ${esc(BIZ.activity)}. <a href="/about/" class="text-ascend-green">من نحن</a>
+</div>
+</div>
+</section>
+`;
+  home = between(home, 'seo-hubs', hubsBlock, (h, b) => h.includes('<!-- Footer -->') ? h.replace('<!-- Footer -->', `${b}\n<!-- Footer -->`) : h.replace('<footer', `${b}\n<footer`));
+  if (home !== before) fs.writeFileSync('index.html', home);
+}
+
+// ---------- IndexNow payload (sent by the workflow after deploy) ----------
+fs.writeFileSync('indexnow.json', JSON.stringify({ host: 'ascendrealestates.com', key: INDEXNOW_KEY, keyLocation: `${SITE}/${INDEXNOW_KEY}.txt`, urlList: urls }));
 
 console.log(`Built ${props.length} property pages, ${hubUrls.length} hub pages, index and sitemap.`);
