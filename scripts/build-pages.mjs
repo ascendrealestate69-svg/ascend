@@ -20,8 +20,14 @@ const BIZ = {
   cr: '35257', crOffice: 'مكتب سجل تجاري منوف المميز', crDate: '2025-07-15', tax: '773-567-054',
   activity: 'الأنشطة العقارية على أساس رسوم أو عقود (كود النشاط 6820)',
   regAddress: 'برج الحسام – شارع المحطة – الدور الرابع – منوف – المنوفية',
-  office: 'التجمع الخامس – القاهرة الجديدة', email: 'sales@ascendrealestates.com',
+  email: 'sales@ascendrealestates.com',
+  offices: [
+    { name: 'المقر الرئيسي المسجل – منوف', street: 'برج الحسام، شارع المحطة، الدور الرابع', city: 'منوف', region: 'المنوفية' },
+    { name: 'فرع التجمع الخامس', street: 'شارع التسعين الشمالي، التجمع الخامس', city: 'القاهرة الجديدة', region: 'القاهرة' },
+    { name: 'فرع الشيخ زايد', street: 'الحي السابع، الشيخ زايد', city: 'مدينة 6 أكتوبر', region: 'الجيزة' },
+  ],
 };
+const officeLine = (o) => `${o.street}، ${o.city}، ${o.region}`;
 const INDEXNOW_KEY = 'a5c3e1f0b9d84e27a6f1c2d3e4b5a697';
 const RAW_IMG = 'https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/';
 // Serve listing photos from the site's own domain (and a compressed WebP copy when one was built).
@@ -227,6 +233,7 @@ const footer = (extra = '') => `<footer class="border-t border-white/10 mt-12"><
 ${extra}
 <p>Ascend Real Estate · <a href="tel:+${PHONE}" class="hover:underline">01004104887</a> · <a href="mailto:sales@ascendrealestates.com" class="hover:underline">sales@ascendrealestates.com</a></p>
 <p>${BIZ.nameAr} · سجل تجاري ${BIZ.cr} (${BIZ.crOffice}) · رقم التسجيل الضريبي ${BIZ.tax} · <a href="/about/" class="hover:underline">من نحن</a></p>
+<p>فروعنا: ${BIZ.offices.map((o) => `${o.name.replace('المقر الرئيسي المسجل – ', 'المقر الرئيسي: ')} (${officeLine(o)})`).join(' · ')}</p>
 </div></footer>`;
 
 const crumbs = (items) => `<nav class="text-sm text-white/60 mb-4" aria-label="breadcrumb">${items.map((it, i) => i < items.length - 1 ? `<a href="${it.href}" class="hover:underline">${esc(it.name)}</a> › ` : `<span>${esc(it.name)}</span>`).join('')}</nav>
@@ -522,7 +529,8 @@ const ORG = {
   founder: { '@type': 'Person', name: BIZ.owner },
   taxID: BIZ.tax,
   identifier: [{ '@type': 'PropertyValue', propertyID: 'السجل التجاري – ' + BIZ.crOffice, value: BIZ.cr }, { '@type': 'PropertyValue', propertyID: 'رقم التسجيل الضريبي', value: BIZ.tax }],
-  address: { '@type': 'PostalAddress', streetAddress: 'برج الحسام، شارع المحطة، الدور الرابع', addressLocality: 'منوف', addressRegion: 'المنوفية', addressCountry: 'EG' },
+  address: { '@type': 'PostalAddress', streetAddress: BIZ.offices[0].street, addressLocality: BIZ.offices[0].city, addressRegion: BIZ.offices[0].region, addressCountry: 'EG' },
+  department: BIZ.offices.slice(1).map((o) => ({ '@type': 'RealEstateAgent', name: `${BIZ.nameEn} – ${o.name}`, telephone: '+' + PHONE, url: `${SITE}/about/`, address: { '@type': 'PostalAddress', streetAddress: o.street, addressLocality: o.city, addressRegion: o.region, addressCountry: 'EG' } })),
   areaServed: [...areas.values()].map((a) => a.ar),
   knowsAbout: ['شقق للبيع بالتقسيط', 'فيلات للبيع', 'شاليهات الساحل الشمالي', 'محلات ومكاتب للبيع', ...[...compounds.values()].slice(0, 12).map((c) => c.ar)],
 };
@@ -535,7 +543,7 @@ ${nav}
 <main class="max-w-5xl mx-auto px-4 py-8 leading-8">
 ${crumbs([{ name: 'الرئيسية', href: '/' }, { name: 'من نحن', href: '/about/' }])}
 <h1 class="text-2xl md:text-3xl font-bold mb-4">من نحن – ${esc(BIZ.nameAr)} (Ascend Real Estate)</h1>
-<p class="mb-4">Ascend Real Estate منشأة وساطة وتسويق عقاري مسجلة رسميًا في مصر، بيديرها ${esc(BIZ.owner)}. بنعرض وحدات المطورين بأسعارهم وخطط سدادهم الرسمية، وبنساعدك تقارن بين المشروعات وتختار الوحدة المناسبة لميزانيتك.</p>
+<p class="mb-4">Ascend Real Estate منشأة وساطة وتسويق عقاري مسجلة رسميًا في مصر، بيديرها ${esc(BIZ.owner)}، ولها مقر رئيسي في منوف وفرعين في التجمع الخامس والشيخ زايد. بنعرض وحدات المطورين بأسعارهم وخطط سدادهم الرسمية، وبنساعدك تقارن بين المشروعات وتختار الوحدة المناسبة لميزانيتك.</p>
 <h2 class="text-xl font-bold mt-8 mb-3">البيانات الرسمية للمنشأة</h2>
 <table class="w-full text-sm border border-white/10 mb-6"><tbody>
 <tr class="border-b border-white/10"><th class="text-right p-3 w-56">الاسم التجاري</th><td class="p-3">${esc(BIZ.nameAr)} – Ascend Realstate</td></tr>
@@ -544,7 +552,7 @@ ${crumbs([{ name: 'الرئيسية', href: '/' }, { name: 'من نحن', href: 
 <tr class="border-b border-white/10"><th class="text-right p-3">تاريخ القيد</th><td class="p-3">15 يوليو 2025</td></tr>
 <tr class="border-b border-white/10"><th class="text-right p-3">رقم التسجيل الضريبي</th><td class="p-3">${BIZ.tax} – مصلحة الضرائب المصرية</td></tr>
 <tr class="border-b border-white/10"><th class="text-right p-3">النشاط</th><td class="p-3">${esc(BIZ.activity)}</td></tr>
-<tr class="border-b border-white/10"><th class="text-right p-3">المقر المسجل</th><td class="p-3">${esc(BIZ.regAddress)}</td></tr>
+${BIZ.offices.map((o) => `<tr class="border-b border-white/10"><th class="text-right p-3">${esc(o.name)}</th><td class="p-3">${esc(officeLine(o))}</td></tr>`).join('\n')}
 <tr><th class="text-right p-3">التواصل</th><td class="p-3"><a href="tel:+${PHONE}" class="g">01004104887</a> · <a href="mailto:${BIZ.email}" class="g">${BIZ.email}</a></td></tr>
 </tbody></table>
 <h2 class="text-xl font-bold mt-8 mb-3">بنشتغل إزاي</h2>
