@@ -1,5 +1,7 @@
-// Builds one static, indexable page per property from properties.json,
-// a /properties/ index page, sitemap.xml, and a homepage meta description.
+// Builds keyword-focused static pages from properties.json:
+// one page per property, an area hub and a compound hub for every area/compound
+// that has listings, a /properties/ index, sitemap.xml and homepage meta tags.
+// Old URLs (from the previous titleEn-based slugs) get a redirect page.
 // Runs in GitHub Actions on every change to properties.json. No dependencies.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -7,7 +9,10 @@ import path from 'node:path';
 const SITE = 'https://ascendrealestates.com';
 const PHONE = '201004104887';
 const OUT_DIR = 'properties';
-const HOME_DESC = 'Ascend Real Estate - وساطة عقارية معتمدة: شقق وفيلات وشاليهات ومكاتب للبيع بالتقسيط في التجمع الخامس ومستقبل سيتي و6 أكتوبر والساحل الشمالي من كبار المطورين. Apartments, villas and chalets for sale in Egypt.';
+const BRAND = 'Ascend';
+const HOME_TITLE = 'Ascend Real Estate | شقق وفيلات ومحلات للبيع بالتقسيط في التجمع الخامس والمقطم و6 أكتوبر';
+const OLD_HOME_TITLE = 'Ascend Real Estate | الوساطة والعقارات الفاخرة';
+const HOME_DESC = 'Ascend Real Estate وسيط عقاري معتمد: شقق وفيلات وشاليهات ومحلات ومكاتب للبيع بالتقسيط في التجمع الخامس والمقطم و6 أكتوبر والشيخ زايد والعاصمة الإدارية والساحل الشمالي من هايد بارك وبالم هيلز وماونتن فيو والغنيم.';
 
 const props = JSON.parse(fs.readFileSync('properties.json', 'utf8'));
 const today = new Date().toISOString().slice(0, 10);
@@ -16,14 +21,129 @@ const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').
 const plain = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
 const cut = (s, n) => { s = plain(s); return s.length > n ? s.slice(0, n - 1).trim() + '…' : s; };
 const money = (n) => Number(n || 0).toLocaleString('en-US');
+const ld = (o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u' + '003c')}</script>`;
+
+// ---------- keyword dictionaries ----------
+const AREAS = [
+  { re: /المقطم|mokattam/i, ar: 'المقطم', en: 'mokattam' },
+  { re: /مستقبل|mostakbal/i, ar: 'مستقبل سيتي', en: 'mostakbal-city' },
+  { re: /مدينتي|madinaty/i, ar: 'مدينتي', en: 'madinaty' },
+  { re: /العاصمة|new administrative|new capital/i, ar: 'العاصمة الإدارية الجديدة', en: 'new-capital' },
+  { re: /زايد|zayed/i, ar: 'الشيخ زايد', en: 'sheikh-zayed' },
+  { re: /أكتوبر|اكتوبر|october/i, ar: '6 أكتوبر', en: '6th-of-october' },
+  { re: /الساحل|north coast/i, ar: 'الساحل الشمالي', en: 'north-coast' },
+  { re: /الإسكندرية|الاسكندرية|alexandria/i, ar: 'الإسكندرية', en: 'alexandria' },
+  { re: /التجمع|القاهرة الجديدة|new cairo|fifth settlement/i, ar: 'التجمع الخامس', en: 'new-cairo' },
+];
+const COMPOUNDS = [
+  [/hyde park one|هايد بارك وان/, 'هايد بارك وان', 'hyde-park-one'],
+  [/hyde park|هايد بارك/, 'هايد بارك نيو كايرو', 'hyde-park-new-cairo'],
+  [/novelist|نوفليست/, 'ذا نوفليست', 'the-novelist'],
+  [/one mall|the one|ذا وان/, 'ذا وان مول المقطم', 'the-one-mall-mokattam'],
+  [/badya|بادية/, 'بادية بالم هيلز', 'badya-palm-hills'],
+  [/\bpx\b/, 'PX بالم هيلز', 'px-palm-hills'],
+  [/jirian|جريان/, 'جريان بالم هيلز', 'jirian-palm-hills'],
+  [/97 hills|97 هيلز/, '97 هيلز', '97-hills'],
+  [/village de la capitale|فيلدج/, 'فيلدج دي لا كابيتال', 'village-de-la-capitale'],
+  [/capital gardens|كابيتال جاردنز/, 'كابيتال جاردنز', 'capital-gardens'],
+  [/palm hills new cairo|cleo|palmet/, 'بالم هيلز نيو كايرو', 'palm-hills-new-cairo'],
+  [/hacienda ras el hekma|هاسيندا رأس الحكمة/, 'هاسيندا رأس الحكمة', 'hacienda-ras-el-hekma'],
+  [/hacienda waters|هاسيندا ووترز/, 'هاسيندا ووترز', 'hacienda-waters'],
+  [/hacienda blue|هاسيندا بلو/, 'هاسيندا بلو', 'hacienda-blue'],
+  [/hacienda|هاسيندا/, 'هاسيندا رأس الحكمة', 'hacienda-ras-el-hekma'],
+  [/palm hills alexandria|بالم هيلز الإسكندرية/, 'بالم هيلز الإسكندرية', 'palm-hills-alexandria'],
+  [/aliva/, 'أليفا ماونتن فيو', 'aliva-mountain-view'],
+  [/icity october|icity أكتوبر/, 'ماونتن فيو آي سيتي أكتوبر', 'mountain-view-icity-october'],
+  [/icity/, 'ماونتن فيو آي سيتي', 'mountain-view-icity'],
+  [/mountain view ras el hekma|ماونتن فيو رأس الحكمة/, 'ماونتن فيو رأس الحكمة', 'mountain-view-ras-el-hekma'],
+  [/creek view/, 'ماونتن فيو كريك فيو', 'mountain-view-creek-view'],
+  [/mountain view|ماونتن فيو|crown palace/, 'ماونتن فيو', 'mountain-view'],
+  [/patio town|باتيو/, 'الباتيو تاون لافيستا', 'el-patio-town'],
+  [/privado|بريفادو/, 'بريفادو مدينتي', 'privado-madinaty'],
+  [/the place|mivida|ميفيدا/, 'ذا بليس ميفيدا', 'mivida-the-place'],
+  [/cairo business park|cairo bus/, 'كايرو بيزنس بارك', 'cairo-business-park'],
+];
+const KINDS = [
+  { re: /محل|shop/i, ar: 'محل تجاري', pl: 'محلات', en: 'shop' },
+  { re: /عياد|clinic/i, ar: 'عيادة', pl: 'عيادات', en: 'clinic' },
+  { re: /مكتب|مكاتب|office/i, ar: 'مكتب إداري', pl: 'مكاتب إدارية', en: 'office' },
+  { re: /شاليه|chalet/i, ar: 'شاليه', pl: 'شاليهات', en: 'chalet' },
+  { re: /توين|twin/i, ar: 'توين هاوس', pl: 'توين هاوس', en: 'twin-house' },
+  { re: /تاون|townhouse|town house/i, ar: 'تاون هاوس', pl: 'تاون هاوس', en: 'townhouse' },
+];
+const BY_TYPE = {
+  duplex: { ar: 'دوبلكس', pl: 'دوبلكسات', en: 'duplex' },
+  penthouse: { ar: 'بنتهاوس', pl: 'بنتهاوس', en: 'penthouse' },
+  villa: { ar: 'فيلا', pl: 'فيلات', en: 'villa' },
+  office: { ar: 'مكتب إداري', pl: 'مكاتب إدارية', en: 'office' },
+  apartment: { ar: 'شقة', pl: 'شقق', en: 'apartment' },
+};
+
+const hay = (p) => `${p.titleEn || ''} ${p.title || ''}`.toLowerCase();
+const areaOf = (p) => AREAS.find((a) => a.re.test(`${p.location || ''} ${p.locationEn || ''}`)) || { ar: plain(p.location) || 'مصر', en: 'egypt' };
+const compoundOf = (p) => { const c = COMPOUNDS.find(([re]) => re.test(hay(p))); return c ? { ar: c[1], en: c[2] } : null; };
+const kindOf = (p) => KINDS.find((k) => k.re.test(`${p.category || ''} ${p.type === 'office' ? 'office' : ''} ${p.title || ''}`.slice(0, 80))) || BY_TYPE[p.type] || BY_TYPE.apartment;
+const payOf = (p) => {
+  const t = `${p.title || ''} ${p.description || ''}`;
+  if (/استلام فوري|ready to move|\bRTM\b/i.test(t)) return 'استلام فوري';
+  if (/تقسيط|أقساط|قسط|installment/i.test(t)) return 'بالتقسيط';
+  return '';
+};
+
+const FEATURES = [
+  [/garden|جاردن|حديقة/i, 'بجاردن'],
+  [/lagoon|لاجون/i, 'على اللاجون'],
+  [/on (the )?mokattam corniche|directly on .*corniche/i, 'على الكورنيش'],
+  [/\broof\b|روف/i, 'روف'],
+  [/ground|أرضي/i, 'أرضي'],
+  [/landscape|لاندسكيب/i, 'بفيو لاندسكيب'],
+  [/fully finished|متشطب/i, 'متشطب'],
+];
+const featureOf = (p) => { const t = `${p.titleEn || ''} ${p.title || ''}`; const f = FEATURES.find(([re]) => re.test(t)); return f ? f[1] : ''; };
+const LIMIT = 64;
+const buildSeo = (p, extra = '') => {
+  const k = kindOf(p), a = areaOf(p), c = compoundOf(p), pay = payOf(p);
+  const size = p.area && !['shop', 'clinic', 'office'].includes(k.en) ? ` ${p.area} متر` : '';
+  const x = extra ? ' ' + extra : '';
+  const cc = c ? ' – ' + c.ar : '', pp = pay ? ' ' + pay : '';
+  const variants = [
+    `${k.ar}${size}${x} للبيع في ${a.ar}${cc}${pp}`,
+    `${k.ar}${x} للبيع في ${a.ar}${cc}${pp}`,
+    `${k.ar}${size}${x} للبيع في ${a.ar}${cc}`,
+    `${k.ar}${x} للبيع في ${a.ar}${cc}`,
+  ];
+  return variants.find((v) => v.length <= LIMIT) || variants[3];
+};
+// Give every page a unique title: add a distinguishing feature, then bedrooms, then price.
+const SEO = new Map();
+{
+  const groups = new Map();
+  for (const p of props) { const t = buildSeo(p); if (!groups.has(t)) groups.set(t, []); groups.get(t).push(p); }
+  for (const [t, list] of groups) {
+    if (list.length === 1) { SEO.set(list[0].id, t); continue; }
+    const used = new Set();
+    for (const p of list) {
+      const tries = [featureOf(p), p.beds ? `${p.beds} غرف` : '', `بـ${(Number(p.price) / 1e6).toFixed(1).replace(/\.0$/, '')} مليون`];
+      let pick = t;
+      for (const e of tries) { if (!e) continue; const v = buildSeo(p, e); if (!used.has(v)) { pick = v; break; } }
+      used.add(pick); SEO.set(p.id, pick);
+    }
+  }
+}
+const seoTitleOf = (p) => SEO.get(p.id) || buildSeo(p);
+
 const slugOf = (p) => {
+  const k = kindOf(p), a = areaOf(p), c = compoundOf(p);
+  const size = p.area ? `-${Math.round(p.area)}m` : '';
+  return [k.en, 'for-sale', a.en, c ? c.en : '', ].filter(Boolean).join('-') + size + '-' + p.id;
+};
+const oldSlugOf = (p) => {
   const base = plain(p.titleEn || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 70);
   return (base ? base + '-' : '') + p.id;
 };
 const urlOf = (p) => `${SITE}/${OUT_DIR}/${slugOf(p)}.html`;
-const typeAr = { villa: 'فيلا', apartment: 'شقة', duplex: 'دوبلكس', penthouse: 'بنتهاوس', office: 'مكتب' };
-const actionAr = { buy: 'للبيع', rent: 'للإيجار' };
 
+// ---------- layout ----------
 const head = (title, desc, canonical, image) => `<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -38,6 +158,7 @@ const head = (title, desc, canonical, image) => `<!DOCTYPE html>
 <meta property="og:url" content="${canonical}">
 ${image ? `<meta property="og:image" content="${esc(image)}">` : ''}
 <meta property="og:site_name" content="Ascend Real Estate">
+<meta property="og:locale" content="ar_EG">
 <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
 <style>body{font-family:'Cairo',sans-serif;background:#0b0f0d;color:#e8ece9}.g{color:#22e584}.bg-g{background:#22e584}</style>
@@ -45,46 +166,75 @@ ${image ? `<meta property="og:image" content="${esc(image)}">` : ''}
 
 const nav = `<header class="border-b border-white/10"><div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
 <a href="/" class="text-2xl font-bold g">ASCEND</a>
-<nav class="flex gap-4 text-sm"><a href="/" class="hover:underline">الرئيسية</a><a href="/${OUT_DIR}/" class="hover:underline">كل العقارات</a></nav>
+<nav class="flex gap-4 text-sm"><a href="/" class="hover:underline">الرئيسية</a><a href="/${OUT_DIR}/" class="hover:underline">عقارات للبيع</a></nav>
 </div></header>`;
 
-const footer = `<footer class="border-t border-white/10 mt-12"><div class="max-w-5xl mx-auto px-4 py-6 text-sm text-white/60">
-Ascend Real Estate · <a href="tel:+${PHONE}" class="hover:underline">01004104887</a> · <a href="mailto:sales@ascendrealestates.com" class="hover:underline">sales@ascendrealestates.com</a>
+const footer = (extra = '') => `<footer class="border-t border-white/10 mt-12"><div class="max-w-5xl mx-auto px-4 py-6 text-sm text-white/60 leading-7">
+${extra}
+<p>Ascend Real Estate · <a href="tel:+${PHONE}" class="hover:underline">01004104887</a> · <a href="mailto:sales@ascendrealestates.com" class="hover:underline">sales@ascendrealestates.com</a></p>
 </div></footer>`;
 
-fs.mkdirSync(OUT_DIR, { recursive: true });
-for (const f of fs.readdirSync(OUT_DIR)) if (f.endsWith('.html')) fs.unlinkSync(path.join(OUT_DIR, f));
+const crumbs = (items) => `<nav class="text-sm text-white/60 mb-4" aria-label="breadcrumb">${items.map((it, i) => i < items.length - 1 ? `<a href="${it.href}" class="hover:underline">${esc(it.name)}</a> › ` : `<span>${esc(it.name)}</span>`).join('')}</nav>
+${ld({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, item: SITE + it.href })) })}`;
 
+const card = (p) => `<a href="/${OUT_DIR}/${slugOf(p)}.html" class="block rounded-xl border border-white/10 overflow-hidden hover:border-white/30">
+<img src="${esc(p.img || (p.images || [])[0] || '')}" alt="${esc(seoTitleOf(p))}" class="w-full h-48 object-cover" loading="lazy">
+<div class="p-4"><h3 class="font-bold mb-1">${esc(seoTitleOf(p))}</h3><p class="text-sm text-white/60">${esc(p.location)}</p><p class="g font-bold mt-2">يبدأ من ${money(p.price)} جنيه</p></div></a>`;
+
+const kindsPhrase = (list) => {
+  const cnt = new Map(); for (const p of list) { const k = kindOf(p).pl; cnt.set(k, (cnt.get(k) || 0) + 1); }
+  const pls = [...cnt.entries()].sort((x, y) => y[1] - x[1]).map((e) => e[0]).slice(0, 3);
+  return pls.length > 1 ? pls.slice(0, -1).join(' و') + ' و' + pls[pls.length - 1] : pls[0];
+};
+
+// ---------- clean output dir ----------
+fs.mkdirSync(OUT_DIR, { recursive: true });
+for (const f of fs.readdirSync(OUT_DIR)) fs.rmSync(path.join(OUT_DIR, f), { recursive: true, force: true });
+
+// ---------- groupings ----------
+const areas = new Map(), compounds = new Map();
+for (const p of props) {
+  const a = areaOf(p), c = compoundOf(p);
+  if (!areas.has(a.en)) areas.set(a.en, { ...a, list: [] });
+  areas.get(a.en).list.push(p);
+  if (c) {
+    if (!compounds.has(c.en)) compounds.set(c.en, { ...c, area: a, list: [] });
+    compounds.get(c.en).list.push(p);
+  }
+}
+
+// ---------- property pages ----------
 for (const p of props) {
   const images = (Array.isArray(p.images) && p.images.length ? p.images : [p.img]).filter(Boolean);
-  const title = `${plain(p.title)} | Ascend Real Estate`;
-  const desc = cut(`${plain(p.title)}. ${p.description || ''}`, 160);
+  const seo = seoTitleOf(p);
+  const a = areaOf(p), c = compoundOf(p);
+  const title = `${seo} | ${BRAND}`;
+  const desc = cut(`${seo} يبدأ من ${money(p.price)} جنيه. ${p.description || ''}`, 158);
   const canonical = urlOf(p);
-  const wa = `https://wa.me/${PHONE}?text=${encodeURIComponent('مهتم بالعقار: ' + plain(p.title) + ' ' + canonical)}`;
-  const ld = {
-    '@context': 'https://schema.org',
-    '@type': 'RealEstateListing',
-    name: plain(p.title),
-    alternateName: plain(p.titleEn) || undefined,
-    description: plain(p.description),
-    url: canonical,
-    image: images,
-    datePosted: today,
+  const wa = `https://wa.me/${PHONE}?text=${encodeURIComponent('مهتم بالعقار: ' + seo + ' ' + canonical)}`;
+  const listing = {
+    '@context': 'https://schema.org', '@type': 'RealEstateListing',
+    name: seo, alternateName: plain(p.titleEn) || undefined, description: plain(p.description),
+    url: canonical, image: images, datePosted: today,
     offers: { '@type': 'Offer', price: Number(p.price) || undefined, priceCurrency: 'EGP', availability: 'https://schema.org/InStock' },
     address: { '@type': 'PostalAddress', addressLocality: plain(p.locationEn || p.location), addressCountry: 'EG' },
     floorSize: p.area ? { '@type': 'QuantitativeValue', value: Number(p.area), unitCode: 'MTK' } : undefined,
-    numberOfRooms: p.beds || undefined,
-    numberOfBathroomsTotal: p.baths || undefined,
+    numberOfRooms: p.beds || undefined, numberOfBathroomsTotal: p.baths || undefined,
   };
+  const trail = [{ name: 'الرئيسية', href: '/' }, { name: 'عقارات للبيع', href: `/${OUT_DIR}/` }, { name: `عقارات للبيع في ${a.ar}`, href: `/${OUT_DIR}/${a.en}/` }];
+  if (c) trail.push({ name: c.ar, href: `/${OUT_DIR}/${c.en}/` });
+  trail.push({ name: seo, href: `/${OUT_DIR}/${slugOf(p)}.html` });
+  const related = (c ? compounds.get(c.en).list : areas.get(a.en).list).filter((x) => x.id !== p.id).slice(0, 6);
   const html = `${head(title, desc, canonical, images[0])}
 <body>
 ${nav}
 <main class="max-w-5xl mx-auto px-4 py-8">
-<p class="text-sm text-white/60 mb-2">${esc(p.category || typeAr[p.type] || '')} ${esc(actionAr[p.action] || '')} · ${esc(p.location)}</p>
-<h1 class="text-2xl md:text-3xl font-bold mb-4">${esc(p.title)}</h1>
+${crumbs(trail)}
+<h1 class="text-2xl md:text-3xl font-bold mb-2">${esc(seo)}</h1>
+<p class="text-white/70 mb-4">${esc(p.title)}</p>
 <p class="text-2xl font-bold g mb-6">يبدأ من ${money(p.price)} جنيه</p>
 <div class="grid gap-3 ${images.length > 1 ? 'md:grid-cols-2' : ''} mb-6">
-${images.map((src, i) => `<img src="${esc(src)}" alt="${esc(plain(p.title))} - صورة ${i + 1}" class="w-full rounded-xl object-cover max-h-[420px]" loading="${i ? 'lazy' : 'eager'}">`).join('\n')}
+${images.map((src, i) => `<img src="${esc(src)}" alt="${esc(seo)} - صورة ${i + 1}" class="w-full rounded-xl object-cover max-h-[420px]" loading="${i ? 'lazy' : 'eager'}">`).join('\n')}
 </div>
 <ul class="flex flex-wrap gap-4 mb-6 text-white/80">
 ${p.beds ? `<li>${esc(p.beds)} غرف</li>` : ''}${p.baths ? `<li>${esc(p.baths)} حمام</li>` : ''}${p.area ? `<li>${esc(p.area)} م²</li>` : ''}
@@ -94,61 +244,142 @@ ${p.beds ? `<li>${esc(p.beds)} غرف</li>` : ''}${p.baths ? `<li>${esc(p.baths)
 <a href="/property.html?id=${encodeURIComponent(p.id)}" class="border border-white/20 px-6 py-3 rounded-xl">كل التفاصيل والصور</a>
 </div>
 <section class="leading-8 mb-10">
-<h2 class="text-xl font-bold mb-3">تفاصيل العقار</h2>
+<h2 class="text-xl font-bold mb-3">تفاصيل ${esc(kindOf(p).ar)} للبيع في ${esc(a.ar)}${c ? ' – ' + esc(c.ar) : ''}</h2>
 <p>${esc(p.description).replace(/\n/g, '<br>')}</p>
 </section>
-${p.titleEn || p.descriptionEn ? `<section lang="en" dir="ltr" class="leading-7 border-t border-white/10 pt-8">
+${p.titleEn || p.descriptionEn ? `<section lang="en" dir="ltr" class="leading-7 border-t border-white/10 pt-8 mb-10">
 <h2 class="text-xl font-bold mb-2">${esc(p.titleEn || '')}</h2>
 <p class="text-sm text-white/60 mb-3">${esc(p.locationEn || '')} · Starting from EGP ${money(p.price)}</p>
 <p>${esc(p.descriptionEn || '').replace(/\n/g, '<br>')}</p>
 </section>` : ''}
+${related.length ? `<section class="border-t border-white/10 pt-8">
+<h2 class="text-xl font-bold mb-4">${c ? `وحدات تانية للبيع في ${esc(c.ar)}` : `عقارات تانية للبيع في ${esc(a.ar)}`}</h2>
+<div class="grid gap-4 md:grid-cols-3">
+${related.map(card).join('\n')}
+</div>
+<p class="mt-4"><a href="/${OUT_DIR}/${a.en}/" class="g hover:underline">كل ${esc(kindsPhrase(areas.get(a.en).list))} للبيع في ${esc(a.ar)}</a></p>
+</section>` : ''}
 </main>
-${footer}
-<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u' + '003c')}</script>
+${footer()}
+${ld(listing)}
 </body>
 </html>
 `;
   fs.writeFileSync(path.join(OUT_DIR, slugOf(p) + '.html'), html);
+
+  // Redirect the previous URL of this listing to the new one.
+  const old = oldSlugOf(p);
+  if (old !== slugOf(p) && !fs.existsSync(path.join(OUT_DIR, old + '.html'))) {
+    fs.writeFileSync(path.join(OUT_DIR, old + '.html'), `<!DOCTYPE html><html lang="ar"><head><meta charset="UTF-8"><title>${esc(title)}</title><link rel="canonical" href="${canonical}"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0; url=${canonical}"></head><body><a href="${canonical}">${esc(seo)}</a></body></html>\n`);
+  }
 }
 
-// Index of all properties (internal links for crawling).
-const cards = props.map((p) => `<a href="/${OUT_DIR}/${slugOf(p)}.html" class="block rounded-xl border border-white/10 overflow-hidden hover:border-white/30">
-<img src="${esc(p.img || (p.images || [])[0] || '')}" alt="${esc(plain(p.title))}" class="w-full h-48 object-cover" loading="lazy">
-<div class="p-4"><h2 class="font-bold mb-1">${esc(p.title)}</h2><p class="text-sm text-white/60">${esc(p.location)}</p><p class="g font-bold mt-2">يبدأ من ${money(p.price)} جنيه</p></div></a>`).join('\n');
-fs.writeFileSync(path.join(OUT_DIR, 'index.html'), `${head('عقارات للبيع بالتقسيط في مصر | Ascend Real Estate', 'كل العقارات المتاحة من Ascend Real Estate: شقق وفيلات وشاليهات ومكاتب للبيع بالتقسيط في التجمع الخامس ومستقبل سيتي و6 أكتوبر والساحل الشمالي.', `${SITE}/${OUT_DIR}/`, props[0]?.img)}
+// ---------- hub pages ----------
+const hub = ({ dir, h1, title, desc, intro, list, trail, links }) => {
+  fs.mkdirSync(path.join(OUT_DIR, dir), { recursive: true });
+  const canonical = `${SITE}/${OUT_DIR}/${dir}/`;
+  const itemList = { '@context': 'https://schema.org', '@type': 'ItemList', name: h1, itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: urlOf(p), name: seoTitleOf(p) })) };
+  fs.writeFileSync(path.join(OUT_DIR, dir, 'index.html'), `${head(title, desc, canonical, list[0]?.img)}
 <body>
 ${nav}
 <main class="max-w-5xl mx-auto px-4 py-8">
-<h1 class="text-2xl md:text-3xl font-bold mb-6">عقارات للبيع بالتقسيط في مصر</h1>
+${crumbs(trail)}
+<h1 class="text-2xl md:text-3xl font-bold mb-3">${esc(h1)}</h1>
+<p class="text-white/80 leading-8 mb-6">${intro}</p>
+${links ? `<div class="flex flex-wrap gap-2 mb-6">${links}</div>` : ''}
 <div class="grid gap-4 md:grid-cols-3">
-${cards}
+${list.map(card).join('\n')}
 </div>
 </main>
-${footer}
+${footer()}
+${ld(itemList)}
+</body>
+</html>
+`);
+  return canonical;
+};
+
+const hubUrls = [];
+const chip = (href, text) => `<a href="${href}" class="border border-white/20 rounded-full px-4 py-1 text-sm hover:border-white/50">${esc(text)}</a>`;
+
+for (const a of areas.values()) {
+  const kp = kindsPhrase(a.list);
+  const cs = [...compounds.values()].filter((c) => c.area.en === a.en);
+  const min = Math.min(...a.list.map((p) => Number(p.price) || Infinity));
+  hubUrls.push(hub({
+    dir: a.en,
+    h1: `${kp} للبيع في ${a.ar} بالتقسيط`,
+    title: cut(`${kp} للبيع في ${a.ar} بالتقسيط`, 64) + ` | ${BRAND}`,
+    desc: cut(`${a.list.length} عرض ${kp} للبيع في ${a.ar} بالتقسيط${a.list.some((p) => payOf(p) === 'استلام فوري') ? ' واستلام فوري' : ''}${cs.length ? ' في ' + cs.map((c) => c.ar).join(' و') : ''}، تبدأ من ${money(min)} جنيه. أسعار وخطط سداد رسمية من المطورين.`, 158),
+    intro: `${a.list.length} عرض ${esc(kp)} للبيع في ${esc(a.ar)}${cs.length ? ' داخل ' + cs.map((c) => `<a class="g hover:underline" href="/${OUT_DIR}/${c.en}/">${esc(c.ar)}</a>`).join(' و') : ''}، الأسعار تبدأ من ${money(min)} جنيه بمقدمات وأقساط مباشرة من المطور. كل عرض فيه المساحة والسعر وخطة السداد وصور الوحدة.`,
+    list: a.list,
+    trail: [{ name: 'الرئيسية', href: '/' }, { name: 'عقارات للبيع', href: `/${OUT_DIR}/` }, { name: `عقارات للبيع في ${a.ar}`, href: `/${OUT_DIR}/${a.en}/` }],
+    links: cs.map((c) => chip(`/${OUT_DIR}/${c.en}/`, `${c.ar} (${c.list.length})`)).join(''),
+  }));
+}
+
+const pre = (c) => /mall|business-park|hacienda/.test(c.en) ? '' : 'كمبوند ';
+for (const c of compounds.values()) {
+  const kp = kindsPhrase(c.list);
+  const min = Math.min(...c.list.map((p) => Number(p.price) || Infinity));
+  hubUrls.push(hub({
+    dir: c.en,
+    h1: `${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`,
+    title: (((t) => t.length <= 64 ? t : `${kp} للبيع في ${pre(c)}${c.ar}`)(`${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`)) + ` | ${BRAND}`,
+    desc: cut(`أسعار ${kp} للبيع في ${c.ar} ${c.area.ar} تبدأ من ${money(min)} جنيه، وعدد الوحدات المتاحة ${c.list.length} بالمساحات وخطط السداد والصور الرسمية.`, 158),
+    intro: `${esc(kp)} للبيع في ${esc(c.ar)} (${c.list.length} عرض متاح) في <a class="g hover:underline" href="/${OUT_DIR}/${c.area.en}/">${esc(c.area.ar)}</a>، الأسعار تبدأ من ${money(min)} جنيه. اختار الوحدة المناسبة واطلب عرض السعر الرسمي على واتساب.`,
+    list: c.list,
+    trail: [{ name: 'الرئيسية', href: '/' }, { name: 'عقارات للبيع', href: `/${OUT_DIR}/` }, { name: `عقارات للبيع في ${c.area.ar}`, href: `/${OUT_DIR}/${c.area.en}/` }, { name: c.ar, href: `/${OUT_DIR}/${c.en}/` }],
+  }));
+}
+
+// ---------- main index ----------
+const sections = [...areas.values()].sort((x, y) => y.list.length - x.list.length).map((a) => `<section class="mb-10">
+<h2 class="text-xl font-bold mb-4"><a href="/${OUT_DIR}/${a.en}/" class="hover:underline">${esc(kindsPhrase(a.list))} للبيع في ${esc(a.ar)}</a></h2>
+<div class="grid gap-4 md:grid-cols-3">
+${a.list.slice(0, 6).map(card).join('\n')}
+</div>
+${a.list.length > 6 ? `<p class="mt-3"><a href="/${OUT_DIR}/${a.en}/" class="g hover:underline">كل العروض في ${esc(a.ar)} (${a.list.length})</a></p>` : ''}
+</section>`).join('\n');
+const areaChips = [...areas.values()].map((a) => chip(`/${OUT_DIR}/${a.en}/`, `عقارات للبيع في ${a.ar}`)).join('');
+fs.writeFileSync(path.join(OUT_DIR, 'index.html'), `${head(`شقق وفيلات ومحلات للبيع بالتقسيط في مصر | ${BRAND}`, 'عقارات للبيع بالتقسيط واستلام فوري في التجمع الخامس والمقطم و6 أكتوبر والشيخ زايد والعاصمة الإدارية والساحل الشمالي من هايد بارك وبالم هيلز وماونتن فيو والغنيم.', `${SITE}/${OUT_DIR}/`, props[0]?.img)}
+<body>
+${nav}
+<main class="max-w-5xl mx-auto px-4 py-8">
+${crumbs([{ name: 'الرئيسية', href: '/' }, { name: 'عقارات للبيع', href: `/${OUT_DIR}/` }])}
+<h1 class="text-2xl md:text-3xl font-bold mb-4">شقق وفيلات ومحلات للبيع بالتقسيط في مصر</h1>
+<div class="flex flex-wrap gap-2 mb-8">${areaChips}</div>
+${sections}
+</main>
+${footer()}
 </body>
 </html>
 `);
 
-// Sitemap.
-const urls = [`${SITE}/`, `${SITE}/${OUT_DIR}/`, ...props.map(urlOf)];
+// ---------- sitemap ----------
+const urls = [`${SITE}/`, `${SITE}/${OUT_DIR}/`, ...hubUrls, ...props.map(urlOf)];
 fs.writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u, i) => `  <url>
     <loc>${u}</loc>
     <lastmod>${today}</lastmod>
-    <changefreq>${i < 2 ? 'daily' : 'weekly'}</changefreq>
-    <priority>${i === 0 ? '1.0' : i === 1 ? '0.9' : '0.8'}</priority>
+    <changefreq>${i < 2 + hubUrls.length ? 'daily' : 'weekly'}</changefreq>
+    <priority>${i === 0 ? '1.0' : i < 2 + hubUrls.length ? '0.9' : '0.8'}</priority>
   </url>`).join('\n')}
 </urlset>
 `);
 
-// Homepage meta description (added once, never duplicated).
+// ---------- homepage title + description ----------
 if (fs.existsSync('index.html')) {
   let home = fs.readFileSync('index.html', 'utf8');
-  if (!/<meta\s+name=["']description["']/i.test(home)) {
+  const before = home;
+  home = home.replace(`<title>${OLD_HOME_TITLE}</title>`, `<title>${HOME_TITLE}</title>`);
+  if (/<meta\s+name=["']description["'][^>]*>/i.test(home)) {
+    home = home.replace(/<meta\s+name=["']description["'][^>]*>/i, `<meta name="description" content="${esc(HOME_DESC)}">`);
+  } else {
     home = home.replace(/<\/title>/i, `</title>\n    <meta name="description" content="${esc(HOME_DESC)}">`);
-    fs.writeFileSync('index.html', home);
   }
+  if (home !== before) fs.writeFileSync('index.html', home);
 }
 
-console.log(`Built ${props.length} property pages, index and sitemap.`);
+console.log(`Built ${props.length} property pages, ${hubUrls.length} hub pages, index and sitemap.`);
