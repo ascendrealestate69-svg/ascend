@@ -21,19 +21,46 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Install image tool
+        run: npm install --no-save --no-package-lock sharp@0.33.5 || echo "sharp not installed, skipping WebP"
       - run: node scripts/build-pages.mjs
       - name: Commit generated pages
+        id: commit
         run: |
           git config user.name "ascend-seo-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A properties sitemap.xml index.html
+          git add -A properties sitemap.xml index.html about images/w a5c3e1f0b9d84e27a6f1c2d3e4b5a697.txt
           if git diff --cached --quiet; then
             echo "No changes"
+            echo "changed=" >> "$GITHUB_OUTPUT"
           else
+            CHANGED=$(git diff --cached --name-only -- properties about index.html | tr '\n' ' ')
             git commit -m "Build SEO pages from properties.json"
             git pull --rebase
             git push
+            echo "changed=$CHANGED" >> "$GITHUB_OUTPUT"
           fi
+      - name: Notify IndexNow (Bing, Yandex) about changed pages
+        if: steps.commit.outputs.changed != ''
+        env:
+          CHANGED: ${{ steps.commit.outputs.changed }}
+        run: |
+          sleep 120
+          node -e '
+            const p = require("./indexnow.json");
+            const site = "https://ascendrealestates.com/";
+            const urls = process.env.CHANGED.split(" ").filter(Boolean)
+              .map((f) => site + f.replace(/index\.html$/, ""))
+              .filter((u) => p.urlList.includes(u));
+            if (!urls.length) { console.log("Nothing to send"); process.exit(0); }
+            fetch("https://api.indexnow.org/indexnow", {
+              method: "POST",
+              headers: { "Content-Type": "application/json; charset=utf-8" },
+              body: JSON.stringify({ host: p.host, key: p.key, keyLocation: p.keyLocation, urlList: urls.slice(0, 10000) }),
+            }).then((r) => console.log("IndexNow", r.status, urls.length, "urls")).catch((e) => console.log("IndexNow failed", e.message));
+          '
