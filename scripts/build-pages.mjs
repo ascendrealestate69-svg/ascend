@@ -80,7 +80,7 @@ for (const p of props) {
 <body>
 ${nav}
 <main class="max-w-5xl mx-auto px-4 py-8">
-<p class="text-sm text-white/60 mb-2">${esc(typeAr[p.type] || '')} ${esc(actionAr[p.action] || '')} · ${esc(p.location)}</p>
+<p class="text-sm text-white/60 mb-2">${esc(p.category || typeAr[p.type] || '')} ${esc(actionAr[p.action] || '')} · ${esc(p.location)}</p>
 <h1 class="text-2xl md:text-3xl font-bold mb-4">${esc(p.title)}</h1>
 <p class="text-2xl font-bold g mb-6">يبدأ من ${money(p.price)} جنيه</p>
 <div class="grid gap-3 ${images.length > 1 ? 'md:grid-cols-2' : ''} mb-6">
