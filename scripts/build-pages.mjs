@@ -321,7 +321,7 @@ const pre = (c) => /mall|business-park|hacienda/.test(c.en) ? '' : 'كمبوند
 const linesWith = (list, mark) => {
   const out = [];
   for (const p of list) for (const l of String(p.description || '').split('\n')) {
-    const t = plain(l);
+    const t = plain(l).replace(/^•\s*/, '');
     if (t.startsWith(mark)) { const v = plain(t.slice(mark.length)); if (v && !out.includes(v)) out.push(v); }
   }
   return out;
