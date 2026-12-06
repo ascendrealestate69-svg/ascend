@@ -307,6 +307,42 @@ for (const fam of FAMILIES) {
 }
 addFilter({ dir: 'ready-to-move', list: props.filter(isRTM), parentSize: props.length + 1, kw: 'عقارات استلام فوري للبيع', pay: 'rtm', parent: { name: 'عقارات للبيع', href: `/${OUT_DIR}/` } });
 addFilter({ dir: 'installments', list: props.filter(isInst), parentSize: props.length + 1, kw: 'شقق وفيلات للبيع بالتقسيط', pay: 'inst', parent: { name: 'عقارات للبيع', href: `/${OUT_DIR}/` } });
+// Sub-areas inside an area hub (pages only when listings mention them).
+const SUB_AREAS = [
+  { parent: 'north-coast', en: 'ras-el-hekma', ar: 'رأس الحكمة', re: /رأس الحكمة|راس الحكمة|ras el[- ]?hekma|ras al[- ]?hikma/i },
+];
+for (const sa of SUB_AREAS) {
+  const a = areas.get(sa.parent); if (!a) continue;
+  addFilter({ dir: `${sa.parent}/${sa.en}`, list: a.list.filter((p) => sa.re.test(textOf(p))), parentSize: a.list.length + 1, kw: `عقارات للبيع في ${sa.ar}`, area: a, sub: sa, guide: sa.en, parent: { name: `عقارات للبيع في ${a.ar}`, href: `/${OUT_DIR}/${a.en}/` } });
+}
+// Sourced area guides (every number has its source link).
+const GUIDES = {
+  'ras-el-hekma': {
+    h: 'مشروع رأس الحكمة: ليه المنطقة دي عليها طلب استثماري',
+    p: [
+      'في فبراير 2024 وقّعت الحكومة المصرية مع صندوق ADQ من أبوظبي اتفاق استثمار بإجمالي 35 مليار دولار، منها 24 مليار دولار مقابل حقوق تطوير منطقة رأس الحكمة، والحكومة المصرية محتفظة بحصة 35% في المشروع.',
+      'المنطقة على ساحل البحر المتوسط على بعد حوالي 350 كم شمال غرب القاهرة، والمشروع مخطط على مساحة أكبر من 170 مليون متر مربع ويشمل منشآت سياحية ومنطقة حرة ومنطقة استثمارية، والتقديرات الرسمية إنه يجذب استثمارات تصل لحوالي 150 مليار دولار.',
+    ],
+    src: [['المكتب الإعلامي لحكومة أبوظبي – فبراير 2024', 'https://www.mediaoffice.abudhabi/en/economy/adq-led-consortium-to-invest-usd35bn-in-egypt/'], ['The National – مايو 2024', 'https://www.thenationalnews.com/business/economy/2024/05/15/egypt-receives-14bn-tranche-from-uae-to-develop-ras-al-hekma']],
+  },
+  'new-capital': {
+    h: 'العاصمة الإدارية الجديدة بالأرقام',
+    p: [
+      'العاصمة الإدارية الجديدة مخطط لها على مساحة 170 ألف فدان (حوالي 700 كم²) تتنفذ على 3 مراحل، والمرحلة الأولى مساحتها 40 ألف فدان، ومن المخطط إنها تستوعب حوالي 6.5 مليون نسمة عند اكتمالها.',
+      'المدينة على بعد حوالي 45 كم من وسط القاهرة، وقريبة من مدن شرق القاهرة زي القاهرة الجديدة والشروق وبدر.',
+    ],
+    src: [['الوطن – تصريحات وزير الإسكان', 'https://www.elwatannews.com/news/details/2353031'], ['سكاي نيوز عربية', 'https://www.skynewsarabia.com/middle-east/1599472'], ['العين الإخبارية', 'https://al-ain.com/video/new-administrative-capital-the-dream-egypt']],
+  },
+};
+GUIDES['north-coast'] = { ...GUIDES['ras-el-hekma'], h: 'الاستثمار في الساحل الشمالي ورأس الحكمة' };
+const guideHtml = (key) => {
+  const g = GUIDES[key]; if (!g) return '';
+  return `<section class="border-t border-white/10 pt-8 mt-10 leading-8">
+<h2 class="text-xl font-bold mb-3">${esc(g.h)}</h2>
+${g.p.map((x) => `<p class="text-white/80 mb-4">${esc(x)}</p>`).join('\n')}
+<p class="text-sm text-white/50">المصادر: ${g.src.map(([t, u]) => `<a href="${u}" rel="nofollow noopener" target="_blank" class="hover:underline">${esc(t)}</a>`).join(' · ')}</p>
+</section>`;
+};
 const filterByDir = new Map(filters.map((f) => [f.dir, f]));
 const devGroups = DEVELOPERS.map((d) => ({ ...d, list: props.filter((p) => devOf(p)?.en === d.en) })).filter((d) => d.list.length);
 
@@ -506,7 +542,7 @@ for (const a of areas.values()) {
   const min = Math.min(...a.list.map((p) => Number(p.price) || Infinity));
   const ac = areaContent(a, kp, cs);
   hubUrls.push(hub({
-    extra: ac.extra, faq: ac.faq,
+    extra: guideHtml(a.en) + ac.extra, faq: ac.faq,
     dir: a.en,
     h1: `${kp} للبيع في ${a.ar} بالتقسيط`,
     title: cut(`${kp} للبيع في ${a.ar} بالتقسيط`, 64) + ` | ${BRAND}`,
@@ -514,7 +550,7 @@ for (const a of areas.values()) {
     intro: `${a.list.length} عرض ${esc(kp)} للبيع في ${esc(a.ar)}${cs.length ? ' داخل ' + cs.map((c) => `<a class="g hover:underline" href="/${OUT_DIR}/${c.en}/">${esc(c.ar)}</a>`).join(' و') : ''}، الأسعار تبدأ من ${money(min)} جنيه بمقدمات وأقساط مباشرة من المطور. كل عرض فيه المساحة والسعر وخطة السداد وصور الوحدة.`,
     list: a.list,
     trail: [{ name: 'الرئيسية', href: '/' }, { name: 'عقارات للبيع', href: `/${OUT_DIR}/` }, { name: `عقارات للبيع في ${a.ar}`, href: `/${OUT_DIR}/${a.en}/` }],
-    links: [...filters.filter((f) => f.area && f.area.en === a.en).map((f) => chip(`/${OUT_DIR}/${f.dir}/`, `${f.fam ? f.fam.pl : f.pay === 'rtm' ? 'استلام فوري' : 'بالتقسيط'} (${f.list.length})`)), ...cs.map((c) => chip(`/${OUT_DIR}/${c.en}/`, `${c.ar} (${c.list.length})`))].join(''),
+    links: [...filters.filter((f) => f.area && f.area.en === a.en).map((f) => chip(`/${OUT_DIR}/${f.dir}/`, `${f.fam ? f.fam.pl : f.sub ? f.sub.ar : f.pay === 'rtm' ? 'استلام فوري' : 'بالتقسيط'} (${f.list.length})`)), ...cs.map((c) => chip(`/${OUT_DIR}/${c.en}/`, `${c.ar} (${c.list.length})`))].join(''),
   }));
 }
 
@@ -568,8 +604,8 @@ for (const f of filters) {
   trail.push({ name: f.kw, href: `/${OUT_DIR}/${f.dir}/` });
   const payTxt = f.pay === 'rtm' ? 'جاهزة للاستلام' : f.pay === 'inst' ? 'بمقدم وأقساط من المطور' : '';
   hubUrls.push(hub({
-    extra: fc.extra, faq: fc.faq, dir: f.dir, list: f.list, trail,
-    h1: `${f.kw}${f.fam && !f.pay ? ' بالتقسيط واستلام فوري' : ''}`,
+    extra: (f.guide ? guideHtml(f.guide) : '') + fc.extra, faq: fc.faq, dir: f.dir, list: f.list, trail,
+    h1: `${f.kw}${(f.fam || f.sub) && !f.pay ? ' بالتقسيط' : ''}`,
     title: [`${f.kw} ${YEAR} – تبدأ من ${money(fc.min)} جنيه`, `${f.kw} ${YEAR} | الأسعار والتقسيط`, `${f.kw} ${YEAR}`, cut(f.kw, 64)].find((t) => t.length <= 64) + ` | ${BRAND}`,
     desc: cut(`${f.list.length} عرض ${f.kw}${payTxt ? ' ' + payTxt : ''}${fc.cs.length ? ' في ' + fc.cs.slice(0, 4).join(' و') : ''}، تبدأ من ${money(fc.min)} جنيه. أسعار ومساحات وخطط سداد رسمية من المطورين.`, 158),
     intro: `${f.list.length} عرض ${esc(f.kw)}${payTxt ? ' ' + payTxt : ''}، الأسعار تبدأ من ${money(fc.min)} جنيه. كل عرض فيه المساحة والسعر وخطة السداد وصور الوحدة الرسمية. <a class="g hover:underline" href="${f.parent.href}">${esc(f.parent.name)}</a>`,
