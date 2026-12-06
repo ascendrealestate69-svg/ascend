@@ -50,6 +50,7 @@ const COMPOUNDS = [
   [/one mall|the one|ذا وان/, 'ذا وان مول المقطم', 'the-one-mall-mokattam'],
   [/badya|بادية/, 'بادية بالم هيلز', 'badya-palm-hills'],
   [/\bpx\b/, 'PX بالم هيلز', 'px-palm-hills'],
+  [/jirian mountain view|جريان ماونتن فيو/, 'جريان ماونتن فيو', 'jirian-mountain-view'],
   [/jirian|جريان/, 'جريان بالم هيلز', 'jirian-palm-hills'],
   [/97 hills|97 هيلز/, '97 هيلز', '97-hills'],
   [/village de la capitale|فيلدج/, 'فيلدج دي لا كابيتال', 'village-de-la-capitale'],
@@ -60,6 +61,11 @@ const COMPOUNDS = [
   [/hacienda blue|هاسيندا بلو/, 'هاسيندا بلو', 'hacienda-blue'],
   [/hacienda|هاسيندا/, 'هاسيندا رأس الحكمة', 'hacienda-ras-el-hekma'],
   [/palm hills alexandria|بالم هيلز الإسكندرية/, 'بالم هيلز الإسكندرية', 'palm-hills-alexandria'],
+  [/grand valleys|جراند فاليز/, 'جراند فاليز ماونتن فيو', 'grand-valleys-mountain-view'],
+  [/chillout|تشيل أوت/, 'تشيل أوت بارك ماونتن فيو', 'chillout-park-mountain-view'],
+  [/crysta|كريستا/, 'كريستا ماونتن فيو', 'crysta-mountain-view'],
+  [/hotel indigo|إنديجو/, 'هوتيل إنديجو ماونتن فيو رأس الحكمة', 'hotel-indigo-mountain-view'],
+  [/mountain view 4\b|ماونتن فيو 4/, 'ماونتن فيو 4', 'mountain-view-4'],
   [/aliva/, 'أليفا ماونتن فيو', 'aliva-mountain-view'],
   [/icity october|icity أكتوبر/, 'ماونتن فيو آي سيتي أكتوبر', 'mountain-view-icity-october'],
   [/icity/, 'ماونتن فيو آي سيتي', 'mountain-view-icity'],
@@ -77,6 +83,7 @@ const KINDS = [
   { re: /عياد|clinic/i, ar: 'عيادة', pl: 'عيادات', en: 'clinic' },
   { re: /مكتب|مكاتب|office/i, ar: 'مكتب إداري', pl: 'مكاتب إدارية', en: 'office' },
   { re: /شاليه|chalet/i, ar: 'شاليه', pl: 'شاليهات', en: 'chalet' },
+  { re: /استوديو|studio/i, ar: 'استوديو', pl: 'استوديوهات', en: 'studio' },
   { re: /آي فيلا|ivilla/i, ar: 'آي فيلا', pl: 'آي فيلا', en: 'ivilla' },
   { re: /توين|twin/i, ar: 'توين هاوس', pl: 'توين هاوس', en: 'twin-house' },
   { re: /تاون|townhouse|town house/i, ar: 'تاون هاوس', pl: 'تاون هاوس', en: 'townhouse' },
@@ -133,7 +140,7 @@ const SEO = new Map();
     if (list.length === 1) { SEO.set(list[0].id, t); continue; }
     const used = new Set();
     for (const p of list) {
-      const tries = [featureOf(p), p.beds ? `${p.beds} غرف` : '', `بـ${(Number(p.price) / 1e6).toFixed(1).replace(/\.0$/, '')} مليون`];
+      const tries = [featureOf(p), p.beds ? (p.beds == 1 ? 'غرفة' : p.beds == 2 ? 'غرفتين' : `${p.beds} غرف`) : '', `بـ${(Number(p.price) / 1e6).toFixed(1).replace(/\.0$/, '')} مليون`];
       let pick = t;
       for (const e of tries) { if (!e) continue; const v = buildSeo(p, e); if (!used.has(v)) { pick = v; break; } }
       used.add(pick); SEO.set(p.id, pick);
