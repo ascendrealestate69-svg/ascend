@@ -98,6 +98,7 @@ const COMPOUNDS = [
   [/village de la capitale|فيلدج/, 'فيلدج دي لا كابيتال', 'village-de-la-capitale'],
   [/capital gardens|كابيتال جاردنز/, 'كابيتال جاردنز', 'capital-gardens'],
   [/palm hills new cairo|cleo|palmet/, 'بالم هيلز نيو كايرو', 'palm-hills-new-cairo'],
+  [/wadi yemm|وادي يم/, 'وادي يم – مدن رأس الحكمة', 'wadi-yemm-modon-ras-el-hekma'],
   [/hacienda ras el hekma|هاسيندا رأس الحكمة/, 'هاسيندا رأس الحكمة', 'hacienda-ras-el-hekma'],
   [/hacienda waters|هاسيندا ووترز/, 'هاسيندا ووترز', 'hacienda-waters'],
   [/hacienda blue|هاسيندا بلو/, 'هاسيندا بلو', 'hacienda-blue'],
@@ -276,6 +277,7 @@ const DEVELOPERS = [
   { en: 'la-vista', ar: 'لافيستا', enName: 'La Vista', re: /^el-patio/ },
   { en: 'talaat-moustafa', ar: 'طلعت مصطفى', enName: 'Talaat Moustafa Group', re: /^privado/ },
   { en: 'emaar-misr', ar: 'إعمار مصر', enName: 'Emaar Misr', re: /^mivida/ },
+  { en: 'modon', ar: 'مدن القابضة', enName: 'Modon Holding', re: /^wadi-yemm/ },
 ];
 const devOf = (p) => { const c = compoundOf(p); return c ? DEVELOPERS.find((d) => d.re.test(c.en)) || null : null; };
 const FAMILIES = [
