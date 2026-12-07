@@ -252,6 +252,7 @@ ${extra}
 <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
 <style>body{font-family:'Cairo',sans-serif;background:#0b0f0d;color:#e8ece9}.g{color:#22e584}.bg-g{background:#22e584}</style>
+<script src="/ascend-lead.js" defer></script>
 </head>`;
 
 const nav = `<header class="border-b border-white/10"><div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
@@ -452,8 +453,11 @@ ${images.map((src, i) => `<img src="${esc(src)}" alt="${esc(seo)} - صورة ${i
 ${Number(p.beds) > 0 ? `<li>${esc(bedsTxt(p.beds))}</li>` : ''}${p.baths ? `<li>${esc(p.baths)} حمام</li>` : ''}${p.area ? `<li>${esc(p.area)} م²</li>` : ''}
 </ul>
 <div class="flex flex-wrap gap-3 mb-8">
-<a href="${wa}" class="bg-g text-black font-bold px-6 py-3 rounded-xl">استفسر على واتساب</a>
+<a href="${wa}" data-asc="listing" class="bg-g text-black font-bold px-6 py-3 rounded-xl">استفسر على واتساب</a>
+<button type="button" data-asc-plan="خطة السداد" class="border border-[#22e584] g font-bold px-6 py-3 rounded-xl">اطلب خطة السداد</button>
+<button type="button" data-asc-plan="أحجز معاينة" class="border border-white/20 px-6 py-3 rounded-xl">احجز معاينة</button>
 <a href="/property.html?id=${encodeURIComponent(p.id)}" class="border border-white/20 px-6 py-3 rounded-xl">كل التفاصيل والصور</a>
+<p class="w-full text-xs text-white/60">Ascend وسيط عقاري مسجل في مصر · سجل تجاري ${BIZ.cr}</p>
 </div>
 <section class="mb-10">
 <h2 class="text-xl font-bold mb-3">بيانات الوحدة</h2>
@@ -1054,7 +1058,7 @@ ${p.titleEn ? `<p class="text-white/70 mb-4">${esc(p.titleEn)}</p>` : ''}
 <div class="grid gap-3 ${images.length > 1 ? 'md:grid-cols-2' : ''} mb-6">
 ${images.map((src, i) => `<img src="${esc(src)}" alt="${esc(t)} – photo ${i + 1}" class="w-full rounded-xl object-cover max-h-[420px]" loading="${i ? 'lazy' : 'eager'}">`).join('\n')}
 </div>
-<div class="flex flex-wrap gap-3 mb-8"><a href="${wa}" class="bg-g text-black font-bold px-6 py-3 rounded-xl">Enquire on WhatsApp</a><a href="${urlOf(p)}" lang="ar" class="border border-white/20 px-6 py-3 rounded-xl">الإعلان بالعربي</a></div>
+<div class="flex flex-wrap gap-3 mb-8"><a href="${wa}" data-asc="listing" class="bg-g text-black font-bold px-6 py-3 rounded-xl">Enquire on WhatsApp</a><button type="button" data-asc-plan="The payment plan" class="border border-[#22e584] g font-bold px-6 py-3 rounded-xl">Get payment plan</button><button type="button" data-asc-plan="A site visit" class="border border-white/20 px-6 py-3 rounded-xl">Book a site visit</button><a href="${urlOf(p)}" lang="ar" class="border border-white/20 px-6 py-3 rounded-xl">الإعلان بالعربي</a></div>
 <section class="mb-10"><h2 class="text-xl font-bold mb-3">Unit details</h2><table class="w-full text-sm border border-white/10"><tbody>
 ${rows.map(([k, v]) => `<tr class="border-b border-white/10"><th class="text-left p-3 w-48 bg-white/5">${esc(k)}</th><td class="p-3">${esc(v)}</td></tr>`).join('\n')}
 </tbody></table></section>
@@ -1179,6 +1183,7 @@ if (fs.existsSync('index.html')) {
   };
   const ogImg = img(props[props.length - 1]?.img || props[0]?.img);
   const headTags = `
+<script src="/ascend-lead.js" defer></script>
 <link rel="canonical" href="${SITE}/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ascend Real Estate">
