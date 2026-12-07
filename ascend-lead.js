@@ -141,7 +141,12 @@
     var plan = el('button', { class: 'asc-plan', type: 'button', 'aria-haspopup': 'dialog' }, '<span>' + T.plan + '</span>');
     wa.addEventListener('mouseenter', function () { wa.href = waLink(quickText()); });
     wa.addEventListener('touchstart', function () { wa.href = waLink(quickText()); }, { passive: true });
-    bar.appendChild(plan); bar.appendChild(wa); bar.appendChild(call);
+    /* If the page already has its own floating WhatsApp button, don't add a second one */
+    var hasFloatWa = [].some.call(document.querySelectorAll('a[href*="wa.me"],a[href*="whatsapp"]'), function (x) {
+      for (var n = x; n && n !== document.body; n = n.parentElement) { if (getComputedStyle(n).position === 'fixed') return true; }
+      return false;
+    });
+    bar.appendChild(plan); if (!hasFloatWa) bar.appendChild(wa); bar.appendChild(call);
     document.body.appendChild(bar);
     document.body.classList.add('asc-pad');
 
