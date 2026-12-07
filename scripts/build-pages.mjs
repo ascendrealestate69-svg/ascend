@@ -1096,7 +1096,7 @@ ${extra}`,
     enUrls.push(hubEn({
       dir: c.en, arDir: c.en, list,
       h1: `${compEn(c)} – ${kp} for Sale${sd ? `, Prices ${monthEn(sd)}` : ''}`,
-      title: ([`${compEn(c)} Prices ${sd ? monthEn(sd) : YEAR} – ${kp} for Sale`, `${compEn(c)} – ${kp} for Sale`, compEn(c)].find((t) => t.length <= 64) || compEn(c)) + ' | Ascend',
+      title: ([`${compEn(c)} Prices ${sd ? monthEn(sd) : YEAR} – ${kp} for Sale`, `${compEn(c)} – ${kp} for Sale`, `${compEn(c)} Prices ${sd ? monthEn(sd) : YEAR} – Property for Sale`, `${compEn(c)} – Property for Sale`, compEn(c)].find((t) => t.length <= 64) || compEn(c)) + ' | Ascend',
       desc: cut(`${list.length} units for sale in ${compEn(c)}, ${areaEn(c.area)}${d0 ? ` by ${d0.enName}` : ''}, from EGP ${money(min)}${ppm ? `; price per m² from about EGP ${money(ppm)}` : ''}. Payment plans and official photos.`, 158),
       intro: `${list.length} listings in ${esc(compEn(c))}, ${esc(areaEn(c.area))}${d0 ? ` by ${esc(d0.enName)}` : ''}, starting from EGP ${money(min)}${ppm ? ` – the lowest price per square metre among our listings is about EGP ${money(ppm)}` : ''}.${sd ? ` Prices follow the developer's price list of ${sd.d} ${MONTH_EN[sd.m]} ${sd.y} and are confirmed at booking.` : ''}`,
       trail: [T0, T1, enAreaSet.has(c.area.en) ? { name: `Properties for sale in ${areaEn(c.area)}`, href: `/${EN_DIR}/${c.area.en}/` } : null, { name: compEn(c), href: `/${EN_DIR}/${c.en}/` }].filter(Boolean),
