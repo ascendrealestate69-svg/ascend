@@ -638,7 +638,7 @@ const compoundContent = (c, kp) => {
     resale ? { q: `فيه وحدات ريسيل في ${name}؟`, a: `أيوه، فيه ${resale} عرض ريسيل متاح حاليًا في ${name}.` } : null,
   ].filter(Boolean);
   const faq = [
-    { q: `كام أسعار ${kp} في ${name} ${YEAR}؟`, a: rows.map(([k, r]) => `${k} ${sizeTxt(r) !== '—' ? sizeTxt(r) + ' ' : ''}يبدأ من ${money(r.min)} جنيه`).join('، ') + '. الأسعار تبدأ من وقابلة للتغيير حسب المتاح.' },
+    { q: `كام أسعار ${kp} في ${name} ${YEAR}؟`, a: rows.map(([k, r]) => `${k} ${sizeTxt(r) !== '—' ? sizeTxt(r) + ' ' : ''}يبدأ من ${money(r.min)} جنيه`).join('، ') + '. الأسعار قابلة للتغيير حسب المتاح وقت الحجز.' },
     { q: `فين موقع ${name}؟ (${name} لوكيشن)`, a: loc[0] || `${name} في ${c.area.ar}.` },
     pay.length ? { q: `إيه أنظمة السداد في ${name}؟`, a: pay.slice(0, 3).join(' — ') } : null,
     { q: `إيه أنواع الوحدات المتاحة للبيع في ${name}؟`, a: rows.map(([k, r]) => `${k} (${r.n} عرض)`).join('، ') + '.' },
@@ -727,7 +727,7 @@ const filterContent = (f) => {
   const cs = [...new Set(f.list.map((p) => compoundOf(p)?.ar).filter(Boolean))];
   const where = f.area ? f.area.ar : 'مصر';
   const faq = [
-    { q: `كام أسعار ${f.kw} ${YEAR}؟`, a: rowsK.map(([k, r]) => `${k} ${sizeTxt(r) !== '—' ? sizeTxt(r) + ' ' : ''}يبدأ من ${money(r.min)} جنيه`).join('، ') + '. الأسعار تبدأ من وبتتأكد وقت الحجز حسب المتاح.' },
+    { q: `كام أسعار ${f.kw} ${YEAR}؟`, a: rowsK.map(([k, r]) => `${k} ${sizeTxt(r) !== '—' ? sizeTxt(r) + ' ' : ''}يبدأ من ${money(r.min)} جنيه`).join('، ') + '. الأسعار بتتأكد وقت الحجز حسب المتاح.' },
     cheapest ? { q: `إيه أرخص ${f.fam ? f.fam.pl.split(' ')[0] : 'وحدة'} متاحة في ${where} دلوقتي؟`, a: `${seoTitleOf(cheapest)} بسعر يبدأ من ${money(min)} جنيه.` } : null,
     cs.length ? { q: `في أنهي كمبوندات فيه ${f.kw.replace(/ في .*$/, '')}${f.area ? ' في ' + f.area.ar : ''}؟`, a: cs.join('، ') + '.' } : null,
     f.pay === 'rtm' ? { q: 'يعني إيه استلام فوري؟', a: 'الوحدة مبنية وجاهزة للتسليم بعد التعاقد، من غير فترة انتظار إنشاء. الحالة والتشطيب مكتوبين في تفاصيل كل عرض.' } : null,
