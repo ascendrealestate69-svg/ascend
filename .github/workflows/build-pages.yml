@@ -41,7 +41,8 @@ jobs:
           else
             CHANGED=$(git diff --cached --name-only -- properties en guides about index.html | tr '\n' ' ')
             git commit -m "Build SEO pages from properties.json"
-            git pull --rebase
+            git status --short | head -20
+            git pull --rebase --autostash
             git push
             echo "changed=$CHANGED" >> "$GITHUB_OUTPUT"
           fi
