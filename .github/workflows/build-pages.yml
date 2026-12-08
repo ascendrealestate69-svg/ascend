@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name "ascend-seo-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A properties en guides sitemap.xml index.html about images/w feeds a5c3e1f0b9d84e27a6f1c2d3e4b5a697.txt
+          git add -A properties en guides index.html about images feeds sitemap*.xml robots.txt 404.html seo-state.json a5c3e1f0b9d84e27a6f1c2d3e4b5a697.txt
           if git diff --cached --quiet; then
             echo "No changes"
             echo "changed=" >> "$GITHUB_OUTPUT"
