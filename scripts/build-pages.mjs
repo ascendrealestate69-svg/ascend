@@ -5,6 +5,7 @@
 // Runs in GitHub Actions on every change to properties.json. No dependencies.
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 
 const SITE = 'https://ascendrealestates.com';
 const PHONE = '201004104887';
@@ -33,6 +34,7 @@ const RAW_IMG = 'https://raw.githubusercontent.com/ascendrealestate69-svg/ascend
 // Serve listing photos from the site's own domain (and a compressed WebP copy when one was built).
 const img = (u) => {
   u = String(u || '');
+  if (typeof EXT_IMG !== 'undefined' && EXT_IMG.has(u)) return EXT_IMG.get(u);
   if (!u.startsWith(RAW_IMG)) return u;
   const name = u.slice(RAW_IMG.length);
   const webp = 'images/w/' + name.replace(/\.(jpe?g|png)$/i, '.webp');
@@ -41,6 +43,52 @@ const img = (u) => {
 
 const props = JSON.parse(fs.readFileSync('properties.json', 'utf8'));
 const today = new Date().toISOString().slice(0, 10);
+
+// ---------- SEO state (committed by the workflow): first-seen dates, content hashes for <lastmod>, removed listings ----------
+const STATE_FILE = 'seo-state.json';
+const state = (() => { try { return JSON.parse(fs.readFileSync(STATE_FILE, 'utf8')); } catch { return {}; } })();
+state.units ||= {}; state.pages ||= {}; state.removed ||= {};
+// Listing ids are creation timestamps (ms) when the admin panel made them; use that as the first-seen date when we have no record.
+const idDate = (id) => { const n = Number(id); return n > Date.UTC(2024, 0, 1) && n < Date.now() + 864e5 ? new Date(n).toISOString().slice(0, 10) : today; };
+for (const p of props) { const k = String(p.id); state.units[k] ||= { firstSeen: idDate(p.id) }; }
+const firstSeenOf = (p) => state.units[String(p.id)].firstSeen;
+const daysAgo = (d) => (Date.parse(today) - Date.parse(d)) / 864e5;
+// Inventory gate: a category, filter or developer page needs at least this many listings to be indexed and listed in a sitemap.
+const MIN_INDEX = 3;
+// English pages are indexed only for areas with foreign / Gulf investment demand; the rest stay reachable as noindex,follow.
+const EN_INDEX_AREAS = new Set(['north-coast', 'new-cairo', 'sheikh-zayed', 'new-capital']);
+
+// ---------- local copies of developer-hosted photos (fetched once in CI, compressed to WebP) ----------
+const EXT_IMG = new Map();
+{
+  const ext = [...new Set(props.flatMap((p) => [p.img, ...(p.images || [])]).filter((u) => /^https?:\/\//.test(String(u || '')) && !String(u).startsWith(RAW_IMG)))];
+  let sharpLib = null;
+  try { sharpLib = (await import('sharp')).default; } catch { sharpLib = null; }
+  fs.mkdirSync('images/ext', { recursive: true }); fs.mkdirSync('images/w', { recursive: true });
+  let fetched = 0;
+  for (const u of ext) {
+    const h = crypto.createHash('sha1').update(u).digest('hex').slice(0, 16);
+    const webp = `images/w/ext-${h}.webp`;
+    const raw = fs.readdirSync('images/ext').find((f) => f.startsWith(h + '.'));
+    if (!fs.existsSync(webp) && !raw && typeof fetch === 'function') {
+      try {
+        const r = await fetch(u, { signal: AbortSignal.timeout(20000), headers: { 'User-Agent': 'Mozilla/5.0 (compatible; AscendSiteBuilder/1.0)' } });
+        const type = r.headers.get('content-type') || '';
+        if (r.ok && type.startsWith('image/')) {
+          const buf = Buffer.from(await r.arrayBuffer());
+          const e = (type.split('/')[1] || 'jpg').replace('jpeg', 'jpg').replace(/[^a-z0-9]/g, '').slice(0, 4) || 'jpg';
+          fs.writeFileSync(`images/ext/${h}.${e}`, buf);
+          if (sharpLib) await sharpLib(buf).rotate().resize({ width: 1280, withoutEnlargement: true }).webp({ quality: 78 }).toFile(webp);
+          fetched++;
+        }
+      } catch (e) { console.warn('external image not fetched', u, e.message); }
+    }
+    const rawNow = fs.readdirSync('images/ext').find((f) => f.startsWith(h + '.'));
+    if (fs.existsSync(webp)) EXT_IMG.set(u, `${SITE}/${webp}`);
+    else if (rawNow) EXT_IMG.set(u, `${SITE}/images/ext/${rawNow}`);
+  }
+  console.log(`External photos: ${ext.length} found, ${fetched} fetched now, ${EXT_IMG.size} served locally.`);
+}
 
 // Compressed WebP copies of listing photos (only when the workflow installed sharp).
 {
@@ -263,6 +311,9 @@ const nav = `<header class="border-b border-white/10"><div class="max-w-5xl mx-a
 const alt = (ar, en) => en ? `<link rel="alternate" hreflang="ar-EG" href="${ar}">
 <link rel="alternate" hreflang="en" href="${en}">
 <link rel="alternate" hreflang="x-default" href="${ar}">` : '';
+const footerCompact = () => `<footer class="border-t border-white/10 mt-12"><div class="max-w-5xl mx-auto px-4 py-6 text-sm text-white/60 leading-7">
+<p>Ascend Real Estate · <a href="tel:+${PHONE}" class="hover:underline">01004104887</a> · سجل تجاري ${BIZ.cr} · <a href="/about/" class="hover:underline">من نحن وفروعنا</a> · <a href="https://g.page/r/CWK9CUqVOxRBEBM/review" target="_blank" rel="noopener" class="g hover:underline">قيّم تجربتك على جوجل</a></p>
+</div></footer>`;
 const footer = (extra = '') => `<footer class="border-t border-white/10 mt-12"><div class="max-w-5xl mx-auto px-4 py-6 text-sm text-white/60 leading-7">
 ${extra}
 <p>Ascend Real Estate · <a href="tel:+${PHONE}" class="hover:underline">01004104887</a> · <a href="mailto:sales@ascendrealestates.com" class="hover:underline">sales@ascendrealestates.com</a></p>
@@ -329,7 +380,7 @@ const MIN_FILTER = 2;
 // Each filter page: { dir, list, h1, kw (main keyword), parent: {name, href}, kind }
 const filters = [];
 // Fewer than 3 real listings: the page stays reachable (no 404 for old links) but is noindex and left out of the sitemap.
-const addFilter = (f) => { if (f.list.length >= MIN_FILTER && f.list.length < f.parentSize) { f.noindex = f.list.length < 3; filters.push(f); } };
+const addFilter = (f) => { if (f.list.length >= MIN_FILTER && f.list.length < f.parentSize) { f.noindex = f.list.length < MIN_INDEX; filters.push(f); } };
 for (const a of areas.values()) {
   const pHref = `/${OUT_DIR}/${a.en}/`;
   for (const fam of FAMILIES) {
@@ -429,7 +480,7 @@ for (const p of props) {
   const listing = {
     '@context': 'https://schema.org', '@type': 'RealEstateListing',
     name: seo, alternateName: plain(p.titleEn) || undefined, description: plain(p.description),
-    url: canonical, image: images, datePosted: today,
+    url: canonical, image: images, datePosted: firstSeenOf(p),
     offers: { '@type': 'Offer', price: Number(p.price) || undefined, priceCurrency: 'EGP', availability: 'https://schema.org/InStock' },
     address: { '@type': 'PostalAddress', addressLocality: plain(p.locationEn || p.location), addressCountry: 'EG' },
     floorSize: p.area ? { '@type': 'QuantitativeValue', value: Number(p.area), unitCode: 'MTK' } : undefined,
@@ -439,7 +490,7 @@ for (const p of props) {
   if (c) trail.push({ name: c.ar, href: `/${OUT_DIR}/${c.en}/` });
   trail.push({ name: seo, href: `/${OUT_DIR}/${slugOf(p)}.html` });
   const related = (c ? compounds.get(c.en).list : areas.get(a.en).list).filter((x) => x.id !== p.id).slice(0, 6);
-  const html = `${head(title, desc, canonical, images[0], alt(canonical, hasEn(p) ? enUrlOf(p) : ''))}
+  const html = `${head(title, desc, canonical, images[0], alt(canonical, hasEn(p) && EN_INDEX_AREAS.has(a.en) ? enUrlOf(p) : ''))}
 <body>
 ${nav}
 <main class="max-w-5xl mx-auto px-4 py-8">
@@ -457,7 +508,7 @@ ${Number(p.beds) > 0 ? `<li>${esc(bedsTxt(p.beds))}</li>` : ''}${p.baths ? `<li>
 <a href="${wa}" data-asc="listing" class="bg-g text-black font-bold px-6 py-3 rounded-xl">استفسر على واتساب</a>
 <button type="button" data-asc-plan="خطة السداد" class="border border-[#22e584] g font-bold px-6 py-3 rounded-xl">اطلب خطة السداد</button>
 <button type="button" data-asc-plan="أحجز معاينة" class="border border-white/20 px-6 py-3 rounded-xl">احجز معاينة</button>
-<a href="/property.html?id=${encodeURIComponent(p.id)}" class="border border-white/20 px-6 py-3 rounded-xl">كل التفاصيل والصور</a>
+<a href="/property.html?id=${encodeURIComponent(p.id)}" rel="nofollow" class="border border-white/20 px-6 py-3 rounded-xl">كل التفاصيل والصور</a>
 <p class="w-full text-xs text-white/60">Ascend وسيط عقاري مسجل في مصر · سجل تجاري ${BIZ.cr}</p>
 </div>
 <section class="mb-10">
@@ -498,7 +549,7 @@ ${(() => {
   return ls.length ? `<div class="flex flex-wrap gap-2 mt-6">${ls.join('')}</div>` : '';
 })()}
 </main>
-${footer()}
+${footerCompact()}
 ${ld(listing)}
 </body>
 </html>
@@ -638,7 +689,7 @@ for (const a of areas.values()) {
   const ac = areaContent(a, kp, cs);
   hubUrls.push(hub({
     extra: guideHtml(a.en) + ac.extra, faq: ac.faq,
-    en: enAreaSet.has(a.en) ? `${SITE}/${EN_DIR}/${a.en}/` : '',
+    en: enAreaSet.has(a.en) && EN_INDEX_AREAS.has(a.en) ? `${SITE}/${EN_DIR}/${a.en}/` : '',
     dir: a.en,
     h1: `${kp} للبيع في ${a.ar} بالتقسيط`,
     title: cut(`${kp} للبيع في ${a.ar} بالتقسيط`, 64) + ` | ${BRAND}`,
@@ -658,7 +709,7 @@ for (const c of compounds.values()) {
     extra: cc.extra, faq: cc.faq,
     dir: c.en,
     h1: `${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`,
-    en: enCompSet.has(c.en) ? `${SITE}/${EN_DIR}/${c.en}/` : '',
+    en: enCompSet.has(c.en) && EN_INDEX_AREAS.has(c.area.en) ? `${SITE}/${EN_DIR}/${c.en}/` : '',
     title: (((sd) => [sd ? `${pre(c)}${c.ar} ${c.area.ar} – أسعار ${monthAr(sd)} (${c.list.length} عرض)` : '', sd ? `${pre(c)}${c.ar} – أسعار ${monthAr(sd)} (${c.list.length} عرض)` : '', `${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`, `${kp} للبيع في ${pre(c)}${c.ar}`].find((t) => t && t.length <= 64) || `${pre(c)}${c.ar}`)(latestSrc(c.list))) + ` | ${BRAND}`,
     desc: cut(`أسعار ${kp} للبيع في ${c.ar} ${c.area.ar}${latestSrc(c.list) ? ` (${monthAr(latestSrc(c.list))})` : ''} تبدأ من ${money(min)} جنيه${minPpm(c.list) ? `، وسعر المتر من حوالي ${money(minPpm(c.list))} جنيه` : ''}. ${c.list.length} وحدة متاحة بالمساحات وخطط السداد والصور الرسمية.`, 158),
     intro: `${esc(kp)} للبيع في ${esc(c.ar)} (${c.list.length} عرض متاح) في <a class="g hover:underline" href="/${OUT_DIR}/${c.area.en}/">${esc(c.area.ar)}</a>${((d) => d ? ` من <a class="g hover:underline" href="/${OUT_DIR}/developers/${d.en}/">${esc(d.ar)}</a>` : '')(devOf(c.list[0]))}، الأسعار تبدأ من ${money(min)} جنيه. اختار الوحدة المناسبة واطلب عرض السعر الرسمي على واتساب.`,
@@ -730,8 +781,9 @@ ${table('المشروع', rowsC)}
 </section>`;
     const dir = `developers/${d.en}`;
     devHubs.push(d);
-    hubUrls.push(hub({
-      extra, faq, dir, list: d.list,
+    const devNoindex = d.list.length < MIN_INDEX;
+    const devUrl = (hub({
+      noindex: devNoindex, extra, faq, dir, list: d.list,
       h1: `مشروعات ${d.ar} (${d.enName}) – ${kp} للبيع`,
       title: cut(`مشروعات ${d.ar} ${YEAR} – أسعار ${kp} للبيع`, 64) + ` | ${BRAND}`,
       desc: cut(`${d.list.length} عرض في مشروعات ${d.ar}: ${cs.map((c) => c.ar).join('، ')}. ${kp} للبيع تبدأ من ${money(min)} جنيه بأنظمة سداد رسمية.`, 158),
@@ -739,6 +791,7 @@ ${table('المشروع', rowsC)}
       trail: [{ name: 'الرئيسية', href: '/' }, { name: 'عقارات للبيع', href: `/${OUT_DIR}/` }, { name: 'المطورين', href: `/${OUT_DIR}/developers/` }, { name: `مشروعات ${d.ar}`, href: `/${OUT_DIR}/${dir}/` }],
       links: cs.map((c) => chip(`/${OUT_DIR}/${c.en}/`, `${c.ar} (${c.list.length})`)).join(''),
     }));
+    if (!devNoindex) hubUrls.push(devUrl);
   }
   // developers index
   fs.mkdirSync(path.join(OUT_DIR, 'developers'), { recursive: true });
@@ -987,6 +1040,8 @@ ${footer()}
 
 // ---------- English pages (/en/properties/) for Gulf buyers and Egyptians abroad ----------
 {
+  const walk = (d) => fs.existsSync(d) ? fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]) : [];
+  globalThis.__prevEnFiles = walk(EN_DIR).filter((f) => /-\d+\.html$/.test(f)).map((f) => path.basename(f));
   fs.rmSync('en', { recursive: true, force: true });
   fs.mkdirSync(EN_DIR, { recursive: true });
   const AREA_EN = { 'mokattam': 'Mokattam', 'mostakbal-city': 'Mostakbal City', 'madinaty': 'Madinaty', 'new-capital': 'New Administrative Capital', 'sheikh-zayed': 'Sheikh Zayed', '6th-of-october': '6th of October', 'north-coast': 'North Coast', 'alexandria': 'Alexandria', 'new-cairo': 'New Cairo' };
@@ -1025,9 +1080,9 @@ ${footer()}
   const tableEn = (head1, rows) => `<div class="overflow-x-auto"><table class="w-full text-sm border border-white/10">
 <thead><tr class="bg-white/5"><th class="p-3 text-left">${esc(head1)}</th><th class="p-3 text-left">Sizes</th><th class="p-3 text-left">Listings</th><th class="p-3 text-left">Starting from</th></tr></thead>
 <tbody>${rows.map(([k, r]) => `<tr class="border-t border-white/10"><td class="p-3">${k}</td><td class="p-3">${r.amax ? (r.amin === r.amax ? `${r.amin} m²` : `${r.amin}–${r.amax} m²`) : '—'}</td><td class="p-3">${r.n}</td><td class="p-3 g font-bold">EGP ${money(r.min)}</td></tr>`).join('')}</tbody></table></div>`;
-  const page = ({ file, canonical, arUrl, title, desc, image, trail, body, ldObj }) => {
+  const page = ({ file, canonical, arUrl, title, desc, image, trail, body, ldObj, noindex = false }) => {
     fs.mkdirSync(path.dirname(file), { recursive: true });
-    fs.writeFileSync(file, `${headEn(title, desc, canonical, image, alt(arUrl, canonical))}
+    fs.writeFileSync(file, `${headEn(title, desc, canonical, image, noindex ? '<meta name="robots" content="noindex,follow">' : alt(arUrl, canonical))}
 <body>
 ${navEn(arUrl.replace(SITE, ''))}
 <main class="max-w-5xl mx-auto px-4 py-8">
@@ -1039,7 +1094,7 @@ ${ldObj ? ld(ldObj) : ''}
 </body>
 </html>
 `);
-    return canonical;
+    return noindex ? null : canonical;
   };
   const enUrls = [];
   const T0 = { name: 'Home', href: '/' }, T1 = { name: 'Properties for sale in Egypt', href: `/${EN_DIR}/` };
@@ -1053,7 +1108,7 @@ ${ldObj ? ld(ldObj) : ''}
     const related = (c ? compounds.get(c.en).list : areas.get(a.en).list).filter((x) => x.id !== p.id && hasEn(x)).slice(0, 6);
     const trail = [T0, T1, enAreaSet.has(a.en) ? { name: `Properties for sale in ${areaEn(a)}`, href: `/${EN_DIR}/${a.en}/` } : null, c && enCompSet.has(c.en) ? { name: compEn(c), href: `/${EN_DIR}/${c.en}/` } : null, { name: t, href: `/${EN_DIR}/${slugOf(p)}.html` }].filter(Boolean);
     enUrls.push(page({
-      file: path.join(EN_DIR, slugOf(p) + '.html'), canonical, arUrl: urlOf(p), image: images[0], trail,
+      file: path.join(EN_DIR, slugOf(p) + '.html'), canonical, arUrl: urlOf(p), image: images[0], trail, noindex: !EN_INDEX_AREAS.has(a.en),
       title: `${t} | Ascend`, desc: cut(`${t}. Starting from EGP ${money(p.price)}. ${p.descriptionEn}`, 158),
       body: `<h1 class="text-2xl md:text-3xl font-bold mb-2">${esc(t)}</h1>
 ${p.titleEn ? `<p class="text-white/70 mb-4">${esc(p.titleEn)}</p>` : ''}
@@ -1071,8 +1126,8 @@ ${related.length ? `<section class="border-t border-white/10 pt-8"><h2 class="te
     }));
   }
   // hub pages
-  const hubEn = ({ dir, arDir, h1, title, desc, intro, list, trail, extra = '', links = '' }) => page({
-    file: path.join(EN_DIR, dir, 'index.html'), canonical: `${SITE}/${EN_DIR}/${dir}/`, arUrl: `${SITE}/${OUT_DIR}/${arDir}/`, image: img(list[0]?.img), title, desc, trail,
+  const hubEn = ({ dir, arDir, h1, title, desc, intro, list, trail, extra = '', links = '', noindex = false }) => page({
+    noindex, file: path.join(EN_DIR, dir, 'index.html'), canonical: `${SITE}/${EN_DIR}/${dir}/`, arUrl: `${SITE}/${OUT_DIR}/${arDir}/`, image: img(list[0]?.img), title, desc, trail,
     body: `<h1 class="text-2xl md:text-3xl font-bold mb-3">${esc(h1)}</h1>
 <p class="text-white/80 leading-8 mb-6">${intro}</p>
 ${links ? `<div class="flex flex-wrap gap-2 mb-6">${links}</div>` : ''}
@@ -1086,7 +1141,7 @@ ${extra}`,
     const list = a.list.filter(hasEn), cs = [...compounds.values()].filter((c) => c.area.en === a.en && enCompSet.has(c.en));
     const min = Math.min(...list.map((p) => Number(p.price) || Infinity)), kp = kindsEn(list), sd = latestSrc(list);
     enUrls.push(hubEn({
-      dir: a.en, arDir: a.en, list,
+      dir: a.en, arDir: a.en, list, noindex: !EN_INDEX_AREAS.has(a.en),
       h1: `${kp} for Sale in ${areaEn(a)}, Egypt`,
       title: ([`${kp} for Sale in ${areaEn(a)} – Installments`, `${kp} for Sale in ${areaEn(a)}`].find((t) => t.length <= 64) || `Property for Sale in ${areaEn(a)}`) + ' | Ascend',
       desc: cut(`${list.length} ${kp.toLowerCase()} for sale in ${areaEn(a)}${cs.length ? ' in ' + cs.map(compEn).join(', ') : ''}, from EGP ${money(min)}${sd ? ` (price lists of ${monthEn(sd)})` : ''}. Developer payment plans and official photos.`, 158),
@@ -1101,7 +1156,7 @@ ${extra}`,
     const list = c.list.filter(hasEn), d0 = devOf(c.list[0]), sd = latestSrc(list), ppm = minPpm(list);
     const min = Math.min(...list.map((p) => Number(p.price) || Infinity)), kp = kindsEn(list);
     enUrls.push(hubEn({
-      dir: c.en, arDir: c.en, list,
+      dir: c.en, arDir: c.en, list, noindex: !EN_INDEX_AREAS.has(c.area.en),
       h1: `${compEn(c)} – ${kp} for Sale${sd ? `, Prices ${monthEn(sd)}` : ''}`,
       title: ([`${compEn(c)} Prices ${sd ? monthEn(sd) : YEAR} – ${kp} for Sale`, `${compEn(c)} – ${kp} for Sale`, `${compEn(c)} Prices ${sd ? monthEn(sd) : YEAR} – Property for Sale`, `${compEn(c)} – Property for Sale`, compEn(c)].find((t) => t.length <= 64) || compEn(c)) + ' | Ascend',
       desc: cut(`${list.length} units for sale in ${compEn(c)}, ${areaEn(c.area)}${d0 ? ` by ${d0.enName}` : ''}, from EGP ${money(min)}${ppm ? `; price per m² from about EGP ${money(ppm)}` : ''}. Payment plans and official photos.`, 158),
@@ -1122,25 +1177,112 @@ ${extra}`,
 <div class="flex flex-wrap gap-2 mb-8">${[...areas.values()].filter((a) => enAreaSet.has(a.en)).map((a) => chipEn(`/${EN_DIR}/${a.en}/`, `Property for sale in ${areaEn(a)}`)).join('')}</div>
 ${secs}`,
   }));
-  globalThis.__enUrls = enUrls;
-  console.log(`English: ${enUrls.length} pages.`);
+  globalThis.__enUrls = enUrls.filter(Boolean);
+  console.log(`English: ${enUrls.length} pages, ${globalThis.__enUrls.length} indexable.`);
 }
 
 // ---------- IndexNow key file ----------
 fs.writeFileSync(`${INDEXNOW_KEY}.txt`, INDEXNOW_KEY);
 
-// ---------- sitemap ----------
-const urls = [`${SITE}/`, `${SITE}/${OUT_DIR}/`, ...hubUrls, `${SITE}/about/`, ...(globalThis.__guideUrls || []), ...props.map(urlOf), ...(globalThis.__enUrls || [])];
-fs.writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
+// ---------- removed listings: send their old URLs to the closest live hub ----------
+// GitHub Pages cannot answer 301/410, so each old URL gets a 0-second meta refresh + canonical (Google treats it as a permanent redirect) and noindex.
+{
+  const live = new Set(props.map((p) => String(p.id)));
+  const prevAr = PREV_FILES.filter((f) => /-\d+\.html$/.test(f));
+  for (const f of prevAr) { const id = f.match(/-(\d+)\.html$/)[1]; if (!live.has(id) && !state.removed[`ar:${f}`]) state.removed[`ar:${f}`] = today; }
+  for (const f of (globalThis.__prevEnFiles || [])) { const id = f.match(/-(\d+)\.html$/)[1]; if (!live.has(id) && !state.removed[`en:${f}`]) state.removed[`en:${f}`] = today; }
+  for (const id of Object.keys(state.units)) if (!live.has(id)) delete state.units[id];
+  const targetFor = (slug, lang) => {
+    const base = lang === 'en' ? `${SITE}/${EN_DIR}/` : `${SITE}/${OUT_DIR}/`;
+    const comp = [...compounds.values()].filter((c) => slug.includes(`-${c.en}-`)).sort((x, y) => y.en.length - x.en.length)[0];
+    if (comp && (lang !== 'en' || fs.existsSync(path.join(EN_DIR, comp.en, 'index.html')))) return `${base}${comp.en}/`;
+    const area = [...areas.values()].filter((a) => slug.includes(`-${a.en}-`) || slug.includes(`-in-${a.en}-`)).sort((x, y) => y.en.length - x.en.length)[0];
+    if (area && (lang !== 'en' || fs.existsSync(path.join(EN_DIR, area.en, 'index.html')))) return `${base}${area.en}/`;
+    return base;
+  };
+  let n = 0;
+  for (const key of Object.keys(state.removed)) {
+    const [lang, f] = [key.slice(0, 2), key.slice(3)];
+    const dir = lang === 'en' ? EN_DIR : OUT_DIR, file = path.join(dir, f);
+    if (fs.existsSync(file)) continue; // the URL is live again (same slug reused)
+    const to = targetFor(f, lang);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(file, `<!DOCTYPE html><html lang="${lang === 'en' ? 'en' : 'ar'}"><head><meta charset="UTF-8"><title>${lang === 'en' ? 'This listing is no longer available' : 'الوحدة دي اتباعت أو مبقتش متاحة'} | Ascend</title><link rel="canonical" href="${to}"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0; url=${to}"><script>location.replace(${JSON.stringify(to)})</script></head><body><p><a href="${to}">${lang === 'en' ? 'See available properties' : 'شوف الوحدات المتاحة'}</a></p></body></html>\n`);
+    n++;
+  }
+  console.log(`Removed listings redirected: ${n}.`);
+}
+
+// ---------- 404 page (GitHub Pages serves it with a real 404 status) ----------
+fs.writeFileSync('404.html', `${head(`الصفحة مش موجودة | ${BRAND}`, 'الصفحة اللي بتدور عليها مش موجودة. تصفح العقارات المتاحة للبيع من Ascend Real Estate.', `${SITE}/404.html`, '', '<meta name="robots" content="noindex,follow">\n')}
+<body>
+${nav}
+<main class="max-w-5xl mx-auto px-4 py-12 leading-8">
+<h1 class="text-2xl md:text-3xl font-bold mb-4">الصفحة دي مش موجودة أو الوحدة اتباعت</h1>
+<p class="mb-6 text-white/80">شوف الوحدات المتاحة دلوقتي:</p>
+<div class="flex flex-wrap gap-2">${[...areas.values()].map((a) => chip(`/${OUT_DIR}/${a.en}/`, `عقارات للبيع في ${a.ar}`)).join('')}${chip(`/${OUT_DIR}/`, 'كل العقارات')}</div>
+</main>
+${footer()}
+</body>
+</html>
+`);
+
+// ---------- segmented sitemaps with content-based <lastmod> ----------
+const fileOf = (u) => { const p = u.replace(SITE, '').replace(/^\//, ''); return !p ? 'index.html' : p.endsWith('/') ? p + 'index.html' : p; };
+// Strip what changes on every build without changing the content (today's date, cache-busting stamps).
+const contentHash = (u) => { try { return crypto.createHash('sha1').update(fs.readFileSync(fileOf(u), 'utf8').split(today).join('').replace(/\?updated=\d+/g, '')).digest('hex'); } catch { return ''; } };
+const lastmodOf = (u, firstKnown = today) => {
+  const h = contentHash(u), prev = state.pages[u];
+  if (!prev) state.pages[u] = { hash: h, lastmod: firstKnown }; // first record: the page's own first-seen date, not the build date
+  else if (prev.hash !== h) state.pages[u] = { hash: h, lastmod: today };
+  return state.pages[u].lastmod;
+};
+const unitUrls = props.map((p) => ({ u: urlOf(p), first: firstSeenOf(p) }));
+const groups = {
+  'sitemap-units-new.xml': [], 'sitemap-units-active.xml': [],
+  'sitemap-categories.xml': [`${SITE}/`, `${SITE}/${OUT_DIR}/`, ...hubUrls, `${SITE}/about/`],
+  'sitemap-guides.xml': [...(globalThis.__guideUrls || [])],
+  'sitemap-en.xml': [...(globalThis.__enUrls || [])],
+};
+for (const { u, first } of unitUrls) { const lm = lastmodOf(u, first); (daysAgo(first) <= 7 || daysAgo(lm) <= 7 ? groups['sitemap-units-new.xml'] : groups['sitemap-units-active.xml']).push(u); }
+const urls = [...new Set(Object.values(groups).flat())];
+for (const f of fs.readdirSync('.')) if (/^sitemap.*\.xml$/.test(f) && f !== 'sitemap.xml.xml') fs.rmSync(f);
+const index = [];
+for (const [file, list] of Object.entries(groups)) {
+  if (!list.length) continue;
+  const rows = list.map((u) => ({ u, lm: lastmodOf(u) }));
+  fs.writeFileSync(file, `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u, i) => `  <url>
-    <loc>${u}</loc>
-    <lastmod>${today}</lastmod>
-    <changefreq>${i < 2 + hubUrls.length ? 'daily' : 'weekly'}</changefreq>
-    <priority>${i === 0 ? '1.0' : i < 2 + hubUrls.length ? '0.9' : '0.8'}</priority>
-  </url>`).join('\n')}
+${rows.map((r) => `  <url><loc>${r.u}</loc><lastmod>${r.lm}</lastmod></url>`).join('\n')}
 </urlset>
 `);
+  index.push({ file, lm: rows.map((r) => r.lm).sort().at(-1) });
+}
+fs.writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${index.map((x) => `  <sitemap><loc>${SITE}/${x.file}</loc><lastmod>${x.lm}</lastmod></sitemap>`).join('\n')}
+</sitemapindex>
+`);
+for (const u of Object.keys(state.pages)) if (!urls.includes(u)) delete state.pages[u];
+console.log(`Sitemaps: ${index.map((x) => `${x.file} ${groups[x.file].length}`).join(', ')}.`);
+
+// ---------- robots.txt ----------
+fs.writeFileSync('robots.txt', `User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /property.html
+Disallow: /worker/
+Disallow: /*?*sort=
+Disallow: /*?*order=
+Disallow: /*?*price_min=
+Disallow: /*?*price_max=
+Disallow: /*?*page=
+Disallow: /*?*q=
+Disallow: /*?*filter=
+
+Sitemap: ${SITE}/sitemap.xml
+`);
+fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 1) + '\n');
 
 
 // ---------- homepage search box: all areas + robust matching ----------
@@ -1200,7 +1342,7 @@ ${ld(ORG)}
 ${ld({ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#website`, url: `${SITE}/`, name: 'Ascend Real Estate', inLanguage: 'ar', publisher: { '@id': `${SITE}/#org` } })}
 `;
   home = between(home, 'seo-head', headTags, (h, b) => h.replace('</head>', `${b}\n</head>`));
-  const latest = [...props].reverse().slice(0, 12);
+  const latest = [...props].reverse().slice(0, 20);
   const gridCards = latest.map((p) => `<a href="/${OUT_DIR}/${slugOf(p)}.html" class="block rounded-2xl overflow-hidden border border-ascend-cardBorder bg-ascend-card">
 <img src="${esc(img(p.img || (p.images || [])[0]))}" alt="${esc(seoTitleOf(p))}" class="w-full h-48 object-cover" loading="lazy" width="400" height="192">
 <div class="p-4 text-right"><h3 class="font-bold text-white text-sm leading-6">${esc(seoTitleOf(p))}</h3><p class="text-ascend-muted text-xs mt-1">${esc(p.location)}</p><p class="text-ascend-green font-bold mt-2">يبدأ من ${money(p.price)} جنيه</p></div></a>`).join('\n');
