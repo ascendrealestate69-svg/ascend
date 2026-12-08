@@ -1228,6 +1228,79 @@ ${ld({ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#we
   if (home !== before) fs.writeFileSync('index.html', home);
 }
 
+// ---------- social + catalog feeds (feeds/), rebuilt with every listing change ----------
+// feeds/meta-home-listings.csv -> Meta Commerce Manager "Home listings" catalog (scheduled daily fetch).
+// feeds/social-posts.csv -> ready captions for every listing and platform (bulk scheduling).
+{
+  fs.mkdirSync('feeds', { recursive: true });
+  const cell = (v) => { v = String(v ?? ''); return /[",\n\r]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v; };
+  const csv = (rows) => String.fromCharCode(0xFEFF) + rows.map((r) => r.map(cell).join(',')).join('\r\n') + '\r\n';
+  const siteImg = (u) => { u = String(u || ''); return u.startsWith(RAW_IMG) ? `${SITE}/images/${u.slice(RAW_IMG.length)}` : u; };
+  const photos = (p) => [...new Set([p.img, ...(p.images || [])].filter(Boolean).map(siteImg))];
+  // Approximate map points (project or area centre) for the catalog's required latitude/longitude.
+  const GEO = {
+    'the-novelist': [30.0170, 31.3010], 'the-one-mall-mokattam': [30.0150, 31.3060], 'hyde-park-new-cairo': [30.0045, 31.4870], 'hyde-park-one': [30.0045, 31.4870],
+    'mountain-view-1-1': [30.0170, 31.4740], 'mountain-view-creek-view': [30.0160, 31.4800], 'mountain-view-icity': [30.0280, 31.5130], 'mountain-view': [30.0170, 31.4740],
+    'palm-hills-new-cairo': [30.0233, 31.4975], 'cairo-business-park': [30.0287, 31.4330], '97-hills': [30.0009, 31.5600], 'el-patio-town': [30.0336, 31.5076],
+    'mivida-the-place': [30.0081, 31.5133], 'aliva-mountain-view': [30.1216, 31.6250], 'capital-gardens': [30.1050, 31.6600], 'privado-madinaty': [30.1060, 31.6420],
+    'grand-valleys-mountain-view': [29.9900, 31.7200], 'village-de-la-capitale': [30.0100, 31.7400], 'badya-palm-hills': [29.9480, 30.8900], 'px-palm-hills': [29.9900, 30.9360],
+    'mountain-view-4': [29.9710, 30.9480], 'mountain-view-icity-october': [29.9710, 30.9480], 'chillout-park-mountain-view': [29.9960, 31.0100],
+    'jirian-palm-hills': [30.0900, 30.9700], 'jirian-mountain-view': [30.0900, 30.9700], 'wadi-yemm-modon-ras-el-hekma': [31.2050, 27.8700],
+    'mountain-view-ras-el-hekma': [31.2000, 27.8900], 'hotel-indigo-mountain-view': [31.2000, 27.8900], 'hacienda-ras-el-hekma': [31.1900, 27.9300],
+    'hacienda-waters': [31.1900, 27.9300], 'hacienda-blue': [30.9800, 28.6500], 'crysta-mountain-view': [30.9750, 28.7200], 'palm-hills-alexandria': [31.1800, 29.9900],
+  };
+  const AREA_GEO = {
+    'mokattam': [30.0131, 31.3119], 'new-cairo': [30.0300, 31.4700], 'mostakbal-city': [30.1200, 31.6300], 'madinaty': [30.1060, 31.6420], 'new-capital': [30.0080, 31.7300],
+    'sheikh-zayed': [30.0500, 30.9800], '6th-of-october': [29.9700, 30.9500], 'north-coast': [31.0500, 28.4000], 'alexandria': [31.2050, 29.9650], 'egypt': [30.0444, 31.2357],
+  };
+  const CITY = { 'mokattam': ['Cairo', 'Cairo'], 'new-cairo': ['New Cairo', 'Cairo'], 'mostakbal-city': ['Mostakbal City', 'Cairo'], 'madinaty': ['Madinaty', 'Cairo'],
+    'new-capital': ['New Administrative Capital', 'Cairo'], 'sheikh-zayed': ['Sheikh Zayed', 'Giza'], '6th-of-october': ['6th of October', 'Giza'],
+    'north-coast': ['North Coast', 'Matrouh'], 'alexandria': ['Alexandria', 'Alexandria'], 'egypt': ['Cairo', 'Cairo'] };
+  const PTYPE = { villa: 'house', 'twin-house': 'house', ivilla: 'house', townhouse: 'townhouse', apartment: 'apartment', duplex: 'apartment', penthouse: 'apartment', chalet: 'condo', studio: 'apartment' };
+  const tag = (s) => '#' + String(s || '').replace(/[–\-.،,()|]/g, ' ').trim().replace(/\s+/g, '_');
+  const tagEn = (s) => '#' + String(s || '').replace(/[^A-Za-z0-9 ]/g, ' ').trim().split(/\s+/).map((w) => w[0].toUpperCase() + w.slice(1)).join('');
+  const utm = (p, src, medium = 'social') => `${urlOf(p)}?utm_source=${src}&utm_medium=${medium}&utm_campaign=listings&utm_content=${p.id}`;
+  const socialLines = (p) => String(p.description || '').split('\n').filter((l) => l.trim() && !/المصدر:/.test(l));
+  const PRIORITY = /novelist|نوفليست|mountain view|ماونتن فيو|wadi yemm|وادي يم/i;
+
+  const catalog = [['home_listing_id', 'name', 'availability', 'description', 'address.addr1', 'address.city', 'address.region', 'address.country', 'address.postal_code', 'neighborhood[0]', 'latitude', 'longitude', 'price', 'url', 'num_beds', 'num_baths', 'property_type', 'listing_type', 'area_size', 'area_unit', 'image[0].url', 'image[1].url', 'image[2].url', 'image[3].url', 'image[4].url']];
+  const posts = [['priority', 'id', 'url', 'title', 'area', 'compound', 'type', 'price_egp', 'area_sqm', 'down_payment', 'years', 'images', 'facebook_post', 'instagram_caption', 'linkedin_post', 'reel_hook', 'reel_script', 'youtube_title', 'youtube_description', 'tiktok_caption', 'gbp_post', 'pinterest_title', 'pinterest_description', 'image_alt']];
+  for (const p of props) {
+    const a = areaOf(p), c = compoundOf(p), k = kindOf(p), pics = photos(p);
+    if (!pics.length || !(Number(p.price) > 0)) continue;
+    const [lat, lng] = (c && GEO[c.en]) || AREA_GEO[a.en] || AREA_GEO.egypt;
+    const [city, region] = CITY[a.en] || CITY.egypt;
+    const nameEn = plain(p.titleEn) || seoTitleOf(p);
+    catalog.push([p.id, nameEn, 'for_sale', cut(p.descriptionEn || p.titleEn, 5000), plain(p.locationEn) || city, city, region, 'Egypt', '', c ? c.en.replace(/-/g, ' ') : city,
+      lat, lng, `${Math.round(Number(p.price))} EGP`, urlOf(p), Number(p.beds) || 0, Number(p.baths) || 0, PTYPE[k.en] || 'other', 'for_sale_by_agent',
+      Number(p.area) || '', Number(p.area) ? 'sq_m' : '', ...[0, 1, 2, 3, 4].map((i) => pics[i] || '')]);
+
+    const down = downOf(p), years = yearsOf(p), place = c ? c.ar : a.ar, size = Number(p.area) ? `${Math.round(p.area)} م²` : '';
+    const tags = [tag(a.ar), c ? tag(c.ar) : '', tag(`${k.pl} للبيع`), tag(`${k.ar} للبيع في ${a.ar}`), '#عقارات_مصر', '#تقسيط', '#Ascend_Real_Estate'].filter(Boolean);
+    const tagsIg = [...tags, tag(`عقارات ${a.ar}`), '#استثمار_عقاري', '#شقق_للبيع'].filter((t, i, s) => s.indexOf(t) === i).slice(0, 10);
+    const tagsEn = [tagEn(`${(areaOf(p).en || '').replace(/-/g, ' ')} property`), c ? tagEn(c.en.replace(/-/g, ' ')) : '', '#EgyptRealEstate', '#PropertyForSale', '#AscendRealEstate'].filter(Boolean);
+    const body = socialLines(p).join('\n');
+    const wa = `https://wa.me/${PHONE}`;
+    const hook = [`${k.ar}${size ? ' ' + size : ''} في ${place}`, down ? `بمقدم ${down}` : '', years ? `وقسط على ${yrsTxt(years)}` : ''].filter(Boolean).join(' ');
+    const fb = `${body}\n\n🔗 كل الصور والتفاصيل: ${utm(p, 'facebook')}\n📲 واتساب مباشر: ${wa}\n\n${tags.join(' ')}`;
+    const ig = `${body}\n\n📲 ابعت كلمة «خطة» في الرسايل أو واتساب 01004104887\n🔗 لينك كل الوحدات في البايو\n\n${tagsIg.join(' ')}`;
+    const li = `${nameEn}\n\n${cut(p.descriptionEn || '', 1200)}\n\nDetails and photos: ${utm(p, 'linkedin')}\nWhatsApp: +20 100 410 4887\n\n${tagsEn.join(' ')}`;
+    const script = [`مشهد 1 (0–2 ث): نص على الشاشة «${hook}»`, `مشهد 2 (2–8 ث): لقطات الوحدة والمشروع – ${size || k.ar}${Number(p.beds) ? '، ' + bedsTxt(p.beds) : ''}`,
+      `مشهد 3 (8–14 ث): «يبدأ من ${money(p.price)} جنيه»${down ? ` + «مقدم ${down}»` : ''}${years ? ` + «تقسيط ${yrsTxt(years)}»` : ''}`,
+      `مشهد 4 (14–18 ث): لماذا ${place}؟ ميزة واحدة من الوصف`, 'مشهد 5 (آخر 2 ث): لوجو Ascend + «واتساب 01004104887»'].join('\n');
+    const yt = cut(`${seoTitleOf(p)} | يبدأ من ${money(p.price)} جنيه`, 100);
+    const ytd = `${utm(p, 'youtube')}\nواتساب: ${wa}\n\n${body}\n\n${tags.join(' ')}`;
+    const tt = cut(`${hook} 🏠 يبدأ من ${money(p.price)} جنيه. التفاصيل على واتساب 01004104887 ${tagsIg.slice(0, 6).join(' ')}`, 2200);
+    const gbp = cut(`${seoTitleOf(p)}\n${socialLines(p).filter((l) => !/^\s*(📞|⚠️)/.test(l)).join('\n')}\nاحجز معاينة: 01004104887`, 1450);
+    posts.push([PRIORITY.test(hay(p)) ? 1 : 2, p.id, urlOf(p), seoTitleOf(p), a.ar, c ? c.ar : '', k.ar, Math.round(Number(p.price)), Number(p.area) || '', down, years || '',
+      pics.join(' | '), fb, ig, li, hook, script, yt, ytd, tt, gbp, cut(seoTitleOf(p), 100), cut(`${hook}. يبدأ من ${money(p.price)} جنيه. ${utm(p, 'pinterest')}`, 500), `${seoTitleOf(p)} – Ascend Real Estate`]);
+  }
+  posts.splice(1, posts.length - 1, ...posts.slice(1).sort((x, y) => x[0] - y[0]));
+  fs.writeFileSync('feeds/meta-home-listings.csv', csv(catalog));
+  fs.writeFileSync('feeds/social-posts.csv', csv(posts));
+  console.log(`Feeds: ${catalog.length - 1} catalog rows, ${posts.length - 1} social rows.`);
+}
+
 // ---------- IndexNow payload (sent by the workflow after deploy) ----------
 fs.writeFileSync('indexnow.json', JSON.stringify({ host: 'ascendrealestates.com', key: INDEXNOW_KEY, keyLocation: `${SITE}/${INDEXNOW_KEY}.txt`, urlList: urls }));
 
