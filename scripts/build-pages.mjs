@@ -268,7 +268,7 @@ ${extra}
 <p>Ascend Real Estate · <a href="tel:+${PHONE}" class="hover:underline">01004104887</a> · <a href="mailto:sales@ascendrealestates.com" class="hover:underline">sales@ascendrealestates.com</a></p>
 <p>${BIZ.nameAr} · سجل تجاري ${BIZ.cr} (${BIZ.crOffice}) · رقم التسجيل الضريبي ${BIZ.tax} · <a href="/about/" class="hover:underline">من نحن</a></p>
 <p>فروعنا: ${BIZ.offices.map((o) => `${o.name.replace('المقر الرئيسي المسجل – ', 'المقر الرئيسي: ')} (${officeLine(o)})`).join(' · ')}</p>
-<p><a href="https://g.page/r/CWK9CUqVOxRBEBM/review" target="_blank" rel="noopener" class="g hover:underline">⭐ قيّم تجربتك مع Ascend على جوجل</a> · <a href="https://g.page/r/CWK9CUqVOxRBEBQ" target="_blank" rel="noopener" class="hover:underline">تقييمات عملائنا على خرائط جوجل</a> · <a href="https://www.facebook.com/ascendrealestate369" target="_blank" rel="noopener" class="hover:underline">صفحتنا على فيسبوك</a></p>
+<p><a href="https://g.page/r/CWK9CUqVOxRBEBM/review" target="_blank" rel="noopener" class="g hover:underline">⭐ قيّم تجربتك مع Ascend على جوجل</a> · <a href="https://g.page/r/CWK9CUqVOxRBEBQ" target="_blank" rel="noopener" class="hover:underline">تقييمات عملائنا على خرائط جوجل</a> · <a href="https://www.facebook.com/ascendrealestate369" target="_blank" rel="noopener" class="hover:underline">صفحتنا على فيسبوك</a> · <a href="https://www.youtube.com/channel/UCu-PrpJesu5clMSxsSlV12A" target="_blank" rel="noopener" class="hover:underline">قناتنا على يوتيوب</a></p>
 </div></footer>`;
 
 const crumbs = (items) => `<nav class="text-sm text-white/60 mb-4" aria-label="breadcrumb">${items.map((it, i) => i < items.length - 1 ? `<a href="${it.href}" class="hover:underline">${esc(it.name)}</a> › ` : `<span>${esc(it.name)}</span>`).join('')}</nav>
@@ -803,7 +803,7 @@ ${footer()}
 const ORG = {
   '@context': 'https://schema.org', '@type': 'RealEstateAgent', '@id': `${SITE}/#org`,
   name: BIZ.nameEn, alternateName: [BIZ.nameAr, 'Ascend', 'اسيند العقارية'], url: `${SITE}/`,
-  sameAs: ['https://g.page/r/CWK9CUqVOxRBEBQ', 'https://www.facebook.com/ascendrealestate369'], hasMap: 'https://g.page/r/CWK9CUqVOxRBEBQ',
+  sameAs: ['https://g.page/r/CWK9CUqVOxRBEBQ', 'https://www.facebook.com/ascendrealestate369', 'https://www.youtube.com/channel/UCu-PrpJesu5clMSxsSlV12A'], hasMap: 'https://g.page/r/CWK9CUqVOxRBEBQ',
   image: img(props[0]?.img) || undefined,
   telephone: '+' + PHONE, email: BIZ.email, priceRange: 'EGP',
   founder: { '@type': 'Person', name: BIZ.owner },
@@ -1017,7 +1017,7 @@ ${footer()}
 <p>Ascend Real Estate (${esc(BIZ.nameAr)}) · Registered real estate brokerage in Egypt · Commercial Register ${BIZ.cr} · Tax ID ${BIZ.tax}</p>
 <p>Offices: Menouf (registered head office), New Cairo – North 90th Street, Sheikh Zayed – District 7 · <a href="tel:+${PHONE}" class="hover:underline">+20 100 410 4887</a> · <a href="mailto:${BIZ.email}" class="hover:underline">${BIZ.email}</a></p>
 <p>Prices are "starting from" figures taken from developers' official price lists and are confirmed at booking.</p>
-<p><a href="https://g.page/r/CWK9CUqVOxRBEBM/review" target="_blank" rel="noopener" class="g hover:underline">⭐ Review Ascend on Google</a> · <a href="https://g.page/r/CWK9CUqVOxRBEBQ" target="_blank" rel="noopener" class="hover:underline">Our client reviews on Google Maps</a> · <a href="https://www.facebook.com/ascendrealestate369" target="_blank" rel="noopener" class="hover:underline">Facebook</a></p>
+<p><a href="https://g.page/r/CWK9CUqVOxRBEBM/review" target="_blank" rel="noopener" class="g hover:underline">⭐ Review Ascend on Google</a> · <a href="https://g.page/r/CWK9CUqVOxRBEBQ" target="_blank" rel="noopener" class="hover:underline">Our client reviews on Google Maps</a> · <a href="https://www.facebook.com/ascendrealestate369" target="_blank" rel="noopener" class="hover:underline">Facebook</a> · <a href="https://www.youtube.com/channel/UCu-PrpJesu5clMSxsSlV12A" target="_blank" rel="noopener" class="hover:underline">YouTube</a></p>
 </div></footer>`;
   const cardEn = (p) => `<a href="/${EN_DIR}/${slugOf(p)}.html" class="block rounded-xl border border-white/10 overflow-hidden hover:border-white/30">
 <img src="${esc(img(p.img || (p.images || [])[0] || ''))}" alt="${esc(ET.get(p.id))}" class="w-full h-48 object-cover" loading="lazy">
