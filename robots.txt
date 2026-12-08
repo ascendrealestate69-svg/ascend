@@ -1,5 +1,14 @@
 User-agent: *
 Allow: /
 Disallow: /admin.html
+Disallow: /property.html
+Disallow: /worker/
+Disallow: /*?*sort=
+Disallow: /*?*order=
+Disallow: /*?*price_min=
+Disallow: /*?*price_max=
+Disallow: /*?*page=
+Disallow: /*?*q=
+Disallow: /*?*filter=
 
 Sitemap: https://ascendrealestates.com/sitemap.xml
