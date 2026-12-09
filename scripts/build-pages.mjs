@@ -297,7 +297,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}">` : ''}
 <meta property="og:locale" content="ar_EG">
 <meta name="twitter:card" content="summary_large_image">
 ${extra}
-<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="/assets/site.css">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
 <style>body{font-family:'Cairo',sans-serif;background:#0b0f0d;color:#e8ece9}.g{color:#22e584}.bg-g{background:#22e584}</style>
 <script src="/ascend-lead.js" defer></script>
@@ -453,6 +453,50 @@ const enAreaSet = new Set([...areas.values()].filter((a) => a.list.some(hasEn)).
 const enCompSet = new Set([...compounds.values()].filter((c) => c.list.some(hasEn)).map((c) => c.en));
 const enUrlOf = (p) => `${SITE}/${EN_DIR}/${slugOf(p)}.html`;
 
+// ---------- unique numbers for each unit: payment example + comparison with the other units in the same project ----------
+const pctOf = (dn) => { const s = String(dn || ''); const m = s.match(/(\d+(?:\.\d+)?)\s*%/); return m ? Number(m[1]) : (/بدون مقدم/.test(s) ? 0 : null); };
+const peersOf = (c, a) => (c ? compounds.get(c.en).list : areas.get(a.en).list);
+const payPlanOf = (p, dn, yrs) => {
+  const price = Number(p.price) || 0, pct = pctOf(dn), y = Number(yrs) || 0;
+  if (!price || pct === null || !y) return null;
+  const down = Math.round(price * pct / 100), rest = price - down;
+  return { pct, down, rest, y, monthly: Math.round(rest / (y * 12)), quarterly: Math.round(rest / (y * 4)) };
+};
+const unitStats = (p, c, a) => {
+  const peers = peersOf(c, a), same = peers.filter((x) => kindOf(x).en === kindOf(p).en);
+  const ppm = ppmOf(p), ppms = peers.map(ppmOf).filter(Boolean);
+  const avgPpm = ppms.length > 2 ? Math.round(ppms.reduce((s, v) => s + v, 0) / ppms.length) : 0;
+  const prices = same.map((x) => Number(x.price) || 0).filter(Boolean).sort((x, y) => x - y);
+  const areasL = same.map((x) => Number(x.area) || 0).filter(Boolean).sort((x, y) => x - y);
+  return { same, ppm, avgPpm, n: same.length, rank: prices.indexOf(Number(p.price)) + 1, minP: prices[0] || 0, maxP: prices[prices.length - 1] || 0, minA: areasL[0] || 0, maxA: areasL[areasL.length - 1] || 0 };
+};
+const unitLabel = (x) => (Number(x.beds) > 0 && !NO_ROOMS.includes(kindOf(x).en) ? `${kindOf(x).ar} ${bedsTxt(x.beds)}` : kindOf(x).ar);
+const unitFaq = (p, c, a, dn, yrs) => {
+  const place = c ? c.ar : a.ar, st = unitStats(p, c, a), plan = payPlanOf(p, dn, yrs), out = [];
+  if (st.ppm) out.push({ q: 'سعر المتر في الوحدة دي كام؟', a: `حوالي ${money(st.ppm)} جنيه للمتر (${money(p.price)} جنيه ÷ ${p.area} م²)${st.avgPpm ? `، ومتوسط سعر المتر في وحدات ${place} المعروضة عندنا حوالي ${money(st.avgPpm)} جنيه` : ''}.` });
+  if (plan) out.push({ q: 'القسط هيبقى كام تقريبًا؟', a: `بعد مقدم ${plan.pct}% (${money(plan.down)} جنيه)، الباقي ${money(plan.rest)} جنيه على ${yrsTxt(plan.y)}، يعني حوالي ${money(plan.monthly)} جنيه في الشهر أو ${money(plan.quarterly)} جنيه كل 3 شهور لو الأقساط متساوية. دي حسبة تقريبية، والخطة الفعلية بتتأكد مع المطور وقت الحجز.` });
+  if (st.n > 1) out.push({ q: `فيه مساحات تانية من نفس النوع في ${place}؟`, a: `أيوه، معروض عندنا ${st.n} وحدات من نفس النوع في ${place}${st.minA && st.maxA > st.minA ? ` بمساحات من ${st.minA} لـ ${st.maxA} م²` : ''}، وأسعارها بتبدأ من ${money(st.minP)} لحد ${money(st.maxP)} جنيه.` });
+  return out;
+};
+const unitExtra = (p, c, a, dn, yrs) => {
+  const k = kindOf(p).ar, place = c ? c.ar : a.ar, st = unitStats(p, c, a), plan = payPlanOf(p, dn, yrs), lines = [], parts = [];
+  if (Number(p.area) > 0) lines.push(`${k} دي مساحتها ${p.area} م²${st.ppm ? `، وسعر المتر فيها حوالي ${money(st.ppm)} جنيه` : ''}.`);
+  if (st.ppm && st.avgPpm) { const d = Math.round((st.ppm - st.avgPpm) / st.avgPpm * 100); lines.push(Math.abs(d) < 1 ? `سعر المتر ده قريب من متوسط سعر المتر في وحدات ${place} المعروضة عندنا (${money(st.avgPpm)} جنيه).` : `سعر المتر ده ${d < 0 ? 'أقل' : 'أعلى'} بحوالي ${Math.abs(d)}% من متوسط سعر المتر في وحدات ${place} المعروضة عندنا (${money(st.avgPpm)} جنيه).`); }
+  if (st.n > 1 && st.rank > 0) lines.push(st.rank === 1 ? `دي أقل سعر بين ${st.n} وحدات من نفس النوع معروضة عندنا في ${place}، والأسعار هناك بتوصل لحد ${money(st.maxP)} جنيه.` : `ترتيبها رقم ${st.rank} من حيث السعر بين ${st.n} وحدات من نفس النوع في ${place}، والأسعار بتبدأ من ${money(st.minP)} لحد ${money(st.maxP)} جنيه.`);
+  if (plan) lines.push(`بمقدم ${plan.pct}% القسط الشهري التقريبي حوالي ${money(plan.monthly)} جنيه على ${yrsTxt(plan.y)}.`);
+  if (lines.length) parts.push(`<section class="mb-10"><h2 class="text-xl font-bold mb-3">الوحدة دي بالأرقام</h2><ul class="list-disc pr-5 leading-8 text-white/90">${lines.map((l) => `<li>${esc(l)}</li>`).join('')}</ul></section>`);
+  if (plan) {
+    const row = (th, td) => `<tr class="border-b border-white/10"><th class="text-right p-3 w-48 bg-white/5">${esc(th)}</th><td class="p-3">${esc(td)}</td></tr>`;
+    parts.push(`<section class="mb-10"><h2 class="text-xl font-bold mb-3">مثال لخطة السداد للوحدة دي</h2><table class="w-full text-sm border border-white/10"><tbody>${row('سعر الوحدة', `${money(p.price)} جنيه`)}${row(`المقدم (${plan.pct}%)`, `${money(plan.down)} جنيه`)}${row(`الباقي على ${yrsTxt(plan.y)}`, `${money(plan.rest)} جنيه`)}${row('القسط الشهري التقريبي', `${money(plan.monthly)} جنيه`)}${row('القسط كل 3 شهور تقريبًا', `${money(plan.quarterly)} جنيه`)}</tbody></table><p class="text-xs text-white/50 mt-2">حسبة تقريبية بأقساط متساوية من غير فوايد ولا وديعة صيانة، والخطة الفعلية بتتأكد مع المطور وقت الحجز.</p></section>`);
+  }
+  const sorted = [...st.same].sort((x, y) => (Number(x.area) || 0) - (Number(y.area) || 0) || (Number(x.price) || 0) - (Number(y.price) || 0));
+  if (sorted.length > 1) {
+    const i = sorted.findIndex((x) => x.id === p.id), from = Math.max(0, Math.min(i - 4, sorted.length - 10)), rows = sorted.slice(from, from + 10);
+    parts.push(`<section class="mb-10"><h2 class="text-xl font-bold mb-3">مقارنة بباقي الوحدات من نفس النوع في ${esc(place)}</h2><div class="overflow-x-auto"><table class="w-full text-sm border border-white/10"><thead><tr class="bg-white/5"><th class="text-right p-3">الوحدة</th><th class="text-right p-3">المساحة</th><th class="text-right p-3">السعر يبدأ من</th><th class="text-right p-3">سعر المتر</th></tr></thead><tbody>${rows.map((x) => `<tr class="border-b border-white/10${x.id === p.id ? ' bg-white/10 font-bold' : ''}"><td class="p-3">${x.id === p.id ? 'الوحدة دي' : `<a class="g hover:underline" href="/${OUT_DIR}/${slugOf(x)}.html">${esc(unitLabel(x))}</a>`}</td><td class="p-3">${Number(x.area) > 0 ? `${x.area} م²` : '–'}</td><td class="p-3">${money(x.price)} جنيه</td><td class="p-3">${ppmOf(x) ? money(ppmOf(x)) : '–'}</td></tr>`).join('')}</tbody></table></div></section>`);
+  }
+  return parts.join('\n');
+};
+
 // ---------- property pages ----------
 for (const p of props) {
   const images = (Array.isArray(p.images) && p.images.length ? p.images : [p.img]).filter(Boolean).map(img);
@@ -486,6 +530,7 @@ for (const p of props) {
     floorSize: p.area ? { '@type': 'QuantitativeValue', value: Number(p.area), unitCode: 'MTK' } : undefined,
     numberOfRooms: p.beds || undefined, numberOfBathroomsTotal: p.baths || undefined,
   };
+  lfaq.push(...unitFaq(p, c, a, dn, yrs));
   const trail = [{ name: 'الرئيسية', href: '/' }, { name: 'عقارات للبيع', href: `/${OUT_DIR}/` }, { name: `عقارات للبيع في ${a.ar}`, href: `/${OUT_DIR}/${a.en}/` }];
   if (c) trail.push({ name: c.ar, href: `/${OUT_DIR}/${c.en}/` });
   trail.push({ name: seo, href: `/${OUT_DIR}/${slugOf(p)}.html` });
@@ -499,7 +544,7 @@ ${crumbs(trail)}
 <p class="text-white/70 mb-4">${esc(p.title)}</p>
 <p class="text-2xl font-bold g mb-6">يبدأ من ${money(p.price)} جنيه</p>
 <div class="grid gap-3 ${images.length > 1 ? 'md:grid-cols-2' : ''} mb-6">
-${images.map((src, i) => `<img src="${esc(src)}" alt="${esc(seo)} - صورة ${i + 1}" class="w-full rounded-xl object-cover max-h-[420px]" loading="${i ? 'lazy' : 'eager'}">`).join('\n')}
+${images.map((src, i) => `<img src="${esc(src)}" alt="${esc(seo)} - صورة ${i + 1}" width="800" height="533" class="w-full rounded-xl object-cover max-h-[420px]" loading="${i ? 'lazy' : 'eager'}">`).join('\n')}
 </div>
 <ul class="flex flex-wrap gap-4 mb-6 text-white/80">
 ${Number(p.beds) > 0 ? `<li>${esc(bedsTxt(p.beds))}</li>` : ''}${p.baths ? `<li>${esc(p.baths)} حمام</li>` : ''}${p.area ? `<li>${esc(p.area)} م²</li>` : ''}
@@ -519,6 +564,7 @@ ${factRows.map(([k, v]) => `<tr class="border-b border-white/10"><th class="text
 ${sd ? `<p class="text-xs text-white/50 mt-2">آخر تحديث للسعر: ${esc(dayAr(sd))} حسب مصدر العرض.</p>` : ''}
 <p class="text-sm mt-3"><a class="g hover:underline" href="/guides/installment-calculator/">احسب المقدم والقسط ووديعة الصيانة للوحدة دي</a></p>
 </section>
+${unitExtra(p, c, a, dn, yrs)}
 <section class="leading-8 mb-10">
 <h2 class="text-xl font-bold mb-3">تفاصيل ${esc(kindOf(p).ar)} للبيع في ${esc(a.ar)}${c ? ' – ' + esc(c.ar) : ''}</h2>
 <p>${esc(p.description).replace(/\n/g, '<br>')}</p>
@@ -1114,7 +1160,7 @@ ${ldObj ? ld(ldObj) : ''}
 ${p.titleEn ? `<p class="text-white/70 mb-4">${esc(p.titleEn)}</p>` : ''}
 <p class="text-2xl font-bold g mb-6">Starting from EGP ${money(p.price)}</p>
 <div class="grid gap-3 ${images.length > 1 ? 'md:grid-cols-2' : ''} mb-6">
-${images.map((src, i) => `<img src="${esc(src)}" alt="${esc(t)} – photo ${i + 1}" class="w-full rounded-xl object-cover max-h-[420px]" loading="${i ? 'lazy' : 'eager'}">`).join('\n')}
+${images.map((src, i) => `<img src="${esc(src)}" alt="${esc(t)} – photo ${i + 1}" width="800" height="533" class="w-full rounded-xl object-cover max-h-[420px]" loading="${i ? 'lazy' : 'eager'}">`).join('\n')}
 </div>
 <div class="flex flex-wrap gap-3 mb-8"><a href="${wa}" data-asc="listing" class="bg-g text-black font-bold px-6 py-3 rounded-xl">Enquire on WhatsApp</a><button type="button" data-asc-plan="The payment plan" class="border border-[#22e584] g font-bold px-6 py-3 rounded-xl">Get payment plan</button><button type="button" data-asc-plan="A site visit" class="border border-white/20 px-6 py-3 rounded-xl">Book a site visit</button><a href="${urlOf(p)}" lang="ar" class="border border-white/20 px-6 py-3 rounded-xl">الإعلان بالعربي</a></div>
 <section class="mb-10"><h2 class="text-xl font-bold mb-3">Unit details</h2><table class="w-full text-sm border border-white/10"><tbody>
