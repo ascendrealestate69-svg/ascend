@@ -464,24 +464,24 @@ const payPlanOf = (p, dn, yrs) => {
 };
 const unitStats = (p, c, a) => {
   const peers = peersOf(c, a), same = peers.filter((x) => kindOf(x).en === kindOf(p).en);
-  const ppm = ppmOf(p), ppms = peers.map(ppmOf).filter(Boolean);
+  const ppm = ppmOf(p), ppms = (same.length > 2 ? same : peers).map(ppmOf).filter(Boolean);
   const avgPpm = ppms.length > 2 ? Math.round(ppms.reduce((s, v) => s + v, 0) / ppms.length) : 0;
   const prices = same.map((x) => Number(x.price) || 0).filter(Boolean).sort((x, y) => x - y);
   const areasL = same.map((x) => Number(x.area) || 0).filter(Boolean).sort((x, y) => x - y);
-  return { same, ppm, avgPpm, n: same.length, rank: prices.indexOf(Number(p.price)) + 1, minP: prices[0] || 0, maxP: prices[prices.length - 1] || 0, minA: areasL[0] || 0, maxA: areasL[areasL.length - 1] || 0 };
+  return { same, ppm, avgPpm, avgSame: same.length > 2, n: same.length, rank: prices.indexOf(Number(p.price)) + 1, minP: prices[0] || 0, maxP: prices[prices.length - 1] || 0, minA: areasL[0] || 0, maxA: areasL[areasL.length - 1] || 0 };
 };
 const unitLabel = (x) => (Number(x.beds) > 0 && !NO_ROOMS.includes(kindOf(x).en) ? `${kindOf(x).ar} ${bedsTxt(x.beds)}` : kindOf(x).ar);
 const unitFaq = (p, c, a, dn, yrs) => {
   const place = c ? c.ar : a.ar, st = unitStats(p, c, a), plan = payPlanOf(p, dn, yrs), out = [];
-  if (st.ppm) out.push({ q: 'سعر المتر في الوحدة دي كام؟', a: `حوالي ${money(st.ppm)} جنيه للمتر (${money(p.price)} جنيه ÷ ${p.area} م²)${st.avgPpm ? `، ومتوسط سعر المتر في وحدات ${place} المعروضة عندنا حوالي ${money(st.avgPpm)} جنيه` : ''}.` });
+  if (st.ppm) out.push({ q: 'سعر المتر في الوحدة دي كام؟', a: `حوالي ${money(st.ppm)} جنيه للمتر (${money(p.price)} جنيه ÷ ${p.area} م²)${st.avgPpm ? `، ومتوسط سعر المتر في ${st.avgSame ? 'الوحدات من نفس النوع في' : 'وحدات'} ${place} المعروضة عندنا حوالي ${money(st.avgPpm)} جنيه` : ''}.` });
   if (plan) out.push({ q: 'القسط هيبقى كام تقريبًا؟', a: `بعد مقدم ${plan.pct}% (${money(plan.down)} جنيه)، الباقي ${money(plan.rest)} جنيه على ${yrsTxt(plan.y)}، يعني حوالي ${money(plan.monthly)} جنيه في الشهر أو ${money(plan.quarterly)} جنيه كل 3 شهور لو الأقساط متساوية. دي حسبة تقريبية، والخطة الفعلية بتتأكد مع المطور وقت الحجز.` });
   if (st.n > 1) out.push({ q: `فيه مساحات تانية من نفس النوع في ${place}؟`, a: `أيوه، معروض عندنا ${st.n} وحدات من نفس النوع في ${place}${st.minA && st.maxA > st.minA ? ` بمساحات من ${st.minA} لـ ${st.maxA} م²` : ''}، وأسعارها بتبدأ من ${money(st.minP)} لحد ${money(st.maxP)} جنيه.` });
   return out;
 };
 const unitExtra = (p, c, a, dn, yrs) => {
   const k = kindOf(p).ar, place = c ? c.ar : a.ar, st = unitStats(p, c, a), plan = payPlanOf(p, dn, yrs), lines = [], parts = [];
-  if (Number(p.area) > 0) lines.push(`${k} دي مساحتها ${p.area} م²${st.ppm ? `، وسعر المتر فيها حوالي ${money(st.ppm)} جنيه` : ''}.`);
-  if (st.ppm && st.avgPpm) { const d = Math.round((st.ppm - st.avgPpm) / st.avgPpm * 100); lines.push(Math.abs(d) < 1 ? `سعر المتر ده قريب من متوسط سعر المتر في وحدات ${place} المعروضة عندنا (${money(st.avgPpm)} جنيه).` : `سعر المتر ده ${d < 0 ? 'أقل' : 'أعلى'} بحوالي ${Math.abs(d)}% من متوسط سعر المتر في وحدات ${place} المعروضة عندنا (${money(st.avgPpm)} جنيه).`); }
+  if (Number(p.area) > 0) lines.push(`ال${k} دي مساحتها ${p.area} م²${st.ppm ? `، وسعر المتر فيها حوالي ${money(st.ppm)} جنيه` : ''}.`);
+  if (st.ppm && st.avgPpm) { const d = Math.round((st.ppm - st.avgPpm) / st.avgPpm * 100); lines.push(Math.abs(d) < 1 ? `سعر المتر ده قريب من متوسط سعر المتر في ${st.avgSame ? 'الوحدات من نفس النوع في' : 'وحدات'} ${place} المعروضة عندنا (${money(st.avgPpm)} جنيه).` : `سعر المتر ده ${d < 0 ? 'أقل' : 'أعلى'} بحوالي ${Math.abs(d)}% من متوسط سعر المتر في ${st.avgSame ? 'الوحدات من نفس النوع في' : 'وحدات'} ${place} المعروضة عندنا (${money(st.avgPpm)} جنيه).`); }
   if (st.n > 1 && st.rank > 0) lines.push(st.rank === 1 ? `دي أقل سعر بين ${st.n} وحدات من نفس النوع معروضة عندنا في ${place}، والأسعار هناك بتوصل لحد ${money(st.maxP)} جنيه.` : `ترتيبها رقم ${st.rank} من حيث السعر بين ${st.n} وحدات من نفس النوع في ${place}، والأسعار بتبدأ من ${money(st.minP)} لحد ${money(st.maxP)} جنيه.`);
   if (plan) lines.push(`بمقدم ${plan.pct}% القسط الشهري التقريبي حوالي ${money(plan.monthly)} جنيه على ${yrsTxt(plan.y)}.`);
   if (lines.length) parts.push(`<section class="mb-10"><h2 class="text-xl font-bold mb-3">الوحدة دي بالأرقام</h2><ul class="list-disc pr-5 leading-8 text-white/90">${lines.map((l) => `<li>${esc(l)}</li>`).join('')}</ul></section>`);
@@ -514,7 +514,7 @@ for (const p of props) {
     ['السعر', `يبدأ من ${money(p.price)} جنيه`], ['مصدر السعر', src],
   ].filter((r) => r[1]);
   const lfaq = [
-    { q: `${kindOf(p).ar} دي سعرها كام؟`, a: `السعر يبدأ من ${money(p.price)} جنيه${src ? ` – ${src}` : ''}، والسعر النهائي بيتأكد وقت الحجز حسب المتاح.` },
+    { q: `ال${kindOf(p).ar} دي سعرها كام؟`, a: `السعر يبدأ من ${money(p.price)} جنيه${src ? ` – ${src}` : ''}، والسعر النهائي بيتأكد وقت الحجز حسب المتاح.` },
     dlv ? { q: 'الاستلام إمتى؟', a: dlv === 'استلام فوري' ? 'الوحدة استلام فوري حسب عرض المطور.' : `${dlv} حسب عرض المطور.` } : null,
     fin ? { q: 'التشطيب إيه؟', a: `${fin} حسب بيانات العرض.` } : null,
     dn || yrs ? { q: 'المقدم والتقسيط كام؟', a: [dn ? `المقدم ${dn}` : '', yrs ? `والتقسيط لحد ${yrsTxt(yrs)}` : ''].filter(Boolean).join(' ') + '، وخطة السداد بالتفصيل مكتوبة في وصف الإعلان.' } : null,
