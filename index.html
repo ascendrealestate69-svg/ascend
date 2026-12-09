@@ -311,6 +311,10 @@
 <!--/seo-grid-->
             </div>
 
+            <div id="home-view-all" class="mt-10 text-center">
+                <a href="/properties/" class="inline-flex items-center gap-2 px-8 py-3 rounded-xl bg-ascend-green text-black font-bold hover:opacity-90 transition">عرض كل العقارات <i class="fas fa-arrow-left"></i></a>
+            </div>
+
         </div>
     </section>
 
@@ -807,7 +811,14 @@
                 return matchAction && matchCity && matchType && matchPrice;
             });
 
-            renderProperties(filtered);
+            // Homepage shows only the latest properties until a filter is chosen.
+            // New properties are appended to properties.json, so the newest come last.
+            const HOME_LATEST_COUNT = 10;
+            const isHomeDefault = city === 'all' && type === 'all' && priceRange === 'all';
+            const toShow = isHomeDefault ? [...filtered].reverse().slice(0, HOME_LATEST_COUNT) : filtered;
+            renderProperties(toShow);
+            const viewAll = document.getElementById('home-view-all');
+            if (viewAll) viewAll.classList.toggle('hidden', !isHomeDefault || filtered.length <= HOME_LATEST_COUNT);
         }
 
         function renderProperties(items) {
