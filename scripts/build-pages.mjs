@@ -794,7 +794,7 @@ for (const c of compounds.values()) {
     dir: c.en,
     h1: `${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`,
     en: enCompSet.has(c.en) && EN_INDEX_AREAS.has(c.area.en) ? `${SITE}/${EN_DIR}/${c.en}/` : '',
-    title: (((sd) => [sd ? `${pre(c)}${c.ar} ${c.area.ar} – أسعار ${monthAr(sd)} (${c.list.length} عرض)` : '', sd ? `${pre(c)}${c.ar} – أسعار ${monthAr(sd)} (${c.list.length} عرض)` : '', `${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`, `${kp} للبيع في ${pre(c)}${c.ar}`].find((t) => t && t.length <= 64) || `${pre(c)}${c.ar}`)(latestSrc(c.list))) + ` | ${BRAND}`,
+    title: (((sd) => [sd ? `${kp} للبيع في ${c.ar} – أسعار ${monthAr(sd)} بالتقسيط` : '', sd ? `${kp} للبيع في ${c.ar} – أسعار ${monthAr(sd)}` : '', sd ? `${pre(c)}${c.ar} ${c.area.ar} – أسعار ${monthAr(sd)} (${c.list.length} عرض)` : '', sd ? `${pre(c)}${c.ar} – أسعار ${monthAr(sd)} (${c.list.length} عرض)` : '', `${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`, `${kp} للبيع في ${pre(c)}${c.ar}`].find((t) => t && t.length <= 64) || `${pre(c)}${c.ar}`)(latestSrc(c.list))) + ` | ${BRAND}`,
     desc: cut(`أسعار ${kp} للبيع في ${c.ar} ${c.area.ar}${latestSrc(c.list) ? ` (${monthAr(latestSrc(c.list))})` : ''} تبدأ من ${money(min)} جنيه${minPpm(c.list) ? `، وسعر المتر من حوالي ${money(minPpm(c.list))} جنيه` : ''}. ${c.list.length} وحدة متاحة بالمساحات وخطط السداد والصور الرسمية.`, 158),
     intro: `${esc(kp)} للبيع في ${esc(c.ar)} (${c.list.length} عرض متاح) في <a class="g hover:underline" href="/${OUT_DIR}/${c.area.en}/">${esc(c.area.ar)}</a>${((d) => d ? ` من <a class="g hover:underline" href="/${OUT_DIR}/developers/${d.en}/">${esc(d.ar)}</a>` : '')(devOf(c.list[0]))}، الأسعار تبدأ من ${money(min)} جنيه. اختار الوحدة المناسبة واطلب عرض السعر الرسمي على واتساب.`,
     list: c.list,
