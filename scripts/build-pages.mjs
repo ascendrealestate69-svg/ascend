@@ -612,6 +612,41 @@ ${ld(listing)}
   }
 }
 
+// ---------- extra data-driven sections for compound pages: full unit table, payment, comparison with nearby compounds ----------
+const unitRowsOf = (list) => [...list].sort((x, y) => (Number(x.price) || 0) - (Number(y.price) || 0));
+const compoundStats = (list) => {
+  const ppms = list.map(ppmOf).filter(Boolean), prices = list.map((p) => Number(p.price) || 0).filter(Boolean);
+  return { n: list.length, minP: prices.length ? Math.min(...prices) : 0, maxP: prices.length ? Math.max(...prices) : 0, avgPpm: ppms.length ? Math.round(ppms.reduce((s, v) => s + v, 0) / ppms.length) : 0 };
+};
+const nearOf = (c) => [...compounds.values()].filter((o) => o.en !== c.en && o.area.en === c.area.en).map((o) => ({ o, s: compoundStats(o.list) })).filter((x) => x.s.n);
+const plansOf = (list) => list.map((p) => ({ p, plan: payPlanOf(p, downOf(p), yearsOf(p)) })).filter((x) => x.plan);
+const unitLink = (p) => `<a class="g hover:underline" href="/${OUT_DIR}/${slugOf(p)}.html">${esc(unitLabel(p))}${Number(p.area) > 0 ? ` ${p.area} م²` : ''}</a>`;
+const compoundExtra = (c) => {
+  const name = c.ar, list = unitRowsOf(c.list), st = compoundStats(c.list), sd = latestSrc(c.list), when = sd ? monthAr(sd) : String(YEAR), parts = [];
+  const cell = (s) => `<td class="p-3 whitespace-nowrap">${s}</td>`;
+  const rows = list.map((p) => { const dn = downOf(p), y = yearsOf(p); return `<tr class="border-b border-white/10">${cell(`<a class="g hover:underline" href="/${OUT_DIR}/${slugOf(p)}.html">${esc(unitLabel(p))}</a>`)}${cell(Number(p.area) > 0 ? `${p.area} م²` : '–')}${cell(`${money(p.price)} جنيه`)}${cell(ppmOf(p) ? money(ppmOf(p)) : '–')}${cell(esc(dn || '–'))}${cell(y ? esc(yrsTxt(y)) : '–')}${cell(esc(deliveryOf(p) || '–'))}</tr>`; }).join('');
+  parts.push(`<h2 class="text-xl font-bold mb-3 mt-10">كل الوحدات المتاحة للبيع في ${esc(name)} – أسعار ${esc(when)}</h2><p class="text-white/80 mb-4">${st.n} وحدة متاحة عندنا في ${esc(name)} بأسعار من ${money(st.minP)} لحد ${money(st.maxP)} جنيه${st.avgPpm ? `، ومتوسط سعر المتر حوالي ${money(st.avgPpm)} جنيه` : ''}. الجدول مترتب من الأرخص للأغلى.</p><div class="overflow-x-auto mb-8"><table class="w-full text-sm border border-white/10"><thead><tr class="bg-white/5"><th class="text-right p-3">الوحدة</th><th class="text-right p-3">المساحة</th><th class="text-right p-3">السعر يبدأ من</th><th class="text-right p-3">سعر المتر</th><th class="text-right p-3">المقدم</th><th class="text-right p-3">التقسيط</th><th class="text-right p-3">الاستلام</th></tr></thead><tbody>${rows}</tbody></table></div>`);
+  const plans = plansOf(list);
+  if (plans.length) {
+    const lowDown = [...plans].sort((a, b) => a.plan.down - b.plan.down)[0], lowMonth = [...plans].sort((a, b) => a.plan.monthly - b.plan.monthly)[0];
+    const longest = Math.max(...plans.map((x) => x.plan.y)), minPct = Math.min(...plans.map((x) => x.plan.pct));
+    parts.push(`<h2 class="text-xl font-bold mb-3">أقل مقدم وأقل قسط في ${esc(name)}</h2><ul class="list-disc pr-5 leading-8 text-white/90 mb-2"><li>أقل نسبة مقدم في العروض المتاحة: ${minPct}%، والتقسيط بيوصل لحد ${esc(yrsTxt(longest))}.</li><li>أقل مقدم بالجنيه: حوالي ${money(lowDown.plan.down)} جنيه في ${unitLink(lowDown.p)}.</li><li>أقل قسط شهري تقريبي: حوالي ${money(lowMonth.plan.monthly)} جنيه في ${unitLink(lowMonth.p)} (بعد مقدم ${lowMonth.plan.pct}% على ${esc(yrsTxt(lowMonth.plan.y))}).</li></ul><p class="text-xs text-white/50 mb-8">الأقساط حسبة تقريبية بأقساط متساوية من غير فوايد ولا وديعة صيانة.</p>`);
+  }
+  const near = nearOf(c).sort((a, b) => a.s.minP - b.s.minP).slice(0, 8);
+  if (near.length) {
+    const all = [{ o: c, s: st }, ...near].sort((a, b) => a.s.minP - b.s.minP);
+    parts.push(`<h2 class="text-xl font-bold mb-3">${esc(name)} مقارنة بكمبوندات تانية في ${esc(c.area.ar)}</h2><div class="overflow-x-auto mb-8"><table class="w-full text-sm border border-white/10"><thead><tr class="bg-white/5"><th class="text-right p-3">الكمبوند</th><th class="text-right p-3">عدد العروض</th><th class="text-right p-3">أسعار تبدأ من</th><th class="text-right p-3">متوسط سعر المتر</th></tr></thead><tbody>${all.map(({ o, s }) => `<tr class="border-b border-white/10${o.en === c.en ? ' bg-white/10 font-bold' : ''}"><td class="p-3">${o.en === c.en ? esc(o.ar) : `<a class="g hover:underline" href="/${OUT_DIR}/${o.en}/">${esc(o.ar)}</a>`}</td><td class="p-3">${s.n}</td><td class="p-3">${money(s.minP)} جنيه</td><td class="p-3">${s.avgPpm ? money(s.avgPpm) : '–'}</td></tr>`).join('')}</tbody></table></div>`);
+  }
+  return `<section class="leading-8">${parts.join('\n')}</section>`;
+};
+const compoundFaq = (c) => {
+  const name = c.ar, st = compoundStats(c.list), out = [], plans = plansOf(c.list);
+  if (plans.length) { const m = [...plans].sort((a, b) => a.plan.monthly - b.plan.monthly)[0]; out.push({ q: `أقل قسط شهري في ${name} كام؟`, a: `حوالي ${money(m.plan.monthly)} جنيه في الشهر لـ${unitLabel(m.p)}${Number(m.p.area) > 0 ? ` ${m.p.area} م²` : ''} بعد مقدم ${m.plan.pct}% (${money(m.plan.down)} جنيه) على ${yrsTxt(m.plan.y)}، والحسبة تقريبية بأقساط متساوية.` }); }
+  const near = nearOf(c).filter((x) => x.s.avgPpm);
+  if (near.length && st.avgPpm) { const cheaper = near.filter((x) => x.s.avgPpm < st.avgPpm).length; out.push({ q: `${name} أغلى ولا أرخص من الكمبوندات اللي حواليه؟`, a: `متوسط سعر المتر في عروض ${name} عندنا حوالي ${money(st.avgPpm)} جنيه، و${cheaper ? `فيه ${cheaper} من ${near.length} كمبوندات تانية في ${c.area.ar} متوسطها أقل` : `ده أقل من متوسط باقي الكمبوندات المعروضة عندنا في ${c.area.ar}`} حسب العروض المتاحة حاليًا.` }); }
+  return out;
+};
+
 // ---------- hub pages ----------
 const hub = ({ dir, h1, title, desc, intro, list, trail, links, extra = '', faq = [], noindex = false, en = '' }) => {
   fs.mkdirSync(path.join(OUT_DIR, dir), { recursive: true });
@@ -755,7 +790,7 @@ for (const c of compounds.values()) {
   const min = Math.min(...c.list.map((p) => Number(p.price) || Infinity));
   const cc = compoundContent(c, kp);
   hubUrls.push(hub({
-    extra: cc.extra, faq: cc.faq,
+    extra: cc.extra + compoundExtra(c), faq: [...cc.faq, ...compoundFaq(c)],
     dir: c.en,
     h1: `${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`,
     en: enCompSet.has(c.en) && EN_INDEX_AREAS.has(c.area.en) ? `${SITE}/${EN_DIR}/${c.en}/` : '',
