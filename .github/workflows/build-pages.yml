@@ -7,6 +7,9 @@ on:
       - properties.json
       - scripts/build-pages.mjs
       - .github/workflows/build-pages.yml
+      - index.html
+      - tailwind.config.cjs
+      - assets/tw-input.css
   workflow_dispatch:
 
 permissions:
@@ -29,12 +32,14 @@ jobs:
       - name: Install image tool
         run: npm install --no-save --no-package-lock sharp@0.33.5 || echo "sharp not installed, skipping WebP"
       - run: node scripts/build-pages.mjs
+      - name: Build compiled Tailwind CSS (replaces the CDN script)
+        run: npx --yes tailwindcss@3.4.17 -c tailwind.config.cjs -i assets/tw-input.css -o assets/site.css --minify
       - name: Commit generated pages
         id: commit
         run: |
           git config user.name "ascend-seo-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A properties en guides index.html about images feeds sitemap*.xml robots.txt 404.html seo-state.json a5c3e1f0b9d84e27a6f1c2d3e4b5a697.txt
+          git add -A assets/site.css properties en guides index.html about images feeds sitemap*.xml robots.txt 404.html seo-state.json a5c3e1f0b9d84e27a6f1c2d3e4b5a697.txt
           if git diff --cached --quiet; then
             echo "No changes"
             echo "changed=" >> "$GITHUB_OUTPUT"
