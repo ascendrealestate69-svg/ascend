@@ -42,6 +42,9 @@ const img = (u) => {
 };
 
 const props = JSON.parse(fs.readFileSync('properties.json', 'utf8'));
+// Never publish EOI (expression of interest) wording on the site, even if it comes back in a listing from the admin panel.
+const NO_EOI = (s) => String(s || '').split('\n').filter((l) => !/^\s*[•\-*]?\s*EOI\b/i.test(l)).join('\n').replace(/,?\s*with a fully refundable EOI for priority booking/gi, '').replace(/[،,]?\s*(?:مع\s+)?EOI[^\n.،]*/g, '');
+for (const p of props) { p.description = NO_EOI(p.description); p.descriptionEn = NO_EOI(p.descriptionEn); }
 const today = new Date().toISOString().slice(0, 10);
 
 // ---------- SEO state (committed by the workflow): first-seen dates, content hashes for <lastmod>, removed listings ----------
