@@ -617,5 +617,165 @@
         }
 
     </script>
+    <!-- SEO keyword helper for adding properties -->
+    <script>
+    (function () {
+        var TYPE_AR = { villa: 'فيلا', apartment: 'شقة', duplex: 'دوبلكس', penthouse: 'بنتهاوس', office: 'مكتب' };
+        var TYPE_EN = { villa: 'Villa', apartment: 'Apartment', duplex: 'Duplex', penthouse: 'Penthouse', office: 'Office' };
+        function $(id) { return document.getElementById(id); }
+        function val(id) { var el = $(id); return el ? String(el.value || '').trim() : ''; }
+        function num(v) { var n = Number(String(v).replace(/[^\d.]/g, '')); return isFinite(n) ? n : 0; }
+        function fmt(n) { return Math.round(n).toLocaleString('en-US'); }
+        function roomsAr(b) {
+            b = num(b);
+            if (!b) return '';
+            if (b === 1) return 'غرفة';
+            if (b === 2) return 'غرفتين';
+            return b + ' غرف';
+        }
+        function parts() {
+            var loc = val('propLoc').split(/\s*[-–،,]\s*/).filter(Boolean);
+            var compound = loc.length > 1 ? loc[loc.length - 1] : '';
+            var city = loc.length > 2 ? loc[loc.length - 2] : (loc[0] || '');
+            var region = loc[0] || '';
+            var type = val('propType') || 'apartment';
+            var rent = val('propAction') === 'rent';
+            var price = num(val('propPrice'));
+            var area = num(val('propArea'));
+            return {
+                compound: compound, city: city, region: region, type: type,
+                ar: TYPE_AR[type] || 'وحدة', en: TYPE_EN[type] || 'Unit',
+                deal: rent ? 'للإيجار' : 'للبيع', dealEn: rent ? 'for rent' : 'for sale',
+                rent: rent, price: price, area: area,
+                beds: num(val('propBeds')), baths: num(val('propBaths')),
+                ppm: price && area && !rent ? price / area : 0
+            };
+        }
+        function where(p) { return p.compound ? p.compound + (p.city && p.city !== p.compound ? ' ' + p.city : '') : p.city; }
+
+        function buildTitle(p) {
+            var t = p.ar + (p.type === 'apartment' && p.beds ? ' ' + roomsAr(p.beds) : '') + (p.area ? ' ' + p.area + ' متر' : '') + ' ' + p.deal + ' في ' + (p.city || p.region);
+            if (!p.rent) t += ' بالتقسيط';
+            if (p.compound) t += ' – ' + p.compound;
+            return t;
+        }
+        function enLoc(p) {
+            var loc = val('propLocEn').split(/\s*[-–،,]\s*/).filter(Boolean);
+            if (loc.length > 1) return { compound: loc[loc.length - 1], city: loc.length > 2 ? loc[loc.length - 2] : loc[0] };
+            return { compound: p.compound, city: p.city };
+        }
+        function buildTitleEn(p) {
+            var e = enLoc(p); p = Object.assign({}, p, e);
+            return (p.beds && p.type === 'apartment' ? p.beds + '-Bedroom ' : '') + p.en + (p.area ? ' ' + p.area + ' m²' : '') + ' ' + p.dealEn + (p.compound ? ' in ' + p.compound : '') + (p.city ? ', ' + p.city : '');
+        }
+        function buildDesc(p, own) {
+            var w = where(p);
+            var L = [];
+            L.push(p.ar + ' ' + p.deal + ' في ' + w + (p.area ? ' بمساحة ' + p.area + ' متر مربع' : '') + (p.beds ? '، ' + roomsAr(p.beds) + ' نوم' : '') + (p.baths ? ' و' + (p.baths === 1 ? 'حمام' : p.baths === 2 ? 'حمامين' : p.baths + ' حمامات') : '') + '.');
+            if (p.price) L.push((p.rent ? 'الإيجار الشهري ' : 'السعر يبدأ من ') + fmt(p.price) + ' جنيه' + (p.ppm ? ' (حوالي ' + fmt(p.ppm) + ' جنيه للمتر)' : '') + '.');
+            if (own) L.push('', own.trim(), '');
+            if (!p.rent) {
+                L.push('مميزات ال' + p.ar + ' دي:');
+                L.push('• ' + p.ar + ' ' + p.deal + ' بالتقسيط في ' + (p.compound || p.city) + ' بمقدم وأقساط مريحة');
+                L.push('• أسعار ' + (p.compound || p.city) + ' محدثة ' + new Date().getFullYear() + ' من Ascend Real Estate');
+                L.push('• إمكانية المعاينة وطلب خطة السداد كاملة على واتساب');
+            }
+            L.push('');
+            L.push('لو بتدور على ' + (p.type === 'apartment' ? 'شقق' : p.ar) + ' ' + p.deal + ' في ' + w + (p.rent ? '' : ' بالتقسيط') + '، كلمنا نبعتلك كل الوحدات المتاحة والأسعار ' + (p.rent ? '' : 'وخطط المقدم والأقساط ') + 'في ' + (p.compound || p.city) + ' والمشاريع اللي حواليه.');
+            return L.join('\n').replace(/\n{3,}/g, '\n\n');
+        }
+        function buildDescEn(p) {
+            var e = enLoc(p); p = Object.assign({}, p, e);
+            var w = (p.compound ? p.compound + ', ' : '') + p.city;
+            var s = p.en + ' ' + p.dealEn + ' in ' + w + (p.area ? ', ' + p.area + ' m²' : '') + (p.beds ? ', ' + p.beds + ' bedrooms' : '') + (p.baths ? ', ' + p.baths + ' bathrooms' : '') + '.';
+            if (p.price) s += (p.rent ? ' Monthly rent ' : ' Price from ') + fmt(p.price) + ' EGP' + (p.ppm ? ' (about ' + fmt(p.ppm) + ' EGP per m²)' : '') + '.';
+            if (!p.rent) s += ' Down payment and installment plans available. Contact Ascend Real Estate on WhatsApp for the full payment plan and other available units in ' + (p.compound || p.city) + '.';
+            return s;
+        }
+
+        function stripHelperLines(t) {
+            return String(t || '').split('\n').filter(function (l) {
+                return !/^(لو بتدور على|مميزات ال|• .*(بمقدم وأقساط مريحة|محدثة \d{4} من Ascend|المعاينة وطلب خطة السداد))/.test(l.trim()) && !/^(السعر يبدأ من|الإيجار الشهري) [\d,]+ جنيه/.test(l.trim());
+            }).join('\n').trim();
+        }
+
+        function similarity(a, b) {
+            function grams(s) { var w = s.replace(/[^؀-ۿa-zA-Z0-9 ]/g, ' ').split(/\s+/).filter(Boolean), g = {}; for (var i = 0; i < w.length - 2; i++) g[w[i] + ' ' + w[i + 1] + ' ' + w[i + 2]] = 1; return g; }
+            var A = grams(a), B = grams(b), ka = Object.keys(A), inter = 0;
+            if (!ka.length) return 0;
+            ka.forEach(function (k) { if (B[k]) inter++; });
+            return inter / ka.length;
+        }
+        function maxSimilarity(desc) {
+            var list = (typeof publishedProperties !== 'undefined' && Array.isArray(publishedProperties)) ? publishedProperties : [];
+            var editId = val('editPropId'), best = 0, bestTitle = '';
+            list.forEach(function (x) {
+                if (String(x.id) === editId || !x.description) return;
+                var s = similarity(desc, x.description);
+                if (s > best) { best = s; bestTitle = x.title; }
+            });
+            return { s: best, title: bestTitle };
+        }
+
+        function check() {
+            var box = $('seoChecklist');
+            if (!box) return;
+            var p = parts(), t = val('propTitle'), d = val('propDescription');
+            var items = [];
+            function add(ok, txt) { items.push('<li style="color:' + (ok ? '#34FE71' : '#F59E0B') + '">' + (ok ? '✔ ' : '✖ ') + txt + '</li>'); }
+            add(p.compound || p.city, 'الموقع مكتوب بالشكل ده: المنطقة - المدينة - الكمبوند');
+            add(t.indexOf(p.ar) > -1, 'نوع الوحدة (' + p.ar + ') في العنوان');
+            add(t.indexOf(p.deal) > -1, 'كلمة "' + p.deal + '" في العنوان');
+            add(!p.compound || t.indexOf(p.compound) > -1, 'اسم الكمبوند في العنوان');
+            add(!p.city || t.indexOf(p.city) > -1, 'اسم المدينة/المنطقة في العنوان');
+            add(!p.area || t.indexOf(String(p.area)) > -1, 'المساحة في العنوان');
+            add(p.rent || /تقسيط|أقساط|اقساط/.test(t + d), 'كلمة تقسيط / أقساط');
+            add(p.rent || /مقدم/.test(d), 'نسبة المقدم في الوصف (مثال: مقدم 10%)');
+            add(p.rent || /استلام/.test(d), 'موعد الاستلام في الوصف');
+            add(d.length >= 400, 'الوصف 400 حرف على الأقل (دلوقتي ' + d.length + ')');
+            var sim = d ? maxSimilarity(d) : { s: 0 };
+            add(sim.s < 0.5, sim.s >= 0.5 ? 'الوصف شبه وصف "' + escapeHtmlSafe(sim.title) + '" بنسبة ' + Math.round(sim.s * 100) + '% – اكتب سطرين خاصين بالوحدة دي (الدور، الفيو، التشطيب، رقم المرحلة)' : 'الوصف مختلف عن باقي العقارات');
+            var ok = items.filter(function (i) { return i.indexOf('#34FE71') > -1; }).length;
+            box.innerHTML = '<div style="font-weight:700;margin-bottom:6px">مؤشر كلمات البحث: ' + ok + ' / ' + items.length + '</div><ul style="list-style:none;padding:0;margin:0;font-size:13px;line-height:1.9">' + items.join('') + '</ul>';
+        }
+        function escapeHtmlSafe(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+        function generate() {
+            var p = parts();
+            if (!p.city && !p.compound) { alertBox('اكتب الموقع الأول بالشكل ده: المنطقة - المدينة - الكمبوند'); return; }
+            $('propTitle').value = buildTitle(p);
+            if ($('propTitleEn')) $('propTitleEn').value = buildTitleEn(p);
+            var own = stripHelperLines(val('propDescription'));
+            var first = buildDesc(p, '').split('\n').slice(0, p.price ? 2 : 1);
+            first.forEach(function (l) { if (own.indexOf(l) === 0) own = own.slice(l.length).trim(); });
+            $('propDescription').value = buildDesc(p, own);
+            if ($('propDescriptionEn') && !val('propDescriptionEn')) $('propDescriptionEn').value = buildDescEn(p);
+            check();
+        }
+        function alertBox(msg) { var box = $('seoChecklist'); if (box) box.insertAdjacentHTML('afterbegin', '<div style="color:#F59E0B;margin-bottom:6px">' + escapeHtmlSafe(msg) + '</div>'); }
+
+        function mount() {
+            var desc = $('propDescription');
+            if (!desc || $('seoHelperBox')) return;
+            var wrap = document.createElement('div');
+            wrap.id = 'seoHelperBox';
+            wrap.className = 'form-group';
+            wrap.innerHTML = '<button type="button" id="seoGenerateBtn" style="background:#34FE71;color:#0E1217;font-weight:700;border:0;border-radius:10px;padding:10px 14px;cursor:pointer;width:100%">✨ اكتب العنوان والوصف بكلمات البحث</button>' +
+                '<div style="font-size:12px;opacity:.75;margin-top:6px">املا النوع والموقع والسعر والمساحة والغرف الأول، واكتب مميزات الوحدة في الوصف، وبعدين دوس الزرار. هيحافظ على كلامك ويضيف حواليه كلمات البحث.</div>' +
+                '<div id="seoChecklist" style="margin-top:10px;background:#161B22;border:1px solid #21262D;border-radius:10px;padding:10px"></div>';
+            var group = desc.closest('.form-group') || desc.parentNode;
+            group.parentNode.insertBefore(wrap, group.nextSibling);
+            $('seoGenerateBtn').addEventListener('click', generate);
+            ['propTitle', 'propDescription', 'propLoc', 'propType', 'propAction', 'propPrice', 'propArea', 'propBeds', 'propBaths', 'propLocEn'].forEach(function (id) {
+                var el = $(id);
+                if (el) { el.addEventListener('input', check); el.addEventListener('change', check); }
+            });
+            var modal = $('propertyModal');
+            if (modal && window.MutationObserver) new MutationObserver(check).observe(modal, { attributes: true, attributeFilter: ['class', 'style'] });
+            check();
+        }
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount); else mount();
+    })();
+    </script>
 </body>
 </html>
