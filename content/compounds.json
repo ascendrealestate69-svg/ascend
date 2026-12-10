@@ -60,7 +60,16 @@
         {
           "q": "إيه الخدمات اللي في كايرو بيزنس بارك؟",
           "a": "حسب المطور: بارك مركزي وبحيرة وفندق Hilton Garden Inn وجراج كبير تحت الأرض وأنظمة أمن واتصالات ذكية."
+        },
+        {
+          "q": "كايرو بيزنس بارك هو نفسه كايرو بيزنس بلازا؟",
+          "a": "لا، دول مشروعين مختلفين. كايرو بيزنس بارك مجمع أعمال مسوّر من مصر إيطاليا في التجمع الخامس."
         }
+      ],
+      "aliases": [
+        "كايرو بيزنس بارك التجمع",
+        "مكاتب كايرو بيزنس بارك",
+        "CBP"
       ]
     },
     "en": {
@@ -95,6 +104,10 @@
           "q": "Are there ready offices in Cairo Business Park?",
           "a": "Yes, we list ready-to-move offices, as well as offices in the fourth-floor launch with 2026 delivery."
         }
+      ],
+      "aliases": [
+        "CBP New Cairo",
+        "كايرو بيزنس بارك"
       ]
     }
   },
@@ -148,6 +161,11 @@
           "q": "مقدم كريك فيو كام؟",
           "a": "فيه عروض بمقدم 5% في الوحدات المتاحة عندنا، والتفاصيل في صفحة كل وحدة."
         }
+      ],
+      "aliases": [
+        "كريك فيو التجمع الخامس",
+        "كريك فيو ماونتن فيو",
+        "Creek View"
       ]
     },
     "en": {
@@ -175,6 +193,10 @@
           "q": "What is the down payment in Creek View?",
           "a": "Our listings include offers from 5% down; each unit page has its full plan."
         }
+      ],
+      "aliases": [
+        "Creek View New Cairo",
+        "كريك فيو"
       ]
     }
   },
@@ -231,6 +253,11 @@
           "q": "يعني إيه كراون بالاس؟",
           "a": "كراون بالاس مرحلة جوه ماونتن فيو 1.1 فيها فيلات بأنظمة تقسيط."
         }
+      ],
+      "aliases": [
+        "ماونتن فيو ١.١",
+        "ماونتن فيو 1.1 كراون بالاس",
+        "MV 1.1"
       ]
     },
     "en": {
@@ -266,6 +293,11 @@
           "q": "How big is Mountain View 1.1?",
           "a": "About 65 feddans, mostly green areas and lakes, according to Mountain View."
         }
+      ],
+      "aliases": [
+        "MV 1.1",
+        "Mountain View One Point One",
+        "ماونتن فيو 1.1"
       ]
     }
   },
@@ -312,7 +344,16 @@
         {
           "q": "مين بيدير الشقق الفندقية في آي سيتي؟",
           "a": "ماونتن فيو اتعاقدت مع مجموعة IHG لإدارة الشقق الفندقية في مشروعات آي سيتي."
+        },
+        {
+          "q": "إيه الفرق بين آي سيتي التجمع وآي سيتي أكتوبر؟",
+          "a": "الاتنين من ماونتن فيو، بس آي سيتي نيو كايرو في التجمع الخامس شرق القاهرة، وآي سيتي أكتوبر (MV Park) في 6 أكتوبر غرب القاهرة. الصفحة دي لآي سيتي التجمع."
         }
+      ],
+      "aliases": [
+        "ماونتن فيو اي سيتي التجمع الخامس",
+        "اي سيتي نيو كايرو",
+        "MV iCity"
       ]
     },
     "en": {
@@ -336,8 +377,14 @@
           "q": "Who manages the hotel apartments in iCity?",
           "a": "Mountain View signed IHG Hotels & Resorts to manage hotel apartments in its iCity projects."
         }
+      ],
+      "aliases": [
+        "iCity New Cairo",
+        "MV iCity New Cairo",
+        "ماونتن فيو اي سيتي"
       ]
-    }
+    },
+    "nameAr": "ماونتن فيو آي سيتي التجمع"
   },
   "hyde-park-new-cairo": {
     "nameEn": "Hyde Park New Cairo",
@@ -394,6 +441,11 @@
           "q": "إيه الفرق بين هايد بارك نيو كايرو وهايد بارك وان؟",
           "a": "هايد بارك نيو كايرو المشروع الأصلي ومراحل كتير منه متسلمة، وهايد بارك وان طرح جديد على أرض تابعة للمشروع فيه فيلات وتاون هاوس وتوين وشقق."
         }
+      ],
+      "aliases": [
+        "هايد بارك التجمع الخامس",
+        "هايد بارك القاهرة الجديدة",
+        "هايد بارك التجمع"
       ]
     },
     "en": {
@@ -417,6 +469,11 @@
           "q": "Are there near-delivery units in Hyde Park New Cairo?",
           "a": "Yes, Hyde Park Greens apartments with delivery in about 15 months per the developer offer, with 5% down."
         }
+      ],
+      "aliases": [
+        "Hyde Park Fifth Settlement",
+        "Hyde Park Compound",
+        "هايد بارك التجمع"
       ]
     }
   },
@@ -470,6 +527,11 @@
           "q": "إيه نظام السداد في هايد بارك وان؟",
           "a": "العروض المتاحة عندنا بمقدم 5% وتقسيط لحد 8 سنين حسب نوع الوحدة."
         }
+      ],
+      "aliases": [
+        "هايد بارك وان التجمع",
+        "One Hyde Park",
+        "Hyde Park One"
       ]
     },
     "en": {
@@ -493,6 +555,10 @@
           "q": "What is the payment plan in Hyde Park One?",
           "a": "Our listings start at 5% down with installments of up to eight years, depending on the unit type."
         }
+      ],
+      "aliases": [
+        "One Hyde Park New Cairo",
+        "هايد بارك وان"
       ]
     }
   },
@@ -547,6 +613,11 @@
           "q": "فيه شقق متشطبة في بالم هيلز نيو كايرو؟",
           "a": "أيوه، الشقق المتاحة عندنا في المرحلة الجديدة متشطبة، ومنها عروض في مرحلة Cleo بمقدم 3%."
         }
+      ],
+      "aliases": [
+        "بالم هيلز التجمع",
+        "بالم هيلز التجمع الخامس",
+        "كليو بالم هيلز"
       ]
     },
     "en": {
@@ -571,6 +642,11 @@
           "q": "How big is Palm Hills New Cairo?",
           "a": "500 feddans according to Palm Hills, with the 97-feddan 97 Hills extension next door."
         }
+      ],
+      "aliases": [
+        "Palm Hills Cleo",
+        "PHNC",
+        "بالم هيلز نيو كايرو"
       ]
     }
   },
@@ -615,6 +691,11 @@
           "q": "الوحدات في 97 هيلز متشطبة؟",
           "a": "أيوه، حسب المطور الفيلات والتاون هاوس في 97 هيلز متشطبة بالكامل."
         }
+      ],
+      "aliases": [
+        "97 بالم هيلز",
+        "كمبوند 97 هيلز",
+        "٩٧ هيلز"
       ]
     },
     "en": {
@@ -638,6 +719,10 @@
           "q": "Are 97 Hills units finished?",
           "a": "Yes, Palm Hills delivers the villas and townhouses fully finished."
         }
+      ],
+      "aliases": [
+        "97 Hills New Cairo",
+        "97 هيلز"
       ]
     }
   },
@@ -686,6 +771,11 @@
           "q": "الباتيو تاون جاهز؟",
           "a": "أيوه، الكمبوند جاهز ومسكون."
         }
+      ],
+      "aliases": [
+        "الباتيو تاون التجمع الخامس",
+        "الباتيو تاون لافيستا",
+        "El Patio Town"
       ]
     },
     "en": {
@@ -709,6 +799,10 @@
           "q": "Who developed El Patio Town?",
           "a": "La Vista Developments, the company behind the El Patio compounds."
         }
+      ],
+      "aliases": [
+        "El Patio Town New Cairo",
+        "الباتيو تاون"
       ]
     }
   },
@@ -762,6 +856,11 @@
           "q": "إيه الوحدات اللي في ذا بليس؟",
           "a": "عيادات ومكاتب إدارية بتخدم سكان ميفيدا والكمبوندات اللي حواليه في التجمع الخامس."
         }
+      ],
+      "aliases": [
+        "ذا بليس ميفيدا",
+        "ميفيدا التجمع الخامس",
+        "The Place Mivida"
       ]
     },
     "en": {
@@ -790,6 +889,10 @@
           "q": "Who developed The Place Mivida?",
           "a": "The Place is inside Mivida, developed by Emaar Misr, a subsidiary of Dubai's Emaar Properties."
         }
+      ],
+      "aliases": [
+        "Mivida The Place",
+        "ذا بليس ميفيدا"
       ]
     }
   },
@@ -844,6 +947,11 @@
           "q": "فيه آي فيلا في أليفا؟",
           "a": "أيوه، آي فيلا جاردن وروف وبيتش هاوس، بالإضافة للشقق."
         }
+      ],
+      "aliases": [
+        "اليفا ماونتن فيو",
+        "اليفا المستقبل سيتي",
+        "Aliva"
       ]
     },
     "en": {
@@ -866,6 +974,11 @@
           "q": "What are Aliva's phases?",
           "a": "Central Park, Club Park, Lagoon Park and River Park."
         }
+      ],
+      "aliases": [
+        "Aliva Mostakbal City",
+        "Aliva Mountain View",
+        "اليفا"
       ]
     }
   },
@@ -915,7 +1028,16 @@
         {
           "q": "استلام كابيتال جاردنز إمتى؟",
           "a": "الوحدة المتاحة عندنا استلامها 2028 حسب عرض المطور."
+        },
+        {
+          "q": "هل كابيتال جاردنز بالم هيلز هو مشروع حدائق العاصمة في العاصمة الإدارية؟",
+          "a": "لا. كابيتال جاردنز اللي في الصفحة دي مشروع بالم هيلز في مستقبل سيتي عند الكيلو 45 طريق السويس، ومختلف عن أي مشروع إسكان بنفس الاسم أو باسم «حدائق العاصمة» في العاصمة الإدارية."
         }
+      ],
+      "aliases": [
+        "كابيتال جاردنز مستقبل سيتي",
+        "كابيتال جاردنز بالم هيلز",
+        "Capital Gardens"
       ]
     },
     "en": {
@@ -945,8 +1067,13 @@
           "q": "When does Capital Gardens deliver?",
           "a": "The unit we list delivers in 2028 according to the developer's offer."
         }
+      ],
+      "aliases": [
+        "Capital Gardens Mostakbal City",
+        "كابيتال جاردنز"
       ]
-    }
+    },
+    "nameAr": "كابيتال جاردنز بالم هيلز"
   },
   "privado-madinaty": {
     "nameEn": "Privado Madinaty",
@@ -999,6 +1126,11 @@
           "q": "سكان بريفادو بيستفيدوا من خدمات مدينتي؟",
           "a": "أيوه، بريفادو جزء من مدينتي، فسكانه بيستخدموا خدمات المدينة زي النادي والمولات والمدارس."
         }
+      ],
+      "aliases": [
+        "بريفادو مدينتي",
+        "بريفادو طلعت مصطفى",
+        "Privado"
       ]
     },
     "en": {
@@ -1027,6 +1159,10 @@
           "q": "Can Privado residents use Madinaty's services?",
           "a": "Yes, Privado is part of Madinaty, so residents use the city's club, malls and schools."
         }
+      ],
+      "aliases": [
+        "Privado TMG",
+        "بريفادو مدينتي"
       ]
     }
   },
@@ -1070,7 +1206,16 @@
         {
           "q": "مين مصمم فيلدج دي لا كابيتال؟",
           "a": "الماستر بلان من مكتب SWA العالمي، والمشروع على 290 فدان حسب المطور."
+        },
+        {
+          "q": "فيلدج دي لا كابيتال هو فيلدج جيت؟",
+          "a": "لا. فيلدج دي لا كابيتال مشروع بالم هيلز في منطقة R4 بالعاصمة الإدارية، وفيلدج جيت مشروع تاني في التجمع الخامس."
         }
+      ],
+      "aliases": [
+        "بالم هيلز العاصمة الادارية",
+        "فيلدج دي لا كابيتال",
+        "Village de la Capitale"
       ]
     },
     "en": {
@@ -1094,8 +1239,13 @@
           "q": "Who master-planned Village de la Capitale?",
           "a": "SWA, the international landscape architecture firm, according to Palm Hills."
         }
+      ],
+      "aliases": [
+        "Palm Hills New Capital",
+        "فيلدج دي لا كابيتال"
       ]
-    }
+    },
+    "nameAr": "فيلدج دي لا كابيتال بالم هيلز"
   },
   "grand-valleys-mountain-view": {
     "nameEn": "Grand Valleys by Mountain View",
@@ -1138,6 +1288,11 @@
           "q": "جراند فاليز فيه شقق؟",
           "a": "لا، جراند فاليز مجتمع فيلات بس، ونسبة المباني فيه 7% حسب المطور."
         }
+      ],
+      "aliases": [
+        "جراند فاليز العاصمة الادارية",
+        "كمبوند جراند فاليز",
+        "Grand Valleys"
       ]
     },
     "en": {
@@ -1161,6 +1316,10 @@
           "q": "Are there apartments in Grand Valleys?",
           "a": "No, it is villas only, with a 7% built-up ratio according to Mountain View."
         }
+      ],
+      "aliases": [
+        "Grand Valleys New Capital",
+        "جراند فاليز"
       ]
     }
   },
@@ -1216,6 +1375,12 @@
           "q": "أقل مقدم في بادية كام؟",
           "a": "فيه عروض بمقدم 1.5% وتقسيط لحد 12 سنة في الوحدات المتاحة عندنا."
         }
+      ],
+      "aliases": [
+        "بادية اكتوبر",
+        "بادية ٦ اكتوبر",
+        "باديا بالم هيلز",
+        "Badya"
       ]
     },
     "en": {
@@ -1240,6 +1405,11 @@
           "q": "What is the lowest down payment in Badya?",
           "a": "Our listings include offers at 1.5% down with installments over up to 12 years."
         }
+      ],
+      "aliases": [
+        "Badya October",
+        "Badia Palm Hills",
+        "بادية"
       ]
     }
   },
@@ -1293,6 +1463,11 @@
           "q": "إيه أهم خدمات PX؟",
           "a": "كلوب هاوس كبير وفندق St. Regis ووحدات سكنية براندد."
         }
+      ],
+      "aliases": [
+        "بي اكس بالم هيلز",
+        "PX اكتوبر",
+        "PX Palm Hills"
       ]
     },
     "en": {
@@ -1317,6 +1492,11 @@
           "q": "Does PX have Pyramids views?",
           "a": "Yes, according to Palm Hills, units overlook the Pyramids and the Grand Egyptian Museum."
         }
+      ],
+      "aliases": [
+        "PX October",
+        "PX by Palm Hills",
+        "بي اكس بالم هيلز"
       ]
     }
   },
@@ -1361,6 +1541,10 @@
           "q": "ماونتن فيو 4 فين؟",
           "a": "في 6 أكتوبر بجوار نيو جيزة، دقايق من طريق مصر إسكندرية الصحراوي حسب ماونتن فيو."
         }
+      ],
+      "aliases": [
+        "ماونتن فيو ٤",
+        "MV4 اكتوبر"
       ]
     },
     "en": {
@@ -1384,6 +1568,11 @@
           "q": "Is Mountain View 4 delivered?",
           "a": "Yes, the compound is ready to live in and our listed units are finished and ready to move."
         }
+      ],
+      "aliases": [
+        "MV4",
+        "Mountain View Four",
+        "ماونتن فيو 4"
       ]
     }
   },
@@ -1432,7 +1621,17 @@
         {
           "q": "فيه وحدات استلام فوري في آي سيتي أكتوبر؟",
           "a": "أيوه، فيه فيلا لايك هاوس على البحيرة استلام فوري ضمن الوحدات المتاحة عندنا."
+        },
+        {
+          "q": "إيه الفرق بين آي سيتي أكتوبر وآي سيتي التجمع؟",
+          "a": "آي سيتي أكتوبر (MV Park) في 6 أكتوبر غرب القاهرة، وآي سيتي نيو كايرو في التجمع الخامس. الاتنين من ماونتن فيو، والصفحة دي لآي سيتي أكتوبر."
         }
+      ],
+      "aliases": [
+        "اي سيتي اكتوبر",
+        "اي سيتي اكتوبر لاجون",
+        "MV Park",
+        "ام في بارك"
       ]
     },
     "en": {
@@ -1456,6 +1655,11 @@
           "q": "What are iCity October's phases?",
           "a": "Lagoon Park, Club Park, MV Park The Lake and MV Park Island."
         }
+      ],
+      "aliases": [
+        "iCity October",
+        "MV Park October",
+        "اي سيتي اكتوبر"
       ]
     }
   },
@@ -1499,7 +1703,16 @@
         {
           "q": "إيه هو The Central Park؟",
           "a": "ده الطرح الجديد في تشيل أوت بارك، فيه فيلات وتاون هاوس وOne Villa وسط لاندسكيب طبيعي."
+        },
+        {
+          "q": "تشيل أوت بارك ده كافيه ولا كمبوند؟",
+          "a": "تشيل أوت بارك هنا كمبوند سكني من ماونتن فيو في 6 أكتوبر، مالوش علاقة بمحلات أو كافيهات بنفس الاسم."
         }
+      ],
+      "aliases": [
+        "تشيل اوت بارك اكتوبر",
+        "تشيل أوت بارك ماونتن فيو",
+        "Chillout Park"
       ]
     },
     "en": {
@@ -1522,6 +1735,11 @@
           "q": "What is a One Villa?",
           "a": "A Mountain View model that gives villa features such as a garden and privacy in a smaller footprint, at a lower price than a standalone villa."
         }
+      ],
+      "aliases": [
+        "Chill Out Park",
+        "Chillout Park October",
+        "تشيل اوت بارك"
       ]
     }
   },
@@ -1532,6 +1750,10 @@
       [
         "مواد تسويق بالم هيلز وماونتن فيو عن جريان (المذكورة في إعلانات الوحدات)",
         ""
+      ],
+      [
+        "Enterprise – Palm Hills, Mountain View, Nations of Sky, Mostakbal Misr ink Jirian contract (يونيو 2025)",
+        "https://enterpriseam.com/egypt/2025/06/02/palm-hills-mountain-view-nations-of-sky-mostakbal-misr-ink-partnership-and-development-contract-for-jirian-project/"
       ]
     ],
     "ar": {
@@ -1560,6 +1782,13 @@
           "p": [
             "عندنا شقق متشطبة بالكامل بخطة سداد 8 سنين. ولو عايز تشوف وحدات ماونتن فيو في نفس المدينة، شوف [جريان ماونتن فيو](/properties/jirian-mountain-view/)."
           ]
+        },
+        {
+          "h": "مشروع جريان بالأرقام الرسمية",
+          "p": [
+            "حسب بيان مجلس الوزراء اللي نشرته Enterprise في يونيو 2025، بالم هيلز وماونتن فيو ونيشنز أوف سكاي وقّعوا عقد الشراكة والتطوير لجريان مع جهاز مستقبل مصر للتنمية المستدامة. المدينة على حوالي 6.8 كم² على محور الشيخ زايد، ومخطط فيها حوالي 20 ألف وحدة سكنية، ومعاها فنادق وجامعات ومستشفيات ونوادي دولية ومدينة إنتاج إعلامي.",
+            "ورئيس الوزراء قال إن المرحلة الأولى على حوالي 1,600 فدان هتخلص خلال 5 سنين، والمدينة قايمة على فرع جديد للنيل تابع لمشروع الدلتا الجديدة."
+          ]
         }
       ],
       "faq": [
@@ -1574,7 +1803,16 @@
         {
           "q": "جريان فين؟",
           "a": "في الشيخ زايد الجديدة على محور الشيخ زايد، قريبة من الطريق الصحراوي ومحور 26 يوليو."
+        },
+        {
+          "q": "مين المطورين في جريان؟",
+          "a": "جريان شراكة بين بالم هيلز وماونتن فيو ونيشنز أوف سكاي، وقّعوا عقدها مع جهاز مستقبل مصر للتنمية المستدامة في يونيو 2025."
         }
+      ],
+      "aliases": [
+        "جريان الشيخ زايد",
+        "جيريان",
+        "Jirian"
       ]
     },
     "en": {
@@ -1590,6 +1828,12 @@
           "p": [
             "The developers place Jirian on the Sheikh Zayed Axis near the Desert Road and the 26th of July Axis, connected to a new Nile waterway. It is planned around waterfront views with green and water areas, a club, a school and a large golf course, and all units are delivered finished. Our listings are finished apartments on eight-year plans; for Mountain View's units in the same city, see [Jirian by Mountain View](/en/properties/jirian-mountain-view/)."
           ]
+        },
+        {
+          "h": "Jirian in official figures",
+          "p": [
+            "According to a cabinet statement reported by Enterprise in June 2025, Palm Hills, Mountain View and Nations of Sky signed Jirian's partnership and development contract with the Mostakbal Misr Agency. The city covers about 6.8 km² on the Sheikh Zayed Axis with around 20,000 planned homes; the Prime Minister said the first phase of about 1,600 feddans would be completed within five years."
+          ]
         }
       ],
       "faq": [
@@ -1597,8 +1841,17 @@
           "q": "Who develops Jirian?",
           "a": "A partnership of Palm Hills, Mountain View and Nations of Sky; the units on this page are from Palm Hills."
         }
+      ],
+      "aliases": [
+        "Jirian New Zayed",
+        "Jurian",
+        "جريان"
       ]
-    }
+    },
+    "partners": [
+      "nations-of-sky",
+      "mountain-view"
+    ]
   },
   "jirian-mountain-view": {
     "nameEn": "Jirian by Mountain View",
@@ -1607,6 +1860,10 @@
       [
         "مواد تسويق ماونتن فيو عن جريان (المذكورة في إعلانات الوحدات)",
         ""
+      ],
+      [
+        "Enterprise – Palm Hills, Mountain View, Nations of Sky, Mostakbal Misr ink Jirian contract (يونيو 2025)",
+        "https://enterpriseam.com/egypt/2025/06/02/palm-hills-mountain-view-nations-of-sky-mostakbal-misr-ink-partnership-and-development-contract-for-jirian-project/"
       ]
     ],
     "ar": {
@@ -1629,6 +1886,13 @@
           "p": [
             "عندنا شقة غرفتين بمساحة 100 م² بالتقسيط، مناسبة كأول سكن في غرب القاهرة أو كاستثمار في منطقة جديدة. قارن مع وحدات [جريان بالم هيلز](/properties/jirian-palm-hills/) في نفس المدينة."
           ]
+        },
+        {
+          "h": "مشروع جريان بالأرقام الرسمية",
+          "p": [
+            "حسب بيان مجلس الوزراء اللي نشرته Enterprise في يونيو 2025، بالم هيلز وماونتن فيو ونيشنز أوف سكاي وقّعوا عقد الشراكة والتطوير لجريان مع جهاز مستقبل مصر للتنمية المستدامة. المدينة على حوالي 6.8 كم² على محور الشيخ زايد، ومخطط فيها حوالي 20 ألف وحدة سكنية، ومعاها فنادق وجامعات ومستشفيات ونوادي دولية ومدينة إنتاج إعلامي.",
+            "ورئيس الوزراء قال إن المرحلة الأولى على حوالي 1,600 فدان هتخلص خلال 5 سنين، والمدينة قايمة على فرع جديد للنيل تابع لمشروع الدلتا الجديدة."
+          ]
         }
       ],
       "faq": [
@@ -1639,7 +1903,16 @@
         {
           "q": "الجولف في جريان مساحته قد إيه؟",
           "a": "حسب ماونتن فيو، الجولف على حوالي 400 فدان."
+        },
+        {
+          "q": "مين المطورين في جريان؟",
+          "a": "جريان شراكة بين بالم هيلز وماونتن فيو ونيشنز أوف سكاي، وقّعوا عقدها مع جهاز مستقبل مصر للتنمية المستدامة في يونيو 2025."
         }
+      ],
+      "aliases": [
+        "جريان الشيخ زايد",
+        "جيريان ماونتن فيو",
+        "Jirian"
       ]
     },
     "en": {
@@ -1655,6 +1928,12 @@
           "p": [
             "Mountain View describes Jirian as an integrated Nile-side city with Nile views and a golf course of about 400 feddans, with all units finished, on the Sheikh Zayed Axis near the Desert Road. The unit we list is a 100 m² two-bedroom apartment on installments; compare [Jirian by Palm Hills](/en/properties/jirian-palm-hills/) in the same city."
           ]
+        },
+        {
+          "h": "Jirian in official figures",
+          "p": [
+            "According to a cabinet statement reported by Enterprise in June 2025, Palm Hills, Mountain View and Nations of Sky signed Jirian's partnership and development contract with the Mostakbal Misr Agency. The city covers about 6.8 km² on the Sheikh Zayed Axis with around 20,000 planned homes; the Prime Minister said the first phase of about 1,600 feddans would be completed within five years."
+          ]
         }
       ],
       "faq": [
@@ -1662,8 +1941,17 @@
           "q": "How big is the Jirian golf course?",
           "a": "About 400 feddans, according to Mountain View."
         }
+      ],
+      "aliases": [
+        "Jirian New Zayed",
+        "Jurian",
+        "جريان"
       ]
-    }
+    },
+    "partners": [
+      "nations-of-sky",
+      "palm-hills"
+    ]
   },
   "wadi-yemm-modon-ras-el-hekma": {
     "nameEn": "Wadi Yemm Ras El Hekma by Modon",
@@ -1733,7 +2021,21 @@
         {
           "q": "فيه فنادق في وادي يم؟",
           "a": "أيوه، حسب مدن فيه فنادق ومنتجعات، ومنها منتجع وسكن Montage Ras El Hekma."
+        },
+        {
+          "q": "اسمه وادي يم ولا وادي ريم؟",
+          "a": "الاسم الصحيح «وادي يم» (Wadi Yemm)، وناس كتير بتكتبه «وادي ريم» بالغلط. وهو أول منطقة سكنية من مدن في مدينة رأس الحكمة."
+        },
+        {
+          "q": "مدن راس الحكمة كام فدان؟",
+          "a": "مشروع رأس الحكمة كله أكتر من 170 مليون متر مربع (حوالي 40 ألف فدان)، ومدن بتطوّر بنفسها المرحلة الأولى على 50 مليون متر مربع، حسب بيان ADQ."
         }
+      ],
+      "aliases": [
+        "وادي يم راس الحكمة",
+        "وادي ريم",
+        "مدن راس الحكمة",
+        "Wadi Yemm"
       ]
     },
     "en": {
@@ -1767,8 +2069,14 @@
           "q": "What is the payment plan in Wadi Yemm?",
           "a": "The official offers we list are 5% down, 5% after three months and the balance over eight years, plus the maintenance deposit."
         }
+      ],
+      "aliases": [
+        "Modon Ras El Hekma",
+        "Wadi Yem",
+        "وادي يم"
       ]
-    }
+    },
+    "nameAr": "وادي يم رأس الحكمة – مدن"
   },
   "mountain-view-ras-el-hekma": {
     "nameEn": "Mountain View Ras El Hekma",
@@ -1810,6 +2118,11 @@
           "q": "إيه الفرق بين ماونتن فيو رأس الحكمة وهوتيل إنديجو؟",
           "a": "هوتيل إنديجو مشروع وحدات فندقية براندد جوه ماونتن فيو رأس الحكمة، بإدارة IHG وشاطئ خاص."
         }
+      ],
+      "aliases": [
+        "ماونتن فيو الساحل",
+        "ماونتن فيو راس الحكمة",
+        "MV Ras El Hekma"
       ]
     },
     "en": {
@@ -1832,6 +2145,11 @@
           "q": "What is the difference between Mountain View Ras El Hekma and Hotel Indigo?",
           "a": "Hotel Indigo is a branded-residence project inside Mountain View Ras El Hekma, managed by IHG with a private beach."
         }
+      ],
+      "aliases": [
+        "MV Ras El Hekma",
+        "Mountain View North Coast",
+        "ماونتن فيو راس الحكمة"
       ]
     }
   },
@@ -1880,6 +2198,11 @@
           "q": "الوحدات متشطبة؟",
           "a": "أيوه، كل الوحدات متشطبة بالكامل بخدمات فندقية حسب ماونتن فيو."
         }
+      ],
+      "aliases": [
+        "هوتيل انديجو ماونتن فيو",
+        "هوتيل انديجو راس الحكمة",
+        "Hotel Indigo Ras El Hekma"
       ]
     },
     "en": {
@@ -1904,8 +2227,13 @@
           "q": "Who manages Hotel Indigo Residences?",
           "a": "IHG Hotels & Resorts, according to Mountain View."
         }
+      ],
+      "aliases": [
+        "Hotel Indigo Residences Egypt",
+        "هوتيل انديجو"
       ]
-    }
+    },
+    "nameAr": "هوتيل إنديجو رأس الحكمة – ماونتن فيو"
   },
   "hacienda-ras-el-hekma": {
     "nameEn": "Hacienda Ras El Hekma by Palm Hills",
@@ -1958,6 +2286,11 @@
           "q": "الوحدات في هاسيندا رأس الحكمة على البحر؟",
           "a": "المطور بيقول إن 97% من الوحدات على المية، والمشروع فيه خليجين طبيعيين."
         }
+      ],
+      "aliases": [
+        "هاسيندا راس الحكمة",
+        "هاسيندا الساحل الشمالي",
+        "Hacienda Ras El Hekma"
       ]
     },
     "en": {
@@ -1981,6 +2314,10 @@
           "q": "At which kilometre is Hacienda Ras El Hekma?",
           "a": "Kilometre 238 of the North Coast road, according to Palm Hills."
         }
+      ],
+      "aliases": [
+        "Hacienda Ras Al Hekma",
+        "هاسيندا راس الحكمة"
       ]
     }
   },
@@ -2025,6 +2362,10 @@
           "q": "أطول تقسيط في هاسيندا ووترز كام؟",
           "a": "الوحدة المتاحة عندنا بخطة سداد 12 سنة."
         }
+      ],
+      "aliases": [
+        "هاسيندا ووترز الساحل الشمالي",
+        "Hacienda Waters"
       ]
     },
     "en": {
@@ -2048,6 +2389,10 @@
           "q": "At which kilometre is Hacienda Waters?",
           "a": "Kilometre 191 of the North Coast road, according to Palm Hills."
         }
+      ],
+      "aliases": [
+        "Hacienda Waters North Coast",
+        "هاسيندا ووترز"
       ]
     }
   },
@@ -2092,6 +2437,10 @@
           "q": "شاطئ هاسيندا بلو طوله قد إيه؟",
           "a": "حسب المطور، 560 متر على مشروع مساحته 118.5 فدان."
         }
+      ],
+      "aliases": [
+        "هاسيندا بلو الساحل الشمالي",
+        "Hacienda Blue"
       ]
     },
     "en": {
@@ -2115,6 +2464,10 @@
           "q": "How long is Hacienda Blue's beach?",
           "a": "560 metres, on a 118.5-feddan resort, according to Palm Hills."
         }
+      ],
+      "aliases": [
+        "Hacienda Blue North Coast",
+        "هاسيندا بلو"
       ]
     }
   },
@@ -2169,6 +2522,11 @@
           "q": "كريستا فيها كام جزيرة؟",
           "a": "حسب ماونتن فيو، 3 جزر أولها Kin Island."
         }
+      ],
+      "aliases": [
+        "كريستا الساحل الشمالي",
+        "كريستا سيدي عبد الرحمن",
+        "Crysta"
       ]
     },
     "en": {
@@ -2193,6 +2551,11 @@
           "q": "Are Crysta units finished?",
           "a": "Yes, Mountain View delivers all Crysta units finished."
         }
+      ],
+      "aliases": [
+        "Crysta North Coast",
+        "Crysta Sidi Abdel Rahman",
+        "كريستا"
       ]
     }
   },
@@ -2268,6 +2631,12 @@
           "q": "ذا نوفليست فيه كام وحدة؟",
           "a": "حسب تصريحات الشركة، 1,694 وحدة سكنية على 30 فدان."
         }
+      ],
+      "aliases": [
+        "ذا نوفليست المقطم",
+        "كمبوند ذا نوفليست",
+        "نوفليست",
+        "The Novelist"
       ]
     },
     "en": {
@@ -2302,6 +2671,11 @@
           "q": "What is Ain Moussa in The Novelist?",
           "a": "A 3-feddan water creek inside the compound, with apartments overlooking it."
         }
+      ],
+      "aliases": [
+        "The Novalist",
+        "Novelist Mokattam",
+        "ذا نوفليست"
       ]
     }
   },
@@ -2350,7 +2724,16 @@
         {
           "q": "إيه الوحدات المتاحة في ذا وان؟",
           "a": "محلات وصيدلية وعيادات ومكاتب إدارية، بتقسيط لحد 8 سنين في بعض العروض."
+        },
+        {
+          "q": "ذا وان المقطم تبع أنهي كمبوند؟",
+          "a": "ذا وان هو المنطقة التجارية والإدارية والطبية جوه كمبوند ذا نوفليست من غنيم للتطوير العقاري على كورنيش المقطم الجديد."
         }
+      ],
+      "aliases": [
+        "ذا وان المقطم",
+        "مول ذا وان المقطم",
+        "The One Mokattam"
       ]
     },
     "en": {
@@ -2373,8 +2756,13 @@
           "q": "What units are available in The One?",
           "a": "Shops, a pharmacy, clinics and administrative offices, some with installments of up to eight years."
         }
+      ],
+      "aliases": [
+        "The One Mokattam",
+        "ذا وان المقطم"
       ]
-    }
+    },
+    "nameAr": "ذا وان مول المقطم – ذا نوفليست"
   },
   "palm-hills-alexandria": {
     "nameEn": "Palm Hills Alexandria",
@@ -2423,6 +2811,11 @@
           "q": "بالم هيلز الإسكندرية مساحته قد إيه؟",
           "a": "حسب المطور، 160 فدان."
         }
+      ],
+      "aliases": [
+        "بالم هيلز اسكندرية",
+        "بالم هيلز سموحة",
+        "Palm Hills Alexandria"
       ]
     },
     "en": {
@@ -2452,6 +2845,10 @@
           "q": "Where is Palm Hills Alexandria?",
           "a": "In New Smouha next to Wadi Degla, according to Palm Hills."
         }
+      ],
+      "aliases": [
+        "Palm Hills Smouha",
+        "بالم هيلز الاسكندرية"
       ]
     }
   }

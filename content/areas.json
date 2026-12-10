@@ -71,6 +71,12 @@
           "q": "التجمع الخامس ولا مستقبل سيتي؟",
           "a": "التجمع مكتمل الخدمات وبيتأجر بسهولة بس أغلى، ومستقبل سيتي أرخص وأوسع ولسه بتتبني. لو هتسكن على طول التجمع أريح، ولو بتستثمر بميزانية أقل قارن الاتنين."
         }
+      ],
+      "aliases": [
+        "التجمع",
+        "القاهرة الجديدة",
+        "التجمع الخامس القاهرة الجديدة",
+        "Fifth Settlement"
       ]
     },
     "en": {
@@ -116,6 +122,11 @@
           "q": "Which main roads serve New Cairo?",
           "a": "North and South 90th Street inside the district, plus the Ring Road, the Suez Road, the Mohamed Bin Zayed Axis, the Moshir Tantawy Axis and the Middle Ring Road."
         }
+      ],
+      "aliases": [
+        "Fifth Settlement",
+        "New Cairo City",
+        "التجمع الخامس"
       ]
     }
   },
@@ -173,7 +184,16 @@
         {
           "q": "مستقبل سيتي أرخص من التجمع؟",
           "a": "غالبًا أيوه، سعر المتر في مستقبل سيتي أقل من التجمع الخامس، بس الخدمات العامة لسه بتكتمل. شوف جداول الأسعار في الصفحتين للمقارنة."
+        },
+        {
+          "q": "مستقبل سيتي ولا المستقبل سيتي؟",
+          "a": "الاتنين نفس المدينة، الاسم الرسمي «مستقبل سيتي» (Mostakbal City)، وناس كتير بتكتبها «المستقبل سيتي»."
         }
+      ],
+      "aliases": [
+        "المستقبل سيتي",
+        "مستقبل سيتي القاهرة الجديدة",
+        "Mostakbal City"
       ]
     },
     "en": {
@@ -207,6 +227,11 @@
           "q": "Is Mostakbal City cheaper than New Cairo?",
           "a": "Usually yes on price per square metre, but public services are still being completed. Compare the price tables on both pages."
         }
+      ],
+      "aliases": [
+        "Mostaqbal City",
+        "Future City Cairo",
+        "مستقبل سيتي"
       ]
     }
   },
@@ -277,6 +302,11 @@
           "q": "مدينتي فين بالظبط؟",
           "a": "على طريق القاهرة السويس شرق القاهرة الجديدة، قريبة من الشروق ومستقبل سيتي والعاصمة الإدارية."
         }
+      ],
+      "aliases": [
+        "مدينتي طلعت مصطفى",
+        "مدينتي القاهرة الجديدة",
+        "Madinaty"
       ]
     },
     "en": {
@@ -316,6 +346,10 @@
           "q": "How big is Madinaty?",
           "a": "About 8,000 feddans, planned for roughly 700,000 residents."
         }
+      ],
+      "aliases": [
+        "Madinaty New Cairo",
+        "مدينتي"
       ]
     }
   },
@@ -378,6 +412,11 @@
           "q": "فيه فيلات للبيع في العاصمة الإدارية؟",
           "a": "أيوه، عندنا فيلات في فيلدج دي لا كابيتال من بالم هيلز وجراند فاليز من ماونتن فيو، بأنظمة تقسيط من المطور."
         }
+      ],
+      "aliases": [
+        "العاصمة الادارية",
+        "العاصمة الإدارية الجديدة",
+        "العاصمة"
       ]
     },
     "en": {
@@ -411,6 +450,11 @@
           "q": "How do you get to the New Capital?",
           "a": "Via the Mohamed Bin Zayed Axis, the Suez Road and the Middle Ring Road, or by the LRT light railway from East Cairo."
         }
+      ],
+      "aliases": [
+        "New Capital",
+        "NAC Egypt",
+        "العاصمة الإدارية"
       ]
     }
   },
@@ -420,6 +464,10 @@
       [
         "مواد تسويق جريان (ماونتن فيو وبالم هيلز) – المذكورة في إعلانات الوحدات",
         ""
+      ],
+      [
+        "Enterprise – Palm Hills, Mountain View, Nations of Sky, Mostakbal Misr ink Jirian contract (يونيو 2025)",
+        "https://enterpriseam.com/egypt/2025/06/02/palm-hills-mountain-view-nations-of-sky-mostakbal-misr-ink-partnership-and-development-contract-for-jirian-project/"
       ]
     ],
     "ar": {
@@ -454,6 +502,12 @@
           "p": [
             "اللي بيشتري في زايد الجديدة بيراهن على امتداد منطقة راقية ومجربة، وعلى إن المشروعات الكبيرة اللي فيها هتعمل مجتمع جديد بسرعة. ميزة الشقق المتشطبة إنك توفر وقت ومصاريف التشطيب. ولو عايز تقارن بغرب القاهرة كله شوف [6 أكتوبر](/properties/6th-of-october/)."
           ]
+        },
+        {
+          "h": "جريان والدلتا الجديدة",
+          "p": [
+            "حسب Enterprise، جريان على حوالي 6.8 كم² على محور الشيخ زايد ومخطط فيها حوالي 20 ألف وحدة، والمرحلة الأولى على حوالي 1,600 فدان. وده بيخلي الشيخ زايد الجديدة من المناطق اللي هيتغير شكلها بالكامل في السنين الجاية. شوف كمان [نيشنز أوف سكاي](/properties/developers/nations-of-sky/) شريك المشروع."
+          ]
         }
       ],
       "faq": [
@@ -469,6 +523,11 @@
           "q": "إيه أهم الطرق في الشيخ زايد؟",
           "a": "محور 26 يوليو وطريق مصر إسكندرية الصحراوي ومحور الشيخ زايد."
         }
+      ],
+      "aliases": [
+        "الشيخ زايد الجديدة",
+        "زايد الجديدة",
+        "زايد"
       ]
     },
     "en": {
@@ -502,6 +561,11 @@
           "q": "Who develops Jirian?",
           "a": "Jirian is a partnership between Mountain View, Palm Hills and Nations of Sky."
         }
+      ],
+      "aliases": [
+        "New Zayed",
+        "Sheikh Zayed City",
+        "الشيخ زايد"
       ]
     }
   },
@@ -560,6 +624,12 @@
           "q": "أكتوبر أرخص من التجمع؟",
           "a": "غالبًا أيوه لنفس المساحة ونفس مستوى المطور، بس قارن سعر المتر في جداول الصفحتين لأن الفرق بيختلف حسب المشروع."
         }
+      ],
+      "aliases": [
+        "اكتوبر",
+        "٦ أكتوبر",
+        "مدينة 6 أكتوبر",
+        "اكتوبر الجديدة"
       ]
     },
     "en": {
@@ -593,6 +663,11 @@
           "q": "Is 6th of October cheaper than New Cairo?",
           "a": "Usually yes for the same size and developer tier, but compare the price per square metre on both pages."
         }
+      ],
+      "aliases": [
+        "6 October",
+        "October City",
+        "6 أكتوبر"
       ]
     }
   },
@@ -659,7 +734,17 @@
         {
           "q": "الساحل الشمالي استثمار ولا مصيف؟",
           "a": "الاتنين. ناس بتشتري للمصيف وبتأجر باقي الموسم، وناس بتشتري في رأس الحكمة كاستثمار طويل مع تطور المدينة. احسب فترة الانتظار لحد الاستلام ووديعة الصيانة قبل القرار."
+        },
+        {
+          "q": "الساحل الشمالي ولا رأس الحكمة؟",
+          "a": "رأس الحكمة جزء من الساحل الشمالي، حوالين الكيلو 200 لـ 240 على الطريق الدولي الساحلي. الصفحة دي بتجمع وحدات الساحل كله، ولو عايز رأس الحكمة بس شوف صفحة عقارات رأس الحكمة."
         }
+      ],
+      "aliases": [
+        "الساحل",
+        "راس الحكمة",
+        "سيدي عبد الرحمن",
+        "Sahel"
       ]
     },
     "en": {
@@ -693,6 +778,12 @@
           "q": "Are North Coast chalets delivered finished?",
           "a": "In many projects, yes; Mountain View says all units in Crysta and Hotel Indigo are delivered finished. Each unit page states its finishing."
         }
+      ],
+      "aliases": [
+        "Sahel",
+        "Ras El Hekma",
+        "Sidi Abdel Rahman",
+        "الساحل الشمالي"
       ]
     }
   },
@@ -755,6 +846,11 @@
           "q": "فيه كمبوندات في المقطم؟",
           "a": "أيوه، زي أب تاون كايرو من إعمار مصر، وذا نوفليست من غنيم للتطوير العقاري على الكورنيش الجديد."
         }
+      ],
+      "aliases": [
+        "المقطم الهضبة العليا",
+        "كورنيش المقطم",
+        "المقطم القاهرة"
       ]
     },
     "en": {
@@ -788,6 +884,11 @@
           "q": "Are there gated compounds in Mokattam?",
           "a": "Yes, including Uptown Cairo by Emaar Misr and The Novelist by Ghoneim Developments on the New Corniche."
         }
+      ],
+      "aliases": [
+        "Upper Mokattam",
+        "Mokattam Corniche",
+        "المقطم"
       ]
     }
   },
@@ -846,6 +947,11 @@
           "q": "إيه اللي لازم أسأل عليه قبل ما أشتري في كمبوند بالإسكندرية؟",
           "a": "ميعاد تسليم المرحلة نفسها في العقد، ونسبة وديعة الصيانة وميعاد دفعها، وخطة السداد مكتوبة من المطور."
         }
+      ],
+      "aliases": [
+        "اسكندرية",
+        "سموحة الجديدة",
+        "سموحة"
       ]
     },
     "en": {
@@ -875,6 +981,11 @@
           "q": "Where is Palm Hills Alexandria?",
           "a": "In New Smouha next to Wadi Degla, on about 160 feddans according to Palm Hills."
         }
+      ],
+      "aliases": [
+        "Alex",
+        "New Smouha",
+        "الإسكندرية"
       ]
     }
   }

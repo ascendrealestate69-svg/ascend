@@ -143,6 +143,8 @@ const faqOf = (block, ctx) => (block?.faq || []).map((f) => ({ q: textOnly(f.q, 
 const PRICE_NOTE_AR = 'الأسعار قابلة للتغيير. كل الأسعار في الصفحة دي "تبدأ من" ومحسوبة من الوحدات المتاحة عندنا وقت آخر تحديث، والسعر النهائي وخطة السداد بيتأكدوا مع المطور وقت الحجز.';
 const PRICE_NOTE_EN = 'Prices are subject to change. Every price on this page is a "starting from" figure calculated from the units we currently list, and the final price and payment plan are confirmed with the developer at booking.';
 const warnMissing = (kind, slug, name) => { MISSING[kind].add(`${slug} (${name})`); };
+const aliasRow = (K, lang) => { const a = (K?.[lang]?.aliases || []); return [lang === 'ar' ? 'بيتدور عليه كمان باسم' : 'Also searched as', a.length ? esc(a.join(lang === 'ar' ? '، ' : ', ')) : '']; };
+const altNames = (K, ...extra) => { const a = [...extra, ...(K?.ar?.aliases || []), ...(K?.en?.aliases || [])].filter(Boolean); return a.length ? [...new Set(a)] : undefined; };
 
 
 // ---------- keyword dictionaries ----------
@@ -228,13 +230,14 @@ const BY_TYPE = {
 const slugify = (s) => plain(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const hay = (p) => `${p.titleEn || ''} ${p.title || ''}`.toLowerCase();
 // Unknown area: fall back to the first part of the listing's location ("Area - Compound") so a new area still gets its own page.
-const areaOf = (p) => AREAS.find((a) => a.re.test(`${p.location || ''} ${p.locationEn || ''}`)) || (() => {
+const withAreaName = (a) => (a && C.areas[a.en]?.nameAr ? { ...a, ar: C.areas[a.en].nameAr } : a);
+const areaOf = (p) => withAreaName(AREAS.find((a) => a.re.test(`${p.location || ''} ${p.locationEn || ''}`)) || (() => {
   const ar = plain(String(p.location || '').split(' - ')[0]), en = slugify(String(p.locationEn || '').split(' - ')[0]);
   return en ? { ar: ar || en, en, q: ar } : { ar: plain(p.location) || 'مصر', en: 'egypt' };
-})();
+})());
 // Unknown compound: use the last part of the location when it looks like a project name (not the area itself, a km marker or a plot code).
 const compoundOf = (p) => {
-  const c = COMPOUNDS.find(([re]) => re.test(hay(p))); if (c) return { ar: c[1], en: c[2] };
+  const c = COMPOUNDS.find(([re]) => re.test(hay(p))); if (c) return { ar: C.compounds[c[2]]?.nameAr || c[1], en: c[2] };
   const ar = String(p.location || '').split(' - '), en = String(p.locationEn || '').split(' - ');
   if (ar.length < 2 || en.length < 2) return null;
   const nAr = plain(ar[ar.length - 1]), nEn = plain(en[en.length - 1]), slug = slugify(nEn);
@@ -499,7 +502,9 @@ ${/ras-el-hekma|north-coast/.test(key) ? '<p class="mb-3"><a class="g hover:unde
 </section>`;
 };
 const filterByDir = new Map(filters.map((f) => [f.dir, f]));
-const devGroups = (() => { const m = new Map(); for (const p of props) { const d = devOf(p); if (!d) continue; if (!m.has(d.en)) m.set(d.en, { ...d, list: [] }); m.get(d.en).list.push(p); } return [...m.values()].sort((x, y) => y.list.length - x.list.length); })();
+const partnersOf = (cEn) => (C.compounds[cEn]?.partners || []);
+const devGroups = (() => { const m = new Map(); const add = (d, p) => { if (!m.has(d.en)) m.set(d.en, { ...d, list: [] }); m.get(d.en).list.push(p); }; for (const p of props) { const d = devOf(p); if (d) add(d, p); const c = compoundOf(p); for (const ps of c ? partnersOf(c.en) : []) add(devMeta(ps), p); } return [...m.values()].sort((x, y) => y.list.length - x.list.length); })();
+const devCompounds = (d) => [...compounds.values()].filter((c) => devSlugOfCompound(c.en) === d.en || partnersOf(c.en).includes(d.en));
 
 // ---------- English versions exist only where the listing has a real English description ----------
 const EN_DIR = 'en/properties';
@@ -887,7 +892,7 @@ for (const a of areas.values()) {
   const devs = [...new Map(a.list.map(devOf).filter(Boolean).map((d) => [d.en, d])).values()];
   const top = A ? factsHtml([
     ['المحافظة', esc(A.governorate || '')], ['الكمبوندات اللي فيها وحدات عندنا', linkList(cs.map((c) => [`/${OUT_DIR}/${c.en}/`, c.ar]))],
-    ['المطورين', linkList(devs.map((d) => [devHref(d), d.ar]))], ...statRowsAr(a.list),
+    ['المطورين', linkList(devs.map((d) => [devHref(d), d.ar]))], aliasRow(K, 'ar'), ...statRowsAr(a.list),
   ]) + sectionsHtml(A.sections, ctx) : '';
   hubUrls.push(hub({
     extra: guideHtml(a.en) + ac.extra + (K ? sourcesHtml(K.sources) : ''), faq: mergeFaq(faqOf(A, ctx), ac.faq),
@@ -901,7 +906,7 @@ for (const a of areas.values()) {
     list: a.list,
     trail: [{ name: 'الرئيسية', href: '/' }, { name: 'عقارات للبيع', href: `/${OUT_DIR}/` }, { name: `عقارات للبيع في ${a.ar}`, href: `/${OUT_DIR}/${a.en}/` }],
     links: [...filters.filter((f) => f.area && f.area.en === a.en).map((f) => chip(`/${OUT_DIR}/${f.dir}/`, `${f.chip || (f.fam ? f.fam.pl : f.sub ? f.sub.ar : f.pay === 'rtm' ? 'استلام فوري' : 'بالتقسيط')} (${f.list.length})`)), ...cs.map((c) => chip(`/${OUT_DIR}/${c.en}/`, `${c.ar} (${c.list.length})`)), ...devs.map((d) => chip(devHref(d), `مشروعات ${d.ar}`))].join(''),
-    ldExtra: [{ '@context': 'https://schema.org', '@type': 'Place', '@id': `${SITE}/${OUT_DIR}/${a.en}/#place`, name: a.ar, alternateName: K?.nameEn || undefined, description: A?.desc ? cut(textOnly(A.desc, ctx), 300) : undefined, url: `${SITE}/${OUT_DIR}/${a.en}/`, geo: geoLd(AREA_GEO[a.en]), address: { '@type': 'PostalAddress', addressLocality: a.ar, addressRegion: A?.governorate || undefined, addressCountry: 'EG' }, containedInPlace: { '@type': 'Country', name: 'Egypt' } }],
+    ldExtra: [{ '@context': 'https://schema.org', '@type': 'Place', '@id': `${SITE}/${OUT_DIR}/${a.en}/#place`, name: a.ar, alternateName: altNames(K, K?.nameEn), description: A?.desc ? cut(textOnly(A.desc, ctx), 300) : undefined, url: `${SITE}/${OUT_DIR}/${a.en}/`, geo: geoLd(AREA_GEO[a.en]), address: { '@type': 'PostalAddress', addressLocality: a.ar, addressRegion: A?.governorate || undefined, addressCountry: 'EG' }, containedInPlace: { '@type': 'Country', name: 'Egypt' } }],
   }));
 }
 
@@ -917,7 +922,7 @@ for (const c of compounds.values()) {
   const sameDev = d ? [...compounds.values()].filter((o) => o.en !== c.en && devSlugOfCompound(o.en) === d.en) : [];
   const top = A ? factsHtml([
     ['المطور', d ? `<a class="g hover:underline" href="${devHref(d)}">${esc(d.ar)}</a>` : ''], ['المنطقة', `<a class="g hover:underline" href="/${OUT_DIR}/${c.area.en}/">${esc(c.area.ar)}</a>`],
-    ['الموقع', esc(A.where || '')], ['مساحة المشروع', esc(A.size || '')], ['الاستلام', esc(A.delivery || deliveriesOf(c.list))], ...statRowsAr(c.list),
+    ['شركاء التطوير', linkList(partnersOf(c.en).map((s2) => [devHref(devMeta(s2)), devMeta(s2).ar]))], ['الموقع', esc(A.where || '')], ['مساحة المشروع', esc(A.size || '')], ['الاستلام', esc(A.delivery || deliveriesOf(c.list))], aliasRow(K, 'ar'), ...statRowsAr(c.list),
   ]) + sectionsHtml(A.sections, ctx) : '';
   const bottom = (sameDev.length || A) ? `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-lg font-bold mb-3">روابط مهمة عن ${esc(c.ar)}</h2><div class="flex flex-wrap gap-2">${[d ? chip(devHref(d), `كل مشروعات ${d.ar}`) : '', chip(`/${OUT_DIR}/${c.area.en}/`, `عقارات للبيع في ${c.area.ar}`), ...sameDev.map((o) => chip(`/${OUT_DIR}/${o.en}/`, o.ar))].join('')}</div></section>` : '';
   hubUrls.push(hub({
@@ -931,7 +936,7 @@ for (const c of compounds.values()) {
     intro: A?.intro ? inline(A.intro, ctx) : `${esc(kp)} للبيع في ${esc(c.ar)} (${c.list.length} عرض متاح) في <a class="g hover:underline" href="/${OUT_DIR}/${c.area.en}/">${esc(c.area.ar)}</a>${d ? ` من <a class="g hover:underline" href="${devHref(d)}">${esc(d.ar)}</a>` : ''}، الأسعار تبدأ من ${money(min)} جنيه. اختار الوحدة المناسبة واطلب عرض السعر الرسمي على واتساب.`,
     list: c.list,
     trail: [{ name: 'الرئيسية', href: '/' }, { name: 'عقارات للبيع', href: `/${OUT_DIR}/` }, { name: `عقارات للبيع في ${c.area.ar}`, href: `/${OUT_DIR}/${c.area.en}/` }, { name: c.ar, href: `/${OUT_DIR}/${c.en}/` }],
-    ldExtra: [{ '@context': 'https://schema.org', '@type': 'Place', '@id': `${SITE}/${OUT_DIR}/${c.en}/#place`, name: c.ar, alternateName: K?.nameEn || undefined, description: A?.desc ? cut(textOnly(A.desc, ctx), 300) : undefined, url: `${SITE}/${OUT_DIR}/${c.en}/`, geo: geoLd(GEO[c.en] || AREA_GEO[c.area.en]), address: { '@type': 'PostalAddress', addressLocality: c.area.ar, addressCountry: 'EG' }, containedInPlace: { '@type': 'Place', name: c.area.ar, url: `${SITE}/${OUT_DIR}/${c.area.en}/` } }],
+    ldExtra: [{ '@context': 'https://schema.org', '@type': 'Place', '@id': `${SITE}/${OUT_DIR}/${c.en}/#place`, name: c.ar, alternateName: altNames(K, K?.nameEn), description: A?.desc ? cut(textOnly(A.desc, ctx), 300) : undefined, url: `${SITE}/${OUT_DIR}/${c.en}/`, geo: geoLd(GEO[c.en] || AREA_GEO[c.area.en]), address: { '@type': 'PostalAddress', addressLocality: c.area.ar, addressCountry: 'EG' }, containedInPlace: { '@type': 'Place', name: c.area.ar, url: `${SITE}/${OUT_DIR}/${c.area.en}/` } }],
   }));
 }
 
@@ -981,7 +986,7 @@ for (const f of filters) {
 {
   const devHubs = [];
   for (const d of devGroups) {
-    const cs = [...compounds.values()].filter((c) => devSlugOfCompound(c.en) === d.en);
+    const cs = devCompounds(d);
     const ar = [...new Set(d.list.map((p) => areaOf(p).ar))];
     const kp = kindsPhrase(d.list);
     const min = Math.min(...d.list.map((p) => Number(p.price) || Infinity));
@@ -1003,7 +1008,7 @@ ${table('المشروع', rowsC)}
     const top = A ? factsHtml([
       ['الاسم بالإنجليزي', esc(d.enName)], ['سنة التأسيس', esc(A.founded || '')], ['الشركة أو المجموعة التابع ليها', esc(A.parent || '')], ['المقر الرئيسي', esc(A.hq || '')],
       ['الموقع الرسمي', K.website ? `<a class="g hover:underline" href="${esc(K.website)}" rel="nofollow noopener" target="_blank">${esc(K.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</a>` : ''],
-      ['مشروعاته اللي عندنا فيها وحدات', linkList(cs.map((c) => [`/${OUT_DIR}/${c.en}/`, c.ar]))], ['المناطق', linkList([...new Map(cs.map((c) => [c.area.en, c.area])).values()].map((x) => [`/${OUT_DIR}/${x.en}/`, x.ar]))],
+      aliasRow(K, 'ar'), ['مشروعاته اللي عندنا فيها وحدات', linkList(cs.map((c) => [`/${OUT_DIR}/${c.en}/`, c.ar]))], ['المناطق', linkList([...new Map(cs.map((c) => [c.area.en, c.area])).values()].map((x) => [`/${OUT_DIR}/${x.en}/`, x.ar]))],
     ]) + sectionsHtml(A.sections, ctx) : '';
     const others = devGroups.filter((x) => x.en !== d.en);
     const devUrl = (hub({
@@ -1017,7 +1022,7 @@ ${table('المشروع', rowsC)}
       trail: [{ name: 'الرئيسية', href: '/' }, { name: 'عقارات للبيع', href: `/${OUT_DIR}/` }, { name: 'المطورين', href: `/${OUT_DIR}/developers/` }, { name: `مشروعات ${d.ar}`, href: `/${OUT_DIR}/${dir}/` }],
       links: cs.map((c) => chip(`/${OUT_DIR}/${c.en}/`, `${c.ar} (${c.list.length})`)).join(''),
       bottom: `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-lg font-bold mb-3">مطورين تانيين عندنا وحداتهم</h2><div class="flex flex-wrap gap-2">${others.map((x) => chip(devHref(x), x.ar)).join('')}${chip(`/${OUT_DIR}/developers/`, 'كل المطورين')}</div></section>`,
-      ldExtra: [{ '@context': 'https://schema.org', '@type': 'Organization', '@id': `${SITE}/${OUT_DIR}/${dir}/#org`, name: d.enName, alternateName: d.ar, url: K?.website || undefined, foundingDate: K?.foundingDate || undefined, description: A?.desc ? cut(textOnly(A.desc, ctx), 300) : undefined, parentOrganization: K?.parentEn ? { '@type': 'Organization', name: K.parentEn } : undefined, address: K?.hqEn ? { '@type': 'PostalAddress', addressLocality: K.hqEn, addressCountry: 'EG' } : undefined, sameAs: K?.sameAs || undefined }],
+      ldExtra: [{ '@context': 'https://schema.org', '@type': 'Organization', '@id': `${SITE}/${OUT_DIR}/${dir}/#org`, name: d.enName, alternateName: altNames(K, d.ar), url: K?.website || undefined, foundingDate: K?.foundingDate || undefined, description: A?.desc ? cut(textOnly(A.desc, ctx), 300) : undefined, parentOrganization: K?.parentEn ? { '@type': 'Organization', name: K.parentEn } : undefined, address: K?.hqEn ? { '@type': 'PostalAddress', addressLocality: K.hqEn, addressCountry: 'EG' } : undefined, sameAs: K?.sameAs || undefined }],
     }));
     if (arIndex) hubUrls.push(devUrl);
   }
@@ -1401,7 +1406,7 @@ ${bottom}`,
     enUrls.push(hubEn({
       dir: a.en, arDir: a.en, list, noindex: !e.index, faq,
       gridTitle: E ? `${kp} for sale in ${areaEn(a)} (${list.length})` : '',
-      top: E ? factsHtml([['Governorate', esc(E.governorate || '')], ['Compounds with our listings', linkListEn(cs.map((c) => [hrefEn('compounds', c), compEn(c)]))], ['Developers', linkListEn(devs.map((d) => [hrefEn('developers', d), d.enName]))], ...statRowsEn(list)], 'ltr') + sectionsHtml(E.sections, ctx, 'ltr') : '',
+      top: E ? factsHtml([['Governorate', esc(E.governorate || '')], ['Compounds with our listings', linkListEn(cs.map((c) => [hrefEn('compounds', c), compEn(c)]))], ['Developers', linkListEn(devs.map((d) => [hrefEn('developers', d), d.enName]))], aliasRow(K, 'en'), ...statRowsEn(list)], 'ltr') + sectionsHtml(E.sections, ctx, 'ltr') : '',
       h1: E?.h1 ? fill(E.h1, ctx) : `${kp} for Sale in ${areaEn(a)}, Egypt`,
       title: (E?.title ? cut(fill(E.title, ctx), 64) : ([`${kp} for Sale in ${areaEn(a)} – Installments`, `${kp} for Sale in ${areaEn(a)}`].find((t) => t.length <= 64) || `Property for Sale in ${areaEn(a)}`)) + ' | Ascend',
       desc: E?.desc ? cut(textOnly(E.desc, ctx), 158) : cut(`${list.length} ${kp.toLowerCase()} for sale in ${areaEn(a)}${cs.length ? ' in ' + cs.map(compEn).join(', ') : ''}, from EGP ${money(min)}${sd ? ` (price lists of ${monthEn(sd)})` : ''}. Developer payment plans and official photos.`, 158),
@@ -1409,7 +1414,7 @@ ${bottom}`,
       trail: [T0, T1, { name: `Properties for sale in ${areaEn(a)}`, href: `/${EN_DIR}/${a.en}/` }],
       links: cs.map((c) => chipEn(hrefEn('compounds', c), compEn(c))).join(''),
       extra: `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-3">${esc(areaEn(a))} property prices by unit type</h2>${tableEn('Unit type', priceRows(list, (p) => kEn(p)[0]))}</section>${K && E ? sourcesHtml(K.sources, 'Sources') : ''}`,
-      ldExtra: E ? [{ '@context': 'https://schema.org', '@type': 'Place', name: areaEn(a), alternateName: a.ar, url: `${SITE}/${EN_DIR}/${a.en}/`, geo: geoLd(AREA_GEO[a.en]), address: { '@type': 'PostalAddress', addressLocality: areaEn(a), addressCountry: 'EG' }, containedInPlace: { '@type': 'Country', name: 'Egypt' } }] : [],
+      ldExtra: E ? [{ '@context': 'https://schema.org', '@type': 'Place', name: areaEn(a), alternateName: altNames(K, a.ar), url: `${SITE}/${EN_DIR}/${a.en}/`, geo: geoLd(AREA_GEO[a.en]), address: { '@type': 'PostalAddress', addressLocality: areaEn(a), addressCountry: 'EG' }, containedInPlace: { '@type': 'Country', name: 'Egypt' } }] : [],
     }));
   }
   for (const c of compounds.values()) {
@@ -1425,7 +1430,7 @@ ${bottom}`,
     enUrls.push(hubEn({
       dir: c.en, arDir: c.en, list, noindex: !e.index, faq,
       gridTitle: E ? `Units for sale in ${compEn(c)} (${list.length})` : '',
-      top: E ? factsHtml([['Developer', d0 ? `<a class="g hover:underline" href="${hrefEn('developers', d0)}">${esc(d0.enName)}</a>` : ''], ['District', `<a class="g hover:underline" href="${hrefEn('areas', c.area)}">${esc(areaEn(c.area))}</a>`], ['Location', esc(E.where || '')], ['Project size', esc(E.size || '')], ['Delivery', esc(E.delivery || '')], ...statRowsEn(list)], 'ltr') + sectionsHtml(E.sections, ctx, 'ltr') : '',
+      top: E ? factsHtml([['Developer', d0 ? `<a class="g hover:underline" href="${hrefEn('developers', d0)}">${esc(d0.enName)}</a>` : ''], ['District', `<a class="g hover:underline" href="${hrefEn('areas', c.area)}">${esc(areaEn(c.area))}</a>`], ['Development partners', linkListEn(partnersOf(c.en).map((s2) => [hrefEn('developers', devMeta(s2)), devMeta(s2).enName]))], ['Location', esc(E.where || '')], ['Project size', esc(E.size || '')], ['Delivery', esc(E.delivery || '')], aliasRow(K, 'en'), ...statRowsEn(list)], 'ltr') + sectionsHtml(E.sections, ctx, 'ltr') : '',
       bottom: E ? `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-lg font-bold mb-3">Related pages</h2><div class="flex flex-wrap gap-2">${[d0 ? chipEn(hrefEn('developers', d0), `All ${d0.enName} projects`) : '', chipEn(hrefEn('areas', c.area), `Property for sale in ${areaEn(c.area)}`), ...sameDev.map((o) => chipEn(hrefEn('compounds', o), compEn(o)))].join('')}</div></section>` : '',
       h1: E?.h1 ? fill(E.h1, ctx) : `${compEn(c)} – ${kp} for Sale${sd ? `, Prices ${monthEn(sd)}` : ''}`,
       title: (E?.title ? cut(fill(E.title, ctx), 64) : ([`${compEn(c)} Prices ${sd ? monthEn(sd) : YEAR} – ${kp} for Sale`, `${compEn(c)} – ${kp} for Sale`, `${compEn(c)} Prices ${sd ? monthEn(sd) : YEAR} – Property for Sale`, `${compEn(c)} – Property for Sale`, compEn(c)].find((t) => t.length <= 64) || compEn(c))) + ' | Ascend',
@@ -1433,13 +1438,13 @@ ${bottom}`,
       intro: E?.intro ? inline(E.intro, ctx) : `${list.length} listings in ${esc(compEn(c))}, ${esc(areaEn(c.area))}${d0 ? ` by ${esc(d0.enName)}` : ''}, starting from EGP ${money(min)}${ppm ? ` – the lowest price per square metre among our listings is about EGP ${money(ppm)}` : ''}.${sd ? ` Prices follow the developer's price list of ${sd.d} ${MONTH_EN[sd.m]} ${sd.y} and are confirmed at booking.` : ''}`,
       trail: [T0, T1, EN_ENTITY.areas(c.area).exists ? { name: `Properties for sale in ${areaEn(c.area)}`, href: `/${EN_DIR}/${c.area.en}/` } : null, { name: compEn(c), href: `/${EN_DIR}/${c.en}/` }].filter(Boolean),
       extra: `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-3">${esc(compEn(c))} prices by unit type</h2>${tableEn('Unit type', priceRows(list, (p) => kEn(p)[0] + (Number(p.beds) > 0 && !NO_ROOMS.includes(kindOf(p).en) ? ` – ${p.beds} bed` : '')))}</section>${K && E ? sourcesHtml(K.sources, 'Sources') : ''}`,
-      ldExtra: E ? [{ '@context': 'https://schema.org', '@type': 'Place', name: compEn(c), alternateName: c.ar, url: `${SITE}/${EN_DIR}/${c.en}/`, geo: geoLd(GEO[c.en] || AREA_GEO[c.area.en]), address: { '@type': 'PostalAddress', addressLocality: areaEn(c.area), addressCountry: 'EG' }, containedInPlace: { '@type': 'Place', name: areaEn(c.area) } }] : [],
+      ldExtra: E ? [{ '@context': 'https://schema.org', '@type': 'Place', name: compEn(c), alternateName: altNames(K, c.ar), url: `${SITE}/${EN_DIR}/${c.en}/`, geo: geoLd(GEO[c.en] || AREA_GEO[c.area.en]), address: { '@type': 'PostalAddress', addressLocality: areaEn(c.area), addressCountry: 'EG' }, containedInPlace: { '@type': 'Place', name: areaEn(c.area) } }] : [],
     }));
   }
   const enDevs = devGroups.filter((d) => EN_ENTITY.developers(d).exists);
   for (const d of enDevs) {
     const e = EN_ENTITY.developers(d), K = C.developers[d.en], E = K.en, list = d.list, ctx = ctxEn(list);
-    const cs = [...compounds.values()].filter((c) => devSlugOfCompound(c.en) === d.en);
+    const cs = devCompounds(d);
     const faq = mergeFaq(faqOf(E, ctx), [
       { q: `Which ${d.enName} projects have units for sale with Ascend?`, a: cs.map((c) => `${compEn(c)} in ${areaEn(c.area)} (${c.list.length})`).join(', ') + '.' },
       { q: `How much do ${d.enName} units cost in ${YEAR}?`, a: `The lowest price among the ${d.enName} units we list starts from EGP ${ctx.min}. Prices are subject to change.` },
@@ -1447,7 +1452,7 @@ ${bottom}`,
     enUrls.push(hubEn({
       dir: `developers/${d.en}`, arDir: `developers/${d.en}`, list, noindex: !e.index, faq,
       gridTitle: `Our available units from ${d.enName} (${list.length})`,
-      top: factsHtml([['Arabic name', esc(d.ar)], ['Founded', esc(E.founded || '')], ['Parent company / group', esc(E.parent || '')], ['Headquarters', esc(E.hq || '')], ['Official website', K.website ? `<a class="g hover:underline" href="${esc(K.website)}" rel="nofollow noopener" target="_blank">${esc(K.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</a>` : ''], ['Projects with our listings', linkListEn(cs.map((c) => [hrefEn('compounds', c), compEn(c)]))]], 'ltr') + sectionsHtml(E.sections, ctx, 'ltr'),
+      top: factsHtml([['Arabic name', esc(d.ar)], ['Founded', esc(E.founded || '')], ['Parent company / group', esc(E.parent || '')], ['Headquarters', esc(E.hq || '')], aliasRow(K, 'en'), ['Official website', K.website ? `<a class="g hover:underline" href="${esc(K.website)}" rel="nofollow noopener" target="_blank">${esc(K.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</a>` : ''], ['Projects with our listings', linkListEn(cs.map((c) => [hrefEn('compounds', c), compEn(c)]))]], 'ltr') + sectionsHtml(E.sections, ctx, 'ltr'),
       h1: E.h1 ? fill(E.h1, ctx) : `${d.enName} – Projects and Units for Sale`,
       title: (E.title ? cut(fill(E.title, ctx), 64) : cut(`${d.enName} Projects ${YEAR} – Units for Sale`, 64)) + ' | Ascend',
       desc: E.desc ? cut(textOnly(E.desc, ctx), 158) : cut(`${d.enName} projects in Egypt and ${list.length} units for sale from EGP ${ctx.min}.`, 158),
@@ -1456,7 +1461,7 @@ ${bottom}`,
       links: cs.map((c) => chipEn(hrefEn('compounds', c), compEn(c))).join(''),
       extra: `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-3">${esc(d.enName)} prices by project</h2>${tableEn('Project', priceRows(list, (p) => { const c = compounds.get(compoundOf(p).en); return `<a class="g hover:underline" href="${hrefEn('compounds', c)}">${esc(compEn(c))}</a>`; }))}</section>${sourcesHtml(K.sources, 'Sources')}`,
       bottom: `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-lg font-bold mb-3">Other developers we list</h2><div class="flex flex-wrap gap-2">${enDevs.filter((x) => x.en !== d.en).map((x) => chipEn(`/${EN_DIR}/developers/${x.en}/`, x.enName)).join('')}${chipEn(`/${EN_DIR}/developers/`, 'All developers')}</div></section>`,
-      ldExtra: [{ '@context': 'https://schema.org', '@type': 'Organization', name: d.enName, alternateName: d.ar, url: K.website || undefined, foundingDate: K.foundingDate || undefined, parentOrganization: K.parentEn ? { '@type': 'Organization', name: K.parentEn } : undefined, address: K.hqEn ? { '@type': 'PostalAddress', addressLocality: K.hqEn, addressCountry: 'EG' } : undefined, sameAs: K.sameAs || undefined }],
+      ldExtra: [{ '@context': 'https://schema.org', '@type': 'Organization', name: d.enName, alternateName: altNames(K, d.ar), url: K.website || undefined, foundingDate: K.foundingDate || undefined, parentOrganization: K.parentEn ? { '@type': 'Organization', name: K.parentEn } : undefined, address: K.hqEn ? { '@type': 'PostalAddress', addressLocality: K.hqEn, addressCountry: 'EG' } : undefined, sameAs: K.sameAs || undefined }],
     }));
   }
   if (enDevs.length) {

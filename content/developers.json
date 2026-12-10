@@ -81,7 +81,17 @@
         {
           "q": "فيه وحدات ماونتن فيو استلام فوري؟",
           "a": "أيوه، فيه فيلات وتاون هاوس استلام فوري في ماونتن فيو 1.1 وماونتن فيو 4 وآي سيتي أكتوبر حسب المتاح وقت التحديث. افتح صفحة كل مشروع وشوف الوحدات المكتوب عليها استلام فوري."
+        },
+        {
+          "q": "ماونتن فيو ولا ماونتين فيو؟",
+          "a": "الاسم الرسمي Mountain View، وبيتكتب بالعربي ماونتن فيو، وناس كتير بتكتبه ماونتين فيو، والاتنين قصدهم نفس الشركة."
         }
+      ],
+      "aliases": [
+        "ماونتين فيو",
+        "ماونتن فيو للتطوير العقاري",
+        "DMG ماونتن فيو",
+        "Mountain View Egypt"
       ]
     },
     "en": {
@@ -135,6 +145,12 @@
           "q": "What is a Mountain View iVilla?",
           "a": "An iVilla is a unit in a small building designed to feel like a villa: ground-floor units come with a garden and top-floor units with a roof terrace. It costs less than a standalone villa while keeping private outdoor space."
         }
+      ],
+      "aliases": [
+        "Mountain View Egypt",
+        "Mountain View Developments",
+        "DMG Mountain View",
+        "ماونتن فيو"
       ]
     }
   },
@@ -213,7 +229,16 @@
         {
           "q": "أطول تقسيط في بالم هيلز كام سنة؟",
           "a": "في بعض الطروحات زي بادية وهاسيندا ووترز التقسيط بيوصل لـ 12 سنة حسب العروض المتاحة عندنا. المدة بتختلف حسب المرحلة ونوع الوحدة."
+        },
+        {
+          "q": "بالم هيلز ليها مشروعات في التجمع والعاصمة؟",
+          "a": "أيوه، في التجمع: بالم هيلز نيو كايرو و97 هيلز وبالم هيلز القطامية، وفي العاصمة الإدارية: فيلدج دي لا كابيتال، وفي مستقبل سيتي: كابيتال جاردنز."
         }
+      ],
+      "aliases": [
+        "بالم هيلز",
+        "بالم هيلز للتطوير العقاري",
+        "Palm Hills"
       ]
     },
     "en": {
@@ -266,6 +291,12 @@
           "q": "Which Palm Hills projects are already delivered?",
           "a": "Palm Hills October and The Palm Club, Palm Hills Katameya, Hacienda Bay on the North Coast, and Golf Views and Palm Parks in 6th of October are all delivered communities."
         }
+      ],
+      "aliases": [
+        "Palm Hills",
+        "PHD",
+        "Palm Hills Egypt",
+        "بالم هيلز"
       ]
     }
   },
@@ -337,6 +368,10 @@
           "q": "هل هايد بارك سلّمت مشروعات قبل كده؟",
           "a": "أيوه، مراحل كتير من هايد بارك نيو كايرو متسلمة والناس ساكنة فيها من سنين، وفيه وحدات عندنا في مرحلة قربت تتسلم."
         }
+      ],
+      "aliases": [
+        "هايد بارك",
+        "هايد بارك للتطوير العقاري"
       ]
     },
     "en": {
@@ -372,6 +407,11 @@
           "q": "What is the difference between Hyde Park New Cairo and Hyde Park One?",
           "a": "Hyde Park New Cairo is the original community, with many delivered phases. Hyde Park One is a new launch on additional land belonging to the project on South 90th Street, sold off-plan at launch prices."
         }
+      ],
+      "aliases": [
+        "Hyde Park Egypt",
+        "Hyde Park New Cairo developer",
+        "هايد بارك"
       ]
     }
   },
@@ -447,6 +487,12 @@
           "q": "ذا نوفليست فيه كام وحدة؟",
           "a": "حسب تصريحات الشركة، ذا نوفليست فيه 1,694 وحدة سكنية على أكتر من 30 فدان."
         }
+      ],
+      "aliases": [
+        "غنيم للتطوير العقاري",
+        "غنيم جروب",
+        "مجموعة غنيم",
+        "GDG"
       ]
     },
     "en": {
@@ -481,6 +527,12 @@
           "q": "How big is The Novelist?",
           "a": "The company says The Novelist spans more than 30 feddans with 1,694 residential units."
         }
+      ],
+      "aliases": [
+        "Ghoneim Developments",
+        "GDG Egypt",
+        "Ghoneim Group",
+        "غنيم للتطوير العقاري"
       ]
     }
   },
@@ -560,7 +612,16 @@
         {
           "q": "يعني إيه وادي يم؟",
           "a": "وادي يم أول منطقة في مدينة رأس الحكمة دخلت التنفيذ، وفيها سكن وفنادق وملعبين جولف وكانتري كلوب ومنتجع Montage."
+        },
+        {
+          "q": "إيه الفرق بين مدن القابضة ومدن راس الحكمة؟",
+          "a": "هي نفس الشركة: مدن القابضة الإماراتية هي المطور الرئيسي لمدينة رأس الحكمة، والناس بتدور عليها باسم «مدن راس الحكمة». أول مشروع سكني ليها هناك وادي يم."
         }
+      ],
+      "aliases": [
+        "مدن راس الحكمة",
+        "مدن الإماراتية",
+        "Modon"
       ]
     },
     "en": {
@@ -601,6 +662,12 @@
           "q": "What is Modon's role in Ras El Hekma?",
           "a": "ADQ appointed Modon master developer of the whole 170+ million m² project in October 2024; Modon develops the first 50 million m² phase itself."
         }
+      ],
+      "aliases": [
+        "Modon",
+        "Modon Ras El Hekma",
+        "Modon Properties Egypt",
+        "مدن القابضة"
       ]
     }
   },
@@ -671,6 +738,11 @@
           "q": "مصر إيطاليا سلّمت كام وحدة؟",
           "a": "حسب فوربس الشرق الأوسط، الشركة سلّمت 3,222 وحدة لحد يناير 2025، وعندها 5,563 وحدة تحت الإنشاء."
         }
+      ],
+      "aliases": [
+        "مصر ايطاليا",
+        "مصر ايطاليا للتطوير العقاري",
+        "مصر إيطاليا للاستثمار العقاري"
       ]
     },
     "en": {
@@ -705,6 +777,11 @@
           "q": "How many units has Misr Italia delivered?",
           "a": "According to Forbes Middle East, 3,222 units by January 2025, with 5,563 under construction."
         }
+      ],
+      "aliases": [
+        "Misr Italia",
+        "MIP",
+        "مصر إيطاليا"
       ]
     }
   },
@@ -774,6 +851,11 @@
           "q": "لافيستا عندها مشروعات ساحلية؟",
           "a": "أيوه، سلسلة منتجعات لافيستا في العين السخنة، ولافيستا باي وكاسكادا ولافيستا رأس الحكمة على الساحل الشمالي."
         }
+      ],
+      "aliases": [
+        "لافيستا للتطوير العقاري",
+        "لا فيستا",
+        "La Vista"
       ]
     },
     "en": {
@@ -815,6 +897,11 @@
           "q": "Which El Patio compounds are in New Cairo?",
           "a": "El Patio 1, 2, 3 and 7, El Patio Oro and El Patio Town, plus newer launches such as El Patio Hills and El Patio Vida."
         }
+      ],
+      "aliases": [
+        "La Vista Egypt",
+        "LaVista",
+        "لافيستا"
       ]
     }
   },
@@ -899,6 +986,11 @@
           "q": "يعني إيه بريفادو في مدينتي؟",
           "a": "بريفادو مشروع سكني طرحته طلعت مصطفى في 2019 جوه مدينتي، بتخطيط أكتر خصوصية من باقي المدينة مع الاستفادة من كل خدماتها."
         }
+      ],
+      "aliases": [
+        "طلعت مصطفى",
+        "طلعت مصطفى جروب",
+        "TMG"
       ]
     },
     "en": {
@@ -940,6 +1032,11 @@
           "q": "What is Privado in Madinaty?",
           "a": "Privado is a residential district TMG launched inside Madinaty in 2019, with a more private layout than the rest of the city and access to all its services."
         }
+      ],
+      "aliases": [
+        "TMG Holding",
+        "Talaat Moustafa",
+        "طلعت مصطفى"
       ]
     }
   },
@@ -1019,6 +1116,11 @@
           "q": "ميفيدا اتطرح إمتى؟",
           "a": "إعمار مصر أطلقت ميفيدا في التجمع الخامس في فبراير 2009، وكان تالت مشروع ليها في مصر بعد أب تاون كايرو ومراسي."
         }
+      ],
+      "aliases": [
+        "اعمار مصر",
+        "إعمار مصر للتنمية",
+        "إعمار"
       ]
     },
     "en": {
@@ -1059,6 +1161,103 @@
         {
           "q": "When was Mivida launched?",
           "a": "Emaar Misr launched Mivida in February 2009, its third Egyptian project after Uptown Cairo and Marassi."
+        }
+      ],
+      "aliases": [
+        "Emaar Misr for Development",
+        "Emaar Egypt",
+        "إعمار مصر"
+      ]
+    }
+  },
+  "nations-of-sky": {
+    "nameAr": "نيشنز أوف سكاي",
+    "nameEn": "Nations of Sky",
+    "sources": [
+      [
+        "Enterprise – Palm Hills, Mountain View, Nations of Sky, Mostakbal Misr ink Jirian contract (يونيو 2025)",
+        "https://enterpriseam.com/egypt/2025/06/02/palm-hills-mountain-view-nations-of-sky-mostakbal-misr-ink-partnership-and-development-contract-for-jirian-project/"
+      ],
+      [
+        "Nawy – Jirian by Nations of Sky",
+        "https://nawy.com/compound/1771-jirian-nations-of-sky"
+      ]
+    ],
+    "ar": {
+      "h1": "نيشنز أوف سكاي – شريك مدينة جريان في الشيخ زايد الجديدة",
+      "title": "نيشنز أوف سكاي للتطوير العقاري {year} – مشروع جريان",
+      "desc": "مين هي نيشنز أوف سكاي للتطوير العقاري ودورها في مدينة جريان مع ماونتن فيو وبالم هيلز، و{count} وحدة في جريان متاحة عندنا تبدأ من {min} جنيه.",
+      "short": "شركة تطوير مصرية، شريك ماونتن فيو وبالم هيلز في مدينة جريان بالشيخ زايد الجديدة.",
+      "parent": "شركة مصرية خاصة",
+      "aliases": [
+        "نيشنز اوف سكاي",
+        "نيشن اوف سكاي",
+        "شركة نيشنز أوف سكاي",
+        "Nations of Sky"
+      ],
+      "intro": "نيشنز أوف سكاي اسم بقى الناس بتدور عليه من ساعة الإعلان عن مدينة [جريان](/properties/jirian-palm-hills/) في [الشيخ زايد الجديدة](/properties/sheikh-zayed/)، لأنها الشريك التالت مع [ماونتن فيو](/properties/developers/mountain-view/) و[بالم هيلز](/properties/developers/palm-hills/). هنا هتعرف دورها في المشروع، وتحت كل وحدات جريان المتاحة عندنا ({count} وحدة) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "مين هي نيشنز أوف سكاي؟",
+          "p": [
+            "نيشنز أوف سكاي شركة تطوير عقاري مصرية خاصة، واسمها اتعرف في السوق من خلال شراكتها في مدينة جريان. في يونيو 2025 وقّعت الشركة مع بالم هيلز وماونتن فيو عقد شراكة وتطوير لمشروع جريان مع الدولة ممثلة في جهاز مستقبل مصر للتنمية المستدامة، حسب بيان مجلس الوزراء اللي نشرته Enterprise.",
+            "يعني نيشنز أوف سكاي مش بتشتغل لوحدها في المشروع ده، لكن جزء من تحالف فيه اتنين من أكبر المطورين في مصر، وده بيدي المشروع ثقل في التنفيذ والتسويق."
+          ]
+        },
+        {
+          "h": "مشروع جريان بالأرقام",
+          "p": [
+            "حسب Enterprise، جريان على مساحة حوالي 6.8 كم² على محور الشيخ زايد، ومخطط فيه حوالي 20 ألف وحدة سكنية، غير مناطق تجارية وفنادق وجامعات ومستشفيات ونوادي رياضية دولية ومدينة إنتاج إعلامي. ورئيس الوزراء قال إن المرحلة الأولى على حوالي 1,600 فدان هتخلص خلال 5 سنين.",
+            "والمشروع مرتبط بمشروع الدلتا الجديدة، لأن جريان قايمة على فرع جديد من النيل اتعمل لخدمة الاستصلاح الزراعي، ومن هنا جه اسم «جريان»."
+          ]
+        },
+        {
+          "h": "وحدات جريان المتاحة عندنا",
+          "p": [
+            "الوحدات اللي عندنا في جريان معروضة من خلال [جريان بالم هيلز](/properties/jirian-palm-hills/) و[جريان ماونتن فيو](/properties/jirian-mountain-view/)، وكلها جوه نفس المدينة. حسب المطورين، كل الوحدات بتتسلم متشطبة، وأنظمة السداد بتختلف حسب الشريك اللي بيطرح الوحدة."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "نيشنز أوف سكاي تبع مين؟",
+          "a": "نيشنز أوف سكاي شركة تطوير عقاري مصرية خاصة، وشريك ماونتن فيو وبالم هيلز في مدينة جريان."
+        },
+        {
+          "q": "إيه مشروعات نيشنز أوف سكاي؟",
+          "a": "أشهر مشروعاتها مدينة جريان في الشيخ زايد الجديدة على محور الشيخ زايد، بالشراكة مع ماونتن فيو وبالم هيلز."
+        },
+        {
+          "q": "جريان فيها كام وحدة؟",
+          "a": "حسب بيان مجلس الوزراء اللي نشرته Enterprise، المشروع مخطط فيه حوالي 20 ألف وحدة سكنية على حوالي 6.8 كم²."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Nations of Sky – Partner Developer of Jirian, New Sheikh Zayed",
+      "title": "Nations of Sky Developments {year} – Jirian Project",
+      "desc": "Who Nations of Sky is and its role in the Jirian city with Mountain View and Palm Hills, plus {count} Jirian units for sale from EGP {min}.",
+      "short": "Egyptian developer partnering with Mountain View and Palm Hills on the Jirian city in New Sheikh Zayed.",
+      "parent": "Private Egyptian company",
+      "aliases": [
+        "Nations of Sky Developments",
+        "Sky Nations",
+        "نيشنز أوف سكاي"
+      ],
+      "intro": "Nations of Sky has drawn searches since the launch of [Jirian](/en/properties/jirian-palm-hills/) in [New Sheikh Zayed](/en/properties/sheikh-zayed/), where it is the third partner alongside [Mountain View](/en/properties/developers/mountain-view/) and [Palm Hills](/en/properties/developers/palm-hills/). Below is its role in the project and the {count} Jirian units we list from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Nations of Sky and Jirian",
+          "p": [
+            "Nations of Sky is a private Egyptian developer. In June 2025 it signed, with Palm Hills and Mountain View, a partnership and development contract for Jirian with the state, represented by the Mostakbal Misr Agency for Sustainable Development, according to a cabinet statement reported by Enterprise.",
+            "Enterprise reports that Jirian will cover about 6.8 km² on the Sheikh Zayed Axis with around 20,000 homes plus commercial areas, hotels, universities, hospitals, international sports clubs and a media production city; the Prime Minister said the first phase of about 1,600 feddans would be completed within five years. The city sits on a new Nile branch serving the New Delta reclamation project, which gives it its name, meaning \"flow\" in Arabic."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is Nations of Sky known for?",
+          "a": "It is the partner of Mountain View and Palm Hills in the Jirian city in New Sheikh Zayed."
         }
       ]
     }
