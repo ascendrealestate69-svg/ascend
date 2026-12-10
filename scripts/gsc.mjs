@@ -5,8 +5,10 @@
 // Google offers no API to "Request indexing" for ordinary pages (the Indexing API is only for
 // JobPosting / BroadcastEvent pages), so that button stays a manual step in Search Console.
 //
-// Needs the secret GSC_SERVICE_ACCOUNT: the JSON key of a Google Cloud service account that has
-// the Search Console API enabled and is added as a user of the sc-domain:ascendrealestates.com property.
+// Sign-in: in GitHub Actions the workflow gets a short-lived token with no stored key
+// (Workload Identity Federation, google-github-actions/auth) and passes it as GSC_ACCESS_TOKEN.
+// A JSON key in GSC_SERVICE_ACCOUNT also works, as a fallback. The service account must be a user
+// of the sc-domain:ascendrealestates.com property.
 // Without it the script prints a notice and exits cleanly. No dependencies.
 import fs from 'node:fs';
 import crypto from 'node:crypto';
@@ -20,16 +22,15 @@ const today = new Date().toISOString().slice(0, 10);
 const daysSince = (d) => (d ? (Date.parse(today) - Date.parse(d)) / 864e5 : Infinity);
 
 const raw = process.env.GSC_SERVICE_ACCOUNT;
-if (!raw) {
-  console.log('::notice title=Search Console automation is off::Add the GSC_SERVICE_ACCOUNT secret to turn it on (see SEO-AUTOMATION.md).');
+let tok = process.env.GSC_ACCESS_TOKEN || '';
+if (!tok && !raw) {
+  console.log('::notice title=Search Console automation is off::No Google sign-in was given (see SEO-AUTOMATION.md).');
   process.exit(0);
 }
-let key;
-try { key = JSON.parse(raw); } catch { console.log('::error::GSC_SERVICE_ACCOUNT is not valid JSON.'); process.exit(1); }
 
-// ---------- OAuth token from the service account (signed JWT) ----------
+// ---------- OAuth token from a JSON key (fallback only) ----------
 const b64url = (b) => Buffer.from(b).toString('base64').replace(/=/g, '').replace(/\+/g, '-').replace(/\//g, '_');
-async function token() {
+async function token(key) {
   const now = Math.floor(Date.now() / 1000);
   const head = b64url(JSON.stringify({ alg: 'RS256', typ: 'JWT' }));
   const claim = b64url(JSON.stringify({ iss: key.client_email, scope: 'https://www.googleapis.com/auth/webmasters', aud: 'https://oauth2.googleapis.com/token', iat: now, exp: now + 3600 }));
@@ -39,8 +40,9 @@ async function token() {
   if (!j.access_token) throw new Error(`token: ${r.status} ${JSON.stringify(j).slice(0, 300)}`);
   return j.access_token;
 }
-let tok;
-try { tok = await token(); } catch (e) { console.log(`::error title=Google sign-in failed::${e.message} – check that GSC_SERVICE_ACCOUNT holds the whole JSON key and that the Search Console API is enabled.`); process.exit(1); }
+if (!tok) {
+  try { tok = await token(JSON.parse(raw)); } catch (e) { console.log(`::error title=Google sign-in failed::${e.message}`); process.exit(1); }
+}
 const api = async (method, url, body) => {
   const r = await fetch(url, { method, headers: { Authorization: `Bearer ${tok}`, 'Content-Type': 'application/json' }, body: body ? JSON.stringify(body) : undefined });
   const text = await r.text();

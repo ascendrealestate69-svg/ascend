@@ -13,16 +13,16 @@
 
 > جوجل مش بيسمح بزرار «Request indexing» من خلال API للصفحات العادية. الـ Indexing API مخصص لإعلانات الوظايف والبث المباشر بس. عشان كده الزرار ده فاضل يدوي، والـ workflow بيطلعلك في `index-todo.txt` اللينكات اللي محتاجاه بالظبط.
 
-## التشغيل لأول مرة (مرة واحدة، حوالي 10 دقايق)
+## الدخول على جوجل (من غير أي مفتاح محفوظ)
 
-1. افتح https://console.cloud.google.com بنفس حساب جوجل اللي عليه Search Console، واعمل Project جديد باسم `ascend-seo`.
-2. من **APIs & Services → Library** دوّر على **Google Search Console API** ودوس **Enable**.
-3. من **IAM & Admin → Service Accounts → Create service account**، سمّيه `ascend-indexing` ودوس **Done**.
-4. افتح الـ service account، وروح على **Keys → Add key → Create new key → JSON**. هينزل عندك ملف JSON. **ما تبعتهوش لحد ولا تحطه في شات.**
-5. انسخ الإيميل بتاع الـ service account (شكله `ascend-indexing@….iam.gserviceaccount.com`). في Search Console افتح **Settings → Users and permissions → Add user**، وحط الإيميل ده بصلاحية **Full**.
-6. في GitHub افتح المستودع، وروح على **Settings → Secrets and variables → Actions → New repository secret**:
-   - Name: `GSC_SERVICE_ACCOUNT`
-   - Secret: افتح ملف الـ JSON والصق محتواه كله.
-7. من **Actions → Google indexing → Run workflow** شغّله أول مرة، وشوف الملخص.
+الـ workflow بيدخل على جوجل بطريقة **Workload Identity Federation**: GitHub بيثبت لجوجل إن التشغيل جاي من المستودع ده بالذات، وجوجل بيديله تصريح مؤقت بيخلص لوحده بعد ساعة. مفيش ملف JSON ولا secret محفوظ في أي حتة.
 
-من بعد كده هيشتغل لوحده كل يوم. لو الـ secret مش موجود، الـ workflow بيكتب تنبيه وبيقف من غير ما يعمل أي أخطاء.
+الإعداد اللي اتعمل (مرة واحدة):
+
+- Project في Google Cloud: `ascend-seo-517322` (رقمه `55888038945`)، وفيه Google Search Console API وIAM Credentials API وSecurity Token Service API شغالين.
+- Service account اسمه `ascend-indexing@ascend-seo-517322.iam.gserviceaccount.com`.
+- مجموعة اسمها `github` وفيها ربط اسمه `ascend-repo` مع `https://token.actions.githubusercontent.com`، ومش بيقبل غير المستودع `ascendrealestate69-svg/ascend`.
+- المستودع ده بس مسموحله يستخدم الـ service account (صلاحية Workload Identity User).
+- الـ service account مضاف في Search Console على `sc-domain:ascendrealestates.com` بصلاحية **Full**. ده الشرط الوحيد اللي من غيره الفحص بيرجع «No access».
+
+لو حبيت تشغله بإيدك: **Actions → Google indexing → Run workflow**.

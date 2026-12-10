@@ -2,7 +2,8 @@ name: Google indexing
 
 # Daily, and after every "Build SEO pages" run: resubmit sitemaps to Google and check the
 # index status of every sitemap URL (scripts/gsc.mjs). Results: index-status.json, index-todo.txt
-# and the run summary. Needs the GSC_SERVICE_ACCOUNT secret (see SEO-AUTOMATION.md).
+# and the run summary. Signs in to Google with no stored key (Workload Identity Federation,
+# see SEO-AUTOMATION.md).
 on:
   schedule:
     - cron: '17 5 * * *' # 07:17 Cairo
@@ -13,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  id-token: write # lets the run prove to Google that it comes from this repo
 
 concurrency:
   group: google-indexing
@@ -29,9 +31,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Sign in to Google (no key)
+        id: google
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/55888038945/locations/global/workloadIdentityPools/github/providers/ascend-repo
+          service_account: ascend-indexing@ascend-seo-517322.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/webmasters
+          create_credentials_file: false
       - name: Resubmit sitemaps and check index status
         env:
-          GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
+          GSC_ACCESS_TOKEN: ${{ steps.google.outputs.access_token }}
         run: node scripts/gsc.mjs
       - name: Save results
         run: |
