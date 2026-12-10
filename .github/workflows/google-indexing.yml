@@ -1,0 +1,45 @@
+name: Google indexing
+
+# Daily, and after every "Build SEO pages" run: resubmit sitemaps to Google and check the
+# index status of every sitemap URL (scripts/gsc.mjs). Results: index-status.json, index-todo.txt
+# and the run summary. Needs the GSC_SERVICE_ACCOUNT secret (see SEO-AUTOMATION.md).
+on:
+  schedule:
+    - cron: '17 5 * * *' # 07:17 Cairo
+  workflow_run:
+    workflows: ['Build SEO pages']
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: google-indexing
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Resubmit sitemaps and check index status
+        env:
+          GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
+        run: node scripts/gsc.mjs
+      - name: Save results
+        run: |
+          [ -f index-status.json ] || exit 0
+          git config user.name "ascend-seo-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index-status.json index-todo.txt
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update Google index status"
+          git pull --rebase --autostash
+          git push
