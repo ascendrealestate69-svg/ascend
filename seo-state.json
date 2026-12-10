@@ -341,15 +341,48 @@
   },
   "1796870000014": {
    "firstSeen": "2026-12-10"
+  },
+  "1796880000001": {
+   "firstSeen": "2026-12-10"
+  },
+  "1796880000002": {
+   "firstSeen": "2026-12-10"
+  },
+  "1796880000003": {
+   "firstSeen": "2026-12-10"
+  },
+  "1796880000004": {
+   "firstSeen": "2026-12-10"
+  },
+  "1796880000005": {
+   "firstSeen": "2026-12-10"
+  },
+  "1796880000006": {
+   "firstSeen": "2026-12-10"
+  },
+  "1796880000007": {
+   "firstSeen": "2026-12-10"
+  },
+  "1796880000008": {
+   "firstSeen": "2026-12-10"
+  },
+  "1796880000009": {
+   "firstSeen": "2026-12-10"
+  },
+  "1796880000010": {
+   "firstSeen": "2026-12-10"
+  },
+  "1796880000011": {
+   "firstSeen": "2026-12-10"
   }
  },
  "pages": {
   "https://ascendrealestates.com/properties/office-for-sale-new-cairo-cairo-business-park-55m-1792982871617.html": {
-   "hash": "4f6346780661400d7c4267df6e42aa7484f1cc7a",
+   "hash": "aeea244e83bb9b3301f5a695041130696e1590aa",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/office-for-sale-new-cairo-cairo-business-park-171m-1792890589492.html": {
-   "hash": "a65d4cacde65a5da175d8224cf909e919620c984",
+   "hash": "644d27b16920c395daafb5622e19a6dcda2ee419",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-new-cairo-mountain-view-creek-view-135m-1792868871021.html": {
@@ -357,19 +390,19 @@
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villa-for-sale-new-cairo-mountain-view-1-1-355m-1792618701699.html": {
-   "hash": "00569d7c59017cec05ca37332d01b82b0585ea00",
+   "hash": "3b92e62a7e9305bbad6d0d0cb496740fe7360967",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/townhouse-for-sale-new-cairo-mountain-view-1-1-210m-1792618414091.html": {
-   "hash": "79ede72bf0f9ba1d283cb6b197e5c7213c543c88",
+   "hash": "cff6222a35c34f72e9877136dbe1fd1457a36417",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/ivilla-for-sale-new-cairo-mountain-view-1-1-240m-1792617970371.html": {
-   "hash": "66b2bd947228a9295cdd6f98748a78ffb39b9150",
+   "hash": "f379a1b339e390e76a6316b4c0505043024bf3cc",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-new-cairo-mountain-view-1-1-265m-1.html": {
-   "hash": "9f10586b6188cc031f941890486053a7de5c83ad",
+   "hash": "5809f36697a06f4131a878c0932d79b264b28c52",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-mostakbal-city-aliva-mountain-view-110m-1796521296551.html": {
@@ -377,7 +410,7 @@
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-new-cairo-mountain-view-icity-120m-1796521296552.html": {
-   "hash": "8073132ce065867fa3f05930406dd221001cebc1",
+   "hash": "1a839d168b2e9e00640df1afe74206d0f08f64e0",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-6th-of-october-mountain-view-icity-october-100m-1796521296553.html": {
@@ -385,11 +418,11 @@
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-mountain-view-ras-el-hekma-130m-1796521296554.html": {
-   "hash": "93f178b26c126385e409f6bd62623ce5cb0e149f",
+   "hash": "6275da691e3bb9990db5ddf0cf5d707dbcc05e5c",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villa-for-sale-new-cairo-el-patio-town-210m-1796522803666.html": {
-   "hash": "4a778e5d733df4972239d5a5173880d647ba1442",
+   "hash": "a8547837c40b54e9d8ac5e411a36139362977219",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-madinaty-privado-madinaty-83m-1796522803667.html": {
@@ -397,123 +430,123 @@
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/clinic-for-sale-new-cairo-mivida-the-place-54m-1796522803668.html": {
-   "hash": "0739decb629cdbd8089c5a91ad7d0d62f706111a",
+   "hash": "58609a0a43ff3954460fb61f9d5fc253505112db",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/shop-for-sale-mokattam-the-one-mall-mokattam-69m-1796524178544.html": {
-   "hash": "a2b086ccbdb7e9e0f192303f9e5b3066967e8cae",
+   "hash": "5cfc48669d9117151ce9d6c29c080167e9bdcedb",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/shop-for-sale-mokattam-the-one-mall-mokattam-56m-1796524178545.html": {
-   "hash": "dfb1bb54d0e3945d4fdbe0c8a20f29daf6b3d7ca",
+   "hash": "3daf689c6583cb28ae2a3561f2254717114c935c",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/shop-for-sale-mokattam-the-one-mall-mokattam-15m-1796524178546.html": {
-   "hash": "71551d4a64024b9b2a967001d4a92470f981465a",
+   "hash": "4431a5cfe0145a3841c476ab68d0bbb496019d19",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/office-for-sale-mokattam-the-one-mall-mokattam-25m-1796524178547.html": {
-   "hash": "842b6fe3ad9b724dd7907c126ed288aca0bc7bc2",
+   "hash": "e13cc47ef8ad0096b37488126bc33f189f323292",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/clinic-for-sale-mokattam-the-one-mall-mokattam-26m-1796524178548.html": {
-   "hash": "0c0114515ee132663257e45f3c9bb7ded7feaec5",
+   "hash": "b9c3d2615377bc47b00c0fedbc2c1ecc6bd78e73",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-mokattam-the-novelist-128m-1796524178549.html": {
-   "hash": "c50679f469d1f394caaa4785f896579e8abde76d",
+   "hash": "f235671d192a30c2024d47a27ec80a8a747e771a",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-mokattam-the-novelist-89m-1796530000000.html": {
-   "hash": "a9642d3bcb0b6b34a8bbaf654471533160279597",
+   "hash": "38455aebe5faa657b8440d225b58c910da3b1430",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-mokattam-the-novelist-111m-1796530000001.html": {
-   "hash": "ad9f439ab8d46840737f4f39fcef90d376c9597e",
+   "hash": "1fe3135f253ff24b62507291cb44e92fb7dfdf7d",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-mokattam-the-novelist-114m-1796530000002.html": {
-   "hash": "0f8dba8e1ab89d772c23cb4c4b4f3c62e8b0f58c",
+   "hash": "bbf1638104bb77f6e7ec262027d8e5f2f7f441da",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-mokattam-the-novelist-123m-1796530000003.html": {
-   "hash": "ae62dc80c00214a8967ed0bc651b73a29f4a1c0d",
+   "hash": "52d3511bc081e4938a040369d7a9e2f36059d702",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-mokattam-the-novelist-131m-1796530000004.html": {
-   "hash": "96a31d6f36ed2d877907920198d9e46eb7c5d0ec",
+   "hash": "83d344ed849a50510b4b9c6477c5f361ed4d2d8c",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-mokattam-the-novelist-131m-1796530000005.html": {
-   "hash": "c8f6ddf45da128d1e093aeb716e539e1f92dd77c",
+   "hash": "812f0860f9204e7d487239d4d7caabcb0f55a27c",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-mokattam-the-novelist-131m-1796530000006.html": {
-   "hash": "f4bf6d0db2deaea8098a6c494e892c0770047c49",
+   "hash": "9ba7dcd71719884d705f9010fa76103ed253bc91",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-mokattam-the-novelist-133m-1796530000007.html": {
-   "hash": "2a61d82269f8e95fbe3fafcc29aaa4d152cf091e",
+   "hash": "9997ef6c0b566bcee88b498814fc73575c3afcc5",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-mokattam-the-novelist-134m-1796530000008.html": {
-   "hash": "47b1f64db5c848f6962d3ec918a81228aef0f6a3",
+   "hash": "a9c9bccc79aa79b2a248507373e0d3f32b152014",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/duplex-for-sale-mokattam-the-novelist-176m-1796530000009.html": {
-   "hash": "22b9f083abcf9e2ff590fbbc41af435e406d8049",
+   "hash": "dd4febb7d67207b56b4914c74c343833e8fd36ca",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-new-cairo-hyde-park-new-cairo-123m-1796530000010.html": {
-   "hash": "0d7a58c1d7a808cba5b98327133bacb4d435ef0f",
+   "hash": "615e2404d2b6af12085159fa9a79c3278139fe0f",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-new-cairo-hyde-park-new-cairo-70m-1796530000011.html": {
-   "hash": "75164b203e061a23aea613ea78b5f89edd261a7f",
+   "hash": "8ac0533667de19d5bbb231c0bd81e25ecf5e7fb2",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villa-for-sale-new-cairo-hyde-park-new-cairo-327m-1796530000012.html": {
-   "hash": "7f9df735deb2aff8d1ef105e1a0fe3bb3c97c253",
+   "hash": "7dd7584385de9d406bdcab6bd966f4028b060b59",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-new-cairo-hyde-park-one-70m-1796530000013.html": {
-   "hash": "084e5dbbaa7630a1452f22e5fbde2884748efe54",
+   "hash": "b84018a2ef8e8045264917e9090f42bcc4d84d7b",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/townhouse-for-sale-new-cairo-hyde-park-one-196m-1796530000014.html": {
-   "hash": "33ed1e46931e2fa262d0a183437298d903cb51b1",
+   "hash": "b121e1cb27db6fa7db4972b0fe969cd9bddcc18d",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-new-cairo-palm-hills-new-cairo-70m-1796530000015.html": {
-   "hash": "42c10cbb16ec398ef34e961ee1f9ad5e7f9b98c1",
+   "hash": "b07f285b5d62a3ea838943f6fb5ac0e2bc34672e",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/office-for-sale-new-cairo-palm-hills-new-cairo-68m-1796530000016.html": {
-   "hash": "c1ae8e111a4f883ee7930bff6febb6249ede888c",
+   "hash": "eaf5496210231f80a0857f6dcfdfca7616bd17bf",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-6th-of-october-badya-palm-hills-58m-1796530000017.html": {
-   "hash": "dff4d2914706f01acae6d3842ff30b84d7b3a3ba",
+   "hash": "970eb83e96a5945ebdf120142b1195deeb678664",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/townhouse-for-sale-6th-of-october-badya-palm-hills-190m-1796530000018.html": {
-   "hash": "66d171f983457374e0a5ff408398e2e730ca89b0",
+   "hash": "64207b8a8b2ca0a5edc4468e7154b9be9568ef07",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villa-for-sale-6th-of-october-badya-palm-hills-180m-1796530000019.html": {
-   "hash": "65bc61a9e754069045bfc23355b194f4732394e6",
+   "hash": "65725211fde448feddfe853fa85515dda8638f9a",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-6th-of-october-px-palm-hills-78m-1796530000020.html": {
-   "hash": "2cfcb9d00fc14d9d4ae3ff206de8adfd7028862d",
+   "hash": "916a04a0d8d8ffd91812cbc4c2ee2cfbb7fca23a",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/townhouse-for-sale-6th-of-october-px-palm-hills-201m-1796530000021.html": {
-   "hash": "cebe9cf8930165dfd7f344a28848211b4323c658",
+   "hash": "8a17b45408d687fb601d1e42012a389c26e87fa8",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villa-for-sale-6th-of-october-px-palm-hills-314m-1796530000022.html": {
-   "hash": "63680da0c767f2df1d62948103377f066b44cc36",
+   "hash": "04cf7dd9f16399f76fed566d9c922e8d6a96d584",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-sheikh-zayed-jirian-palm-hills-62m-1796530000023.html": {
@@ -541,15 +574,15 @@
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-hacienda-ras-el-hekma-65m-1796530000029.html": {
-   "hash": "029527feca682aa41b4ded0f1470a1775601f44f",
+   "hash": "d5c3d4041b2aa41143daa3d4bf8fe4f7c80d840a",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/twin-house-for-sale-north-coast-hacienda-ras-el-hekma-253m-1796530000030.html": {
-   "hash": "7921896d342475b0e647c5f1782e356d29a0d156",
+   "hash": "3354c48b3e2e02953ac97c1da473df6acf54195f",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villa-for-sale-north-coast-hacienda-ras-el-hekma-312m-1796530000031.html": {
-   "hash": "f5d8c4e3488e2637bbb2af388110ae656669cabd",
+   "hash": "360df139ec629457e8b58e80d5ed4dd52d191d70",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-hacienda-waters-65m-1796530000032.html": {
@@ -569,47 +602,47 @@
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/ivilla-for-sale-new-cairo-mountain-view-1-1-220m-1796560000001.html": {
-   "hash": "484a4ac617f0c43fe7ea4d46546d13be17dfafac",
+   "hash": "6901623b18eb541c7676b307971c86552f6d0679",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/ivilla-for-sale-new-cairo-mountain-view-1-1-240m-1796560000002.html": {
-   "hash": "bf74d2c107a989fae6b5f60e96749a7dd9d958ea",
+   "hash": "c55650038da055377fb9b0c120b2c25e6e91ad0d",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-new-cairo-mountain-view-1-1-140m-1796560000003.html": {
-   "hash": "896b62ecb17b96b6449149c14ed4c62605ce2731",
+   "hash": "8a4e631b521b63d685b039fc8be9dcb95d54719c",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villa-for-sale-new-cairo-mountain-view-1-1-255m-1796560000004.html": {
-   "hash": "9806abe0a67125ec7d682aba120b72e1d7452654",
+   "hash": "7514c68025b8fcc3564119544dadfa4c8c692f41",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villa-for-sale-new-cairo-mountain-view-1-1-455m-1796560000005.html": {
-   "hash": "badeda8b5647341784d776c0ecb65cdb3d3f5501",
+   "hash": "fcc24695a4c6899bd64662354fab4d9452fae68d",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/ivilla-for-sale-new-cairo-mountain-view-creek-view-175m-1796560000006.html": {
-   "hash": "ea6d02f4e7c40d07538c7c0d5325c15ed66ef5f5",
+   "hash": "401f0027fe8a4c8fda4b06baa4f36475362cded1",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/ivilla-for-sale-new-cairo-mountain-view-creek-view-160m-1796560000007.html": {
-   "hash": "3867b35b98b56736549dbcf4414552b742550702",
+   "hash": "dc8657d6e97b32f5bd14bd934c0c0e5db32c3da5",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-new-cairo-mountain-view-creek-view-180m-1796560000008.html": {
-   "hash": "58686de0d1b8c405de06c301819464d308b421a3",
+   "hash": "f1f5102b1b1a88319c7305122b9f5dd689f668b5",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-new-cairo-mountain-view-creek-view-120m-1796560000009.html": {
-   "hash": "bdda7677f28ee286753a1c086ebe59a65992a1c8",
+   "hash": "ebd6b9e2e8b7d46ef09aa3d11a232e28f9214f9d",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-new-cairo-mountain-view-creek-view-135m-1796560000010.html": {
-   "hash": "041b8321421739d5cc5186b6623e22c543f364b5",
+   "hash": "3999c2b7dff0caba81fec6d36cd817a123865309",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-new-cairo-mountain-view-creek-view-110m-1796560000011.html": {
-   "hash": "8c07e099981cdf49300e3da7dbf7b5f213846f85",
+   "hash": "03278eb0e0c9bc252aa63fba98988c3ba3c09284",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/studio-for-sale-new-cairo-mountain-view-icity-50m-1796560000012.html": {
@@ -629,35 +662,35 @@
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villa-for-sale-6th-of-october-mountain-view-icity-october-385m-1796560000016.html": {
-   "hash": "a02a0a0de6e54ac9bceb7f484277003eff8ea2bf",
+   "hash": "af1a1b3c5e69827c95868518c5f93702481414da",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/penthouse-for-sale-6th-of-october-mountain-view-icity-october-260m-1796560000017.html": {
-   "hash": "5d830986ef0ff2d075787eaf90102f0653c7080d",
+   "hash": "55b1b69408249f599c8d7ed8b356054ed861a33b",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-6th-of-october-mountain-view-icity-october-140m-1796560000018.html": {
-   "hash": "09ee4565d6b5f7d8342638a6a5042cfb6043dab3",
+   "hash": "a98dd2f6182ad360ac75690cb0a18bb0670b4b8f",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/ivilla-for-sale-mostakbal-city-aliva-mountain-view-205m-1796560000019.html": {
-   "hash": "4788efb77b3824a0f2e86c11f271e27275c04946",
+   "hash": "1169eee95c7df5e05f3806f0d21aa3f9fbbeab28",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/ivilla-for-sale-mostakbal-city-aliva-mountain-view-190m-1796560000020.html": {
-   "hash": "e6f7b922d7671ae8fc8976f9bda29f68c8ddb919",
+   "hash": "d6f18d531d86701c233b240532341a911fdbf88c",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-mostakbal-city-aliva-mountain-view-130m-1796560000021.html": {
-   "hash": "dfa250026b6d7f505f4f5137803de68593b66b46",
+   "hash": "a64687ea54dc7eb61326eef187431e5b1a9ef0cc",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/ivilla-for-sale-mostakbal-city-aliva-mountain-view-220m-1796560000022.html": {
-   "hash": "0d164930ca8440c7cf19726c238a74cb7e51a63d",
+   "hash": "bbef418f92cc9f151537800ff9d45ad0d63f32c4",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villa-for-sale-6th-of-october-chillout-park-mountain-view-140m-1796560000023.html": {
-   "hash": "2f7d842a7637081fec605b132239c7c8c74b9a82",
+   "hash": "1bf94c58cca25fbbe9678e306a2f00844d0a8f17",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-crysta-mountain-view-50m-1796560000024.html": {
@@ -677,83 +710,83 @@
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-137m-1796600000001.html": {
-   "hash": "e59356ed4136e28150bf022d6e36601e72f59681",
+   "hash": "c4309dff09b7311991c0a21e2a848839319133a5",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-179m-1796600000002.html": {
-   "hash": "4ffabde2d940fdb5ef4a88ac2d88f8f98cbbc44c",
+   "hash": "be22b75c8945e0a6b5da99febb7346f69d649876",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-146m-1796600000003.html": {
-   "hash": "a2a3136242d17b8e40e364cc8cc0e7dbf6e5ba23",
+   "hash": "2b7ed69bf1664c26d5c61e78a87b40e70e552acd",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-205m-1796600000004.html": {
-   "hash": "5d447003ac2099fbffbc5d52577ec8c39db23136",
+   "hash": "3bee890413621c0263cc11ff4bed337c29fefb11",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/townhouse-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-248m-1796600000005.html": {
-   "hash": "82aa9af9d5f36dbbf66dcaa885d8c2507556eb95",
+   "hash": "6fd4a6f4063892d356376a2a61863ef3c3b4bba2",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villa-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-262m-1796600000006.html": {
-   "hash": "5c6152d74b21d09b8cc67041a9f5c21656250233",
+   "hash": "cb29a695894b1b37e9f49bde59c7dea0bd9da6eb",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villa-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-466m-1796600000007.html": {
-   "hash": "576d10d8b2b2ad63779a2d776813bbb3e9be2aff",
+   "hash": "05e1b0f653b3f47c802c0c8eb966a14e77d259e1",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villa-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-420m-1796600000008.html": {
-   "hash": "0d06ec8cf1cd7715eeb1a240a3610fc44344ebe6",
+   "hash": "c9389df74e0fe41afe9561466ac280fab35e8a18",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-157m-1796600000009.html": {
-   "hash": "1cb2abedd319ce3f06576e4d5e7310fc8b01d97a",
+   "hash": "a0b22666a700a1b05f30dc09551ba0a00de4b37d",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-205m-1796600000010.html": {
-   "hash": "17aa07284d43eb82f085437651995ee0c6f9f3ab",
+   "hash": "ea3c58d127a2f47455c3a91138059ba3aa7806fc",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-152m-1796600000011.html": {
-   "hash": "c5171514382803902a14e7b00e5ef6e00932d8a1",
+   "hash": "c5a93a692ece7b0aedc7b66bf90e8204392ef65b",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villa-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-244m-1796600000012.html": {
-   "hash": "9cefdf45ba06ef010948255321dd3b4181075ed4",
+   "hash": "b06adbb706a1b11cd81f76ea41b44c1445a948e5",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/townhouse-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-248m-1796600000013.html": {
-   "hash": "d7d358405a4cf936cc3b02c2c6d423ae45b27e62",
+   "hash": "ada690978275290e33ef64ed28d6afbae9589b3b",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-194m-1796600000014.html": {
-   "hash": "18f1bbd2dac61adcc3f361f75812a21c3c858098",
+   "hash": "f9a35d112f4e15b5fcea791e149b7b72f89568ad",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villa-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-253m-1796600000015.html": {
-   "hash": "22bba16a4e1995155b77205e1a376de0c34fccb4",
+   "hash": "b038fb467aa82d4a970f3237fc1c76c548bfcc0f",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/townhouse-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-255m-1796600000016.html": {
-   "hash": "d6c82de776cc941dfe39c54be976d121f5ea348c",
+   "hash": "9fef867398903930c83cf6f373b99336e5e61ba3",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-93m-1796600000017.html": {
-   "hash": "a6bf4f2436a967b46575b4d39b29f1bdcd372855",
+   "hash": "9fb9dc4364d930c432eacac1659447c7e151d7a5",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/": {
-   "hash": "dd7e11247d6554d61cd697db52e61483f72a05ec",
-   "lastmod": "2026-12-09"
+   "hash": "5bd146b6ab17b33ae6d91e93da935d74cda2ba04",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/": {
-   "hash": "22aeebda0274ac880d74935e1ab19f6f66b365ef",
+   "hash": "765c57719adc8e583205f55ca1e454a38673195e",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/new-cairo/": {
-   "hash": "6ca94ce22de41068f09b1da1d35e3d555703f51c",
+   "hash": "899a110767f3a459b223c23d0c68014a8197ff1e",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/mostakbal-city/": {
@@ -773,8 +806,8 @@
    "lastmod": "2026-12-09"
   },
   "https://ascendrealestates.com/properties/mokattam/": {
-   "hash": "a0728c3f8714cac11df50adb1a0148d00ebd4faa",
-   "lastmod": "2026-12-09"
+   "hash": "caf571aebca4b28ffdf8db6eb287f6a86074d116",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/sheikh-zayed/": {
    "hash": "7170fd359a36cf612fb88443016f24b8138732ab",
@@ -789,15 +822,15 @@
    "lastmod": "2026-12-09"
   },
   "https://ascendrealestates.com/properties/cairo-business-park/": {
-   "hash": "7b593ce03ee32020dd1f29e84a50b98ab65f2abb",
+   "hash": "e051fc168d42bedd8c025f24f0f69daa1c7a0ac5",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/mountain-view-creek-view/": {
-   "hash": "a75eb09df8ce7a215237a5dc6585cb2a5f87f9a6",
+   "hash": "2894621bf853f3fb3e73f3d1779e77b166192eaa",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/mountain-view-1-1/": {
-   "hash": "77fb57119848186a9b04f47041d05e62713b7c32",
+   "hash": "5711c7cb59cfed4325955752ff8da34ae30b412e",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/aliva-mountain-view/": {
@@ -805,7 +838,7 @@
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/mountain-view-icity/": {
-   "hash": "98b9afab042c7ceaf32c1cb7ff669c899be5509d",
+   "hash": "bce36b90560799f9c0ccab0a4bac25489fed2544",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/mountain-view-icity-october/": {
@@ -817,7 +850,7 @@
    "lastmod": "2026-12-09"
   },
   "https://ascendrealestates.com/properties/el-patio-town/": {
-   "hash": "35af9b08a26ae0a821dca8052bb5d19d94d25c4d",
+   "hash": "4aeac3173f5c388668650b70f1ada865e408ffec",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/privado-madinaty/": {
@@ -825,27 +858,27 @@
    "lastmod": "2026-12-09"
   },
   "https://ascendrealestates.com/properties/mivida-the-place/": {
-   "hash": "110ee25f8c822168289938bd5919e836b03d8fc9",
+   "hash": "853708d04e44d9f2c22766d90d7871b3ca6d20f7",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/the-one-mall-mokattam/": {
-   "hash": "f05ac8ccdfb770bc28c1d492a34a854b3c89e8f0",
-   "lastmod": "2026-12-09"
+   "hash": "3bc187227c785d18bd73749df85abefe25c9e169",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/the-novelist/": {
-   "hash": "15ad99151e8dbb3814543dbf40c0e827aede8b47",
-   "lastmod": "2026-12-09"
+   "hash": "0d5cbbe60e60077fafb4c5a1c7d85a35c83ccdbf",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/hyde-park-new-cairo/": {
-   "hash": "2d91c44607b514c17c6511396bcaf2f9f56b9299",
+   "hash": "9c01e9455c9d397a68121ad28e16392657a81696",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/hyde-park-one/": {
-   "hash": "46d3ef9075a2d22aa86ded225b0af4b7336b9c5c",
+   "hash": "fb59ac7692e6be406debc37855e62d891f3d1adb",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/palm-hills-new-cairo/": {
-   "hash": "1cfeb01733e01b789dc0f4d1abe89c28c921c74a",
+   "hash": "9165d6f8aebae1a302da9c5ce7cbb786e06c0d84",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/badya-palm-hills/": {
@@ -861,7 +894,7 @@
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/97-hills/": {
-   "hash": "c9782fba7c230badda4227478bf9acb369f636eb",
+   "hash": "64a4224cc35804432ce01965dc03378800018330",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/village-de-la-capitale/": {
@@ -917,39 +950,39 @@
    "lastmod": "2026-12-09"
   },
   "https://ascendrealestates.com/properties/new-cairo/apartments/": {
-   "hash": "e37c47231ee639115e7e07f03539b97f32d44de8",
+   "hash": "b5a9ddf697a2d047eede64ccdc7676ec63ffeb8f",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/new-cairo/villas/": {
-   "hash": "ab7e58a94030fd302a8f242263d5c293a1e775e3",
+   "hash": "2145a1c8fa7fc3b028ec767925a975263fd85b20",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/new-cairo/offices/": {
-   "hash": "86ffea9f833c6e55645992f8c57dad60c8605a2e",
+   "hash": "971787b3fe1561b5676e2c7673a020dfa6e802ef",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/new-cairo/apartments/1-bedroom/": {
-   "hash": "f61e0f55b7427dd4e7301298d9962a1018bc99ae",
-   "lastmod": "2026-12-09"
+   "hash": "708b259a408f3ffe52ca54170d1e89b197f57b60",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/new-cairo/apartments/2-bedroom/": {
-   "hash": "99386b107092392c69c93bfe62e9625a6ad70983",
+   "hash": "48bdb40dc9667ef875214090315664eb95f4dabb",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/new-cairo/apartments/3-bedroom/": {
-   "hash": "a9b4ce0ce53bcd6874a4c7a6223091d73f2ae3f5",
-   "lastmod": "2026-12-09"
+   "hash": "94c124f5e965969de42ce9d64ae568bd821b8f05",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/new-cairo/finished/": {
-   "hash": "bbd104858d3c57c274c27673b8dbff8e2cba10f6",
+   "hash": "5e1f57a26ca8d01be99476c80b29d2a78ea7b2ec",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/new-cairo/ready-to-move/": {
-   "hash": "eaf91e71fd292ef430d1d82e4ee5ef8176849464",
+   "hash": "758324611eef212fea990be8de9f3b7d63d1d445",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/new-cairo/installments/": {
-   "hash": "2f0ae079378f01c627e3bbf60562d0eed2fe4eec",
+   "hash": "5c119944b96b4bf8ef7fd85f5d96a82e2c2c2b28",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/mostakbal-city/apartments/": {
@@ -1013,24 +1046,24 @@
    "lastmod": "2026-12-09"
   },
   "https://ascendrealestates.com/properties/mokattam/apartments/": {
-   "hash": "9a2f3ffebfc2c0283e31c8f15019822ce797a34f",
-   "lastmod": "2026-12-09"
+   "hash": "3e6e2a6092f1bb3cfe35357e2bf525d25dc8bcc9",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/mokattam/shops/": {
-   "hash": "8c06e31a2138b1a702d72d8eb20670b12ae36b29",
-   "lastmod": "2026-12-09"
+   "hash": "7d3d829b5aeaa8b07ceac09c5f8fd22e78d21210",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/mokattam/apartments/2-bedroom/": {
-   "hash": "11ea4874607a8aeb5220ef096ccffec8bd48d349",
-   "lastmod": "2026-12-09"
+   "hash": "f6ec07be60df20ee57f4b312679e74e793d7c9ed",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/mokattam/apartments/3-bedroom/": {
-   "hash": "fbecaf9b60b3c560091ca008b4a96e15bb444faf",
-   "lastmod": "2026-12-09"
+   "hash": "a8889e8d395a286386d27eababcdcad5501dd97a",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/mokattam/installments/": {
-   "hash": "fd9eee0eaea7c4d01258211b8ffc1d6a6ad034c8",
-   "lastmod": "2026-12-09"
+   "hash": "20030a5c9695b801517c634707835dce9a812462",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/sheikh-zayed/finished/": {
    "hash": "2b202d347520169df958d05e769db5b2aa901894",
@@ -1045,11 +1078,11 @@
    "lastmod": "2026-12-09"
   },
   "https://ascendrealestates.com/properties/apartments/": {
-   "hash": "ecd361ff3fd674ab80b69cc1433106432cfedad5",
+   "hash": "53a98e50cf741af3ca1f619dd8fe0068fa3f2499",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villas/": {
-   "hash": "dd5f9c7bfc1b43dfca1ed4c52ac32b95c38496a1",
+   "hash": "e0af10da998b6927d9f48320a677b1997e4ad445",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/chalets/": {
@@ -1057,19 +1090,19 @@
    "lastmod": "2026-12-09"
   },
   "https://ascendrealestates.com/properties/offices/": {
-   "hash": "311df21912b2caf401709d8dee7a5586fb5b4ee6",
+   "hash": "8a895ce421c18b01b40ff5b0c3e546e0b317308b",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/shops/": {
-   "hash": "34fe7bcc1e20667b57c81d371438af7dd9abbaf9",
-   "lastmod": "2026-12-09"
+   "hash": "b1862e38f3dd106644c74d0fd4a5e3dfc02f08f7",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/ready-to-move/": {
    "hash": "0f21f6236f1e4e59f2bb104285d3d47582a9f2a8",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/installments/": {
-   "hash": "700aa323d908205d7f12e8855a8c8b0c4c305796",
+   "hash": "6bfdc77edce6d2db1b1d3f3c37dbe93fe584e9a8",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/north-coast/ras-el-hekma/": {
@@ -1085,15 +1118,15 @@
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/developers/hyde-park/": {
-   "hash": "dc3691865b7cf897ac53eee06f173752a4755041",
-   "lastmod": "2026-12-09"
+   "hash": "9839c14d3f7d10f6ff3b7653a2718047dedb37e5",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/developers/modon/": {
    "hash": "2aff91236d60f8c484955bbc76c117ee561c6e7a",
    "lastmod": "2026-12-09"
   },
   "https://ascendrealestates.com/properties/developers/": {
-   "hash": "6127e7b4c54618f2e0a8a7908ab42aa4810e205c",
+   "hash": "8e49450e9f1738d83fd3eb603147e2763d38f9c8",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/about/": {
@@ -1117,7 +1150,7 @@
    "lastmod": "2026-12-09"
   },
   "https://ascendrealestates.com/en/properties/": {
-   "hash": "2e88a1c6590429ff94b8770b3f8cf5e3f70a3f8c",
+   "hash": "7bf2278837ba63cc78a6ee7e0891f3aacfb46ccc",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/en/properties/office-for-sale-new-cairo-cairo-business-park-55m-1792982871617.html": {
@@ -1165,24 +1198,24 @@
    "lastmod": "2026-12-09"
   },
   "https://ascendrealestates.com/en/properties/apartment-for-sale-new-cairo-hyde-park-new-cairo-123m-1796530000010.html": {
-   "hash": "60e8f7bf181a324fb4adf8910e320a5aa58fabdb",
-   "lastmod": "2026-12-09"
+   "hash": "2dd8f8a8d4745abd8b49f6a6cef73b270f9cb80d",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/en/properties/apartment-for-sale-new-cairo-hyde-park-new-cairo-70m-1796530000011.html": {
-   "hash": "45dceb2b939c782bdb72b393900dc4f10a6a3d9c",
-   "lastmod": "2026-12-09"
+   "hash": "bbc69628839342e86e68eb2e9fa545b2394dd69c",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/en/properties/villa-for-sale-new-cairo-hyde-park-new-cairo-327m-1796530000012.html": {
-   "hash": "b5387d1e64d37c75996d9a1f66813ac586c75355",
-   "lastmod": "2026-12-09"
+   "hash": "035b37c1e59633ee4caef86751a1e747bfdcd897",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/en/properties/apartment-for-sale-new-cairo-hyde-park-one-70m-1796530000013.html": {
-   "hash": "5f4d4770822cc562ade903d31e277dbc4c5aa1cc",
-   "lastmod": "2026-12-09"
+   "hash": "a84ed054d71fe42344672cee8d0cdec792c4b493",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/en/properties/townhouse-for-sale-new-cairo-hyde-park-one-196m-1796530000014.html": {
-   "hash": "065df8a47124a4da474e8d1b2cc17917e55691b1",
-   "lastmod": "2026-12-09"
+   "hash": "6bdf90d67e2ce2ee3f4b9de9b5d65b0bf983593c",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/en/properties/apartment-for-sale-new-cairo-palm-hills-new-cairo-70m-1796530000015.html": {
    "hash": "3f02a22234a37a4e767c1c63a8b4a5886cfe534a",
@@ -1369,7 +1402,7 @@
    "lastmod": "2026-12-09"
   },
   "https://ascendrealestates.com/en/properties/new-cairo/": {
-   "hash": "ee80913ee5ecdaeab9fc8e9513e698440dc9c7a8",
+   "hash": "4110f34f0d174c82b4f61fcac2b43808a66aac0d",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/en/properties/north-coast/": {
@@ -1413,12 +1446,12 @@
    "lastmod": "2026-12-09"
   },
   "https://ascendrealestates.com/en/properties/hyde-park-new-cairo/": {
-   "hash": "c56cada1b35909c7874180978545d5b76002b9f9",
-   "lastmod": "2026-12-09"
+   "hash": "76a096d039febc189a7296b18fc57a1395ce0aa9",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/en/properties/hyde-park-one/": {
-   "hash": "773759d606516c3b7c5a40b01f0a353a3732d881",
-   "lastmod": "2026-12-09"
+   "hash": "46cb37a83b2dbf41ee1f1547bff155dbadc95da8",
+   "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/en/properties/palm-hills-new-cairo/": {
    "hash": "b15db1c64934c53b1398a62301d4d42dcfa071d3",
@@ -1469,7 +1502,7 @@
    "lastmod": "2026-12-09"
   },
   "https://ascendrealestates.com/properties/ivilla-for-sale-new-cairo-mountain-view-creek-view-200m-1796870000001.html": {
-   "hash": "fe130be07e774e6fe6c71d5da268d3c503bbd5c6",
+   "hash": "73916ee8dd5f56f72f640d040388b9ecfb3670b5",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-sheikh-zayed-jirian-palm-hills-110m-1796870000002.html": {
@@ -1477,51 +1510,51 @@
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villa-for-sale-new-cairo-mountain-view-1-1-285m-1796870000003.html": {
-   "hash": "5a32a69206049a6128ca5e283b2ba0f6dce901a4",
+   "hash": "edc5ff49e6d35d949f8d1181221bf206aa9846e1",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/ivilla-for-sale-new-cairo-mountain-view-1-1-215m-1796870000004.html": {
-   "hash": "facbeec21ea9396d0ee27db2f1174e396610beb7",
+   "hash": "772f2bebcc1306a261789e4516dc8ebd40ff20a9",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-6th-of-october-mountain-view-icity-october-165m-1796870000005.html": {
-   "hash": "603e5b825e361072ae92491396e5044e2951c66a",
+   "hash": "1156c0e98f027ddbcad3513736a921c7062ffead",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villa-for-sale-6th-of-october-chillout-park-mountain-view-185m-1796870000006.html": {
-   "hash": "4970db3a1e868f5b2b42551d429c2947c2ba1c79",
+   "hash": "b0c6d0bf2077a188e825de97621172523156d1ee",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/townhouse-for-sale-6th-of-october-chillout-park-mountain-view-185m-1796870000007.html": {
-   "hash": "c5f96d0d67266713f1f78bb66375831be3bc9543",
+   "hash": "b1707352d259a944ac81f7596dc25e3182227d68",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/villa-for-sale-6th-of-october-chillout-park-mountain-view-290m-1796870000008.html": {
-   "hash": "0899f7c87a195a114b7368718ace377197d91df0",
+   "hash": "31aafed25413d4e90fdfe570e8947642721b5353",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-new-cairo-palm-hills-new-cairo-131m-1796870000009.html": {
-   "hash": "69fdfac9b99620f02a0083553218798d13d4b184",
+   "hash": "59d78f12eefd8b27c829c53b34dfc14bd4c45402",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-6th-of-october-badya-palm-hills-155m-1796870000010.html": {
-   "hash": "c4e6b349939ed2864faaec341f6bf230a1e719ef",
+   "hash": "404c4828bc70ea434a35f53b4b12eb6864d220fd",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-6th-of-october-badya-palm-hills-125m-1796870000011.html": {
-   "hash": "f166dfcdc2e707b0991e51ee716daa8aac93a1e9",
+   "hash": "39e20603d4e7132422de289c11ba3411d1cd9a9e",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/townhouse-for-sale-6th-of-october-badya-palm-hills-194m-1796870000012.html": {
-   "hash": "eeae473c0166e63c5818a7b86291d5c1a058d5be",
+   "hash": "386ee4589adedfbc0d1a999f7107bc5569fc991c",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-6th-of-october-badya-palm-hills-70m-1796870000013.html": {
-   "hash": "40b4bd02d13ed1ee56e500edfc5a5871b51afb31",
+   "hash": "0bb4ec976df6fd18a66b96e52d7b13db6edbf206",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/townhouse-for-sale-6th-of-october-px-palm-hills-212m-1796870000014.html": {
-   "hash": "3dc20c3570b47bb36d4b38915a367d751a03c121",
+   "hash": "6856340bd919e9caa590c4a4abbe692f6307487f",
    "lastmod": "2026-12-10"
   },
   "https://ascendrealestates.com/properties/6th-of-october/apartments/1-bedroom/": {
@@ -1554,6 +1587,66 @@
   },
   "https://ascendrealestates.com/en/properties/apartment-for-sale-new-cairo-palm-hills-new-cairo-131m-1796870000009.html": {
    "hash": "8c34fa32b950763b35b4cbd4433ac6ed2886fe54",
+   "lastmod": "2026-12-10"
+  },
+  "https://ascendrealestates.com/properties/office-for-sale-mokattam-the-one-mall-mokattam-75m-1796880000001.html": {
+   "hash": "76d799147be3f27d4ffaca93a4dddb2f24442d9a",
+   "lastmod": "2026-12-10"
+  },
+  "https://ascendrealestates.com/properties/office-for-sale-mokattam-the-one-mall-mokattam-149m-1796880000002.html": {
+   "hash": "f50cd69c4899cfcdc38d54f9752ddd56e7cbaa7e",
+   "lastmod": "2026-12-10"
+  },
+  "https://ascendrealestates.com/properties/shop-for-sale-mokattam-the-one-mall-mokattam-77m-1796880000003.html": {
+   "hash": "a87fef99592eef296e92c2e2dadf3d3910d4bd85",
+   "lastmod": "2026-12-10"
+  },
+  "https://ascendrealestates.com/properties/shop-for-sale-mokattam-the-one-mall-mokattam-43m-1796880000004.html": {
+   "hash": "2c66c9abafc32219017889a31a866dff8b5b4df6",
+   "lastmod": "2026-12-10"
+  },
+  "https://ascendrealestates.com/properties/shop-for-sale-mokattam-the-one-mall-mokattam-43m-1796880000005.html": {
+   "hash": "2c35c39e184f9494d2023581f1adf7f595f65eed",
+   "lastmod": "2026-12-10"
+  },
+  "https://ascendrealestates.com/properties/shop-for-sale-mokattam-the-one-mall-mokattam-79m-1796880000006.html": {
+   "hash": "cadc9e01c4261fed42db208c0a8e2c0ebea31938",
+   "lastmod": "2026-12-10"
+  },
+  "https://ascendrealestates.com/properties/apartment-for-sale-mokattam-the-novelist-165m-1796880000007.html": {
+   "hash": "dcfd0cce4c0a1b2fa92e5b793526ab975360813d",
+   "lastmod": "2026-12-10"
+  },
+  "https://ascendrealestates.com/properties/studio-for-sale-mokattam-the-novelist-68m-1796880000008.html": {
+   "hash": "985f2ca6fbd1649f5634c215137d09291d9756d2",
+   "lastmod": "2026-12-10"
+  },
+  "https://ascendrealestates.com/properties/twin-house-for-sale-new-cairo-hyde-park-one-218m-1796880000009.html": {
+   "hash": "fc11633013a661d045575c125bc4ef22a586838c",
+   "lastmod": "2026-12-10"
+  },
+  "https://ascendrealestates.com/properties/villa-for-sale-new-cairo-hyde-park-one-220m-1796880000010.html": {
+   "hash": "40f8e82cbacd755b0b82c6394410bccd446cd642",
+   "lastmod": "2026-12-10"
+  },
+  "https://ascendrealestates.com/properties/clinic-for-sale-new-cairo-hyde-park-new-cairo-40m-1796880000011.html": {
+   "hash": "25de7761dabff84c4046f40e2691e3176aa66ca0",
+   "lastmod": "2026-12-10"
+  },
+  "https://ascendrealestates.com/properties/mokattam/offices/": {
+   "hash": "dd7353ee28a259449199982466175c27842c61ba",
+   "lastmod": "2026-12-10"
+  },
+  "https://ascendrealestates.com/en/properties/twin-house-for-sale-new-cairo-hyde-park-one-218m-1796880000009.html": {
+   "hash": "3650e0baf8328910096eff8948d633ae2dcdd8cf",
+   "lastmod": "2026-12-10"
+  },
+  "https://ascendrealestates.com/en/properties/villa-for-sale-new-cairo-hyde-park-one-220m-1796880000010.html": {
+   "hash": "74a41767953b3143034e32ede3038c948f138f36",
+   "lastmod": "2026-12-10"
+  },
+  "https://ascendrealestates.com/en/properties/clinic-for-sale-new-cairo-hyde-park-new-cairo-40m-1796880000011.html": {
+   "hash": "b1f1821e4e8e83edad5ce343f71b51f58cecc52f",
    "lastmod": "2026-12-10"
   }
  },
