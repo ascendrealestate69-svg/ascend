@@ -59,7 +59,7 @@ const daysAgo = (d) => (Date.parse(today) - Date.parse(d)) / 864e5;
 // Inventory gate: a category, filter or developer page needs at least this many listings to be indexed and listed in a sitemap.
 const MIN_INDEX = 3;
 // English pages are indexed only for areas with foreign / Gulf investment demand; the rest stay reachable as noindex,follow.
-const EN_INDEX_AREAS = new Set(['north-coast', 'new-cairo', 'sheikh-zayed', 'new-capital']);
+const EN_INDEX_AREAS = new Set(['north-coast', 'new-cairo', 'sheikh-zayed', 'new-capital', '6th-of-october', 'mostakbal-city']);
 
 // ---------- local copies of developer-hosted photos (fetched once in CI, compressed to WebP) ----------
 const EXT_IMG = new Map();
