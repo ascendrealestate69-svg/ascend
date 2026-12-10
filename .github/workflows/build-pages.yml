@@ -6,6 +6,7 @@ on:
     paths:
       - properties.json
       - scripts/build-pages.mjs
+      - content/**
       - .github/workflows/build-pages.yml
       - index.html
       - tailwind.config.cjs

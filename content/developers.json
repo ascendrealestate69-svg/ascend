@@ -1,0 +1,1066 @@
+{
+  "_comment": "Editorial content for /properties/developers/<slug>/ and /en/properties/developers/<slug>/. Facts only from the developer's official channels or established news sources, listed in sources. No number or date unless it is sourced. Prices, unit counts and project tables are generated from properties.json. Placeholders: {year} {count} {min} {max} {kinds}.",
+  "mountain-view": {
+    "nameAr": "ماونتن فيو",
+    "nameEn": "Mountain View",
+    "foundingDate": "2005",
+    "parentEn": "DMG (Dar Al Mimar Group)",
+    "hqEn": "New Cairo",
+    "sources": [
+      [
+        "Wikipedia – Amr Soliman",
+        "https://en.wikipedia.org/wiki/Amr_Soliman"
+      ],
+      [
+        "Wikipedia – Mountain View (Egypt)",
+        "https://en.wikipedia.org/wiki/Mountain_View_(Egypt)"
+      ],
+      [
+        "Forbes Middle East – Amr Soliman, Real Estate Leaders 2026",
+        "https://www.forbesmiddleeast.com/lists/most-impactful-real-estate-leaders-2026/amr-soliman/"
+      ]
+    ],
+    "ar": {
+      "h1": "مشروعات شركة ماونتن فيو – شقق وفيلات للبيع بالتقسيط {year}",
+      "title": "مشروعات ماونتن فيو {year} – أسعار وشقق وفيلات بالتقسيط",
+      "desc": "كل اللي محتاج تعرفه عن شركة ماونتن فيو للتطوير العقاري: تاريخها ومشروعاتها في التجمع وأكتوبر ومستقبل سيتي والساحل، و{count} وحدة متاحة عندنا تبدأ من {min} جنيه.",
+      "short": "مطور مصري اتأسس في 2005 على يد م. عمرو سليمان، ومشروعاته في شرق وغرب القاهرة والساحل الشمالي.",
+      "founded": "2005",
+      "parent": "خرجت من مجموعة دار المعمار DMG اللي أسسها م. عمرو سليمان في 1989",
+      "hq": "القاهرة الجديدة",
+      "intro": "ماونتن فيو من أكبر شركات التطوير العقاري الخاصة في مصر، واسمها مرتبط بالكمبوندات اللي فيها مساحات خضراء ولاجونات وفيلات بالطابع الأمريكي زي الـ iVilla. في الصفحة دي هتلاقي نبذة عن الشركة وتاريخها وأهم مشروعاتها، وتحتها كل وحدات ماونتن فيو المتاحة للبيع عندنا دلوقتي ({count} وحدة) بأسعار تبدأ من {min} جنيه وأنظمة تقسيط من المطور مباشرة.",
+      "sections": [
+        {
+          "h": "نبذة عن شركة ماونتن فيو للتطوير العقاري",
+          "p": [
+            "ماونتن فيو شركة مساهمة مصرية متخصصة في التطوير والاستثمار العقاري، أسسها المهندس عمرو سليمان سنة 2005. الشركة طالعة من خبرة مجموعة دار المعمار (DMG) اللي بدأها نفس المؤسس في 1989 كشركة تصميم وديكور، وبعدين كبرت لتصميم معماري ومقاولات قبل ما تتحول للتطوير العقاري.",
+            "الفكرة اللي ماونتن فيو معروفة بيها هي إن الكمبوند يكون مجتمع متكامل حوالين المساحات المفتوحة: وديان خضراء، بحيرات، ممرات مشي، ونوادي جوه المشروع. ومن أشهر منتجاتها الـ iVilla، وهي وحدة بتجمع بين خصوصية الفيلا (جاردن أو روف) وسعر أقرب للشقة."
+          ]
+        },
+        {
+          "h": "تاريخ ماونتن فيو وحجم أعمالها",
+          "p": [
+            "الشركة بدأت بمشروعات سكنية صغيرة نسبيًا، وبعدين اتجهت لمدن ومشروعات كبيرة بمراحل كتير زي آي سيتي في التجمع وأكتوبر وأليفا في مستقبل سيتي. ومؤسسها عضو في اللجنة الاستشارية لرئيس الوزراء للتنمية العمرانية والتصدير العقاري.",
+            "حسب فوربس الشرق الأوسط (قائمة 2026)، ماونتن فيو خلّصت مشروعات بقيمة حوالي 10 مليار دولار وعندها حوالي 20 مليار دولار تحت الإنشاء، ومخزون أراضي أكبر من 6,000 فدان في مصر والسعودية، يعني الشركة بقت بتشتغل كمان في السوق السعودي."
+          ]
+        },
+        {
+          "h": "أهم مشروعات ماونتن فيو في مصر",
+          "p": [
+            "محفظة ماونتن فيو موزعة على شرق القاهرة وغربها والساحل الشمالي والعين السخنة. في **التجمع الخامس**: [ماونتن فيو 1.1](/properties/mountain-view-1-1/) و[كريك فيو](/properties/mountain-view-creek-view/) و[آي سيتي نيو كايرو](/properties/mountain-view-icity/)، وفي **مستقبل سيتي**: [أليفا](/properties/aliva-mountain-view/).",
+            "في **6 أكتوبر**: [آي سيتي أكتوبر (MV Park)](/properties/mountain-view-icity-october/) و[تشيل أوت بارك](/properties/chillout-park-mountain-view/) و[ماونتن فيو 4](/properties/mountain-view-4/)، وفي **العاصمة الإدارية**: [جراند فاليز](/properties/grand-valleys-mountain-view/)، وفي **الشيخ زايد الجديدة** مشاركة في مدينة [جريان](/properties/jirian-mountain-view/). وعلى **الساحل الشمالي**: [ماونتن فيو رأس الحكمة](/properties/mountain-view-ras-el-hekma/) و[هوتيل إنديجو](/properties/hotel-indigo-mountain-view/) و[كريستا](/properties/crysta-mountain-view/) في سيدي عبد الرحمن."
+          ]
+        },
+        {
+          "h": "مشروعات ماونتن فيو اللي اتسلمت والمشروعات الحالية",
+          "p": [
+            "من المشروعات اللي اتسلمت والناس ساكنة فيها: ماونتن فيو هايد بارك في التجمع، والمراحل الأولى من تشيل أوت بارك في أكتوبر، وماونتن فيو 4 وماونتن فيو 1.1 اللي فيهم وحدات استلام فوري معروضة عندنا. والمراحل الجديدة في كريك فيو وأليفا وآي سيتي أكتوبر وجراند فاليز وكريستا لسه تحت الإنشاء وبتتباع بأنظمة تقسيط طويلة.",
+            "لو بتفاضل بين استلام فوري وتحت الإنشاء: الاستلام الفوري سعره أعلى غالبًا لكنه بيوفّر عليك سنين الانتظار، والتحت الإنشاء بيديك مقدم أقل وقسط أخف. الجدول تحت بيوضح الفرق في السعر بين مشروعات ماونتن فيو المتاحة عندنا."
+          ]
+        },
+        {
+          "h": "أنظمة السداد في مشروعات ماونتن فيو",
+          "p": [
+            "أغلب طروحات ماونتن فيو الجديدة بتبدأ بمقدم بسيط وأقساط على سنين طويلة حسب المرحلة، وفيه عروض بمقدم 5% في مراحل زي كريك فيو. الأرقام الحقيقية لكل وحدة مكتوبة في صفحتها، والجدول اللي تحت بيلخص أقل سعر في كل مشروع من الوحدات اللي عندنا."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مين صاحب شركة ماونتن فيو؟",
+          "a": "مؤسس ورئيس مجلس إدارة ماونتن فيو هو المهندس عمرو سليمان، وهو اللي أسس قبلها مجموعة دار المعمار DMG في 1989، وأسس ماونتن فيو في 2005."
+        },
+        {
+          "q": "هل ماونتن فيو شركة كويسة في التسليم؟",
+          "a": "ماونتن فيو عندها مشروعات متسلمة ومسكونة زي ماونتن فيو هايد بارك وماونتن فيو 4 وماونتن فيو 1.1 والمراحل الأولى من تشيل أوت بارك، لكن كل مرحلة ليها ميعاد تسليم خاص بيها في العقد. اسأل دايمًا عن ميعاد تسليم المرحلة نفسها."
+        },
+        {
+          "q": "يعني إيه iVilla في ماونتن فيو؟",
+          "a": "الـ iVilla وحدة في عمارة صغيرة بتاخد مميزات الفيلا: الأرضي بجاردن (iVilla Garden)، والأخير بروف (iVilla Roof)، وفيه موديلات Sky Garden. سعرها أقل من الفيلا المستقلة وبتديك مساحة خارجية خاصة."
+        },
+        {
+          "q": "فيه وحدات ماونتن فيو استلام فوري؟",
+          "a": "أيوه، فيه فيلات وتاون هاوس استلام فوري في ماونتن فيو 1.1 وماونتن فيو 4 وآي سيتي أكتوبر حسب المتاح وقت التحديث. افتح صفحة كل مشروع وشوف الوحدات المكتوب عليها استلام فوري."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Mountain View Developments – Projects and Units for Sale in Egypt",
+      "title": "Mountain View Egypt {year} – Projects, Prices & Units for Sale",
+      "desc": "Mountain View developer profile: history, delivered and current projects in New Cairo, October, Mostakbal City and the North Coast, plus {count} units for sale from EGP {min}.",
+      "short": "Egyptian developer founded in 2005 by Amr Soliman, known for green, lagoon-centred compounds and the iVilla.",
+      "founded": "2005",
+      "parent": "Grew out of DMG (Dar Al Mimar Group), founded by Amr Soliman in 1989",
+      "hq": "New Cairo",
+      "intro": "Mountain View is one of Egypt's largest private developers, best known for compounds planned around green valleys and lagoons and for the iVilla, a villa-style unit in a low-rise building. This page covers who the company is, what it has delivered and what it is building now, followed by the {count} Mountain View units we currently list, starting from EGP {min} with developer installment plans.",
+      "sections": [
+        {
+          "h": "Who is Mountain View?",
+          "p": [
+            "Engineer Amr Soliman set up Mountain View for Development and Real Estate Investment in 2005. It builds on Dar Al Mimar Group (DMG), the architecture and interiors firm he started in 1989 that later added design and contracting before moving into development.",
+            "The company's signature is the community built around open space: valleys, lakes, walking trails and clubhouses inside the compound. Its iVilla product gives buyers a private garden or roof terrace at a price closer to an apartment than a standalone villa."
+          ]
+        },
+        {
+          "h": "Scale and track record",
+          "p": [
+            "Mountain View started with smaller residential schemes and moved on to large multi-phase communities such as iCity in New Cairo and October and Aliva in Mostakbal City. Forbes Middle East's 2026 list credits the company with about $10 billion of completed projects, around $20 billion under construction and a land bank of more than 6,000 acres across Egypt and Saudi Arabia, where it has also started developing.",
+            "Delivered and lived-in communities include Mountain View Hyde Park in New Cairo, the first phases of Chillout Park in 6th of October, Mountain View 4 and Mountain View 1.1, several of which still have ready-to-move units in our listings."
+          ]
+        },
+        {
+          "h": "Mountain View projects by area",
+          "p": [
+            "East Cairo: [Mountain View 1.1](/en/properties/mountain-view-1-1/), [Creek View](/en/properties/mountain-view-creek-view/) and [iCity New Cairo](/en/properties/mountain-view-icity/) in the Fifth Settlement, and [Aliva](/en/properties/aliva-mountain-view/) in Mostakbal City. New Capital: [Grand Valleys](/en/properties/grand-valleys-mountain-view/).",
+            "West Cairo: [iCity October (MV Park)](/en/properties/mountain-view-icity-october/), [Chillout Park](/en/properties/chillout-park-mountain-view/), [Mountain View 4](/en/properties/mountain-view-4/) and a share of the [Jirian](/en/properties/jirian-mountain-view/) city in New Sheikh Zayed. North Coast: [Mountain View Ras El Hekma](/en/properties/mountain-view-ras-el-hekma/), [Hotel Indigo Residences](/en/properties/hotel-indigo-mountain-view/) and [Crysta](/en/properties/crysta-mountain-view/) in Sidi Abdel Rahman."
+          ]
+        },
+        {
+          "h": "Buying from Mountain View: what to expect",
+          "p": [
+            "New launches usually come with a low down payment and long installment plans that vary by phase, such as 5% down in Creek View. Ready-to-move units cost more but save years of waiting; off-plan units spread the cost. The table below compares the lowest prices we have in each Mountain View project, and each unit page carries its own payment plan."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who owns Mountain View Egypt?",
+          "a": "Mountain View was founded in 2005 by engineer Amr Soliman, its founder and chairman, who had earlier founded Dar Al Mimar Group (DMG) in 1989."
+        },
+        {
+          "q": "Has Mountain View delivered projects?",
+          "a": "Yes. Mountain View Hyde Park, Mountain View 4, Mountain View 1.1 and the first phases of Chillout Park are delivered and inhabited. Each new phase has its own contractual delivery date, so always check the date for the phase you buy in."
+        },
+        {
+          "q": "What is a Mountain View iVilla?",
+          "a": "An iVilla is a unit in a small building designed to feel like a villa: ground-floor units come with a garden and top-floor units with a roof terrace. It costs less than a standalone villa while keeping private outdoor space."
+        }
+      ]
+    }
+  },
+  "palm-hills": {
+    "nameAr": "بالم هيلز للتعمير",
+    "nameEn": "Palm Hills Developments",
+    "foundingDate": "2005",
+    "parentEn": "Mansour & Maghraby Investment and Development (MMID)",
+    "hqEn": "Smart Village, Giza",
+    "sources": [
+      [
+        "Forbes Middle East – Palm Hills Developments",
+        "https://www.forbesmiddleeast.com/lists/top-real-estate-developers-in-mena/palm-hills-developments/"
+      ],
+      [
+        "Oxford Business Group – Palm Hills Developments",
+        "https://oxfordbusinessgroup.com/reports/egypt/2016-report/economy/palm-hills-developments-real-estate"
+      ],
+      [
+        "Zawya – Palm Hills Development Company SAE (EGX: PHDC)",
+        "https://www.zawya.com/company/4298044016/palm-hills"
+      ]
+    ],
+    "ar": {
+      "h1": "مشروعات بالم هيلز للتعمير – شقق وفيلات وشاليهات للبيع {year}",
+      "title": "مشروعات بالم هيلز {year} – أسعار الشقق والفيلات بالتقسيط",
+      "desc": "تعرف على شركة بالم هيلز للتعمير: تاريخها ومشروعاتها في أكتوبر والتجمع والعاصمة والساحل والإسكندرية، و{count} وحدة بالم هيلز متاحة عندنا تبدأ من {min} جنيه.",
+      "short": "شركة مقيدة في البورصة المصرية أسستها مجموعة منصور والمغربي، ومشروعاتها في غرب وشرق القاهرة والساحل والإسكندرية.",
+      "founded": "2005 (وبداياتها ترجع لـ 1997)",
+      "parent": "مجموعة منصور والمغربي للاستثمار والتنمية (MMID) – أكبر مساهم",
+      "hq": "القرية الذكية، طريق مصر إسكندرية الصحراوي",
+      "intro": "بالم هيلز للتعمير من أقدم وأكبر شركات التطوير العقاري المقيدة في البورصة المصرية، ومشروعاتها منتشرة من غرب القاهرة لشرقها والساحل الشمالي والإسكندرية. هنا هتعرف تاريخ الشركة وأهم مشروعاتها اللي اتسلمت واللي شغالة دلوقتي، وتحت كل وحدات بالم هيلز المتاحة للبيع عندنا ({count} وحدة) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن شركة بالم هيلز للتعمير",
+          "p": [
+            "بالم هيلز للتعمير (Palm Hills Developments) شركة مساهمة مصرية بداياتها ترجع لسنة 1997، واتأسست بشكلها الحالي سنة 2005 على يد مجموعة منصور والمغربي للاستثمار والتنمية (MMID)، اللي فضلت أكبر مساهم فيها. ورئيس مجلس الإدارة والرئيس التنفيذي للمجموعة هو ياسين منصور.",
+            "الشركة مقيدة في البورصة المصرية تحت الرمز PHDC، ومقرها في القرية الذكية على طريق مصر إسكندرية الصحراوي. وشغلها بيغطي الكمبوندات السكنية والمنتجعات الساحلية والمشروعات التجارية والنوادي والفنادق."
+          ]
+        },
+        {
+          "h": "تاريخ بالم هيلز وأهم المشروعات اللي اتسلمت",
+          "p": [
+            "أول وأشهر مشروع للشركة هو بالم هيلز أكتوبر، المجتمع السكني اللي بقى اسم معروف في غرب القاهرة ومعاه نادي The Palm Club. وبعده جت مشروعات زي بالم هيلز القطامية في شرق القاهرة، وهاسيندا باي على الساحل الشمالي، وجولف فيوز وبالم باركس في أكتوبر.",
+            "المشروعات دي متسلمة ومسكونة من سنين، وده سبب إن بالم هيلز بتعتبر من الأسماء اللي ليها سجل تسليم طويل في السوق المصري."
+          ]
+        },
+        {
+          "h": "مشروعات بالم هيلز الحالية",
+          "p": [
+            "في **غرب القاهرة**: [بادية](/properties/badya-palm-hills/) على طريق الواحات، و[PX](/properties/px-palm-hills/) جوه بالم هيلز أكتوبر، ومشاركة في مدينة [جريان](/properties/jirian-palm-hills/) في الشيخ زايد الجديدة.",
+            "في **شرق القاهرة**: [بالم هيلز نيو كايرو](/properties/palm-hills-new-cairo/) وامتدادها [97 هيلز](/properties/97-hills/) على الدائري الأوسطي، و[كابيتال جاردنز](/properties/capital-gardens/) في مستقبل سيتي، و[فيلدج دي لا كابيتال](/properties/village-de-la-capitale/) في العاصمة الإدارية.",
+            "وعلى **الساحل الشمالي**: عائلة مشروعات هاسيندا: [هاسيندا رأس الحكمة](/properties/hacienda-ras-el-hekma/) و[هاسيندا ووترز](/properties/hacienda-waters/) و[هاسيندا بلو](/properties/hacienda-blue/). وفي **الإسكندرية**: [بالم هيلز الإسكندرية](/properties/palm-hills-alexandria/) في سموحة الجديدة."
+          ]
+        },
+        {
+          "h": "أنظمة السداد في مشروعات بالم هيلز",
+          "p": [
+            "بالم هيلز معروفة بخطط سداد طويلة في الطروحات الجديدة، وفيه مراحل في بادية وهاسيندا ووترز بتوصل لـ 12 سنة بمقدمات صغيرة جدًا. الوحدات الجاهزة أو القريبة من التسليم بيبقى مقدمها أعلى ومدتها أقصر. الأرقام الدقيقة لكل وحدة مكتوبة في صفحتها، والجدول تحت بيقارن أقل سعر في كل مشروع."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مين صاحب شركة بالم هيلز؟",
+          "a": "بالم هيلز شركة مقيدة في البورصة المصرية، وأكبر مساهم فيها مجموعة منصور والمغربي للاستثمار والتنمية (MMID) اللي أسستها، ورئيس مجلس الإدارة والرئيس التنفيذي للمجموعة هو ياسين منصور."
+        },
+        {
+          "q": "إيه أشهر مشروعات بالم هيلز اللي اتسلمت؟",
+          "a": "بالم هيلز أكتوبر ونادي The Palm Club وبالم هيلز القطامية وهاسيندا باي على الساحل الشمالي وجولف فيوز وبالم باركس في أكتوبر، وكلها مشروعات مسكونة."
+        },
+        {
+          "q": "هل بالم هيلز مقيدة في البورصة؟",
+          "a": "أيوه، بالم هيلز للتعمير مقيدة في البورصة المصرية تحت الرمز PHDC."
+        },
+        {
+          "q": "أطول تقسيط في بالم هيلز كام سنة؟",
+          "a": "في بعض الطروحات زي بادية وهاسيندا ووترز التقسيط بيوصل لـ 12 سنة حسب العروض المتاحة عندنا. المدة بتختلف حسب المرحلة ونوع الوحدة."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Palm Hills Developments – Projects and Units for Sale",
+      "title": "Palm Hills Developments {year} – Projects, Prices & Units",
+      "desc": "Palm Hills Developments profile: EGX-listed developer behind Palm Hills October, Badya, Hacienda and Palm Hills New Cairo. {count} units for sale from EGP {min}.",
+      "short": "EGX-listed developer founded by the Mansour & Maghraby group, active in West and East Cairo, the North Coast and Alexandria.",
+      "founded": "2005 (roots go back to 1997)",
+      "parent": "Mansour & Maghraby Investment and Development (MMID), its largest shareholder",
+      "hq": "Smart Village, Cairo–Alexandria Desert Road",
+      "intro": "Palm Hills Developments is one of the longest-established developers on the Egyptian Exchange, with communities from West Cairo to East Cairo, the North Coast and Alexandria. Below is a short profile of the company, its delivered and current projects, and the {count} Palm Hills units we list, starting from EGP {min}.",
+      "sections": [
+        {
+          "h": "Company profile",
+          "p": [
+            "Palm Hills traces its roots to 1997 and was incorporated in its current form in 2005 by Mansour & Maghraby Investment and Development (MMID), which remains its largest shareholder. Yasseen Mansour is chairman and group CEO. The company trades on the Egyptian Exchange as PHDC and is headquartered in Smart Village on the Cairo–Alexandria Desert Road.",
+            "Its business spans residential compounds, coastal resorts, commercial projects, clubs and hospitality."
+          ]
+        },
+        {
+          "h": "Delivered communities",
+          "p": [
+            "Palm Hills October, with The Palm Club, was the company's first and best-known community. It was followed by Palm Hills Katameya in East Cairo, Hacienda Bay on the North Coast, and Golf Views and Palm Parks in 6th of October. All are delivered and inhabited, giving the company one of the longest delivery records in the market."
+          ]
+        },
+        {
+          "h": "Current projects",
+          "p": [
+            "West Cairo: [Badya](/en/properties/badya-palm-hills/) on the Wahat Road, [PX](/en/properties/px-palm-hills/) inside Palm Hills October and a share of [Jirian](/en/properties/jirian-palm-hills/) in New Sheikh Zayed. East Cairo: [Palm Hills New Cairo](/en/properties/palm-hills-new-cairo/) and its extension [97 Hills](/en/properties/97-hills/), [Capital Gardens](/en/properties/capital-gardens/) in Mostakbal City and [Village de la Capitale](/en/properties/village-de-la-capitale/) in the New Capital.",
+            "North Coast: the Hacienda family – [Hacienda Ras El Hekma](/en/properties/hacienda-ras-el-hekma/), [Hacienda Waters](/en/properties/hacienda-waters/) and [Hacienda Blue](/en/properties/hacienda-blue/). Alexandria: [Palm Hills Alexandria](/en/properties/palm-hills-alexandria/) in New Smouha."
+          ]
+        },
+        {
+          "h": "Payment plans",
+          "p": [
+            "New Palm Hills launches often run to long plans, and some phases of Badya and Hacienda Waters in our listings stretch to 12 years with very small down payments. Units close to delivery ask for more upfront. Each unit page has its own numbers, and the table below compares starting prices by project."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who owns Palm Hills Developments?",
+          "a": "Palm Hills is listed on the Egyptian Exchange. Its founder and largest shareholder is Mansour & Maghraby Investment and Development (MMID), and Yasseen Mansour is chairman and group CEO."
+        },
+        {
+          "q": "Is Palm Hills listed on the stock exchange?",
+          "a": "Yes, Palm Hills Developments trades on the Egyptian Exchange under the ticker PHDC."
+        },
+        {
+          "q": "Which Palm Hills projects are already delivered?",
+          "a": "Palm Hills October and The Palm Club, Palm Hills Katameya, Hacienda Bay on the North Coast, and Golf Views and Palm Parks in 6th of October are all delivered communities."
+        }
+      ]
+    }
+  },
+  "hyde-park": {
+    "nameAr": "هايد بارك للتطوير العقاري",
+    "nameEn": "Hyde Park Developments",
+    "hqEn": "North 90th Street, New Cairo",
+    "website": "https://www.hydeparkdevelopments.com/",
+    "sources": [
+      [
+        "Hyde Park Developments – الموقع الرسمي",
+        "https://www.hydeparkdevelopments.com/"
+      ],
+      [
+        "CB Insights – Hyde Park Developments",
+        "https://www.cbinsights.com/company/hyde-park-developments"
+      ],
+      [
+        "MarketScreener – Amro Sheta, Chairman",
+        "https://in.marketscreener.com/insider/AMRO-ABDUL-RAHMAN-NABIL-SHETA-A0RCDC/"
+      ]
+    ],
+    "ar": {
+      "h1": "مشروعات هايد بارك للتطوير العقاري – شقق وفيلات للبيع في التجمع",
+      "title": "مشروعات هايد بارك {year} – أسعار هايد بارك التجمع بالتقسيط",
+      "desc": "نبذة عن شركة هايد بارك للتطوير العقاري ومشروعها الأشهر هايد بارك نيو كايرو والأرض الجديدة هايد بارك وان، و{count} وحدة متاحة عندنا تبدأ من {min} جنيه.",
+      "short": "مطور مصري مشروعه الأشهر هايد بارك نيو كايرو على التسعين الجنوبي، ومقره في التجمع الخامس.",
+      "parent": "شركة مصرية خاصة، ومن المساهمين فيها البنك العقاري المصري العربي",
+      "hq": "شارع التسعين الشمالي، التجمع الخامس",
+      "intro": "هايد بارك للتطوير العقاري اسمها مرتبط بمشروع واحد كبير بقى من علامات التجمع الخامس: هايد بارك نيو كايرو بالبارك المركزي بتاعه. في الصفحة دي نبذة عن الشركة ومشروعاتها، وتحتها وحدات هايد بارك المتاحة عندنا ({count} وحدة) بأسعار تبدأ من {min} جنيه، من شقق قريبة من الاستلام لحد فيلات في الأرض الجديدة هايد بارك وان.",
+      "sections": [
+        {
+          "h": "نبذة عن شركة هايد بارك",
+          "p": [
+            "هايد بارك للتطوير العقاري (Hyde Park Developments) شركة مصرية بتطوّر مشروعات سكنية وتجارية وترفيهية متكاملة، ومقرها على شارع التسعين الشمالي في التجمع الخامس. رئيس مجلس الإدارة هو عمرو شيتا، ومن المساهمين في الشركة البنك العقاري المصري العربي.",
+            "الشركة اختارت إنها تركز على مشروعات كبيرة بمراحل كتير بدل ما توزع شغلها على مشروعات صغيرة، وده خلّى هايد بارك نيو كايرو من أكبر الكمبوندات الخاصة في القاهرة الجديدة."
+          ]
+        },
+        {
+          "h": "هايد بارك نيو كايرو: المشروع الأشهر",
+          "p": [
+            "[هايد بارك نيو كايرو](/properties/hyde-park-new-cairo/) في قلب التجمع الخامس على التسعين الجنوبي والدائري الأوسطي، وفكرته الأساسية بارك مركزي ضخم ومساحات خضراء حواليه شقق وتاون هاوس وتوين هاوس وفيلات، ومعاهم خدمات تعليمية وتجارية ورياضية. ومراحل كتير منه متسلمة ومسكونة، ومراحل زي Hyde Park Greens قربت تتسلم.",
+            "وجنبه منطقة أعمال (Hyde Park Business District) فيها مكاتب ومحلات وعيادات."
+          ]
+        },
+        {
+          "h": "هايد بارك وان: الأرض الجديدة",
+          "p": [
+            "[هايد بارك وان](/properties/hyde-park-one/) هو أحدث طرح للشركة على أرض جديدة تابعة لهايد بارك نيو كايرو على التسعين الجنوبي، وفيه شقق وتاون هاوس وتوين هاوس وفيلات مستقلة بمقدم 5% وتقسيط لحد 8 سنين حسب العروض اللي عندنا. اللي عايز اسم هايد بارك والمجتمع اللي اتعمل حواليه، بس بسعر طرح جديد، هيلاقي هايد بارك وان مناسب."
+          ]
+        },
+        {
+          "h": "مشروعات تانية للشركة",
+          "p": [
+            "غير التجمع، هايد بارك عندها مشروعات في 6 أكتوبر وعلى الساحل الشمالي. إحنا هنا بنعرض بس الوحدات اللي عندنا عرض سعر رسمي ليها، وكلها حاليًا في هايد بارك نيو كايرو وهايد بارك وان."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مين صاحب شركة هايد بارك؟",
+          "a": "هايد بارك للتطوير العقاري شركة مصرية خاصة، رئيس مجلس إدارتها عمرو شيتا، ومن المساهمين فيها البنك العقاري المصري العربي."
+        },
+        {
+          "q": "إيه الفرق بين هايد بارك نيو كايرو وهايد بارك وان؟",
+          "a": "هايد بارك نيو كايرو هو المشروع الأصلي اللي مراحل كتير منه متسلمة. هايد بارك وان طرح جديد على أرض تابعة للمشروع على التسعين الجنوبي، والوحدات فيه تحت الإنشاء بأسعار وأنظمة سداد طرح جديد."
+        },
+        {
+          "q": "هل هايد بارك سلّمت مشروعات قبل كده؟",
+          "a": "أيوه، مراحل كتير من هايد بارك نيو كايرو متسلمة والناس ساكنة فيها من سنين، وفيه وحدات عندنا في مرحلة قربت تتسلم."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Hyde Park Developments – Projects and Units for Sale in New Cairo",
+      "title": "Hyde Park Developments {year} – Hyde Park New Cairo Prices",
+      "desc": "Profile of Hyde Park Developments, the company behind Hyde Park New Cairo and the new Hyde Park One, with {count} units for sale from EGP {min}.",
+      "short": "Egyptian developer behind Hyde Park New Cairo on South 90th Street, headquartered in New Cairo.",
+      "parent": "Private Egyptian company; shareholders include the Egyptian Arab Land Bank",
+      "hq": "North 90th Street, New Cairo",
+      "intro": "Hyde Park Developments is best known for one large community that has become a New Cairo landmark: Hyde Park New Cairo and its central park. Here is a short profile of the company and its projects, followed by the {count} Hyde Park units we list, from near-delivery apartments to villas in the new Hyde Park One land, starting from EGP {min}.",
+      "sections": [
+        {
+          "h": "About the company",
+          "p": [
+            "Hyde Park Developments builds integrated residential, commercial and leisure projects and is headquartered on North 90th Street in New Cairo. Its chairman is Amro Sheta, and its shareholders include the Egyptian Arab Land Bank.",
+            "Rather than spreading across many small schemes, the company has concentrated on large, multi-phase communities, which is why Hyde Park New Cairo is one of the biggest private compounds in the city."
+          ]
+        },
+        {
+          "h": "Hyde Park New Cairo and Hyde Park One",
+          "p": [
+            "[Hyde Park New Cairo](/en/properties/hyde-park-new-cairo/) sits in the heart of the Fifth Settlement on South 90th Street and the Middle Ring Road. Apartments, townhouses, twin houses and villas surround a large central park, with schools, retail and sports facilities. Many phases are delivered and inhabited, and phases such as Hyde Park Greens are close to handover. A business district with offices, shops and clinics sits alongside.",
+            "[Hyde Park One](/en/properties/hyde-park-one/) is the newest launch, on additional land belonging to Hyde Park New Cairo on South 90th Street. Our listings there include apartments, townhouses, twin houses and standalone villas with 5% down and up to eight years of installments."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who owns Hyde Park Developments?",
+          "a": "Hyde Park Developments is a private Egyptian company chaired by Amro Sheta; its shareholders include the Egyptian Arab Land Bank."
+        },
+        {
+          "q": "What is the difference between Hyde Park New Cairo and Hyde Park One?",
+          "a": "Hyde Park New Cairo is the original community, with many delivered phases. Hyde Park One is a new launch on additional land belonging to the project on South 90th Street, sold off-plan at launch prices."
+        }
+      ]
+    }
+  },
+  "ghoneim-developments": {
+    "nameAr": "غنيم للتطوير العقاري GDG",
+    "nameEn": "Ghoneim Developments Group (GDG)",
+    "hqEn": "Mokattam, Cairo",
+    "sources": [
+      [
+        "Daily News Egypt – GDG targets EGP 11bn in sales from The Novelist (فبراير 2026)",
+        "https://www.dailynewsegypt.com/2026/02/22/gdg-targets-egp-11bn-in-sales-from-the-novelist-project-by-2026-end/"
+      ],
+      [
+        "Zawya Projects – Ghoneim Developments targets three major launches in 2026",
+        "https://www.zawya.com/en/projects/construction/egypts-ghoniem-developments-targets-three-major-launches-in-2026-vjs7gfa8"
+      ],
+      [
+        "Invest-Gate – The Novelist headlines GDG's vision",
+        "https://invest-gate.me/?p=77880"
+      ],
+      [
+        "Invest-Gate – GDG inaugurates Ghoneim Square in Mokattam",
+        "https://invest-gate.me/?p=82268"
+      ]
+    ],
+    "ar": {
+      "h1": "مشروعات غنيم للتطوير العقاري GDG – ذا نوفليست والمقطم",
+      "title": "شركة غنيم للتطوير العقاري GDG – مشروعات وأسعار {year}",
+      "desc": "تعرف على مجموعة غنيم للتطوير العقاري GDG صاحبة كمبوند ذا نوفليست وذا وان مول على كورنيش المقطم الجديد، و{count} وحدة متاحة عندنا تبدأ من {min} جنيه.",
+      "short": "مجموعة عائلية بخبرة أكتر من 50 سنة في المقاولات، ومشروعها الحالي الأكبر ذا نوفليست في المقطم.",
+      "parent": "مجموعة غنيم (شركة عائلية)، ورئيس مجلس الإدارة م. كمال غنيم",
+      "hq": "المقطم، القاهرة",
+      "intro": "مجموعة غنيم للتطوير العقاري (GDG) اسم مهم لأي حد بيدور على شقة في المقطم، لأنها صاحبة [كمبوند ذا نوفليست](/properties/the-novelist/) ومنطقته التجارية [ذا وان مول](/properties/the-one-mall-mokattam/) على كورنيش المقطم الجديد. هنا نبذة عن المجموعة وخطتها، وتحتها كل وحداتها المتاحة عندنا ({count} وحدة) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "مين هي مجموعة غنيم للتطوير العقاري؟",
+          "p": [
+            "GDG مجموعة مصرية عائلية بتقول إن خبرتها في المقاولات والتطوير العقاري أكتر من خمسين سنة، ومقرها في المقطم. رئيس مجلس الإدارة هو المهندس كمال غنيم، ونائب رئيس مجلس الإدارة والرئيس التنفيذي هو إسلام غنيم.",
+            "من النقط اللي الشركة بتركز عليها إنها بتموّل الإنشاءات من مواردها الذاتية وبتعتمد على خبرتها في المقاولات، وده كلام قاله رئيسها التنفيذي في حوار مع Zawya Projects."
+          ]
+        },
+        {
+          "h": "ذا نوفليست: المشروع الأكبر للمجموعة",
+          "p": [
+            "حسب تصريحات الشركة لـ Daily News Egypt، ذا نوفليست على أكتر من 30 فدان في المقطم العليا وفيه 1,694 وحدة سكنية بفيوهات على كورنيش المقطم الجديد ومحور عبد المجيد محمود، والتصميم لمكتب Azure Architects. الوحدات بتبدأ من شقق غرفة واحدة لحد دوبلكسات.",
+            "الفكرة اللي الشركة بتقدمها إن المقطم العليا فيها ميزة الارتفاع والفيو والهوا النضيف، بس كان ناقصها كمبوند متكامل بخدمات جوه السور، فذا نوفليست جاي يسد الفجوة دي لشريحة المتوسط وفوق المتوسط."
+          ]
+        },
+        {
+          "h": "المشروعات الحالية والجاية",
+          "p": [
+            "غير ذا نوفليست والمنطقة التجارية والإدارية والطبية بتاعته (The One)، الشركة أعلنت إنها بتخطط في 2026 للمرحلة التالتة من ذا نوفليست، ومشروع تجاري وإداري في المقطم، ومشروع سياحي كبير في رأس سدر على البحر الأحمر.",
+            "ومن مساهمات المجموعة في المنطقة إنها طورت وافتتحت ميدان غنيم (Ghoneim Square) على محور المستشار عبد المجيد محمود في المقطم."
+          ]
+        },
+        {
+          "h": "ليه تشتري من GDG في المقطم؟",
+          "p": [
+            "المقطم من المناطق القليلة جوه القاهرة اللي لسه فيها أراضي لمشروعات كبيرة، وقريبة في نفس الوقت من المعادي ومدينة نصر والتجمع. ولو بتقارن بأسعار التجمع الخامس، هتلاقي إن سعر المتر في ذا نوفليست أقل في الغالب. شوف [صفحة المقطم](/properties/mokattam/) للمقارنة الكاملة."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مين صاحب شركة غنيم للتطوير العقاري؟",
+          "a": "GDG مجموعة عائلية، رئيس مجلس إدارتها المهندس كمال غنيم، ونائب الرئيس والرئيس التنفيذي إسلام غنيم."
+        },
+        {
+          "q": "إيه مشروعات غنيم في المقطم؟",
+          "a": "مشروعها الأساسي كمبوند ذا نوفليست على كورنيش المقطم الجديد، وجواه منطقة The One التجارية والإدارية والطبية. والشركة أعلنت عن مشروع تجاري وإداري تاني في المقطم ضمن خطة 2026."
+        },
+        {
+          "q": "ذا نوفليست فيه كام وحدة؟",
+          "a": "حسب تصريحات الشركة، ذا نوفليست فيه 1,694 وحدة سكنية على أكتر من 30 فدان."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Ghoneim Developments Group (GDG) – The Novelist and Projects in Mokattam",
+      "title": "Ghoneim Developments (GDG) – Projects & Prices {year}",
+      "desc": "Profile of Ghoneim Developments Group, developer of The Novelist and The One on the New Mokattam Corniche, with {count} units for sale from EGP {min}.",
+      "short": "Family-owned group with more than five decades in contracting, now developing The Novelist in Mokattam.",
+      "parent": "Ghoneim family group, chaired by Eng. Kamal Ghoneim",
+      "hq": "Mokattam, Cairo",
+      "intro": "Ghoneim Developments Group (GDG) matters to anyone looking for a home in Mokattam: it is the developer of [The Novelist](/en/properties/the-novelist/) and its commercial zone, [The One](/en/properties/the-one-mall-mokattam/), on the New Mokattam Corniche. Here is who the group is and what it is building, followed by the {count} GDG units we list from EGP {min}.",
+      "sections": [
+        {
+          "h": "Who is GDG?",
+          "p": [
+            "GDG is a family-owned Egyptian group that describes more than five decades of engineering and contracting experience. It is based in Mokattam, chaired by Eng. Kamal Ghoneim, with Islam Ghoneim as vice chairman and CEO. In an interview with Zawya Projects, the CEO described a self-funded construction model built on the group's contracting background."
+          ]
+        },
+        {
+          "h": "The Novelist and what comes next",
+          "p": [
+            "According to the company, The Novelist covers more than 30 feddans in Upper Mokattam with 1,694 homes overlooking the New Mokattam Corniche and the Abdel Meguid Mahmoud Axis, designed by Azure Architects, with units from one-bedroom apartments to duplexes. GDG's case is that Upper Mokattam offers height, views and cleaner air but lacked a fully serviced gated community.",
+            "For 2026 the group has announced Phase 3 of The Novelist, a retail and office project in Mokattam, and a large tourism project in Ras Sudr on the Red Sea. It also developed and opened Ghoneim Square on the Abdel Meguid Mahmoud Axis."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who owns Ghoneim Developments Group?",
+          "a": "GDG is a family-owned group chaired by Eng. Kamal Ghoneim; Islam Ghoneim is vice chairman and CEO."
+        },
+        {
+          "q": "How big is The Novelist?",
+          "a": "The company says The Novelist spans more than 30 feddans with 1,694 residential units."
+        }
+      ]
+    }
+  },
+  "modon": {
+    "nameAr": "مدن القابضة",
+    "nameEn": "Modon Holding",
+    "parentEn": "International Holding Company (IHC)",
+    "hqEn": "Abu Dhabi",
+    "sources": [
+      [
+        "ADQ – ADQ appoints Modon Holding as master developer for Ras El Hekma (أكتوبر 2024)",
+        "https://www.adq.ae/newsroom/adq-appoints-modon-holding-as-master-developer-for-the-ras-el-hekma-megaproject-in-egypt"
+      ],
+      [
+        "MEED – ADQ and Modon sign Ras El-Hekma development deals",
+        "https://guest.meed.com/adq-and-modon-sign-ras-el-hekma-development-deals"
+      ],
+      [
+        "Zawya – Modon and Montage launch luxury hospitality project at Ras El Hekma",
+        "https://www.zawya.com/projects/construction/uaes-modon-and-us-based-montage-launch-luxury-hospitality-project-at-ras-el-hekma-bidiyar3"
+      ],
+      [
+        "AGBI – Modon awards $200m contract for Ras El Hekma district (يونيو 2026)",
+        "https://www.agbi.com/infrastructure/2026/06/modon-awards-200m-contract-for-ras-el-hekma-district/"
+      ],
+      [
+        "AGBI – Modon to develop luxury branded residences (يوليو 2026)",
+        "https://www.agbi.com/construction/2026/07/modon-to-develop-luxury-branded-residences-at-egypt-project/"
+      ]
+    ],
+    "ar": {
+      "h1": "مدن القابضة – المطور الرئيسي لمدينة رأس الحكمة ووحدات وادي يم",
+      "title": "مدن القابضة في مصر – مشروع رأس الحكمة ووادي يم {year}",
+      "desc": "مين هي مدن القابضة الإماراتية ودورها كمطور رئيسي لمدينة رأس الحكمة، وإيه هو وادي يم، و{count} وحدة متاحة عندنا من مدن تبدأ من {min} جنيه.",
+      "short": "شركة تطوير إماراتية مقيدة في بورصة أبوظبي، واختارتها ADQ مطور رئيسي لمدينة رأس الحكمة الجديدة.",
+      "parent": "تابعة للشركة العالمية القابضة IHC، ومن أكبر مساهميها ADQ",
+      "hq": "أبوظبي، الإمارات",
+      "intro": "مدن القابضة (Modon Holding) هي الشركة الإماراتية اللي ماسكة تطوير مدينة رأس الحكمة الجديدة على الساحل الشمالي بعد صفقة الـ 35 مليار دولار. لو بتفكر في وحدة في رأس الحكمة، الصفحة دي هتشرحلك مين هي مدن ودورها في المشروع، وتحتها كل وحدات [وادي يم](/properties/wadi-yemm-modon-ras-el-hekma/) المتاحة عندنا ({count} وحدة) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "مين هي مدن القابضة؟",
+          "p": [
+            "مدن القابضة شركة تطوير عقاري مقيدة في سوق أبوظبي للأوراق المالية، وتابعة للشركة العالمية القابضة (IHC)، وصندوق ADQ السيادي من أكبر مساهميها. ورئيس مجلس إدارتها جاسم محمد بوعتابه الزعابي.",
+            "مشروع رأس الحكمة بالنسبة لمدن هو أكبر توسع ليها برا الإمارات، وده معناه إن الشركة حاطة اسمها وسمعتها في المشروع ده."
+          ]
+        },
+        {
+          "h": "دور مدن في مشروع رأس الحكمة",
+          "p": [
+            "في أكتوبر 2024 عينت ADQ شركة مدن مطور رئيسي (Master Developer) لمشروع رأس الحكمة كله، اللي مساحته أكتر من 170 مليون متر مربع. مدن هتطوّر بنفسها المرحلة الأولى على 50 مليون متر مربع، والـ 120 مليون متر الباقيين هيتطوروا بالشراكة مع مطورين تانيين تحت إشراف مدن وشركة تابعة لـ ADQ.",
+            "ومع التعيين، مدن وقعت اتفاقيات مبدئية مع شركاء زي أوراسكوم للإنشاءات والسويدي إليكتريك وطاقة (TAQA) ومطارات أبوظبي، وكمان مع شركات فنادق عالمية زي Montage وAccor."
+          ]
+        },
+        {
+          "h": "وادي يم: أول منطقة بتتنفذ في رأس الحكمة",
+          "p": [
+            "وادي يم هو أول منطقة من 17 منطقة مخططة في رأس الحكمة تدخل مرحلة التنفيذ الفعلي، حسب بيان مدن. وفي يونيو 2026 نشرت AGBI إن مدن رست عقد البنية التحتية للمنطقة، اللي فيها وحدات سكنية وفنادق وملعبين جولف وكانتري كلوب ومسرح مفتوح لحوالي 10 آلاف متفرج.",
+            "وجوه وادي يم أعلنت مدن عن منتجع وسكن Montage Ras El Hekma (حوالي 200 غرفة وجناح و96 فيلا براندد)، وفي يوليو 2026 عن مشروع Nammos للسكن والمنتجع. الوحدات المتاحة عندنا في مناطق Boulevard وWadi East وWadi West وYemm Views."
+          ]
+        },
+        {
+          "h": "الشراء من مدن: عروض رسمية بجدول سداد",
+          "p": [
+            "وحدات مدن عندنا بتيجي بعرض وحدة رسمي من المطور فيه كود الوحدة وجدول السداد ووديعة الصيانة. مثال كامل لجدول سداد حقيقي موجود في [حاسبة التقسيط](/guides/installment-calculator/)، وتفاصيل الصفقة والأرقام الرسمية في [دليل الاستثمار في رأس الحكمة](/guides/ras-el-hekma-investment-2026/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مدن القابضة تبع مين؟",
+          "a": "مدن القابضة شركة مقيدة في بورصة أبوظبي، تابعة للشركة العالمية القابضة IHC، وصندوق ADQ السيادي من أكبر مساهميها."
+        },
+        {
+          "q": "إيه دور مدن في رأس الحكمة؟",
+          "a": "مدن هي المطور الرئيسي لمشروع رأس الحكمة كله (أكتر من 170 مليون م²) بتعيين من ADQ في أكتوبر 2024، وهي اللي بتطوّر المرحلة الأولى على 50 مليون م² بنفسها."
+        },
+        {
+          "q": "يعني إيه وادي يم؟",
+          "a": "وادي يم أول منطقة في مدينة رأس الحكمة دخلت التنفيذ، وفيها سكن وفنادق وملعبين جولف وكانتري كلوب ومنتجع Montage."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Modon Holding – Master Developer of Ras El Hekma and Wadi Yemm",
+      "title": "Modon Holding Egypt – Ras El Hekma & Wadi Yemm {year}",
+      "desc": "Who Modon Holding is, its role as master developer of the Ras El Hekma city, what Wadi Yemm is, and {count} Modon units for sale from EGP {min}.",
+      "short": "Abu Dhabi-listed developer appointed by ADQ as master developer of the new Ras El Hekma city.",
+      "parent": "Part of International Holding Company (IHC); ADQ is a major shareholder",
+      "hq": "Abu Dhabi, UAE",
+      "intro": "Modon Holding is the UAE developer leading the new city of Ras El Hekma on Egypt's North Coast after the $35 billion investment deal. If you are weighing a home in Ras El Hekma, this page explains who Modon is and what it has committed to, followed by the {count} [Wadi Yemm](/en/properties/wadi-yemm-modon-ras-el-hekma/) units we list from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Modon",
+          "p": [
+            "Modon Holding is listed on the Abu Dhabi Securities Exchange, belongs to International Holding Company (IHC) and counts ADQ among its largest shareholders. Its chairman is Jassem Mohamed Bu Ataba Al Zaabi. Ras El Hekma is its largest expansion outside the UAE."
+          ]
+        },
+        {
+          "h": "Modon's role in Ras El Hekma",
+          "p": [
+            "In October 2024, ADQ appointed Modon master developer for the entire Ras El Hekma project of more than 170 million square metres. Modon develops the first 50 million square metres itself; the remaining 120 million are developed with partner developers under the supervision of Modon and an ADQ subsidiary. Initial agreements were signed with partners including Orascom Construction, Elsewedy Electric, TAQA, Abu Dhabi Airports, Montage and Accor."
+          ]
+        },
+        {
+          "h": "Wadi Yemm, the first district",
+          "p": [
+            "Modon describes Wadi Yemm as the first of 17 planned precincts to move into active delivery. AGBI reported in June 2026 that Modon had awarded the district's infrastructure contract; Wadi Yemm includes homes, hotels, two golf courses, a country club and an open-air theatre for about 10,000 people. Montage Ras El Hekma (about 200 keys and 96 branded villas) and, from July 2026, a Nammos resort and residences are planned inside it.",
+            "Our Modon listings come with the developer's official unit offer, including the unit code, payment schedule and maintenance deposit. See a full real schedule in the [installment calculator](/guides/installment-calculator/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who owns Modon Holding?",
+          "a": "Modon Holding is listed in Abu Dhabi and is part of International Holding Company (IHC); ADQ is one of its largest shareholders."
+        },
+        {
+          "q": "What is Modon's role in Ras El Hekma?",
+          "a": "ADQ appointed Modon master developer of the whole 170+ million m² project in October 2024; Modon develops the first 50 million m² phase itself."
+        }
+      ]
+    }
+  },
+  "misr-italia": {
+    "nameAr": "مصر إيطاليا العقارية",
+    "nameEn": "Misr Italia Properties",
+    "website": "https://misritaliaproperties.com/",
+    "hqEn": "Cairo",
+    "sources": [
+      [
+        "Misr Italia Properties – الموقع الرسمي",
+        "https://misritaliaproperties.com/"
+      ],
+      [
+        "Zawya – Misr Italia launches fourth-floor offices at Cairo Business Park",
+        "https://www.zawya.com/en/press-release/companies-news/misr-italia-properties-launches-fourth-floor-offices-at-cairo-business-park-with-delivery-set-for-2026-vmeh3s3q"
+      ],
+      [
+        "Zawya – Misr Italia launches The Cliff and The Park in IL BOSCO",
+        "https://www.zawya.com/en/press-release/misr-italia-properties-launches-the-cliff-villas-and-the-park-buildings-in-il-bosco-new-capital-aqv0pyqc"
+      ],
+      [
+        "Forbes Middle East – Misr Italia Properties",
+        "https://www.forbesmiddleeast.com/lists/?p=54049"
+      ]
+    ],
+    "ar": {
+      "h1": "مشروعات مصر إيطاليا العقارية – مكاتب كايرو بيزنس بارك للبيع",
+      "title": "شركة مصر إيطاليا العقارية – مشروعات وأسعار {year}",
+      "desc": "نبذة عن مصر إيطاليا العقارية صاحبة IL Bosco وVinci وكايرو بيزنس بارك وGarden 8، و{count} وحدة متاحة عندنا من الشركة تبدأ من {min} جنيه.",
+      "short": "مطور مصري مملوك لعائلة العسال، ومن مشروعاته IL Bosco وVinci في العاصمة وكايرو بيزنس بارك في التجمع.",
+      "parent": "شركة مصرية خاصة مملوكة لعائلة العسال",
+      "hq": "القاهرة",
+      "intro": "مصر إيطاليا العقارية (Misr Italia Properties) مطور مصري معروف بالمشروعات اللي فيها لمسة تصميم إيطالية، سكني وتجاري وساحلي. الوحدات اللي عندنا من الشركة مكاتب إدارية في [كايرو بيزنس بارك](/properties/cairo-business-park/) في التجمع الخامس ({count} وحدة) بأسعار تبدأ من {min} جنيه، وفوقها نبذة عن الشركة ومشروعاتها.",
+      "sections": [
+        {
+          "h": "نبذة عن مصر إيطاليا العقارية",
+          "p": [
+            "مصر إيطاليا شركة تطوير عقاري مصرية مملوكة لعائلة العسال، وشغلها بيغطي المشروعات السكنية والإدارية والتجارية والساحلية. الشركة بتحب تقدم نفسها إنها بتجيب روح التصميم الإيطالي في مشروعاتها، وده باين في أسماء مشروعاتها زي IL Bosco وVinci وLa Nuova Vista.",
+            "حسب فوربس الشرق الأوسط، الشركة كانت سلّمت 3,222 وحدة لحد يناير 2025، وعندها 5,563 وحدة تحت الإنشاء."
+          ]
+        },
+        {
+          "h": "أهم مشروعات مصر إيطاليا",
+          "p": [
+            "في **العاصمة الإدارية**: IL Bosco وVinci وVinci Street. والشركة أعلنت إنها أول مطور من القطاع الخاص يسلّم في العاصمة الإدارية، لما سلّمت المرحلة الأولى من IL Bosco.",
+            "في **القاهرة الجديدة ومستقبل سيتي**: La Nuova Vista (فيلات وتاون هاوس) ومول Garden 8 و[كايرو بيزنس بارك](/properties/cairo-business-park/) وIL Bosco City. وعلى **البحر**: Kai Sokhna في العين السخنة وSolare على الساحل الشمالي."
+          ]
+        },
+        {
+          "h": "كايرو بيزنس بارك: المشروع الإداري للشركة",
+          "p": [
+            "كايرو بيزنس بارك مجمع أعمال مسوّر في التجمع الخامس، والشركة بتقدمه كأول مجمع أعمال متكامل بالشكل ده في القاهرة الجديدة. فيه مباني إدارية وبارك مركزي وبحيرة وفندق أعمال، وفيه شركات شغالة فعلًا زي الخرافي ناشيونال. ومصر إيطاليا طرحت مكاتب جديدة في الدور الرابع في 3 مباني بميعاد تسليم 2026.",
+            "اللي بيدور على مكتب لشركته أو استثمار إداري في التجمع، هيلاقي في كايرو بيزنس بارك مكاتب جاهزة ومكاتب بمقدم بسيط. التفاصيل كلها في [صفحة المشروع](/properties/cairo-business-park/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مين صاحب شركة مصر إيطاليا؟",
+          "a": "مصر إيطاليا العقارية شركة مصرية خاصة مملوكة لعائلة العسال."
+        },
+        {
+          "q": "إيه أشهر مشروعات مصر إيطاليا؟",
+          "a": "IL Bosco وVinci في العاصمة الإدارية، وLa Nuova Vista وGarden 8 وكايرو بيزنس بارك في التجمع، وIL Bosco City في مستقبل سيتي، وKai Sokhna في العين السخنة."
+        },
+        {
+          "q": "مصر إيطاليا سلّمت كام وحدة؟",
+          "a": "حسب فوربس الشرق الأوسط، الشركة سلّمت 3,222 وحدة لحد يناير 2025، وعندها 5,563 وحدة تحت الإنشاء."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Misr Italia Properties – Projects and Offices for Sale in Cairo Business Park",
+      "title": "Misr Italia Properties – Projects & Prices {year}",
+      "desc": "Profile of Misr Italia Properties, developer of IL Bosco, Vinci, Garden 8 and Cairo Business Park, with {count} units for sale from EGP {min}.",
+      "short": "El Assal family-owned developer behind IL Bosco and Vinci in the New Capital and Cairo Business Park in New Cairo.",
+      "parent": "Private Egyptian company owned by the El Assal family",
+      "hq": "Cairo",
+      "intro": "Misr Italia Properties is an Egyptian developer known for Italian-inspired residential, commercial and coastal projects. The units we list from the company are offices in [Cairo Business Park](/en/properties/cairo-business-park/) in the Fifth Settlement ({count} units from EGP {min}); a profile of the company comes first.",
+      "sections": [
+        {
+          "h": "About Misr Italia",
+          "p": [
+            "Misr Italia is owned by the El Assal family and works across residential, office, retail and coastal projects, with names such as IL Bosco, Vinci and La Nuova Vista reflecting its Italian design theme. Forbes Middle East reports that it had delivered 3,222 units by January 2025, with 5,563 more under construction.",
+            "Key projects: IL Bosco, Vinci and Vinci Street in the New Capital (the company says IL Bosco made it the first private developer to deliver there); La Nuova Vista, Garden 8, Cairo Business Park and IL Bosco City in New Cairo and Mostakbal City; Kai Sokhna and Solare on the coast."
+          ]
+        },
+        {
+          "h": "Cairo Business Park",
+          "p": [
+            "Cairo Business Park is a gated business community in the Fifth Settlement with office buildings, a central park and lake and a business hotel, already home to tenants such as Kharafi National. Misr Italia launched new fourth-floor offices across three buildings with delivery set for 2026. See the [project page](/en/properties/cairo-business-park/) for available offices."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who owns Misr Italia Properties?",
+          "a": "Misr Italia Properties is a private Egyptian developer owned by the El Assal family."
+        },
+        {
+          "q": "How many units has Misr Italia delivered?",
+          "a": "According to Forbes Middle East, 3,222 units by January 2025, with 5,563 under construction."
+        }
+      ]
+    }
+  },
+  "la-vista": {
+    "nameAr": "لافيستا للتطوير العقاري",
+    "nameEn": "La Vista Developments",
+    "foundingDate": "1991",
+    "hqEn": "Cairo",
+    "sources": [
+      [
+        "Nawy – La Vista Developments",
+        "https://www.nawy.com/en/developer/11-la-vista-developments"
+      ],
+      [
+        "Property Finder – La Vista projects in New Cairo",
+        "https://www.propertyfinder.eg/en/new-projects/dev/la-vista-developments/cairo/new-cairo-city"
+      ]
+    ],
+    "ar": {
+      "h1": "مشروعات لافيستا للتطوير العقاري – فيلات الباتيو للبيع في التجمع",
+      "title": "مشروعات لافيستا {year} – فيلات الباتيو تاون بالتقسيط",
+      "desc": "نبذة عن لافيستا للتطوير العقاري: كمبوندات الباتيو في التجمع والشروق وزايد، ومنتجعات العين السخنة والساحل، و{count} وحدة متاحة عندنا تبدأ من {min} جنيه.",
+      "short": "مطور مصري بدأ شغله في 1991، ومعروف بسلسلة كمبوندات الباتيو ومنتجعات لافيستا في السخنة والساحل.",
+      "founded": "1991",
+      "parent": "شركة مصرية خاصة",
+      "hq": "القاهرة",
+      "intro": "لافيستا اسم معروف عند اللي بيدوروا على فيلا في كمبوند هادي، بسبب سلسلة كمبوندات **الباتيو** في التجمع والشروق والشيخ زايد، ومنتجعات لافيستا في العين السخنة والساحل الشمالي. الوحدة المتاحة عندنا حاليًا في [الباتيو تاون](/properties/el-patio-town/) في التجمع الخامس ({count} وحدة) بسعر يبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن لافيستا للتطوير العقاري",
+          "p": [
+            "لافيستا شركة تطوير عقاري مصرية بدأت شغلها سنة 1991، وبتقدم نفسها كشركة بتتابع المشروع من التصميم والتنفيذ لحد التشطيب والتشغيل. وشغلها متقسم بين كمبوندات سكنية في القاهرة الكبرى ومنتجعات ساحلية.",
+            "الشركة معروفة إنها بتطوّر مشروعات كتير بحجم متوسط بدل مشروع واحد عملاق، وده خلّى اسم الباتيو موجود في أكتر من مدينة."
+          ]
+        },
+        {
+          "h": "أهم مشروعات لافيستا",
+          "p": [
+            "في **القاهرة الجديدة**: الباتيو 1 و2 و3 و7 والباتيو أورو و[الباتيو تاون](/properties/el-patio-town/)، وطروحات أحدث زي الباتيو هيلز والباتيو فيدا. وفي **الشروق**: الباتيو كازا والباتيو 4 و5 إيست والباتيو برايم. وفي **الشيخ زايد**: الباتيو 6 والباتيو زهراء. وفي **العاصمة الإدارية**: لافيستا سيتي.",
+            "وعلى **البحر**: سلسلة منتجعات لافيستا في العين السخنة (لافيستا 1 لحد 7 ولافيستا جاردنز وتوباز وراي)، وعلى الساحل الشمالي لافيستا باي وكاسكادا ولافيستا رأس الحكمة."
+          ]
+        },
+        {
+          "h": "الباتيو تاون: الوحدة المتاحة عندنا",
+          "p": [
+            "الباتيو تاون كمبوند فيلات في التجمع الخامس قريب من الباتيو 7، والكمبوند جاهز ومسكون. لو بتدور على فيلا في كمبوند صغير وهادي جوه التجمع من مطور ليه سجل طويل، الباتيو تاون اختيار يستاهل تشوفه. التفاصيل والسعر وخطة السداد في [صفحة الكمبوند](/properties/el-patio-town/)."
+          ]
+        },
+        {
+          "h": "ليه ناس كتير بتختار كمبوندات الباتيو؟",
+          "p": [
+            "سلسلة الباتيو قايمة على فكرة الكمبوند متوسط الحجم: عدد وحدات أقل، وشوارع أهدى، ومجتمع الناس فيه بتعرف بعض أكتر من الكمبوندات العملاقة. وده بيناسب خصوصًا اللي بيدوروا على فيلا أو تاون هاوس للسكن الدائم.",
+            "ولأن لافيستا عندها كمبوندات كتير متسلمة ومسكونة في التجمع والشروق وزايد، تقدر تزور مشروع قديم للشركة وتشوف بنفسك مستوى التنفيذ والصيانة بعد سنين من التسليم، وده أحسن مقياس لأي مطور قبل ما تشتري منه."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "لافيستا اتأسست إمتى؟",
+          "a": "لافيستا للتطوير العقاري بدأت شغلها في مصر سنة 1991."
+        },
+        {
+          "q": "إيه أشهر كمبوندات لافيستا في التجمع؟",
+          "a": "الباتيو 1 و2 و3 و7 والباتيو أورو والباتيو تاون، وطروحات أحدث زي الباتيو هيلز والباتيو فيدا."
+        },
+        {
+          "q": "لافيستا عندها مشروعات ساحلية؟",
+          "a": "أيوه، سلسلة منتجعات لافيستا في العين السخنة، ولافيستا باي وكاسكادا ولافيستا رأس الحكمة على الساحل الشمالي."
+        }
+      ]
+    },
+    "en": {
+      "h1": "La Vista Developments – El Patio Villas for Sale in New Cairo",
+      "title": "La Vista Developments {year} – El Patio Town Villas",
+      "desc": "Profile of La Vista Developments, the company behind the El Patio compounds and the La Vista resorts, with {count} units for sale from EGP {min}.",
+      "short": "Egyptian developer active since 1991, known for the El Patio compounds and La Vista resorts in Ain Sokhna and the North Coast.",
+      "founded": "1991",
+      "parent": "Private Egyptian company",
+      "hq": "Cairo",
+      "intro": "La Vista is a familiar name for villa buyers thanks to its **El Patio** compounds in New Cairo, El Shorouk and Sheikh Zayed and its resorts in Ain Sokhna and on the North Coast. The unit we currently list is in [El Patio Town](/en/properties/el-patio-town/) in the Fifth Settlement ({count} unit from EGP {min}).",
+      "sections": [
+        {
+          "h": "About La Vista",
+          "p": [
+            "La Vista has been developing in Egypt since 1991 and presents itself as handling projects from design and construction through finishing and operation. Rather than one mega-project, it has built many mid-sized compounds, which is why the El Patio name appears in several cities.",
+            "Its portfolio includes El Patio 1, 2, 3, 7, El Patio Oro and El Patio Town in New Cairo; El Patio Casa, 4, 5 East and Prime in El Shorouk; El Patio 6 and El Patio Zahraa in Sheikh Zayed; La Vista City in the New Capital; and resorts in Ain Sokhna (La Vista 1–7, Gardens, Topaz, Ray) and on the North Coast (La Vista Bay, Cascada, Ras El Hekma)."
+          ]
+        },
+        {
+          "h": "El Patio Town",
+          "p": [
+            "El Patio Town is a delivered, inhabited villa compound in the Fifth Settlement near El Patio 7, suited to buyers who want a quiet, smaller community from a developer with a long track record. See the [compound page](/en/properties/el-patio-town/)."
+          ]
+        },
+        {
+          "h": "Why El Patio compounds appeal",
+          "p": [
+            "The El Patio concept is the mid-sized compound: fewer units, quieter streets and a community where neighbours know each other, which suits buyers looking for a villa or townhouse to live in. Because La Vista has many delivered compounds in New Cairo, El Shorouk and Sheikh Zayed, you can visit an older one and judge build quality and maintenance years after handover, the best test of any developer."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "When was La Vista founded?",
+          "a": "La Vista Developments has been operating in Egypt since 1991."
+        },
+        {
+          "q": "Which El Patio compounds are in New Cairo?",
+          "a": "El Patio 1, 2, 3 and 7, El Patio Oro and El Patio Town, plus newer launches such as El Patio Hills and El Patio Vida."
+        }
+      ]
+    }
+  },
+  "talaat-moustafa": {
+    "nameAr": "مجموعة طلعت مصطفى",
+    "nameEn": "Talaat Moustafa Group (TMG)",
+    "foundingDate": "2007",
+    "website": "https://talaatmoustafa.com/",
+    "hqEn": "Cairo",
+    "sources": [
+      [
+        "Talaat Moustafa Group – الموقع الرسمي",
+        "https://talaatmoustafa.com/"
+      ],
+      [
+        "Wikipedia – Talaat Moustafa Group",
+        "https://en.wikipedia.org/wiki/Talaat_Moustafa_Group"
+      ],
+      [
+        "Forbes Middle East – TMG Holding, Top 50 Listed Companies in Egypt 2022",
+        "https://www.forbesmiddleeast.com/lists/top-50-listed-companies-in-egypt-2022/talaat-moustafa-group-holding-tmg-holding/"
+      ],
+      [
+        "Egyptian Streets – TMG projects overview",
+        "https://egyptianstreets.com/?p=102689"
+      ]
+    ],
+    "ar": {
+      "h1": "مشروعات مجموعة طلعت مصطفى – مدينتي والرحاب وبريفادو",
+      "title": "مشروعات طلعت مصطفى {year} – أسعار مدينتي وبريفادو",
+      "desc": "نبذة عن مجموعة طلعت مصطفى القابضة: الرحاب ومدينتي وسيليا ونور وساوث ميد، وبريفادو جوه مدينتي، و{count} وحدة متاحة عندنا تبدأ من {min} جنيه.",
+      "short": "أكبر شركة تطوير عقاري مقيدة في البورصة المصرية، وصاحبة مدينتي والرحاب ونور.",
+      "founded": "2007 كشركة قابضة، والشركات التابعة ليها بدأت من السبعينيات",
+      "parent": "شركة قابضة مقيدة في البورصة المصرية، وعائلة طلعت مصطفى من أكبر المساهمين",
+      "hq": "القاهرة",
+      "intro": "مجموعة طلعت مصطفى (TMG) هي صاحبة أشهر المدن الخاصة في مصر، الرحاب ومدينتي، وأكبر شركة تطوير عقاري مقيدة في البورصة المصرية. هنا هتلاقي نبذة عن المجموعة وتاريخها ومشروعاتها، وتحت الوحدات المتاحة عندنا منها في [بريفادو مدينتي](/properties/privado-madinaty/) ({count} وحدة) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن مجموعة طلعت مصطفى",
+          "p": [
+            "مجموعة طلعت مصطفى القابضة اتأسست سنة 2007 كشركة قابضة بتجمع شركات أقدم، بعضها أسسه المرحوم طلعت مصطفى في السبعينيات كشركة مقاولات مع ولاده. والمجموعة مقيدة في البورصة المصرية من 2007 تحت الرمز TMGH، والرئيس التنفيذي والعضو المنتدب هو هشام طلعت مصطفى.",
+            "المجموعة بتشتغل في التطوير العقاري والفنادق، ومن فنادقها فورسيزونز نايل بلازا في القاهرة."
+          ]
+        },
+        {
+          "h": "تاريخ المجموعة: من الربوة لمدينتي",
+          "p": [
+            "المجموعة بتعتبر من أوائل اللي قدموا فكرة الكمبوند المسوّر في مصر بمشروع الربوة في غرب القاهرة. وفي 1997 بدأت مدينة الرحاب في القاهرة الجديدة، اللي بقت مدينة متكاملة على حوالي 10 مليون متر مربع.",
+            "وبعدها جت مدينتي على طريق السويس، على حوالي 8,000 فدان ومخطط لها تستوعب حوالي 700 ألف ساكن، وفيها نادي مدينتي الرياضي والخدمات كلها جوه المدينة."
+          ]
+        },
+        {
+          "h": "مشروعات طلعت مصطفى الحالية",
+          "p": [
+            "من المشروعات الحالية: سيليا في العاصمة الإدارية، ومدينة نور على حوالي 5,000 فدان قدام العاصمة الإدارية، وساوث ميد على الساحل الشمالي، وتوسعات في السعودية بالشراكة مع الشركة الوطنية للإسكان. وجوه مدينتي نفسها، المجموعة طرحت في 2019 مشروع بريفادو، وهو منطقة سكنية بتخطيط أكتر خصوصية من باقي مدينتي."
+          ]
+        },
+        {
+          "h": "بريفادو مدينتي: الوحدات المتاحة عندنا",
+          "p": [
+            "[بريفادو](/properties/privado-madinaty/) مناسب للي عايز يعيش في مدينتي بخدماتها وناديها، بس في منطقة مقفولة أهدى. الأسعار وخطة السداد للوحدات المتاحة في صفحة المشروع، ولو عايز تقارن بباقي المنطقة شوف [عقارات مدينتي](/properties/madinaty/)."
+          ]
+        },
+        {
+          "h": "الشراء من طلعت مصطفى: إيه اللي تتوقعه",
+          "p": [
+            "أهم ميزة في مشروعات طلعت مصطفى إنها مدن كاملة بتدار بإدارة واحدة، فالخدمات زي الأمن والنضافة والمواصلات الداخلية والنوادي ماشية بنظام واحد. والمجموعة عندها سجل طويل في تسليم مدن كاملة زي الرحاب ومدينتي.",
+            "اسأل دايمًا عن ميعاد تسليم المرحلة نفسها وحالة التشطيب، وقارن سعر الطرح الجديد بأسعار الريسيل في نفس المدينة قبل ما تقرر."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مين صاحب مجموعة طلعت مصطفى؟",
+          "a": "مجموعة طلعت مصطفى القابضة مقيدة في البورصة المصرية، وعائلة طلعت مصطفى من أكبر المساهمين فيها، والرئيس التنفيذي هشام طلعت مصطفى."
+        },
+        {
+          "q": "إيه أشهر مشروعات طلعت مصطفى؟",
+          "a": "مدينة الرحاب ومدينتي في القاهرة الجديدة، والربوة في غرب القاهرة، وسيليا في العاصمة، ومدينة نور، وساوث ميد على الساحل الشمالي."
+        },
+        {
+          "q": "يعني إيه بريفادو في مدينتي؟",
+          "a": "بريفادو مشروع سكني طرحته طلعت مصطفى في 2019 جوه مدينتي، بتخطيط أكتر خصوصية من باقي المدينة مع الاستفادة من كل خدماتها."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Talaat Moustafa Group – Madinaty, Al Rehab and Privado",
+      "title": "Talaat Moustafa Group {year} – Madinaty & Privado Prices",
+      "desc": "Profile of Talaat Moustafa Group Holding, developer of Al Rehab, Madinaty, Celia, Noor and SouthMED, with {count} Privado Madinaty units for sale from EGP {min}.",
+      "short": "Egypt's largest listed real estate developer, behind Madinaty, Al Rehab and Noor City.",
+      "founded": "2007 as a holding company; its operating companies date back to the 1970s",
+      "parent": "Listed holding company; the Talaat Moustafa family are major shareholders",
+      "hq": "Cairo",
+      "intro": "Talaat Moustafa Group (TMG) built Egypt's best-known private cities, Al Rehab and Madinaty, and is the country's largest listed real estate developer. Below is a profile of the group and its projects, followed by the units we list in [Privado Madinaty](/en/properties/privado-madinaty/) ({count} units from EGP {min}).",
+      "sections": [
+        {
+          "h": "About TMG",
+          "p": [
+            "Talaat Moustafa Group Holding was formed in 2007 as a holding company for older businesses, some founded by the late Talaat Moustafa in the 1970s as a contracting firm with his sons. It listed on the Egyptian Exchange in 2007 (TMGH), and Hisham Talaat Moustafa is CEO and managing director. The group also owns hotels, including the Four Seasons Nile Plaza in Cairo."
+          ]
+        },
+        {
+          "h": "From Al Rabwa to Madinaty",
+          "p": [
+            "TMG was among the first to bring the gated community to Egypt with Al Rabwa in West Cairo. Al Rehab in New Cairo followed from 1997, growing into a full city of about 10 million square metres. Madinaty, on the Cairo–Suez Road, covers about 8,000 feddans and is planned for around 700,000 residents.",
+            "Current projects include Celia in the New Capital, Noor City on about 5,000 feddans facing the New Capital, SouthMED on the North Coast and a Saudi expansion with the National Housing Company. In 2019 TMG launched Privado inside Madinaty, a more private residential district that shares the city's services."
+          ]
+        },
+        {
+          "h": "Buying from TMG",
+          "p": [
+            "TMG's main strength is that its projects are whole cities run by one management, so security, cleaning, internal transport and clubs operate as one system, backed by a long record of delivering entire cities such as Al Rehab and Madinaty. Always check the delivery date and finishing for your phase, and compare launch prices with resale in the same city."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who owns Talaat Moustafa Group?",
+          "a": "TMG Holding is listed on the Egyptian Exchange; the Talaat Moustafa family are among its largest shareholders and Hisham Talaat Moustafa is CEO."
+        },
+        {
+          "q": "What is Privado in Madinaty?",
+          "a": "Privado is a residential district TMG launched inside Madinaty in 2019, with a more private layout than the rest of the city and access to all its services."
+        }
+      ]
+    }
+  },
+  "emaar-misr": {
+    "nameAr": "إعمار مصر",
+    "nameEn": "Emaar Misr",
+    "foundingDate": "2005",
+    "website": "https://www.emaarmisr.com/",
+    "parentEn": "Emaar Properties PJSC",
+    "hqEn": "Uptown Cairo, Mokattam",
+    "sources": [
+      [
+        "Emaar Misr – الموقع الرسمي",
+        "https://www.emaarmisr.com/"
+      ],
+      [
+        "Zawya – Emaar Misr for Development SAE (EGX: EMFD)",
+        "https://www.zawya.com/company/4297862082/emaar-misr-for-development-sae"
+      ],
+      [
+        "Zawya – Emaar Misr launches Mivida community in New Cairo (فبراير 2009)",
+        "https://www.zawya.com/en/press-release/emaar-misr-launches-egp-575-billion-elegantly-designed-mivida-community-in-new-cairo-city-cjho7hur"
+      ],
+      [
+        "مرصد العمران – Fact sheet: Emaar Misr for Development",
+        "https://marsadomran.info/en/2022/09/2744/"
+      ]
+    ],
+    "ar": {
+      "h1": "مشروعات إعمار مصر – ميفيدا وأب تاون كايرو ومراسي",
+      "title": "مشروعات إعمار مصر {year} – عيادات ومكاتب ذا بليس ميفيدا",
+      "desc": "نبذة عن إعمار مصر الذراع المصري لإعمار العقارية: أب تاون كايرو ومراسي وميفيدا وبيل في وسول، و{count} وحدة متاحة عندنا تبدأ من {min} جنيه.",
+      "short": "الذراع المصري لإعمار العقارية الإماراتية، مقيدة في البورصة المصرية وصاحبة ميفيدا وأب تاون كايرو ومراسي.",
+      "founded": "2005",
+      "parent": "إعمار العقارية (Emaar Properties) – دبي",
+      "hq": "أب تاون كايرو، المقطم",
+      "intro": "إعمار مصر هي الشركة المصرية التابعة لإعمار العقارية في دبي، وصاحبة مشروعات من أشهر العناوين في مصر: ميفيدا في التجمع وأب تاون كايرو في المقطم ومراسي في الساحل. الوحدات المتاحة عندنا منها عيادات ومكاتب في [ذا بليس ميفيدا](/properties/mivida-the-place/) ({count} وحدة) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن إعمار مصر",
+          "p": [
+            "إعمار مصر للتنمية اتأسست سنة 2005 كشراكة بين إعمار العقارية الإماراتية ورجل الأعمال المصري شفيق جبر، وبعدين إعمار العقارية اشترت حصة جبر في 2007. والشركة مقيدة في البورصة المصرية من 2015 تحت الرمز EMFD، ومقرها في أب تاون كايرو في المقطم.",
+            "إعمار العقارية نفسها من أكبر شركات التطوير العقاري في المنطقة ومقيدة في سوق دبي المالي، وده بيدي إعمار مصر ثقل كبير في السوق."
+          ]
+        },
+        {
+          "h": "أهم مشروعات إعمار مصر",
+          "p": [
+            "أول مشروع للشركة في القاهرة كان **أب تاون كايرو** في المقطم، على أعلى نقطة في القاهرة، وبعده **مراسي** في سيدي عبد الرحمن على الساحل الشمالي، وبعدهم **ميفيدا** في التجمع الخامس اللي اتطرح في 2009 بطابع سانتا باربرا الكاليفورني وقريب من الجامعة الأمريكية.",
+            "ومن المشروعات التانية: كايرو جيت في الشيخ زايد، وبيل في في الشيخ زايد الجديدة، وسول على الساحل الشمالي، وميفيدا جاردنز في شرق القاهرة، ومراسي البحر الأحمر."
+          ]
+        },
+        {
+          "h": "ذا بليس ميفيدا: الوحدات المتاحة عندنا",
+          "p": [
+            "ذا بليس هو الجزء التجاري والإداري والطبي جوه ميفيدا، وفيه عيادات ومكاتب بتخدم سكان ميفيدا والكمبوندات اللي حواليها في التجمع. لو بتدور على عيادة أو مكتب في مكان سكني راقي فيه حركة ثابتة، شوف [صفحة ذا بليس](/properties/mivida-the-place/)."
+          ]
+        },
+        {
+          "h": "ليه وحدات إعمار مصر عليها طلب؟",
+          "p": [
+            "مشروعات إعمار مصر الكبيرة زي ميفيدا وأب تاون كايرو ومراسي متسلمة ومسكونة من سنين، وإدارتها والصيانة فيها معروفة، وده بيخلي أسعار الريسيل فيها قوية. ووجود الشركة الأم إعمار العقارية وراها بيدي ثقة إضافية للمشتري.",
+            "الوحدات التجارية والطبية جوه مشروعات إعمار، زي ذا بليس في ميفيدا، بتستفيد من الجمهور الثابت ده: سكان الكمبوند نفسه والكمبوندات اللي حواليه. ولو بتدور على سكن من إعمار في شرق القاهرة، المشروعات الأحدث زي ميفيدا جاردنز في [مستقبل سيتي](/properties/mostakbal-city/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "إعمار مصر تبع مين؟",
+          "a": "إعمار مصر شركة تابعة لإعمار العقارية الإماراتية (دبي)، ومقيدة في البورصة المصرية تحت الرمز EMFD."
+        },
+        {
+          "q": "إيه أشهر مشروعات إعمار مصر؟",
+          "a": "أب تاون كايرو في المقطم، ومراسي في الساحل الشمالي، وميفيدا في التجمع الخامس، وكمان كايرو جيت وبيل في وسول وميفيدا جاردنز."
+        },
+        {
+          "q": "ميفيدا اتطرح إمتى؟",
+          "a": "إعمار مصر أطلقت ميفيدا في التجمع الخامس في فبراير 2009، وكان تالت مشروع ليها في مصر بعد أب تاون كايرو ومراسي."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Emaar Misr – Mivida, Uptown Cairo and Marassi",
+      "title": "Emaar Misr {year} – Projects & The Place Mivida Units",
+      "desc": "Profile of Emaar Misr, the Egyptian arm of Emaar Properties behind Uptown Cairo, Marassi and Mivida, with {count} units for sale from EGP {min}.",
+      "short": "Egyptian arm of Dubai's Emaar Properties, EGX-listed, behind Mivida, Uptown Cairo and Marassi.",
+      "founded": "2005",
+      "parent": "Emaar Properties PJSC (Dubai)",
+      "hq": "Uptown Cairo, Mokattam",
+      "intro": "Emaar Misr is the Egyptian subsidiary of Dubai's Emaar Properties and the developer of some of Egypt's best-known addresses: Mivida in New Cairo, Uptown Cairo in Mokattam and Marassi on the North Coast. Our listings with Emaar Misr are clinics and offices in [The Place Mivida](/en/properties/mivida-the-place/) ({count} units from EGP {min}).",
+      "sections": [
+        {
+          "h": "About Emaar Misr",
+          "p": [
+            "Emaar Misr for Development was set up in 2005 as a joint venture between Emaar Properties and Egyptian businessman Shafik Gabr; Emaar bought Gabr's stake in 2007. The company listed on the Egyptian Exchange in 2015 (EMFD) and is headquartered in Uptown Cairo, Mokattam.",
+            "Uptown Cairo came first, followed by Marassi in Sidi Abdel Rahman and then Mivida in the Fifth Settlement, launched in February 2009 with a Santa Barbara-inspired design near the American University in Cairo. Later projects include Cairo Gate, Belle Vie in New Zayed, Soul on the North Coast, Mivida Gardens and Marassi Red Sea."
+          ]
+        },
+        {
+          "h": "The Place Mivida",
+          "p": [
+            "The Place is Mivida's commercial, office and medical district, serving Mivida's residents and the surrounding Fifth Settlement compounds. See the [project page](/en/properties/mivida-the-place/) for available clinics and offices."
+          ]
+        },
+        {
+          "h": "Why Emaar Misr units hold value",
+          "p": [
+            "Emaar Misr's large communities such as Mivida, Uptown Cairo and Marassi have been delivered and lived in for years, with well-known management and maintenance, which supports resale prices. Commercial and medical units inside them, such as The Place in Mivida, benefit from that steady resident base. For newer Emaar homes in East Cairo, look at Mivida Gardens in [Mostakbal City](/en/properties/mostakbal-city/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who owns Emaar Misr?",
+          "a": "Emaar Misr is a subsidiary of Emaar Properties PJSC of Dubai and is listed on the Egyptian Exchange as EMFD."
+        },
+        {
+          "q": "When was Mivida launched?",
+          "a": "Emaar Misr launched Mivida in February 2009, its third Egyptian project after Uptown Cairo and Marassi."
+        }
+      ]
+    }
+  }
+}

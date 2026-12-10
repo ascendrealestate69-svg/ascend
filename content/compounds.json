@@ -1,0 +1,2458 @@
+{
+  "_comment": "Editorial content for compound pages /properties/<slug>/ and /en/properties/<slug>/. \"developer\" links the compound to content/developers.json. For a brand-new compound not in build-pages.mjs, add \"match\" (regex on the listing title) and \"nameAr\". Facts only from developer materials or established news, listed in sources; no number or date without a source. Prices, sizes and payment ranges are generated from properties.json. Placeholders: {year} {count} {min} {max} {kinds}.",
+  "cairo-business-park": {
+    "nameEn": "Cairo Business Park",
+    "developer": "misr-italia",
+    "sources": [
+      [
+        "مواد تسويق مصر إيطاليا (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Zawya – Misr Italia launches fourth-floor offices at Cairo Business Park",
+        "https://www.zawya.com/en/press-release/companies-news/misr-italia-properties-launches-fourth-floor-offices-at-cairo-business-park-with-delivery-set-for-2026-vmeh3s3q"
+      ],
+      [
+        "Aqarmap – Cairo Business Park New Cairo",
+        "https://aqarmap.com.eg/en/advice/cairo-business-park-new-cairo/"
+      ]
+    ],
+    "ar": {
+      "h1": "مكاتب إدارية للبيع في كايرو بيزنس بارك التجمع الخامس – أسعار {year}",
+      "title": "مكاتب للبيع في كايرو بيزنس بارك {year} – أسعار وتقسيط",
+      "desc": "مكاتب إدارية للبيع في كايرو بيزنس بارك التجمع الخامس من مصر إيطاليا: جاهزة وبمقدم 5%، أسعار تبدأ من {min} جنيه، والموقع والخدمات وأنظمة السداد.",
+      "short": "مجمع أعمال مسوّر من مصر إيطاليا في التجمع الخامس، قريب من الدائري وطريق السويس والتسعين.",
+      "where": "التجمع الخامس، دقايق من الطريق الدائري وطريق السويس وشارع التسعين",
+      "size": "18 فدان و42 مبنى إداري (حسب المطور)",
+      "intro": "لو بتدور على **مكتب للبيع في التجمع الخامس** جوه مجمع أعمال متكامل مش في عمارة سكنية، كايرو بيزنس بارك من [مصر إيطاليا](/properties/developers/misr-italia/) من أهم الاختيارات. عندنا {count} مكتب متاح بأسعار تبدأ من {min} جنيه، منها مكاتب جاهزة ومكاتب بمقدم بسيط.",
+      "sections": [
+        {
+          "h": "موقع كايرو بيزنس بارك وإزاي توصله",
+          "p": [
+            "المشروع في [التجمع الخامس](/properties/new-cairo/)، وحسب مصر إيطاليا هو على بعد حوالي 5 دقايق من الطريق الدائري وطريق السويس وشارع التسعين، و15 دقيقة من مطار القاهرة. وقريب من مول جاردن 8 والجامعة الأمريكية بالقاهرة.",
+            "الموقع ده بيخلي المكتب سهل الوصول لموظفينك وعملائك سواء جايين من مدينة نصر ومصر الجديدة أو من التجمع نفسه."
+          ]
+        },
+        {
+          "h": "مميزات وخدمات كايرو بيزنس بارك",
+          "p": [
+            "المطور بيقدم المشروع كأول مجمع أعمال متكامل ومسوّر في القاهرة الجديدة، على 18 فدان فيهم 42 مبنى إداري، وبارك مركزي وبحيرة، وفندق Hilton Garden Inn، وجراج كبير تحت الأرض. ومصر إيطاليا عملت شراكات مع Honeywell وe& (اتصالات) للأنظمة الذكية والاتصالات.",
+            "المشروع شغال فعلًا وفيه شركات زي الخرافي ناشيونال، وده معناه إن المكان فيه حركة وخدمات قايمة مش مجرد مباني تحت الإنشاء."
+          ]
+        },
+        {
+          "h": "أنواع المكاتب ومعاد التسليم",
+          "p": [
+            "المعروض مكاتب إدارية بمساحات مختلفة، من مكاتب صغيرة للشركات الناشئة والعيادات الإدارية لحد مساحات أكبر. فيه مكاتب استلام فوري، ومصر إيطاليا طرحت مكاتب جديدة في الدور الرابع في 3 مباني بميعاد تسليم 2026.",
+            "لو المكتب هتشتغل فيه بنفسك، الاستلام الفوري بيوفر عليك إيجار سنين. ولو استثمار، المكاتب بمقدم 5% بتخليك تدخل بمبلغ أقل وتأجّر بعد الاستلام."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "كايرو بيزنس بارك تبع أنهي شركة؟",
+          "a": "كايرو بيزنس بارك من تطوير مصر إيطاليا العقارية، صاحبة IL Bosco وVinci وGarden 8."
+        },
+        {
+          "q": "فيه مكاتب جاهزة في كايرو بيزنس بارك؟",
+          "a": "أيوه، فيه مكاتب استلام فوري متاحة عندنا، وكمان مكاتب في طرح الدور الرابع بميعاد تسليم 2026."
+        },
+        {
+          "q": "إيه الخدمات اللي في كايرو بيزنس بارك؟",
+          "a": "حسب المطور: بارك مركزي وبحيرة وفندق Hilton Garden Inn وجراج كبير تحت الأرض وأنظمة أمن واتصالات ذكية."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Offices for Sale in Cairo Business Park, New Cairo",
+      "title": "Offices for Sale in Cairo Business Park {year}",
+      "desc": "Administrative offices for sale in Cairo Business Park, New Cairo, by Misr Italia: ready-to-move and 5%-down options from EGP {min}.",
+      "short": "Gated business park by Misr Italia in the Fifth Settlement, near the Ring Road, Suez Road and 90th Street.",
+      "where": "Fifth Settlement, minutes from the Ring Road, Suez Road and 90th Street",
+      "size": "18 feddans, 42 office buildings (developer figures)",
+      "intro": "If you need an **office for sale in New Cairo** inside a proper business park rather than a residential block, Misr Italia's Cairo Business Park is one of the main options. We list {count} offices from EGP {min}, ready-to-move and off-plan.",
+      "sections": [
+        {
+          "h": "Location and amenities",
+          "p": [
+            "Misr Italia places the park about five minutes from the Ring Road, the Suez Road and 90th Street and 15 minutes from Cairo Airport, near Garden 8 and the American University in Cairo. The developer describes it as New Cairo's first fully integrated gated business community, on 18 feddans with 42 office buildings, a central park and lake, a Hilton Garden Inn and a large underground car park, with systems from Honeywell and e&.",
+            "It is already operating, with tenants such as Kharafi National, so services are in place rather than promised."
+          ]
+        },
+        {
+          "h": "Offices and delivery",
+          "p": [
+            "Offices range from small units suited to start-ups to larger floors. Some are ready to move; Misr Italia also launched fourth-floor offices across three buildings with delivery set for 2026. Owner-occupiers save years of rent with a ready unit; investors can enter with 5% down and lease after handover."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who developed Cairo Business Park?",
+          "a": "Misr Italia Properties, the developer of IL Bosco, Vinci and Garden 8."
+        },
+        {
+          "q": "Are there ready offices in Cairo Business Park?",
+          "a": "Yes, we list ready-to-move offices, as well as offices in the fourth-floor launch with 2026 delivery."
+        }
+      ]
+    }
+  },
+  "mountain-view-creek-view": {
+    "nameEn": "Mountain View Creek View",
+    "developer": "mountain-view",
+    "sources": [
+      [
+        "مواد تسويق ماونتن فيو (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وآي فيلا للبيع في كريك فيو ماونتن فيو التجمع الخامس {year}",
+      "title": "كمبوند كريك فيو ماونتن فيو {year} – أسعار وتقسيط",
+      "desc": "شقق وآي فيلا للبيع في كريك فيو ماونتن فيو بالتجمع الخامس بمقدم 5%: {count} وحدة تبدأ من {min} جنيه، والموقع والمميزات وأنظمة السداد.",
+      "short": "مشروع ماونتن فيو الجديد في المربع الذهبي بالتجمع، على جداول مياه وجزر وبحيرات.",
+      "where": "التجمع الخامس – المربع الذهبي، قرب التسعين الجنوبي والدائري الأوسطي",
+      "intro": "كريك فيو هو أحدث مشروع لـ [ماونتن فيو](/properties/developers/mountain-view/) في التجمع الخامس، وفكرته إن الوحدات كلها حوالين جداول مياه (Creeks) وجزر خضرا. عندنا {count} وحدة في كريك فيو ({kinds}) بأسعار تبدأ من {min} جنيه وبمقدم يبدأ من 5%.",
+      "sections": [
+        {
+          "h": "موقع كمبوند كريك فيو",
+          "p": [
+            "حسب ماونتن فيو، كريك فيو في المربع الذهبي (Golden Square) بالتجمع الخامس، قريب من شارع التسعين الجنوبي والدائري الأوسطي، وقدام هايد بارك وقريب من الجامعة الأمريكية. يعني في قلب [التجمع](/properties/new-cairo/) وجنب أهم محاوره."
+          ]
+        },
+        {
+          "h": "مميزات وخدمات كريك فيو",
+          "p": [
+            "التخطيط قايم على جداول مياه وجزر وبحيرات، ومسارات مشي ودراجات وكباري مشاة، وFloating Decks على المية، ومنطقة The Lighthouse التجارية والترفيهية. ومعاهم كلوب هاوس وحمامات سباحة وجيم وسبا ومنطقة مطاعم، وأمن 24 ساعة وبوابات إلكترونية، حسب مواد المطور."
+          ]
+        },
+        {
+          "h": "أنواع الوحدات في كريك فيو",
+          "p": [
+            "المعروض شقق بمساحات مختلفة وآي فيلا بموديلاتها (جاردن وروف وسكاي جاردن)، وده بيخلي المشروع مناسب للي عايز شقة أول سكن وللي عايز وحدة بمساحة خارجية. الجدول تحت فيه كل وحدة بمساحتها وسعرها ومقدمها.",
+            "المشروع تحت الإنشاء، فالميزة إنك بتدخل بسعر طرح ومقدم بسيط. لو محتاج استلام فوري في التجمع من نفس المطور، شوف [ماونتن فيو 1.1](/properties/mountain-view-1-1/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "كريك فيو ماونتن فيو فين؟",
+          "a": "في المربع الذهبي بالتجمع الخامس، قريب من التسعين الجنوبي والدائري الأوسطي وقدام هايد بارك، حسب ماونتن فيو."
+        },
+        {
+          "q": "إيه أهم مميزات كريك فيو؟",
+          "a": "جداول مياه وجزر وبحيرات ومسارات مشي ودراجات، ومنطقة The Lighthouse التجارية، وكلوب هاوس وحمامات سباحة وسبا."
+        },
+        {
+          "q": "مقدم كريك فيو كام؟",
+          "a": "فيه عروض بمقدم 5% في الوحدات المتاحة عندنا، والتفاصيل في صفحة كل وحدة."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments and iVillas for Sale in Mountain View Creek View, New Cairo",
+      "title": "Mountain View Creek View {year} – Prices & Payment Plans",
+      "desc": "Apartments and iVillas for sale in Mountain View Creek View, New Cairo, from 5% down: {count} units from EGP {min}, with location and amenities.",
+      "short": "Mountain View's newest New Cairo project in the Golden Square, built around creeks, islands and lakes.",
+      "where": "Fifth Settlement – Golden Square, near South 90th Street and the Middle Ring Road",
+      "intro": "Creek View is [Mountain View](/en/properties/developers/mountain-view/)'s newest Fifth Settlement project, laid out around water creeks and green islands. We list {count} units ({kinds}) from EGP {min}, with down payments from 5%.",
+      "sections": [
+        {
+          "h": "Location and amenities",
+          "p": [
+            "Mountain View places Creek View in New Cairo's Golden Square near South 90th Street and the Middle Ring Road, opposite Hyde Park and close to AUC. The plan features creeks, islands and lakes, walking and cycling trails, pedestrian bridges, floating decks and The Lighthouse retail and leisure zone, plus a clubhouse, pools, gym, spa, restaurants, 24-hour security and electronic gates.",
+            "Units are apartments and iVillas (garden, roof and sky garden). The project is off-plan, so you buy at launch prices with a small down payment; for ready homes from the same developer see [Mountain View 1.1](/en/properties/mountain-view-1-1/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Mountain View Creek View?",
+          "a": "In New Cairo's Golden Square near South 90th Street and the Middle Ring Road, opposite Hyde Park, according to Mountain View."
+        },
+        {
+          "q": "What is the down payment in Creek View?",
+          "a": "Our listings include offers from 5% down; each unit page has its full plan."
+        }
+      ]
+    }
+  },
+  "mountain-view-1-1": {
+    "nameEn": "Mountain View 1.1",
+    "developer": "mountain-view",
+    "sources": [
+      [
+        "مواد تسويق ماونتن فيو (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "فيلات وآي فيلا للبيع في ماونتن فيو 1.1 التجمع الخامس – استلام فوري",
+      "title": "ماونتن فيو 1.1 التجمع {year} – فيلات استلام فوري",
+      "desc": "فيلات وآي فيلا وتاون هاوس للبيع في ماونتن فيو 1.1 بالتجمع الخامس، متشطبة واستلام فوري وبالتقسيط: {count} وحدة تبدأ من {min} جنيه.",
+      "short": "كمبوند فيلات وآي فيلا متشطب من ماونتن فيو في قلب التجمع الخامس، فيه استلام فوري.",
+      "where": "قلب التجمع الخامس أمام مكتب النائب العام، بين التسعين الشمالي والجنوبي",
+      "size": "حوالي 65 فدان (حسب المطور)",
+      "delivery": "فيه وحدات استلام فوري، ومراحل زي كراون بالاس بتقسيط",
+      "intro": "ماونتن فيو 1.1 من أشهر كمبوندات الفيلات في [التجمع الخامس](/properties/new-cairo/)، والميزة الكبيرة فيه إن فيه **فيلات استلام فوري متشطبة بالكامل** جوه كمبوند ساكن فعلًا. عندنا {count} وحدة ({kinds}) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "موقع ماونتن فيو 1.1 وإزاي توصله",
+          "p": [
+            "حسب [ماونتن فيو](/properties/developers/mountain-view/)، الكمبوند في قلب التجمع الخامس أمام مكتب النائب العام، قريب من شارع التسعين الشمالي والجنوبي ومحور محمد بن زايد، وعلى بعد حوالي 5 دقايق من الرحاب و10 دقايق من الجامعة الأمريكية و20 دقيقة من العاصمة الإدارية."
+          ]
+        },
+        {
+          "h": "مميزات ماونتن فيو 1.1",
+          "p": [
+            "الكمبوند على حوالي 65 فدان، أغلب مساحته مساحات خضرا وبحيرات، ومقسم لمناطق: الكورنيش وجراند فالي ورويال جاردن وبالاس آيلاند. والفيلات والآي فيلا بالطابع الأمريكي، وكل الوحدات متشطبة بالكامل حسب المطور.",
+            "الخدمات فيها Lake Zone وEvent Lawn وملاعب أطفال وكلوب هاوس وحمام سباحة، ووديان خضرا ولاندسكيب واسع بيدي الفيلات فيو مفتوح."
+          ]
+        },
+        {
+          "h": "أنواع الوحدات ومعاد التسليم",
+          "p": [
+            "المتاح عندنا فيلات مستقلة وآي فيلا (جاردن وروف وسكاي جاردن) وتاون هاوس، منها وحدات **استلام فوري** في المراحل اللي اتسلمت، ووحدات في مرحلة **كراون بالاس** بأنظمة تقسيط. الاستلام الفوري مناسب لو عايز تسكن على طول أو تأجّر من أول يوم.",
+            "لو بتقارن بمشروع تحت الإنشاء من نفس المطور في التجمع، شوف [كريك فيو](/properties/mountain-view-creek-view/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "فيه فيلات استلام فوري في ماونتن فيو 1.1؟",
+          "a": "أيوه، فيه فيلات مستقلة وآي فيلا متشطبة واستلام فوري متاحة عندنا، والوحدات المكتوب عليها استلام فوري في الجدول."
+        },
+        {
+          "q": "ماونتن فيو 1.1 مساحته قد إيه؟",
+          "a": "حسب ماونتن فيو، حوالي 65 فدان أغلبها مساحات خضرا وبحيرات."
+        },
+        {
+          "q": "يعني إيه كراون بالاس؟",
+          "a": "كراون بالاس مرحلة جوه ماونتن فيو 1.1 فيها فيلات بأنظمة تقسيط."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Villas and iVillas for Sale in Mountain View 1.1, New Cairo",
+      "title": "Mountain View 1.1 New Cairo {year} – Ready Villas",
+      "desc": "Villas, iVillas and townhouses for sale in Mountain View 1.1, New Cairo: fully finished, ready to move and on installments. {count} units from EGP {min}.",
+      "short": "Finished villa and iVilla compound by Mountain View in central New Cairo, with ready-to-move units.",
+      "where": "Central Fifth Settlement, opposite the Public Prosecutor's office, between North and South 90th Street",
+      "size": "About 65 feddans (developer figure)",
+      "delivery": "Ready-to-move units, plus Crown Palace phase on installments",
+      "intro": "Mountain View 1.1 is one of New Cairo's best-known villa compounds, and its big advantage is **fully finished, ready-to-move villas** in a community that is already lived in. We list {count} units ({kinds}) from EGP {min}.",
+      "sections": [
+        {
+          "h": "Location and community",
+          "p": [
+            "[Mountain View](/en/properties/developers/mountain-view/) places the compound in the heart of the Fifth Settlement opposite the Public Prosecutor's office, near North and South 90th Street and the Mohamed Bin Zayed Axis, about five minutes from El Rehab, ten from AUC and twenty from the New Capital.",
+            "About 65 feddans, mostly greenery and lakes, are divided into the Corniche, Grand Valley, Royal Garden and Palace Island zones. American-style villas and iVillas are delivered fully finished, with a Lake Zone, event lawn, play areas, clubhouse and pool."
+          ]
+        },
+        {
+          "h": "Units",
+          "p": [
+            "We list standalone villas, iVillas and townhouses, including ready-to-move units in delivered phases and Crown Palace units on installments. For an off-plan comparison from the same developer, see [Creek View](/en/properties/mountain-view-creek-view/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are there ready-to-move villas in Mountain View 1.1?",
+          "a": "Yes, fully finished standalone villas and iVillas ready to move; they are marked in the table."
+        },
+        {
+          "q": "How big is Mountain View 1.1?",
+          "a": "About 65 feddans, mostly green areas and lakes, according to Mountain View."
+        }
+      ]
+    }
+  },
+  "mountain-view-icity": {
+    "nameEn": "Mountain View iCity New Cairo",
+    "developer": "mountain-view",
+    "sources": [
+      [
+        "مواد تسويق ماونتن فيو (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Wikipedia – Mountain View (Egypt)",
+        "https://en.wikipedia.org/wiki/Mountain_View_(Egypt)"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق واستوديوهات للبيع في ماونتن فيو آي سيتي التجمع الخامس {year}",
+      "title": "ماونتن فيو آي سيتي التجمع {year} – شقق بمقدم 5%",
+      "desc": "شقق واستوديوهات للبيع في ماونتن فيو آي سيتي نيو كايرو بالتجمع الخامس بمقدم 5%: وحدات تبدأ من {min} جنيه، والمراحل والخدمات.",
+      "short": "من أكبر مشروعات ماونتن فيو في التجمع، بمراحل Club Park وCentral Park.",
+      "where": "التجمع الخامس – القاهرة الجديدة",
+      "intro": "آي سيتي نيو كايرو من أكبر مشروعات [ماونتن فيو](/properties/developers/mountain-view/) في التجمع الخامس، وفيه شقق واستوديوهات مناسبة لأول سكن وللاستثمار الإيجاري. عندنا {count} وحدة ({kinds}) بأسعار تبدأ من {min} جنيه وبمقدم يبدأ من 5%.",
+      "sections": [
+        {
+          "h": "عن آي سيتي نيو كايرو",
+          "p": [
+            "آي سيتي مدينة متكاملة جوه [التجمع الخامس](/properties/new-cairo/) بمراحل كتير، منها Club Park وCentral Park، ومساحات خضرا وخدمات متكاملة. وماونتن فيو اتعاقدت مع IHG (مجموعة فنادق إنتركونتيننتال) لإدارة الشقق الفندقية في مشروعات آي سيتي.",
+            "التصميم ماشي على نفس فكرة ماونتن فيو: الوحدات حوالين بارك ومساحات مفتوحة بدل الشوارع."
+          ]
+        },
+        {
+          "h": "الوحدات المتاحة ولمين تناسب",
+          "p": [
+            "الاستوديو والشقق الصغيرة في آي سيتي مطلوبة للإيجار من الطلبة والموظفين اللي شغلهم في التجمع، وسعرها مناسب كدخول لمشروع من مطور كبير. ولو عايز مساحة أكبر بجاردن أو روف، قارن بالآي فيلا في [كريك فيو](/properties/mountain-view-creek-view/) أو [ماونتن فيو 1.1](/properties/mountain-view-1-1/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "آي سيتي نيو كايرو فين؟",
+          "a": "في التجمع الخامس بالقاهرة الجديدة، وهو من أكبر مشروعات ماونتن فيو في شرق القاهرة."
+        },
+        {
+          "q": "مين بيدير الشقق الفندقية في آي سيتي؟",
+          "a": "ماونتن فيو اتعاقدت مع مجموعة IHG لإدارة الشقق الفندقية في مشروعات آي سيتي."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Studios for Sale in Mountain View iCity New Cairo",
+      "title": "Mountain View iCity New Cairo {year} – Prices & Plans",
+      "desc": "Apartments and studios for sale in Mountain View iCity New Cairo from 5% down, starting at EGP {min}, with phases and amenities.",
+      "short": "One of Mountain View's largest New Cairo projects, with Club Park and Central Park phases.",
+      "where": "Fifth Settlement, New Cairo",
+      "intro": "iCity New Cairo is one of [Mountain View](/en/properties/developers/mountain-view/)'s largest Fifth Settlement projects, with studios and apartments suited to first homes and rental investment. We list {count} units ({kinds}) from EGP {min}, with down payments from 5%.",
+      "sections": [
+        {
+          "h": "About iCity New Cairo",
+          "p": [
+            "iCity is a multi-phase community inside New Cairo, including Club Park and Central Park, built around parks and open space. Mountain View signed IHG to manage hotel apartments in its iCity projects.",
+            "Studios and small apartments here rent well to students and professionals working in New Cairo. For more space with a garden or roof, compare iVillas in [Creek View](/en/properties/mountain-view-creek-view/) or [Mountain View 1.1](/en/properties/mountain-view-1-1/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who manages the hotel apartments in iCity?",
+          "a": "Mountain View signed IHG Hotels & Resorts to manage hotel apartments in its iCity projects."
+        }
+      ]
+    }
+  },
+  "hyde-park-new-cairo": {
+    "nameEn": "Hyde Park New Cairo",
+    "developer": "hyde-park",
+    "sources": [
+      [
+        "مواد تسويق هايد بارك (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Hyde Park Developments – الموقع الرسمي",
+        "https://www.hydeparkdevelopments.com/"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وعيادات للبيع في كمبوند هايد بارك التجمع الخامس – أسعار {year}",
+      "title": "كمبوند هايد بارك التجمع الخامس {year} – أسعار وتقسيط",
+      "desc": "شقق وعيادات للبيع في هايد بارك نيو كايرو بالتجمع الخامس بمقدم 5% واستلام قريب: {count} وحدة تبدأ من {min} جنيه، والموقع والخدمات.",
+      "short": "من أكبر كمبوندات التجمع الخامس، على التسعين الجنوبي والدائري الأوسطي وفيه بارك مركزي ضخم.",
+      "where": "قلب التجمع الخامس على التسعين الجنوبي والدائري الأوسطي",
+      "intro": "هايد بارك نيو كايرو من أشهر عناوين [التجمع الخامس](/properties/new-cairo/)، والسبب الأساسي البارك المركزي والمساحات الخضرا الضخمة. عندنا {count} وحدة متاحة ({kinds}) بأسعار تبدأ من {min} جنيه، منها شقق بمقدم 5% في مرحلة قربت تتسلم.",
+      "sections": [
+        {
+          "h": "موقع كمبوند هايد بارك",
+          "p": [
+            "حسب [هايد بارك للتطوير العقاري](/properties/developers/hyde-park/)، الكمبوند في قلب التجمع الخامس على شارع التسعين الجنوبي والدائري الأوسطي، وده بيخليه قريب من الجامعة الأمريكية والمربع الذهبي، وسهل الخروج منه لمستقبل سيتي والعاصمة الإدارية."
+          ]
+        },
+        {
+          "h": "مميزات وخدمات هايد بارك نيو كايرو",
+          "p": [
+            "المشروع مبني حوالين بارك مركزي ومساحات خضرا ضخمة، ومعاهم خدمات تعليمية وتجارية ورياضية جوه الكمبوند. ومراحل كتير منه متسلمة والناس ساكنة فيها، وده بيدي إحساس مجتمع حقيقي مش مشروع لسه بيبدأ.",
+            "وجنب السكني فيه منطقة أعمال فيها مكاتب ومحلات وعيادات، ومن الوحدات المتاحة عندنا عيادة استلامها خلال سنة ونص."
+          ]
+        },
+        {
+          "h": "الوحدات المتاحة ومعاد التسليم",
+          "p": [
+            "عندنا شقق في مرحلة Hyde Park Greens قريبة من الاستلام (حوالي سنة و3 شهور حسب العرض) بمقدم 5%، وعيادة في الجزء التجاري. ولو بتدور على فيلا أو تاون هاوس بسعر طرح جديد من نفس المطور، شوف [هايد بارك وان](/properties/hyde-park-one/) على الأرض الجديدة.",
+            "الاستلام القريب ميزة كبيرة: بتدفع مقدم صغير وتستلم بسرعة بدل ما تستنى 4 أو 5 سنين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "هايد بارك التجمع فين بالظبط؟",
+          "a": "في قلب التجمع الخامس على شارع التسعين الجنوبي والدائري الأوسطي."
+        },
+        {
+          "q": "فيه وحدات قريبة من الاستلام في هايد بارك؟",
+          "a": "أيوه، عندنا شقق في Hyde Park Greens استلامها حوالي سنة و3 شهور حسب عرض المطور، بمقدم 5%."
+        },
+        {
+          "q": "إيه الفرق بين هايد بارك نيو كايرو وهايد بارك وان؟",
+          "a": "هايد بارك نيو كايرو المشروع الأصلي ومراحل كتير منه متسلمة، وهايد بارك وان طرح جديد على أرض تابعة للمشروع فيه فيلات وتاون هاوس وتوين وشقق."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Clinics for Sale in Hyde Park New Cairo",
+      "title": "Hyde Park New Cairo {year} – Prices & Payment Plans",
+      "desc": "Apartments and clinics for sale in Hyde Park New Cairo with 5% down and near delivery: {count} units from EGP {min}, with location and services.",
+      "short": "One of New Cairo's largest compounds, on South 90th Street and the Middle Ring Road, built around a huge central park.",
+      "where": "Central Fifth Settlement on South 90th Street and the Middle Ring Road",
+      "intro": "Hyde Park New Cairo is one of the Fifth Settlement's best-known addresses, thanks above all to its central park. We list {count} units ({kinds}) from EGP {min}, including 5%-down apartments in a phase close to handover.",
+      "sections": [
+        {
+          "h": "Location and community",
+          "p": [
+            "[Hyde Park Developments](/en/properties/developers/hyde-park/) places the compound in the heart of the Fifth Settlement on South 90th Street and the Middle Ring Road, close to AUC and the Golden Square with quick access to Mostakbal City and the New Capital. Homes surround a large central park with schools, retail and sports facilities; many phases are delivered and lived in, and a business district with offices, shops and clinics sits alongside.",
+            "Our listings include Hyde Park Greens apartments with delivery in about 15 months per the developer offer, and a clinic delivering in about 18 months. For villas at launch prices, see [Hyde Park One](/en/properties/hyde-park-one/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are there near-delivery units in Hyde Park New Cairo?",
+          "a": "Yes, Hyde Park Greens apartments with delivery in about 15 months per the developer offer, with 5% down."
+        }
+      ]
+    }
+  },
+  "hyde-park-one": {
+    "nameEn": "Hyde Park One",
+    "developer": "hyde-park",
+    "sources": [
+      [
+        "مواد تسويق هايد بارك (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "فيلات وتاون هاوس وشقق للبيع في هايد بارك وان التجمع الخامس {year}",
+      "title": "هايد بارك وان التجمع {year} – فيلات وشقق بمقدم 5%",
+      "desc": "فيلات مستقلة وتوين وتاون هاوس وشقق للبيع في هايد بارك وان بالتجمع الخامس بمقدم 5% وتقسيط 8 سنين: {count} وحدة تبدأ من {min} جنيه.",
+      "short": "الأرض الجديدة لهايد بارك نيو كايرو على التسعين الجنوبي، فيلات وشقق بسعر طرح جديد.",
+      "where": "التجمع الخامس على التسعين الجنوبي، أرض جديدة تابعة لهايد بارك نيو كايرو",
+      "intro": "هايد بارك وان هو أحدث طرح لـ [هايد بارك](/properties/developers/hyde-park/) في التجمع الخامس، على أرض جديدة تابعة لهايد بارك نيو كايرو. اللي بيميزه إنك بتشتري باسم هايد بارك ومجتمعه بسعر طرح أول. عندنا {count} وحدة ({kinds}) بأسعار تبدأ من {min} جنيه بمقدم 5%.",
+      "sections": [
+        {
+          "h": "موقع هايد بارك وان",
+          "p": [
+            "المشروع على التسعين الجنوبي في [التجمع الخامس](/properties/new-cairo/)، جنب [هايد بارك نيو كايرو](/properties/hyde-park-new-cairo/) الأصلي، فهتستفيد من خدماته والمجتمع اللي اتعمل حواليه من سنين، ومن قربه من الدائري الأوسطي والجامعة الأمريكية."
+          ]
+        },
+        {
+          "h": "أنواع الوحدات في هايد بارك وان",
+          "p": [
+            "المعروض متنوع: شقق بتقسيط لحد 8 سنين، وتاون هاوس وتوين هاوس (زي توين 218 م²)، وفيلات مستقلة (زي موديل SV6 بمساحة 220 م²). وده بيخلي المشروع مناسب للعيلة اللي عايزة شقة وللي عايز فيلا في نفس العنوان.",
+            "الوحدات كلها تحت الإنشاء بأنظمة سداد طرح جديد، بمقدم 5% في العروض اللي عندنا."
+          ]
+        },
+        {
+          "h": "ليه هايد بارك وان؟",
+          "p": [
+            "أسعار الطرح الجديد في مشروع ليه اسم ومجتمع قايم بتكون غالبًا أقل من أسعار الريسيل في المراحل المتسلمة، وده فرق بتكسبه مع الوقت. لو محتاج استلام أسرع، قارن بالشقق القريبة من الاستلام في هايد بارك نيو كايرو."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "هايد بارك وان فين؟",
+          "a": "على التسعين الجنوبي في التجمع الخامس، على أرض جديدة تابعة لهايد بارك نيو كايرو."
+        },
+        {
+          "q": "إيه أنواع الوحدات في هايد بارك وان؟",
+          "a": "شقق وتاون هاوس وتوين هاوس وفيلات مستقلة، منها توين 218 م² وفيلا SV6 بمساحة 220 م² في العروض المتاحة عندنا."
+        },
+        {
+          "q": "إيه نظام السداد في هايد بارك وان؟",
+          "a": "العروض المتاحة عندنا بمقدم 5% وتقسيط لحد 8 سنين حسب نوع الوحدة."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Villas, Townhouses and Apartments for Sale in Hyde Park One",
+      "title": "Hyde Park One New Cairo {year} – Villas from 5% Down",
+      "desc": "Standalone villas, twin houses, townhouses and apartments for sale in Hyde Park One, New Cairo, with 5% down and up to 8 years: {count} units from EGP {min}.",
+      "short": "New land of Hyde Park New Cairo on South 90th Street, with villas and apartments at launch prices.",
+      "where": "Fifth Settlement on South 90th Street, new land belonging to Hyde Park New Cairo",
+      "intro": "Hyde Park One is [Hyde Park](/en/properties/developers/hyde-park/)'s newest launch, on additional land belonging to Hyde Park New Cairo. You buy into the Hyde Park name and community at first-launch prices. We list {count} units ({kinds}) from EGP {min} with 5% down.",
+      "sections": [
+        {
+          "h": "Location and units",
+          "p": [
+            "The project is on South 90th Street next to the original [Hyde Park New Cairo](/en/properties/hyde-park-new-cairo/), close to the Middle Ring Road and AUC. Units include apartments on plans of up to eight years, townhouses, twin houses (such as a 218 m² twin) and standalone villas (such as the 220 m² SV6 model), all off-plan with 5% down in our listings.",
+            "Launch prices in an established name are often below resale prices in delivered phases, a gap that can work in your favour over time."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the payment plan in Hyde Park One?",
+          "a": "Our listings start at 5% down with installments of up to eight years, depending on the unit type."
+        }
+      ]
+    }
+  },
+  "palm-hills-new-cairo": {
+    "nameEn": "Palm Hills New Cairo",
+    "developer": "palm-hills",
+    "sources": [
+      [
+        "مواد تسويق بالم هيلز (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في بالم هيلز نيو كايرو التجمع الخامس بمقدم 3% – {year}",
+      "title": "بالم هيلز نيو كايرو {year} – شقق متشطبة بالتقسيط",
+      "desc": "شقق متشطبة للبيع في بالم هيلز نيو كايرو على الدائري الأوسطي بالتجمع بمقدم يبدأ من 3%: وحدات تبدأ من {min} جنيه، والموقع والخدمات ومرحلة Cleo.",
+      "short": "كمبوند بالم هيلز على 500 فدان على الدائري الأوسطي جنب آي سيتي، فيه مدرسة دولية ونادي.",
+      "where": "الدائري الأوسطي جنب آي سيتي، التجمع الخامس",
+      "size": "500 فدان (حسب المطور)",
+      "intro": "بالم هيلز نيو كايرو هو أكبر مشروع لـ [بالم هيلز](/properties/developers/palm-hills/) في شرق القاهرة، وفيه شقق متشطبة بمقدمات بسيطة جدًا. عندنا {count} وحدة ({kinds}) بأسعار تبدأ من {min} جنيه، وفيه عروض بمقدم 3%.",
+      "sections": [
+        {
+          "h": "موقع بالم هيلز نيو كايرو",
+          "p": [
+            "حسب بالم هيلز، المشروع على الدائري الأوسطي جنب آي سيتي في [التجمع الخامس](/properties/new-cairo/)، وده بيخليه قريب من التسعين الجنوبي ومستقبل سيتي والعاصمة الإدارية في نفس الوقت."
+          ]
+        },
+        {
+          "h": "مميزات وخدمات بالم هيلز نيو كايرو",
+          "p": [
+            "المشروع على 500 فدان، وفيه مدرسة دولية ونادي رياضي وكلوب هاوسات ومساحات خضرا، ومنطقة Palmet New Cairo، وأمن 24 ساعة، حسب مواد المطور. يعني الخدمات الأساسية للعيلة جوه الكمبوند.",
+            "وجنبه امتداده [97 هيلز](/properties/97-hills/) على 97 فدان للفيلات والتاون هاوس المتشطبة."
+          ]
+        },
+        {
+          "h": "الوحدات المتاحة ومرحلة Cleo",
+          "p": [
+            "المتاح عندنا شقق متشطبة في المرحلة الجديدة، ومنها مرحلة **Cleo** بمقدم 3%، وشقق غرفتين متشطبة. المقدم البسيط والتشطيب الكامل بيخلوا الوحدة مناسبة لأول سكن أو للإيجار بعد الاستلام من غير مصاريف تشطيب."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "بالم هيلز نيو كايرو فين؟",
+          "a": "على الدائري الأوسطي جنب آي سيتي في التجمع الخامس، حسب بالم هيلز."
+        },
+        {
+          "q": "بالم هيلز نيو كايرو مساحته قد إيه؟",
+          "a": "حسب المطور، 500 فدان، وجنبه امتداده 97 هيلز على 97 فدان."
+        },
+        {
+          "q": "فيه شقق متشطبة في بالم هيلز نيو كايرو؟",
+          "a": "أيوه، الشقق المتاحة عندنا في المرحلة الجديدة متشطبة، ومنها عروض في مرحلة Cleo بمقدم 3%."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in Palm Hills New Cairo",
+      "title": "Palm Hills New Cairo {year} – Finished Apartments",
+      "desc": "Finished apartments for sale in Palm Hills New Cairo on the Middle Ring Road from 3% down, starting at EGP {min}, including the Cleo phase.",
+      "short": "500-feddan Palm Hills compound on the Middle Ring Road next to iCity, with an international school and club.",
+      "where": "Middle Ring Road next to iCity, Fifth Settlement",
+      "size": "500 feddans (developer figure)",
+      "intro": "Palm Hills New Cairo is [Palm Hills](/en/properties/developers/palm-hills/)' largest East Cairo project, offering finished apartments with very small down payments. We list {count} units ({kinds}) from EGP {min}, including offers at 3% down.",
+      "sections": [
+        {
+          "h": "Location, amenities and units",
+          "p": [
+            "Palm Hills places the project on the Middle Ring Road next to iCity, close to South 90th Street, Mostakbal City and the New Capital. The 500-feddan community includes an international school, sports club, clubhouses, green areas, the Palmet New Cairo zone and 24-hour security. Its extension, [97 Hills](/en/properties/97-hills/), adds 97 feddans of finished villas and townhouses.",
+            "Our listings are finished apartments in the new phase, including Cleo at 3% down, which suits first homes or renting after handover without finishing costs."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How big is Palm Hills New Cairo?",
+          "a": "500 feddans according to Palm Hills, with the 97-feddan 97 Hills extension next door."
+        }
+      ]
+    }
+  },
+  "97-hills": {
+    "nameEn": "97 Hills by Palm Hills",
+    "developer": "palm-hills",
+    "sources": [
+      [
+        "مواد تسويق بالم هيلز (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "فيلات وتاون هاوس للبيع في 97 هيلز بالم هيلز التجمع – تقسيط 10 سنين",
+      "title": "97 هيلز بالم هيلز التجمع {year} – فيلات بالتقسيط",
+      "desc": "فيلات وتاون هاوس متشطبة للبيع في 97 هيلز امتداد بالم هيلز نيو كايرو على الدائري الأوسطي بتقسيط 10 سنين: تبدأ من {min} جنيه.",
+      "short": "امتداد بالم هيلز نيو كايرو على 97 فدان، فيلات وتاون هاوس متشطبة بالكامل.",
+      "where": "الدائري الأوسطي، امتداد بالم هيلز نيو كايرو في التجمع الخامس",
+      "size": "97 فدان (حسب المطور)",
+      "intro": "97 هيلز هو امتداد [بالم هيلز نيو كايرو](/properties/palm-hills-new-cairo/) على الدائري الأوسطي، ومخصص للفيلات والتاون هاوس المتشطبة. عندنا {count} وحدة ({kinds}) بسعر يبدأ من {min} جنيه بتقسيط لحد 10 سنين.",
+      "sections": [
+        {
+          "h": "موقع 97 هيلز",
+          "p": [
+            "حسب [بالم هيلز](/properties/developers/palm-hills/)، المشروع على 97 فدان كامتداد لبالم هيلز نيو كايرو على الدائري الأوسطي في [التجمع الخامس](/properties/new-cairo/)، وده معناه إنه بيستفيد من خدمات المشروع الأم زي المدرسة الدولية والنادي."
+          ]
+        },
+        {
+          "h": "الوحدات في 97 هيلز",
+          "p": [
+            "المشروع فيلات وتاون هاوس متشطبة بالكامل، فمش هتحتاج تصرف على تشطيب بعد الاستلام. والوحدة المتاحة عندنا فيلا بخطة سداد على 10 سنين، وده من أطول الخطط للفيلات في التجمع.",
+            "مناسب للي عايز فيلا متشطبة في التجمع بقسط ممتد بدل ما يدفع مبلغ كبير مرة واحدة."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "97 هيلز تبع مين؟",
+          "a": "97 هيلز من بالم هيلز للتعمير، كامتداد لمشروع بالم هيلز نيو كايرو على الدائري الأوسطي."
+        },
+        {
+          "q": "الوحدات في 97 هيلز متشطبة؟",
+          "a": "أيوه، حسب المطور الفيلات والتاون هاوس في 97 هيلز متشطبة بالكامل."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Villas and Townhouses for Sale in 97 Hills by Palm Hills",
+      "title": "97 Hills Palm Hills New Cairo {year} – Villas",
+      "desc": "Fully finished villas and townhouses for sale in 97 Hills, the Palm Hills New Cairo extension, with up to 10-year plans, from EGP {min}.",
+      "short": "97-feddan extension of Palm Hills New Cairo with fully finished villas and townhouses.",
+      "where": "Middle Ring Road, extension of Palm Hills New Cairo",
+      "size": "97 feddans (developer figure)",
+      "intro": "97 Hills extends [Palm Hills New Cairo](/en/properties/palm-hills-new-cairo/) on the Middle Ring Road with fully finished villas and townhouses. We list {count} unit ({kinds}) from EGP {min} on a plan of up to 10 years.",
+      "sections": [
+        {
+          "h": "About 97 Hills",
+          "p": [
+            "According to [Palm Hills](/en/properties/developers/palm-hills/), 97 Hills covers 97 feddans next to Palm Hills New Cairo and shares its services, such as the international school and club. Villas and townhouses are delivered fully finished, and the unit we list comes with a 10-year plan, one of the longest for villas in New Cairo."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are 97 Hills units finished?",
+          "a": "Yes, Palm Hills delivers the villas and townhouses fully finished."
+        }
+      ]
+    }
+  },
+  "el-patio-town": {
+    "nameEn": "El Patio Town",
+    "developer": "la-vista",
+    "sources": [
+      [
+        "Property Finder – El Patio Town (La Vista)",
+        "https://www.propertyfinder.eg/en/new-projects/dev/la-vista-developments/cairo/new-cairo-city"
+      ],
+      [
+        "Nawy – El Patio Town",
+        "https://www.nawy.com/compound/1113-el-patio-town"
+      ]
+    ],
+    "ar": {
+      "h1": "فيلا للبيع في الباتيو تاون لافيستا التجمع الخامس بالتقسيط",
+      "title": "الباتيو تاون لافيستا التجمع {year} – فيلات للبيع",
+      "desc": "فيلا للبيع في كمبوند الباتيو تاون من لافيستا في التجمع الخامس بالتقسيط، سعر يبدأ من {min} جنيه، والموقع والخدمات ومعلومات عن المطور.",
+      "short": "كمبوند فيلات هادي من لافيستا في التجمع الخامس قريب من الباتيو 7، جاهز ومسكون.",
+      "where": "التجمع الخامس، قريب من الباتيو 7",
+      "delivery": "الكمبوند جاهز ومسكون",
+      "intro": "الباتيو تاون كمبوند فيلات صغير وهادي من [لافيستا](/properties/developers/la-vista/) في [التجمع الخامس](/properties/new-cairo/)، مناسب للي عايز فيلا بعيد عن زحمة الكمبوندات العملاقة. عندنا {count} وحدة ({kinds}) بسعر يبدأ من {min} جنيه بالتقسيط.",
+      "sections": [
+        {
+          "h": "موقع الباتيو تاون",
+          "p": [
+            "الكمبوند في التجمع الخامس قريب من الباتيو 7، ومنه سهل توصل للطريق الدائري ومحور محمد نجيب وطريق السخنة. وعنده كمبوندات تانية من لافيستا جنبه، فالمنطقة كلها ليها طابع سكني هادي."
+          ]
+        },
+        {
+          "h": "ليه الباتيو تاون؟",
+          "p": [
+            "لافيستا بتشتغل من 1991، والباتيو اسم معروف في التجمع والشروق وزايد. والباتيو تاون نفسه كمبوند فيلات جاهز ومسكون، يعني اللي بيشتري بيعرف هو داخل على إيه.",
+            "الكمبوندات الصغيرة ميزتها الهدوء والخصوصية، وده اللي بيدور عليه ناس كتير في الفيلات. ولو عايز تقارن بمجتمعات أكبر فيها فيلات، شوف [ماونتن فيو 1.1](/properties/mountain-view-1-1/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "الباتيو تاون تبع أنهي شركة؟",
+          "a": "الباتيو تاون من لافيستا للتطوير العقاري، صاحبة سلسلة كمبوندات الباتيو."
+        },
+        {
+          "q": "الباتيو تاون جاهز؟",
+          "a": "أيوه، الكمبوند جاهز ومسكون."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Villa for Sale in El Patio Town by La Vista, New Cairo",
+      "title": "El Patio Town La Vista New Cairo {year} – Villas",
+      "desc": "Villa for sale in El Patio Town by La Vista in New Cairo on installments, from EGP {min}, with location and developer profile.",
+      "short": "Quiet villa compound by La Vista in the Fifth Settlement near El Patio 7, delivered and inhabited.",
+      "where": "Fifth Settlement, near El Patio 7",
+      "delivery": "Delivered and inhabited",
+      "intro": "El Patio Town is a small, quiet villa compound by [La Vista](/en/properties/developers/la-vista/) in [New Cairo](/en/properties/new-cairo/), suited to buyers who want a villa away from the mega-compounds. We list {count} unit ({kinds}) from EGP {min} on installments.",
+      "sections": [
+        {
+          "h": "About El Patio Town",
+          "p": [
+            "The compound sits in the Fifth Settlement near El Patio 7, with access to the Ring Road, the Mohamed Naguib Axis and the Sokhna Road. La Vista has been developing since 1991 and El Patio is a familiar name across New Cairo, El Shorouk and Sheikh Zayed. El Patio Town is delivered and inhabited, so you know what you are buying. For a larger villa community, compare [Mountain View 1.1](/en/properties/mountain-view-1-1/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who developed El Patio Town?",
+          "a": "La Vista Developments, the company behind the El Patio compounds."
+        }
+      ]
+    }
+  },
+  "mivida-the-place": {
+    "nameEn": "The Place Mivida",
+    "developer": "emaar-misr",
+    "sources": [
+      [
+        "Zawya – Emaar Misr launches Mivida (فبراير 2009)",
+        "https://www.zawya.com/en/press-release/emaar-misr-launches-egp-575-billion-elegantly-designed-mivida-community-in-new-cairo-city-cjho7hur"
+      ],
+      [
+        "Emaar Misr – الموقع الرسمي",
+        "https://www.emaarmisr.com/"
+      ]
+    ],
+    "ar": {
+      "h1": "عيادات ومكاتب للبيع في ذا بليس ميفيدا التجمع الخامس – إعمار مصر",
+      "title": "عيادات ومكاتب للبيع في ميفيدا التجمع {year} – ذا بليس",
+      "desc": "عيادات ومكاتب للبيع في ذا بليس جوه كمبوند ميفيدا من إعمار مصر بالتجمع الخامس: أسعار تبدأ من {min} جنيه، والموقع ومين بيخدم المشروع.",
+      "short": "المنطقة التجارية والإدارية والطبية جوه ميفيدا من إعمار مصر في التجمع الخامس.",
+      "where": "جوه كمبوند ميفيدا، التجمع الخامس، قريب من الجامعة الأمريكية",
+      "intro": "ذا بليس هو الجزء التجاري والإداري والطبي في [ميفيدا](/properties/developers/emaar-misr/)، واحد من أشهر كمبوندات [التجمع الخامس](/properties/new-cairo/) من إعمار مصر. لو بتدور على **عيادة للبيع في التجمع** أو مكتب في مكان سكني راقي، عندنا {count} وحدة بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "عن ميفيدا وذا بليس",
+          "p": [
+            "إعمار مصر أطلقت ميفيدا في فبراير 2009 كمجتمع سكني بطابع سانتا باربرا الكاليفورني، وسهل الوصول منه للجامعة الأمريكية بالقاهرة. وذا بليس هو المكان اللي بيتجمع فيه الشغل والخدمات: عيادات ومكاتب بتخدم سكان ميفيدا والكمبوندات اللي حواليه.",
+            "ميزة العيادة أو المكتب جوه كمبوند مسكون إن فيه جمهور ثابت حواليك من أول يوم، مش محتاج تستنى المنطقة تتعمر."
+          ]
+        },
+        {
+          "h": "لمين تناسب وحدات ذا بليس؟",
+          "p": [
+            "العيادات مناسبة للأطباء اللي عايزين يكونوا قريبين من سكان التجمع، والمكاتب مناسبة للشركات الصغيرة والمكاتب الاستشارية. وكاستثمار، الوحدات التجارية والإدارية في الأماكن المسكونة بتتأجر أسرع. قارن كمان بمكاتب [كايرو بيزنس بارك](/properties/cairo-business-park/) لو محتاج مكتب في مجمع أعمال."
+          ]
+        },
+        {
+          "h": "نصايح قبل ما تشتري عيادة أو مكتب",
+          "p": [
+            "اتأكد إن النشاط اللي ناوي عليه مسموح في الوحدة (طبي ولا إداري)، واسأل عن رسوم الخدمات والصيانة الشهرية للجزء التجاري لأنها بتختلف عن السكني. وشوف عدد أماكن الركن المتاحة للزوار، لأنها مهمة جدًا للعيادات."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ذا بليس ميفيدا تبع مين؟",
+          "a": "ذا بليس جوه كمبوند ميفيدا من تطوير إعمار مصر، التابعة لإعمار العقارية الإماراتية."
+        },
+        {
+          "q": "إيه الوحدات اللي في ذا بليس؟",
+          "a": "عيادات ومكاتب إدارية بتخدم سكان ميفيدا والكمبوندات اللي حواليه في التجمع الخامس."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Clinics and Offices for Sale in The Place Mivida, New Cairo",
+      "title": "Clinics & Offices for Sale in Mivida {year} – The Place",
+      "desc": "Clinics and offices for sale in The Place inside Mivida by Emaar Misr, New Cairo, from EGP {min}, with location and who it serves.",
+      "short": "Commercial, office and medical zone inside Emaar Misr's Mivida in the Fifth Settlement.",
+      "where": "Inside Mivida, Fifth Settlement, near the American University in Cairo",
+      "intro": "The Place is the commercial, office and medical district of Mivida, one of [Emaar Misr](/en/properties/developers/emaar-misr/)'s best-known New Cairo communities. For a **clinic for sale in New Cairo** or an office in an upscale residential setting, we list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Mivida and The Place",
+          "p": [
+            "Emaar Misr launched Mivida in February 2009 as a Santa Barbara-inspired community with easy access to AUC. The Place brings work and services together, with clinics and offices serving Mivida's residents and the surrounding compounds, so you have a steady local audience from day one. For an office in a business park instead, compare [Cairo Business Park](/en/properties/cairo-business-park/)."
+          ]
+        },
+        {
+          "h": "Before you buy a clinic or office",
+          "p": [
+            "Confirm that your intended use (medical or administrative) is permitted for the unit, ask about monthly service charges for the commercial zone, which differ from residential, and check visitor parking, which matters a lot for clinics."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who developed The Place Mivida?",
+          "a": "The Place is inside Mivida, developed by Emaar Misr, a subsidiary of Dubai's Emaar Properties."
+        }
+      ]
+    }
+  },
+  "aliva-mountain-view": {
+    "nameEn": "Aliva by Mountain View",
+    "developer": "mountain-view",
+    "sources": [
+      [
+        "مواد تسويق ماونتن فيو (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وآي فيلا للبيع في أليفا ماونتن فيو مستقبل سيتي بالتقسيط {year}",
+      "title": "كمبوند أليفا ماونتن فيو مستقبل سيتي {year} – أسعار",
+      "desc": "شقق وآي فيلا جاردن وروف وبيتش هاوس للبيع في أليفا ماونتن فيو بمستقبل سيتي بالتقسيط: {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع ماونتن فيو في مستقبل سيتي بلاجونات كريستال وشاطئ رملي، بمراحل Central Park وClub Park وLagoon Park وRiver Park.",
+      "where": "مستقبل سيتي – شرق القاهرة، دقايق من التجمع الخامس والعاصمة الإدارية",
+      "intro": "أليفا هو مشروع [ماونتن فيو](/properties/developers/mountain-view/) في [مستقبل سيتي](/properties/mostakbal-city/)، ومن أكتر المشروعات اللي بيدور عليها اللي عايز آي فيلا بجاردن أو روف بسعر أقل من التجمع. عندنا {count} وحدة ({kinds}) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "موقع كمبوند أليفا",
+          "p": [
+            "حسب ماونتن فيو، أليفا في مستقبل سيتي شرق القاهرة، على بعد دقايق من التجمع الخامس والعاصمة الإدارية. يعني بتاخد سعر مستقبل سيتي وقرب التجمع في نفس الوقت."
+          ]
+        },
+        {
+          "h": "مراحل ومميزات أليفا",
+          "p": [
+            "المشروع متقسم لمراحل: Central Park وClub Park وLagoon Park وRiver Park، وفيه بحيرات كريستال وشاطئ رملي ومساحات خضرا، على نفس طريقة ماونتن فيو في بناء المجتمع حوالين المساحات المفتوحة.",
+            "الشاطئ الرملي واللاجونات بيدوا إحساس مصيف جوه القاهرة، وده اللي بيخلي وحدات زي البيتش هاوس عليها طلب."
+          ]
+        },
+        {
+          "h": "أنواع الوحدات في أليفا",
+          "p": [
+            "عندنا شقق، وآي فيلا جاردن وروف (منها جاردن كورنر بقسط شهري يبدأ من حوالي 20 ألف جنيه حسب العرض)، وآي فيلا بيتش هاوس. الجدول تحت فيه كل وحدة بمساحتها وسعرها وخطة سدادها.",
+            "لو بتقارن بمشروع جاهز من نفس المطور في التجمع، شوف [ماونتن فيو 1.1](/properties/mountain-view-1-1/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "أليفا ماونتن فيو فين؟",
+          "a": "في مستقبل سيتي شرق القاهرة، دقايق من التجمع الخامس والعاصمة الإدارية حسب ماونتن فيو."
+        },
+        {
+          "q": "إيه مراحل أليفا؟",
+          "a": "Central Park وClub Park وLagoon Park وRiver Park."
+        },
+        {
+          "q": "فيه آي فيلا في أليفا؟",
+          "a": "أيوه، آي فيلا جاردن وروف وبيتش هاوس، بالإضافة للشقق."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments and iVillas for Sale in Aliva by Mountain View, Mostakbal City",
+      "title": "Aliva Mountain View Mostakbal City {year} – Prices",
+      "desc": "Apartments, iVilla garden, roof and beach house units for sale in Aliva by Mountain View, Mostakbal City: {count} units from EGP {min}.",
+      "short": "Mountain View's Mostakbal City project with crystal lagoons and a sandy beach, in Central, Club, Lagoon and River Park phases.",
+      "where": "Mostakbal City, East Cairo, minutes from New Cairo and the New Capital",
+      "intro": "Aliva is [Mountain View](/en/properties/developers/mountain-view/)'s project in [Mostakbal City](/en/properties/mostakbal-city/), popular with buyers who want an iVilla with a garden or roof for less than New Cairo prices. We list {count} units ({kinds}) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Aliva",
+          "p": [
+            "Mountain View places Aliva in Mostakbal City, minutes from New Cairo and the New Capital. Phases are Central Park, Club Park, Lagoon Park and River Park, with crystal lagoons, a sandy beach and green areas. Units include apartments, iVilla garden and roof (one garden corner unit comes with monthly installments from about EGP 20,000 per the offer) and iVilla beach houses."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What are Aliva's phases?",
+          "a": "Central Park, Club Park, Lagoon Park and River Park."
+        }
+      ]
+    }
+  },
+  "capital-gardens": {
+    "nameEn": "Capital Gardens by Palm Hills",
+    "developer": "palm-hills",
+    "sources": [
+      [
+        "مواد تسويق بالم هيلز (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في كابيتال جاردنز بالم هيلز مستقبل سيتي – استلام 2028",
+      "title": "كابيتال جاردنز بالم هيلز مستقبل سيتي {year} – شقق",
+      "desc": "شقق للبيع في كابيتال جاردنز بالم هيلز بمستقبل سيتي عند الكيلو 45 طريق السويس، استلام 2028: سعر يبدأ من {min} جنيه، والموقع والخدمات.",
+      "short": "مشروع بالم هيلز في مستقبل سيتي عند الكيلو 45 طريق السويس قصاد بوابة الشروق 2.",
+      "where": "الكيلو 45 طريق القاهرة السويس قصاد بوابة الشروق 2، مستقبل سيتي",
+      "delivery": "2028 (حسب العرض المتاح)",
+      "intro": "كابيتال جاردنز مشروع [بالم هيلز](/properties/developers/palm-hills/) في [مستقبل سيتي](/properties/mostakbal-city/)، ومناسب للي عايز شقة من مطور ليه سجل تسليم طويل بسعر أقل من التجمع. عندنا {count} وحدة ({kinds}) بسعر يبدأ من {min} جنيه واستلام 2028.",
+      "sections": [
+        {
+          "h": "موقع كابيتال جاردنز",
+          "p": [
+            "حسب بالم هيلز، المشروع عند الكيلو 45 طريق القاهرة السويس قصاد بوابة الشروق 2. الموقع ده بيخليه قريب من الشروق ومدينتي، وعلى طريق مباشر للتجمع والعاصمة الإدارية."
+          ]
+        },
+        {
+          "h": "المميزات والوحدات",
+          "p": [
+            "الكمبوند فيه مساحات خضرا وحمامات سباحة، والوحدات المعروضة عندنا شقق باستلام 2028. ميزة المشروع إنه بيجمع بين اسم بالم هيلز وأسعار مستقبل سيتي.",
+            "لو عايز تقارن بمشروع تاني في نفس المنطقة بمساحات خارجية، شوف [أليفا ماونتن فيو](/properties/aliva-mountain-view/)."
+          ]
+        },
+        {
+          "h": "نصايح قبل الشراء",
+          "p": [
+            "الوحدة تحت الإنشاء باستلام 2028، فاحسب إن فلوسك هتفضل في الأقساط لحد الاستلام. اسأل عن مستوى التشطيب وقت التسليم، ونسبة وديعة الصيانة وميعادها، واستخدم [حاسبة التقسيط](/guides/installment-calculator/) عشان تشوف القسط الفعلي."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "كابيتال جاردنز فين؟",
+          "a": "عند الكيلو 45 طريق القاهرة السويس قصاد بوابة الشروق 2 في مستقبل سيتي، حسب بالم هيلز."
+        },
+        {
+          "q": "استلام كابيتال جاردنز إمتى؟",
+          "a": "الوحدة المتاحة عندنا استلامها 2028 حسب عرض المطور."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in Capital Gardens by Palm Hills, Mostakbal City",
+      "title": "Capital Gardens Palm Hills Mostakbal City {year}",
+      "desc": "Apartments for sale in Capital Gardens by Palm Hills at km 45 of the Suez Road, Mostakbal City, delivery 2028, from EGP {min}.",
+      "short": "Palm Hills project at km 45 of the Cairo–Suez Road opposite El Shorouk Gate 2.",
+      "where": "Km 45 Cairo–Suez Road opposite El Shorouk Gate 2, Mostakbal City",
+      "delivery": "2028 (per the listed offer)",
+      "intro": "Capital Gardens is [Palm Hills](/en/properties/developers/palm-hills/)' project in [Mostakbal City](/en/properties/mostakbal-city/), for buyers who want a developer with a long delivery record at below-New Cairo prices. We list {count} unit ({kinds}) from EGP {min} with 2028 delivery.",
+      "sections": [
+        {
+          "h": "About Capital Gardens",
+          "p": [
+            "Palm Hills places Capital Gardens at kilometre 45 of the Cairo–Suez Road opposite El Shorouk Gate 2, near El Shorouk and Madinaty with direct access to New Cairo and the New Capital. The compound has green areas and swimming pools. For outdoor-space units in the same district, compare [Aliva](/en/properties/aliva-mountain-view/)."
+          ]
+        },
+        {
+          "h": "Before you buy",
+          "p": [
+            "The unit delivers in 2028, so your money stays in installments until then. Ask about the finishing level at handover and the maintenance deposit, and use the [installment calculator](/guides/installment-calculator/) to see the real installment."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "When does Capital Gardens deliver?",
+          "a": "The unit we list delivers in 2028 according to the developer's offer."
+        }
+      ]
+    }
+  },
+  "privado-madinaty": {
+    "nameEn": "Privado Madinaty",
+    "developer": "talaat-moustafa",
+    "sources": [
+      [
+        "Talaat Moustafa Group – الموقع الرسمي",
+        "https://talaatmoustafa.com/"
+      ],
+      [
+        "Egyptian Streets – Privado within Madinaty",
+        "https://egyptianstreets.com/?p=102689"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في بريفادو مدينتي من طلعت مصطفى بالتقسيط",
+      "title": "شقق للبيع في بريفادو مدينتي {year} – طلعت مصطفى",
+      "desc": "شقق للبيع في بريفادو جوه مدينتي من مجموعة طلعت مصطفى بالتقسيط: سعر يبدأ من {min} جنيه، ومميزات بريفادو وخدمات مدينتي.",
+      "short": "منطقة سكنية خاصة طرحتها طلعت مصطفى في 2019 جوه مدينتي، بتخطيط أكتر خصوصية.",
+      "where": "جوه مدينتي، طريق القاهرة السويس",
+      "intro": "بريفادو هو المكان اللي بيجمع بين خدمات [مدينتي](/properties/madinaty/) كلها وخصوصية كمبوند مقفول. المشروع من [مجموعة طلعت مصطفى](/properties/developers/talaat-moustafa/)، وعندنا فيه {count} وحدة ({kinds}) بسعر يبدأ من {min} جنيه بالتقسيط.",
+      "sections": [
+        {
+          "h": "يعني إيه بريفادو؟",
+          "p": [
+            "طلعت مصطفى طرحت بريفادو في 2019 كمنطقة سكنية مميزة جوه مدينتي، بتخطيط مقفول وأكتر خصوصية من باقي المدينة. يعني سكان بريفادو بيستفيدوا من نادي مدينتي ومولاتها ومدارسها ومساحاتها الخضرا، وفي نفس الوقت عايشين في منطقة أهدى.",
+            "مدينتي نفسها على حوالي 8,000 فدان على طريق القاهرة السويس، وفيها كل الخدمات جوه المدينة."
+          ]
+        },
+        {
+          "h": "لمين يناسب بريفادو؟",
+          "p": [
+            "بريفادو مناسب للعيلات اللي عايزة مجتمع مكتمل وخدمات جاهزة من غير زحمة، ومن مطور مقيد في البورصة وعنده مدن كاملة متسلمة زي الرحاب ومدينتي. ولو بتقارن بمناطق قريبة، شوف [مستقبل سيتي](/properties/mostakbal-city/) و[التجمع الخامس](/properties/new-cairo/)."
+          ]
+        },
+        {
+          "h": "نصايح قبل الشراء في بريفادو",
+          "p": [
+            "اسأل عن ميعاد تسليم العمارة أو المرحلة نفسها، وعن حالة التشطيب اللي هتستلم بيها، لأن ده بيفرق في التكلفة الفعلية. واحسب وديعة الصيانة ضمن الميزانية من الأول.",
+            "وقارن السعر بالوحدات الريسيل في المراحل القديمة من مدينتي: لو الفرق صغير، الوحدة الجديدة في بريفادو بتديك مبنى أحدث وخصوصية أكبر. ولو الفرق كبير، فكّر في احتياجك الفعلي للخصوصية مقابل الفرق ده. واستخدم [حاسبة التقسيط](/guides/installment-calculator/) عشان تعرف القسط الحقيقي."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "بريفادو تبع مين؟",
+          "a": "بريفادو من مجموعة طلعت مصطفى، وهو جوه مدينة مدينتي."
+        },
+        {
+          "q": "سكان بريفادو بيستفيدوا من خدمات مدينتي؟",
+          "a": "أيوه، بريفادو جزء من مدينتي، فسكانه بيستخدموا خدمات المدينة زي النادي والمولات والمدارس."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in Privado Madinaty by Talaat Moustafa",
+      "title": "Apartments for Sale in Privado Madinaty {year}",
+      "desc": "Apartments for sale in Privado inside Madinaty by Talaat Moustafa Group, on installments from EGP {min}, with Privado's features and Madinaty's services.",
+      "short": "Private residential district launched by TMG in 2019 inside Madinaty.",
+      "where": "Inside Madinaty, Cairo–Suez Road",
+      "intro": "Privado combines all of [Madinaty](/en/properties/madinaty/)'s services with the privacy of a gated district. It is developed by [Talaat Moustafa Group](/en/properties/developers/talaat-moustafa/), and we list {count} unit ({kinds}) from EGP {min} on installments.",
+      "sections": [
+        {
+          "h": "About Privado",
+          "p": [
+            "TMG launched Privado in 2019 as a distinct, more private district within Madinaty. Residents use Madinaty's club, malls, schools and parks while living in a quieter enclave. Madinaty itself covers about 8,000 feddans on the Cairo–Suez Road. Privado suits families who want an established community from a listed developer that has delivered entire cities such as Al Rehab and Madinaty."
+          ]
+        },
+        {
+          "h": "Before buying in Privado",
+          "p": [
+            "Ask for the delivery date of your specific building and the finishing level at handover, and budget for the maintenance deposit. Compare the price with resale units in older Madinaty phases: a small gap buys you a newer building and more privacy. Use the [installment calculator](/guides/installment-calculator/) to see the real installment."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can Privado residents use Madinaty's services?",
+          "a": "Yes, Privado is part of Madinaty, so residents use the city's club, malls and schools."
+        }
+      ]
+    }
+  },
+  "village-de-la-capitale": {
+    "nameEn": "Village de la Capitale by Palm Hills",
+    "developer": "palm-hills",
+    "sources": [
+      [
+        "مواد تسويق بالم هيلز (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وفيلات للبيع في فيلدج دي لا كابيتال بالم هيلز العاصمة الإدارية",
+      "title": "فيلدج دي لا كابيتال بالم هيلز العاصمة {year} – أسعار",
+      "desc": "شقق وفيلات للبيع في فيلدج دي لا كابيتال من بالم هيلز في R4 بالعاصمة الإدارية على محور محمد بن زايد الجنوبي: تبدأ من {min} جنيه.",
+      "short": "مشروع بالم هيلز على 290 فدان في R4 بالعاصمة الإدارية، بماستر بلان من SWA.",
+      "where": "منطقة R4 بالعاصمة الإدارية على محور محمد بن زايد الجنوبي",
+      "size": "290 فدان (حسب المطور)",
+      "intro": "فيلدج دي لا كابيتال هو مشروع [بالم هيلز](/properties/developers/palm-hills/) في [العاصمة الإدارية الجديدة](/properties/new-capital/)، ومناسب للي عايز يمتلك شقة أو فيلا في العاصمة من مطور كبير. عندنا {count} وحدة ({kinds}) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "موقع فيلدج دي لا كابيتال",
+          "p": [
+            "حسب بالم هيلز، المشروع في منطقة R4 السكنية بالعاصمة الإدارية على محور محمد بن زايد الجنوبي، وده بيخليه قريب من الحي الحكومي وحي المال والأعمال، وسهل الوصول له من التجمع ومستقبل سيتي."
+          ]
+        },
+        {
+          "h": "المشروع والتصميم",
+          "p": [
+            "المشروع على 290 فدان، والماستر بلان من تصميم مكتب SWA العالمي لتنسيق المواقع، وده معناه إن المساحات الخضرا والمشي جزء أساسي من التخطيط. والمعروض عندنا شقق وفيلات بأنظمة تقسيط من المطور.",
+            "اللي بيشتري في العاصمة بيراهن على انتقال الحكومة والطلب على السكن القريب من الشغل. لو عايز تقارن بمجتمع فيلات بس في العاصمة، شوف [جراند فاليز](/properties/grand-valleys-mountain-view/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "فيلدج دي لا كابيتال فين؟",
+          "a": "في منطقة R4 بالعاصمة الإدارية على محور محمد بن زايد الجنوبي، حسب بالم هيلز."
+        },
+        {
+          "q": "مين مصمم فيلدج دي لا كابيتال؟",
+          "a": "الماستر بلان من مكتب SWA العالمي، والمشروع على 290 فدان حسب المطور."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Villas for Sale in Village de la Capitale, New Capital",
+      "title": "Village de la Capitale Palm Hills New Capital {year}",
+      "desc": "Apartments and villas for sale in Village de la Capitale by Palm Hills, district R4 of the New Capital on the southern Mohamed Bin Zayed Axis, from EGP {min}.",
+      "short": "290-feddan Palm Hills project in the New Capital's R4 district, master-planned by SWA.",
+      "where": "District R4, New Capital, on the southern Mohamed Bin Zayed Axis",
+      "size": "290 feddans (developer figure)",
+      "intro": "Village de la Capitale is [Palm Hills](/en/properties/developers/palm-hills/)' project in the [New Administrative Capital](/en/properties/new-capital/). We list {count} units ({kinds}) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About the project",
+          "p": [
+            "Palm Hills places the project in residential district R4 on the southern Mohamed Bin Zayed Axis, close to the Government District and CBD. It covers 290 feddans with a master plan by the international landscape firm SWA, so green space and walkability are central. Our listings include apartments and villas on developer installment plans. For a villas-only alternative, compare [Grand Valleys](/en/properties/grand-valleys-mountain-view/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who master-planned Village de la Capitale?",
+          "a": "SWA, the international landscape architecture firm, according to Palm Hills."
+        }
+      ]
+    }
+  },
+  "grand-valleys-mountain-view": {
+    "nameEn": "Grand Valleys by Mountain View",
+    "developer": "mountain-view",
+    "sources": [
+      [
+        "مواد تسويق ماونتن فيو (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "فيلات للبيع في جراند فاليز ماونتن فيو العاصمة الإدارية بالتقسيط",
+      "title": "جراند فاليز ماونتن فيو العاصمة {year} – فيلات للبيع",
+      "desc": "فيلات للبيع في جراند فاليز ماونتن فيو بكايان سيتي العاصمة الإدارية، مجتمع فيلات بس بنسبة مباني 7%: تبدأ من {min} جنيه بالتقسيط.",
+      "short": "مجتمع فيلات بس من ماونتن فيو على 500 فدان في كايان سيتي بالعاصمة، بنسبة مباني 7%.",
+      "where": "كايان سيتي – العاصمة الإدارية، 5 دقايق من التسعين الجنوبي (حسب المطور)",
+      "size": "500 فدان (حسب المطور)",
+      "intro": "جراند فاليز من [ماونتن فيو](/properties/developers/mountain-view/) مجتمع **فيلات بس** في [العاصمة الإدارية](/properties/new-capital/)، مصمم عشان كل فيلا يبقى ليها فيو مفتوح. عندنا {count} وحدة ({kinds}) بسعر يبدأ من {min} جنيه بالتقسيط.",
+      "sections": [
+        {
+          "h": "موقع جراند فاليز",
+          "p": [
+            "حسب ماونتن فيو، المشروع في كايان سيتي بالعاصمة الإدارية، على بعد حوالي 5 دقايق من التسعين الجنوبي و7 دقايق من ماونتن فيو هايد بارك. يعني قريب من التجمع مع إنه جوه العاصمة."
+          ]
+        },
+        {
+          "h": "التصميم والمميزات",
+          "p": [
+            "المشروع على 500 فدان فيهم 15 وادي بعرض 100 متر لكل وادي، عشان كل فيلا تطل على فيو بانوراما، ونسبة المباني 7% بس من المساحة، ومعاه نادي MV Club. نسبة المباني القليلة دي معناها خصوصية ومساحات خضرا أكبر بكتير من الكمبوندات العادية.",
+            "الوحدة المتاحة عندنا فيلا 4 غرف بمساحة 250 م² بالتقسيط. لو عايز تقارن بفيلات جاهزة من نفس المطور، شوف [ماونتن فيو 1.1](/properties/mountain-view-1-1/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "جراند فاليز فين؟",
+          "a": "في كايان سيتي بالعاصمة الإدارية، حوالي 5 دقايق من التسعين الجنوبي حسب ماونتن فيو."
+        },
+        {
+          "q": "جراند فاليز فيه شقق؟",
+          "a": "لا، جراند فاليز مجتمع فيلات بس، ونسبة المباني فيه 7% حسب المطور."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Villas for Sale in Grand Valleys by Mountain View, New Capital",
+      "title": "Grand Valleys Mountain View New Capital {year} – Villas",
+      "desc": "Villas for sale in Grand Valleys by Mountain View, Kayan City, New Capital: a villas-only community with 7% built-up area, from EGP {min} on installments.",
+      "short": "Villas-only Mountain View community on 500 feddans in Kayan City, New Capital, with 7% built-up area.",
+      "where": "Kayan City, New Capital, about 5 minutes from South 90th Street (developer)",
+      "size": "500 feddans (developer figure)",
+      "intro": "Grand Valleys by [Mountain View](/en/properties/developers/mountain-view/) is a **villas-only** community in the [New Capital](/en/properties/new-capital/), designed so every villa has an open view. We list {count} unit ({kinds}) from EGP {min} on installments.",
+      "sections": [
+        {
+          "h": "About Grand Valleys",
+          "p": [
+            "Mountain View places it in Kayan City, about five minutes from South 90th Street and seven from Mountain View Hyde Park. The 500 feddans are cut by 15 valleys, each 100 metres wide, so every villa gets a panoramic view; buildings cover only 7% of the land, with an MV Club. The villa we list is a 250 m² four-bedroom unit on installments."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are there apartments in Grand Valleys?",
+          "a": "No, it is villas only, with a 7% built-up ratio according to Mountain View."
+        }
+      ]
+    }
+  },
+  "badya-palm-hills": {
+    "nameEn": "Badya Palm Hills",
+    "developer": "palm-hills",
+    "sources": [
+      [
+        "مواد تسويق بالم هيلز (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وفيلات للبيع في بادية بالم هيلز 6 أكتوبر – تقسيط 12 سنة",
+      "title": "كمبوند بادية بالم هيلز أكتوبر {year} – أسعار وتقسيط",
+      "desc": "شقق متشطبة وتاون هاوس وفيلات بحمام سباحة للبيع في بادية بالم هيلز على طريق الواحات بمقدم 1.5% وتقسيط 12 سنة: {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مدينة متكاملة من بالم هيلز على 3,000 فدان على طريق الواحات في 6 أكتوبر.",
+      "where": "طريق الواحات، 6 أكتوبر",
+      "size": "3,000 فدان (حسب المطور)",
+      "intro": "بادية هي المدينة الكبيرة لـ [بالم هيلز](/properties/developers/palm-hills/) في [6 أكتوبر](/properties/6th-of-october/)، ومن أكتر المشروعات اللي فيها خطط سداد طويلة جدًا بمقدمات صغيرة. عندنا {count} وحدة ({kinds}) بأسعار تبدأ من {min} جنيه، وفيه عروض بمقدم 1.5% وتقسيط لحد 12 سنة.",
+      "sections": [
+        {
+          "h": "موقع بادية بالم هيلز",
+          "p": [
+            "حسب بالم هيلز، بادية على طريق الواحات في مدينة 6 أكتوبر، وده بيخليها قريبة من محور 26 يوليو والطريق الدائري ومن خدمات أكتوبر زي المولات والجامعات."
+          ]
+        },
+        {
+          "h": "مميزات بادية",
+          "p": [
+            "بادية مدينة متكاملة على 3,000 فدان، مبنية حوالين بارك مركزي ولاجونات، ومعاهم مسارات جري ودراجات وكلوب هاوس، حسب مواد المطور. حجم المشروع بيخليه يعمل خدماته الخاصة جواه بدل ما يعتمد على المنطقة.",
+            "ومن مراحلها اللي عندنا وحدات فيها Badya Park Views 2، بالإضافة لفيلات N2 بحمام سباحة خاص."
+          ]
+        },
+        {
+          "h": "أنواع الوحدات وأنظمة السداد",
+          "p": [
+            "المتاح عندنا شقق متشطبة من غرفة لـ 3 غرف، وتاون هاوس كورنر، وفيلات مستقلة بحمام سباحة. وفيه عروض بمقدم 1.5% وتقسيط 12 سنة، وده من أطول الخطط في السوق، فالقسط بيبقى خفيف جدًا مقارنة بسعر الوحدة.",
+            "لو بتفضل مشروع داخل بالم هيلز أكتوبر القديمة بفيو على الأهرامات، قارن مع [PX](/properties/px-palm-hills/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "بادية بالم هيلز فين؟",
+          "a": "على طريق الواحات في 6 أكتوبر، حسب بالم هيلز."
+        },
+        {
+          "q": "بادية مساحتها قد إيه؟",
+          "a": "حسب المطور، بادية مدينة متكاملة على 3,000 فدان."
+        },
+        {
+          "q": "أقل مقدم في بادية كام؟",
+          "a": "فيه عروض بمقدم 1.5% وتقسيط لحد 12 سنة في الوحدات المتاحة عندنا."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Villas for Sale in Badya Palm Hills, 6th of October",
+      "title": "Badya Palm Hills October {year} – Prices & 12-Year Plans",
+      "desc": "Finished apartments, townhouses and pool villas for sale in Badya Palm Hills on the Wahat Road, from 1.5% down over 12 years: {count} units from EGP {min}.",
+      "short": "Palm Hills' 3,000-feddan integrated city on the Wahat Road in 6th of October.",
+      "where": "Wahat Road, 6th of October",
+      "size": "3,000 feddans (developer figure)",
+      "intro": "Badya is [Palm Hills](/en/properties/developers/palm-hills/)' large integrated city in [6th of October](/en/properties/6th-of-october/), known for very long payment plans. We list {count} units ({kinds}) from EGP {min}, including offers at 1.5% down over 12 years.",
+      "sections": [
+        {
+          "h": "About Badya",
+          "p": [
+            "Palm Hills places Badya on the Wahat Road, close to the 26th of July Axis and the Ring Road. The 3,000-feddan city is planned around a central park and lagoons with running and cycling tracks and a clubhouse; phases in our listings include Badya Park Views 2 and N2 villas with private pools.",
+            "Units range from finished one- to three-bedroom apartments to corner townhouses and pool villas. For a project inside the original Palm Hills October with Pyramids views, compare [PX](/en/properties/px-palm-hills/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the lowest down payment in Badya?",
+          "a": "Our listings include offers at 1.5% down with installments over up to 12 years."
+        }
+      ]
+    }
+  },
+  "px-palm-hills": {
+    "nameEn": "PX Palm Hills",
+    "developer": "palm-hills",
+    "sources": [
+      [
+        "مواد تسويق بالم هيلز (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وتاون هاوس للبيع في PX بالم هيلز أكتوبر بفيو الأهرامات",
+      "title": "PX بالم هيلز أكتوبر {year} – شقق وتاون هاوس بالتقسيط",
+      "desc": "شقق وتاون هاوس متشطبة للبيع في PX بالم هيلز أكتوبر بفيو على الأهرامات والمتحف الكبير بمقدم 5%: {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع بالم هيلز على 370 فدان على أعلى منسوب في بالم هيلز أكتوبر، بفيو على الأهرامات.",
+      "where": "جوه بالم هيلز أكتوبر، 6 أكتوبر",
+      "size": "370 فدان (حسب المطور)",
+      "intro": "PX مشروع [بالم هيلز](/properties/developers/palm-hills/) جوه بالم هيلز أكتوبر، والميزة اللي بيتباع بيها هي **الفيو على الأهرامات والمتحف المصري الكبير**. عندنا {count} وحدة ({kinds}) بأسعار تبدأ من {min} جنيه، والإنشاءات شغالة.",
+      "sections": [
+        {
+          "h": "موقع PX بالم هيلز",
+          "p": [
+            "حسب بالم هيلز، PX على 370 فدان على أعلى منسوب في بالم هيلز أكتوبر، وده اللي بيدي الوحدات فيو بانوراما على الأهرامات والمتحف الكبير. وبالم هيلز أكتوبر نفسها من أقدم وأشهر مجتمعات [6 أكتوبر](/properties/6th-of-october/)، فالمشروع جوه منطقة مسكونة وخدماتها جاهزة."
+          ]
+        },
+        {
+          "h": "مميزات PX",
+          "p": [
+            "المشروع فيه كلوب هاوس كبير، وفندق St. Regis ووحدات سكنية براندد، حسب مواد المطور. وجود فندق عالمي جوه المشروع بيرفع مستوى الخدمات وبيدعم قيمة الوحدات على المدى الطويل."
+          ]
+        },
+        {
+          "h": "الوحدات المتاحة",
+          "p": [
+            "عندنا شقق بفيو الأهرامات، وتاون هاوس كورنر متشطب بالكامل (موديل Town House X) بمقدم 5%. لو بتدور على خطة أطول ومقدم أقل في أكتوبر من نفس المطور، قارن مع [بادية](/properties/badya-palm-hills/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "PX بالم هيلز فين؟",
+          "a": "جوه بالم هيلز أكتوبر على أعلى منسوب في المشروع، حسب بالم هيلز."
+        },
+        {
+          "q": "PX فيه فيو على الأهرامات؟",
+          "a": "أيوه، حسب المطور الوحدات بتطل على الأهرامات والمتحف المصري الكبير."
+        },
+        {
+          "q": "إيه أهم خدمات PX؟",
+          "a": "كلوب هاوس كبير وفندق St. Regis ووحدات سكنية براندد."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Townhouses for Sale in PX Palm Hills, October",
+      "title": "PX Palm Hills October {year} – Pyramids View Homes",
+      "desc": "Apartments and fully finished townhouses for sale in PX Palm Hills with views of the Pyramids and Grand Egyptian Museum, from 5% down: {count} units from EGP {min}.",
+      "short": "370-feddan Palm Hills project on the highest ground of Palm Hills October, facing the Pyramids.",
+      "where": "Inside Palm Hills October, 6th of October",
+      "size": "370 feddans (developer figure)",
+      "intro": "PX is [Palm Hills](/en/properties/developers/palm-hills/)' project inside Palm Hills October, sold on its **views of the Pyramids and the Grand Egyptian Museum**. We list {count} units ({kinds}) from EGP {min}; construction is under way.",
+      "sections": [
+        {
+          "h": "About PX",
+          "p": [
+            "Palm Hills places PX on 370 feddans at the highest level of Palm Hills October, giving panoramic views of the Pyramids and the Grand Egyptian Museum, inside one of [6th of October](/en/properties/6th-of-october/)'s oldest established communities. It includes a large clubhouse, a St. Regis hotel and branded residences.",
+            "Our listings include Pyramids-view apartments and a fully finished corner Town House X at 5% down. For lower down payments and longer plans, compare [Badya](/en/properties/badya-palm-hills/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does PX have Pyramids views?",
+          "a": "Yes, according to Palm Hills, units overlook the Pyramids and the Grand Egyptian Museum."
+        }
+      ]
+    }
+  },
+  "mountain-view-4": {
+    "nameEn": "Mountain View 4",
+    "developer": "mountain-view",
+    "sources": [
+      [
+        "مواد تسويق ماونتن فيو (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "فيلات وتاون هاوس للبيع في ماونتن فيو 4 أكتوبر – استلام فوري",
+      "title": "ماونتن فيو 4 أكتوبر {year} – فيلات استلام فوري",
+      "desc": "فيلات وتاون هاوس متشطبة واستلام فوري للبيع في ماونتن فيو 4 بأكتوبر جنب نيو جيزة: وحدات تبدأ من {min} جنيه.",
+      "short": "كمبوند فيلات وتاون هاوس متشطب وجاهز للسكن من ماونتن فيو جنب نيو جيزة.",
+      "where": "6 أكتوبر بجوار نيو جيزة، دقايق من طريق مصر إسكندرية الصحراوي",
+      "delivery": "استلام فوري",
+      "intro": "ماونتن فيو 4 كمبوند فيلات وتاون هاوس **جاهز للسكن** من [ماونتن فيو](/properties/developers/mountain-view/) في [6 أكتوبر](/properties/6th-of-october/)، ومناسب للي عايز يستلم ويسكن على طول. عندنا {count} وحدة ({kinds}) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "موقع ماونتن فيو 4",
+          "p": [
+            "حسب ماونتن فيو، الكمبوند في 6 أكتوبر بجوار نيو جيزة، على بعد دقايق من طريق مصر إسكندرية الصحراوي. الموقع ده بيخليه قريب من الشيخ زايد ومن الطريق اللي بيوصل لوسط القاهرة."
+          ]
+        },
+        {
+          "h": "الوحدات ومستوى التشطيب",
+          "p": [
+            "الكمبوند فيلات وتاون هاوس متشطبة بالكامل بمواصفات ماونتن فيو، وجاهز للسكن. المتاح عندنا تاون هاوس 210 م² وفيلا 230 م² استلام فوري.",
+            "ميزة الاستلام الفوري إنك بتشوف الوحدة والكمبوند على الطبيعة قبل ما تشتري، وبتوفر فترة الانتظار. لو عايز تقارن بطرح جديد بتقسيط أطول في أكتوبر، شوف [تشيل أوت بارك](/properties/chillout-park-mountain-view/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ماونتن فيو 4 جاهز؟",
+          "a": "أيوه، الكمبوند جاهز للسكن والوحدات المتاحة عندنا استلام فوري ومتشطبة."
+        },
+        {
+          "q": "ماونتن فيو 4 فين؟",
+          "a": "في 6 أكتوبر بجوار نيو جيزة، دقايق من طريق مصر إسكندرية الصحراوي حسب ماونتن فيو."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Villas and Townhouses for Sale in Mountain View 4, October – Ready to Move",
+      "title": "Mountain View 4 October {year} – Ready Villas",
+      "desc": "Finished, ready-to-move villas and townhouses for sale in Mountain View 4, 6th of October, next to New Giza, from EGP {min}.",
+      "short": "Finished, ready-to-live villa and townhouse compound by Mountain View next to New Giza.",
+      "where": "6th of October next to New Giza, minutes from the Cairo–Alexandria Desert Road",
+      "delivery": "Ready to move",
+      "intro": "Mountain View 4 is a **ready-to-live** villa and townhouse compound by [Mountain View](/en/properties/developers/mountain-view/) in [6th of October](/en/properties/6th-of-october/). We list {count} units ({kinds}) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Mountain View 4",
+          "p": [
+            "Mountain View places the compound next to New Giza, minutes from the Cairo–Alexandria Desert Road and close to Sheikh Zayed. Villas and townhouses are fully finished to Mountain View specifications; our listings are a 210 m² townhouse and a 230 m² villa, both ready to move. For a newer launch with longer plans, see [Chillout Park](/en/properties/chillout-park-mountain-view/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Mountain View 4 delivered?",
+          "a": "Yes, the compound is ready to live in and our listed units are finished and ready to move."
+        }
+      ]
+    }
+  },
+  "mountain-view-icity-october": {
+    "nameEn": "Mountain View iCity October (MV Park)",
+    "developer": "mountain-view",
+    "sources": [
+      [
+        "مواد تسويق ماونتن فيو (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وفيلات للبيع في ماونتن فيو آي سيتي أكتوبر MV Park بالتقسيط",
+      "title": "ماونتن فيو آي سيتي أكتوبر {year} – شقق وفيلات",
+      "desc": "شقق جاردن وبنتهاوس ولايك هاوس للبيع في آي سيتي أكتوبر (MV Park) من ماونتن فيو، بالتقسيط واستلام فوري: {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع ماونتن فيو الكبير في أكتوبر بمراحل Lagoon Park وClub Park وMV Park The Lake وMV Park Island.",
+      "where": "6 أكتوبر – غرب القاهرة، قريب من محور 26 يوليو وطريق الواحات",
+      "intro": "آي سيتي أكتوبر (MV Park) هو المشروع الكبير لـ [ماونتن فيو](/properties/developers/mountain-view/) في [6 أكتوبر](/properties/6th-of-october/)، وفيه وحدات من شقق جاردن لحد لايك هاوس على البحيرة. عندنا {count} وحدة ({kinds}) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "موقع آي سيتي أكتوبر",
+          "p": [
+            "حسب ماونتن فيو، المشروع في 6 أكتوبر غرب القاهرة، قريب من محور 26 يوليو وطريق الواحات، وده بيخليه سهل الوصول للشيخ زايد ووسط القاهرة."
+          ]
+        },
+        {
+          "h": "مراحل ومميزات MV Park",
+          "p": [
+            "المشروع متقسم لمراحل: Lagoon Park وClub Park وMV Park The Lake وMV Park Island، وكل مرحلة ليها طابعها حوالين لاجون أو بحيرة أو بارك. وده بيخليك تختار بين الهدوء والقرب من النادي والفيو على المية.",
+            "زي باقي مشروعات آي سيتي، ماونتن فيو متعاقدة مع IHG لإدارة الشقق الفندقية في مشروعات آي سيتي."
+          ]
+        },
+        {
+          "h": "الوحدات المتاحة",
+          "p": [
+            "عندنا شقق جاردن، وشقق 3 غرف كورنر، وبنتهاوس Sky Loft، وفيلا لايك هاوس على البحيرة استلام فوري. التنوع ده بيخلي المشروع مناسب لميزانيات مختلفة. ولو عايز كمبوند صغير جاهز، قارن مع [ماونتن فيو 4](/properties/mountain-view-4/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "إيه مراحل آي سيتي أكتوبر؟",
+          "a": "Lagoon Park وClub Park وMV Park The Lake وMV Park Island."
+        },
+        {
+          "q": "فيه وحدات استلام فوري في آي سيتي أكتوبر؟",
+          "a": "أيوه، فيه فيلا لايك هاوس على البحيرة استلام فوري ضمن الوحدات المتاحة عندنا."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Villas for Sale in Mountain View iCity October (MV Park)",
+      "title": "Mountain View iCity October {year} – MV Park Prices",
+      "desc": "Garden apartments, penthouses and lake-house villas for sale in iCity October (MV Park) by Mountain View, on installments and ready to move: {count} units from EGP {min}.",
+      "short": "Mountain View's large October project with Lagoon Park, Club Park, MV Park The Lake and MV Park Island phases.",
+      "where": "6th of October, West Cairo, near the 26th of July Axis and the Wahat Road",
+      "intro": "iCity October (MV Park) is [Mountain View](/en/properties/developers/mountain-view/)'s big [6th of October](/en/properties/6th-of-october/) project, with everything from garden apartments to lakeside villas. We list {count} units ({kinds}) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About MV Park",
+          "p": [
+            "Mountain View places it near the 26th of July Axis and the Wahat Road. Phases are Lagoon Park, Club Park, MV Park The Lake and MV Park Island, each built around a lagoon, lake or park, and Mountain View has signed IHG to manage hotel apartments in its iCity projects.",
+            "Our listings include garden apartments, three-bedroom corner apartments, a Sky Loft penthouse and a ready-to-move lake-house villa. For a smaller, finished compound compare [Mountain View 4](/en/properties/mountain-view-4/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What are iCity October's phases?",
+          "a": "Lagoon Park, Club Park, MV Park The Lake and MV Park Island."
+        }
+      ]
+    }
+  },
+  "chillout-park-mountain-view": {
+    "nameEn": "Chillout Park by Mountain View",
+    "developer": "mountain-view",
+    "sources": [
+      [
+        "مواد تسويق ماونتن فيو (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "فيلات وتاون هاوس للبيع في تشيل أوت بارك ماونتن فيو أكتوبر – The Central Park",
+      "title": "تشيل أوت بارك ماونتن فيو أكتوبر {year} – فيلات",
+      "desc": "One Villa وفيلات وتاون هاوس للبيع في الطرح الجديد The Central Park في تشيل أوت بارك ماونتن فيو بأكتوبر بالتقسيط: {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع ماونتن فيو في قلب 6 أكتوبر، وطرحه الجديد The Central Park فيلات وتاون هاوس وOne Villa.",
+      "where": "قلب مدينة 6 أكتوبر – غرب القاهرة",
+      "intro": "تشيل أوت بارك من أشهر مشروعات [ماونتن فيو](/properties/developers/mountain-view/) في [6 أكتوبر](/properties/6th-of-october/)، ومراحله الأولى مسكونة. الوحدات اللي عندنا من الطرح الجديد **The Central Park** ({count} وحدة: {kinds}) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "عن تشيل أوت بارك والطرح الجديد",
+          "p": [
+            "حسب ماونتن فيو، المشروع في قلب مدينة 6 أكتوبر، والطرح الجديد The Central Park فيه فيلات وتاون هاوس وموديل One Villa وسط لاندسكيب طبيعي. والمراحل الأولى من تشيل أوت بارك متسلمة، فالطرح الجديد بيتبني جنب مجتمع قايم.",
+            "الـ One Villa موديل بيدي إحساس الفيلا بمساحة أصغر وسعر أقل، ومناسب للعيلة الصغيرة اللي عايزة جاردن."
+          ]
+        },
+        {
+          "h": "الوحدات المتاحة في The Central Park",
+          "p": [
+            "عندنا One Villa بمساحة 140 م²، وجرين فيو فيلا كورنر 3 غرف، وتشيل أوت فيلا كورنر 4 غرف (أكبر موديل في الطرح)، كلها بالتقسيط. الجدول تحت فيه السعر والمقدم ومدة التقسيط لكل وحدة.",
+            "لو عايز فيلا جاهزة تستلمها على طول في أكتوبر، شوف [ماونتن فيو 4](/properties/mountain-view-4/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "يعني إيه One Villa في تشيل أوت بارك؟",
+          "a": "One Villa موديل من ماونتن فيو بيدي مميزات الفيلا من جاردن وخصوصية بمساحة أصغر وسعر أقل من الفيلا المستقلة."
+        },
+        {
+          "q": "إيه هو The Central Park؟",
+          "a": "ده الطرح الجديد في تشيل أوت بارك، فيه فيلات وتاون هاوس وOne Villa وسط لاندسكيب طبيعي."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Villas and Townhouses for Sale in Chillout Park by Mountain View – The Central Park",
+      "title": "Chillout Park Mountain View October {year} – Villas",
+      "desc": "One Villas, villas and townhouses for sale in The Central Park, the new launch in Chillout Park by Mountain View, 6th of October: {count} units from EGP {min}.",
+      "short": "Mountain View project in central 6th of October; its new launch, The Central Park, offers villas, townhouses and One Villas.",
+      "where": "Central 6th of October, West Cairo",
+      "intro": "Chillout Park is one of [Mountain View](/en/properties/developers/mountain-view/)'s best-known [6th of October](/en/properties/6th-of-october/) projects, with its first phases already inhabited. Our units are in the new **The Central Park** launch ({count} units: {kinds}) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About The Central Park",
+          "p": [
+            "Mountain View places Chillout Park in the heart of 6th of October. The Central Park launch offers villas, townhouses and the One Villa model amid natural landscaping, next to the delivered early phases. Our listings include a 140 m² One Villa, a three-bedroom Green View corner villa and a four-bedroom Chillout corner villa, the largest model in the launch, all on installments. For a ready villa, see [Mountain View 4](/en/properties/mountain-view-4/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is a One Villa?",
+          "a": "A Mountain View model that gives villa features such as a garden and privacy in a smaller footprint, at a lower price than a standalone villa."
+        }
+      ]
+    }
+  },
+  "jirian-palm-hills": {
+    "nameEn": "Jirian by Palm Hills",
+    "developer": "palm-hills",
+    "sources": [
+      [
+        "مواد تسويق بالم هيلز وماونتن فيو عن جريان (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق متشطبة للبيع في جريان بالم هيلز الشيخ زايد الجديدة – تقسيط 8 سنين",
+      "title": "جريان بالم هيلز الشيخ زايد {year} – شقق متشطبة",
+      "desc": "شقق متشطبة بالكامل للبيع في جريان بالم هيلز بالشيخ زايد الجديدة على محور 26 يوليو بتقسيط 8 سنين: وحدات تبدأ من {min} جنيه.",
+      "short": "الجزء اللي بتطوره بالم هيلز في مدينة جريان بالشيخ زايد الجديدة، على مسار النيل الجديد.",
+      "where": "الشيخ زايد الجديدة، محور الشيخ زايد قرب محور 26 يوليو والطريق الصحراوي",
+      "intro": "جريان مدينة جديدة في [الشيخ زايد الجديدة](/properties/sheikh-zayed/) بتشارك فيها [بالم هيلز](/properties/developers/palm-hills/) وماونتن فيو ونيشنز أوف سكاي. الوحدات في الصفحة دي من الجزء اللي بتطرحه بالم هيلز ({count} وحدة: {kinds}) بأسعار تبدأ من {min} جنيه، متشطبة بالكامل.",
+      "sections": [
+        {
+          "h": "موقع جريان",
+          "p": [
+            "حسب المطورين، جريان في الشيخ زايد الجديدة على محور الشيخ زايد، قريبة من طريق مصر إسكندرية الصحراوي ومحور 26 يوليو، ومتصلة بمسار النيل الجديد. يعني قريبة من خدمات الشيخ زايد الأصلية وفي نفس الوقت في منطقة جديدة بتتطور."
+          ]
+        },
+        {
+          "h": "مميزات جريان",
+          "p": [
+            "الفكرة الأساسية لجريان الإطلالة على مسار النيل الجديد، ومعاها مساحات خضرا ومائية ونادي ومدرسة، وملعب جولف كبير، وكل الوحدات بتتسلم متشطبة، حسب مواد المطورين.",
+            "التشطيب الكامل بيوفر عليك مصاريف ومجهود سنة أو أكتر بعد الاستلام، وبيخلي الوحدة جاهزة للسكن أو الإيجار على طول."
+          ]
+        },
+        {
+          "h": "الوحدات المتاحة",
+          "p": [
+            "عندنا شقق متشطبة بالكامل بخطة سداد 8 سنين. ولو عايز تشوف وحدات ماونتن فيو في نفس المدينة، شوف [جريان ماونتن فيو](/properties/jirian-mountain-view/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "جريان تبع مين؟",
+          "a": "جريان مدينة بالشراكة بين بالم هيلز وماونتن فيو ونيشنز أوف سكاي، والوحدات في الصفحة دي من طرح بالم هيلز."
+        },
+        {
+          "q": "وحدات جريان متشطبة؟",
+          "a": "أيوه، حسب المطورين كل الوحدات في جريان بتتسلم متشطبة."
+        },
+        {
+          "q": "جريان فين؟",
+          "a": "في الشيخ زايد الجديدة على محور الشيخ زايد، قريبة من الطريق الصحراوي ومحور 26 يوليو."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Finished Apartments for Sale in Jirian by Palm Hills, New Sheikh Zayed",
+      "title": "Jirian Palm Hills New Zayed {year} – Finished Homes",
+      "desc": "Fully finished apartments for sale in Jirian by Palm Hills, New Sheikh Zayed, with eight-year plans, from EGP {min}.",
+      "short": "Palm Hills' part of the Jirian city in New Sheikh Zayed, on the new Nile waterway.",
+      "where": "New Sheikh Zayed, Sheikh Zayed Axis near the 26th of July Axis and the Desert Road",
+      "intro": "Jirian is a new city in [New Sheikh Zayed](/en/properties/sheikh-zayed/) developed jointly by [Palm Hills](/en/properties/developers/palm-hills/), Mountain View and Nations of Sky. The units here are from Palm Hills' share ({count} units: {kinds}) from EGP {min}, fully finished.",
+      "sections": [
+        {
+          "h": "About Jirian",
+          "p": [
+            "The developers place Jirian on the Sheikh Zayed Axis near the Desert Road and the 26th of July Axis, connected to a new Nile waterway. It is planned around waterfront views with green and water areas, a club, a school and a large golf course, and all units are delivered finished. Our listings are finished apartments on eight-year plans; for Mountain View's units in the same city, see [Jirian by Mountain View](/en/properties/jirian-mountain-view/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who develops Jirian?",
+          "a": "A partnership of Palm Hills, Mountain View and Nations of Sky; the units on this page are from Palm Hills."
+        }
+      ]
+    }
+  },
+  "jirian-mountain-view": {
+    "nameEn": "Jirian by Mountain View",
+    "developer": "mountain-view",
+    "sources": [
+      [
+        "مواد تسويق ماونتن فيو عن جريان (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في جريان ماونتن فيو الشيخ زايد الجديدة بالتقسيط",
+      "title": "جريان ماونتن فيو الشيخ زايد {year} – شقق متشطبة",
+      "desc": "شقق متشطبة للبيع في جريان ماونتن فيو بالشيخ زايد الجديدة بالتقسيط، شقة غرفتين 100 م² تبدأ من {min} جنيه، والموقع والمميزات.",
+      "short": "الجزء اللي بتطوره ماونتن فيو في مدينة جريان بالشيخ زايد الجديدة، بإطلالات نيل وجولف.",
+      "where": "الشيخ زايد الجديدة، محور الشيخ زايد قرب الطريق الصحراوي ومحور 26 يوليو",
+      "intro": "دي وحدات [ماونتن فيو](/properties/developers/mountain-view/) جوه مدينة جريان في [الشيخ زايد الجديدة](/properties/sheikh-zayed/)، المدينة اللي بتشارك فيها ماونتن فيو مع بالم هيلز ونيشنز أوف سكاي. عندنا {count} وحدة ({kinds}) بسعر يبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "جريان من ماونتن فيو",
+          "p": [
+            "حسب ماونتن فيو، جريان مدينة متكاملة على النيل بالشراكة مع بالم هيلز ونيشنز أوف سكاي، فيها إطلالات على النيل وجولف على حوالي 400 فدان، وكل الوحدات متشطبة. والموقع على محور الشيخ زايد قريب من طريق مصر إسكندرية الصحراوي ومحور 26 يوليو.",
+            "ماونتن فيو بتجيب في جريان نفس أسلوبها في التصميم حوالين المساحات المفتوحة، مع ميزة المية والجولف."
+          ]
+        },
+        {
+          "h": "الوحدة المتاحة",
+          "p": [
+            "عندنا شقة غرفتين بمساحة 100 م² بالتقسيط، مناسبة كأول سكن في غرب القاهرة أو كاستثمار في منطقة جديدة. قارن مع وحدات [جريان بالم هيلز](/properties/jirian-palm-hills/) في نفس المدينة."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "إيه الفرق بين جريان ماونتن فيو وجريان بالم هيلز؟",
+          "a": "الاتنين في نفس مدينة جريان، بس كل مطور بيطرح وحداته وخطط سداده الخاصة بيه."
+        },
+        {
+          "q": "الجولف في جريان مساحته قد إيه؟",
+          "a": "حسب ماونتن فيو، الجولف على حوالي 400 فدان."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in Jirian by Mountain View, New Sheikh Zayed",
+      "title": "Jirian Mountain View New Zayed {year} – Apartments",
+      "desc": "Finished apartments for sale in Jirian by Mountain View, New Sheikh Zayed, on installments: a 100 m² two-bedroom from EGP {min}.",
+      "short": "Mountain View's part of the Jirian city in New Sheikh Zayed, with Nile and golf views.",
+      "where": "New Sheikh Zayed, Sheikh Zayed Axis near the Desert Road and the 26th of July Axis",
+      "intro": "These are [Mountain View](/en/properties/developers/mountain-view/)'s units in the Jirian city in [New Sheikh Zayed](/en/properties/sheikh-zayed/), shared with Palm Hills and Nations of Sky. We list {count} unit ({kinds}) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Jirian by Mountain View",
+          "p": [
+            "Mountain View describes Jirian as an integrated Nile-side city with Nile views and a golf course of about 400 feddans, with all units finished, on the Sheikh Zayed Axis near the Desert Road. The unit we list is a 100 m² two-bedroom apartment on installments; compare [Jirian by Palm Hills](/en/properties/jirian-palm-hills/) in the same city."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How big is the Jirian golf course?",
+          "a": "About 400 feddans, according to Mountain View."
+        }
+      ]
+    }
+  },
+  "wadi-yemm-modon-ras-el-hekma": {
+    "nameEn": "Wadi Yemm Ras El Hekma by Modon",
+    "developer": "modon",
+    "sources": [
+      [
+        "Fact Sheet رأس الحكمة الرسمي من مدن (نسخة مرسلة من فريق مبيعات المطور، 2026)",
+        ""
+      ],
+      [
+        "Zawya – Modon and Montage launch Montage Ras El Hekma within Wadi Yemm",
+        "https://www.zawya.com/projects/construction/uaes-modon-and-us-based-montage-launch-luxury-hospitality-project-at-ras-el-hekma-bidiyar3"
+      ],
+      [
+        "AGBI – Modon awards $200m contract for Wadi Yemm district (يونيو 2026)",
+        "https://www.agbi.com/infrastructure/2026/06/modon-awards-200m-contract-for-ras-el-hekma-district/"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وفيلات وتاون هاوس للبيع في وادي يم رأس الحكمة – مدن",
+      "title": "وادي يم رأس الحكمة مدن {year} – أسعار شقق وفيلات",
+      "desc": "شقق وتاون هاوس وفيلات للبيع في وادي يم رأس الحكمة من مدن بعروض وحدات رسمية وتقسيط 8 سنين: {count} وحدة تبدأ من {min} جنيه.",
+      "short": "أول منطقة بتتنفذ في مدينة رأس الحكمة الجديدة من مدن، فيها جولف وفنادق عالمية وشاطئ.",
+      "where": "رأس الحكمة – الساحل الشمالي، حوالي 3 ساعات من القاهرة وساعتين من الإسكندرية (حسب مدن)",
+      "intro": "وادي يم هو أول منطقة في مدينة رأس الحكمة الجديدة دخلت التنفيذ الفعلي، من [مدن القابضة](/properties/developers/modon/) المطور الرئيسي للمدينة. عندنا {count} وحدة في وادي يم ({kinds}) بأسعار تبدأ من {min} جنيه، أغلبها بعروض وحدات رسمية من مدن فيها كود الوحدة وجدول السداد.",
+      "sections": [
+        {
+          "h": "موقع وادي يم",
+          "p": [
+            "وادي يم جوه مدينة رأس الحكمة على البحر المتوسط في [الساحل الشمالي](/properties/north-coast/). وحسب الـ Fact Sheet الرسمي من مدن، المدينة على شريط ساحلي أطول من 44 كم، وعلى بعد حوالي 3 ساعات بالعربية من القاهرة وساعتين من الإسكندرية. وشوف كمان [كل عقارات رأس الحكمة](/properties/north-coast/ras-el-hekma/)."
+          ]
+        },
+        {
+          "h": "مميزات وخدمات وادي يم",
+          "p": [
+            "حسب مدن، وادي يم مجتمع متكامل فيه Yemm Beach Plaza وشاطئ ومحلات ومطاعم، ونادي جولف ونادي فروسية وكلوب هاوس، وبحيرات طبيعية ومحمية طبيعية وفنادق ومنتجعات. وفي يونيو 2026 نشرت AGBI إن مدن رست عقد البنية التحتية للمنطقة، اللي فيها ملعبين جولف وكانتري كلوب ومسرح مفتوح لحوالي 10 آلاف متفرج.",
+            "وجوه وادي يم أعلنت مدن عن منتجع وسكن Montage Ras El Hekma (حوالي 200 غرفة وجناح و96 فيلا براندد)، وده من أوائل السكن البراندد في رأس الحكمة."
+          ]
+        },
+        {
+          "h": "المناطق وأنواع الوحدات",
+          "p": [
+            "الوحدات اللي عندنا موزعة على مناطق Boulevard (شقق من غرفة لـ 3 غرف بعضها بتراس أو أرضي بجاردن)، وWadi East (فيلات مستقلة 3 و4 و5 غرف وسط اللاجونات، منها تصميم Spanish)، وWadi West (تاون هاوس 3 غرف)، وYemm Views (فيلات بفيو بحر)، وكمان فيلا مونتاج بفيو جولف.",
+            "خطط السداد في العروض الرسمية اللي عندنا بتوصل لـ 8 سنين بمقدم 5% ودفعة تانية 5% بعد 3 شهور، ومعاها وديعة صيانة لازم تتحسب. شوف مثال جدول سداد حقيقي في [حاسبة التقسيط](/guides/installment-calculator/)."
+          ]
+        },
+        {
+          "h": "قبل ما تشتري في وادي يم",
+          "p": [
+            "الوحدات تحت الإنشاء، فالاستثمار هنا طويل: بتراهن على تطور مدينة رأس الحكمة كلها. اقرا [دليل الاستثمار في رأس الحكمة](/guides/ras-el-hekma-investment-2026/) عشان تعرف الأرقام الرسمية للصفقة وحجم الطلب، وقارن مع [هاسيندا رأس الحكمة](/properties/hacienda-ras-el-hekma/) و[ماونتن فيو رأس الحكمة](/properties/mountain-view-ras-el-hekma/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "وادي يم تبع مين؟",
+          "a": "وادي يم من مدن القابضة الإماراتية، المطور الرئيسي لمدينة رأس الحكمة بتعيين من ADQ."
+        },
+        {
+          "q": "إيه مناطق وادي يم؟",
+          "a": "من المناطق اللي عندنا فيها وحدات: Boulevard وWadi East وWadi West وYemm Views."
+        },
+        {
+          "q": "إيه نظام السداد في وادي يم؟",
+          "a": "العروض الرسمية اللي عندنا بمقدم 5% ودفعة 5% بعد 3 شهور والباقي على 8 سنين، غير وديعة الصيانة."
+        },
+        {
+          "q": "فيه فنادق في وادي يم؟",
+          "a": "أيوه، حسب مدن فيه فنادق ومنتجعات، ومنها منتجع وسكن Montage Ras El Hekma."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments, Villas and Townhouses for Sale in Wadi Yemm, Ras El Hekma",
+      "title": "Wadi Yemm Ras El Hekma by Modon {year} – Prices",
+      "desc": "Apartments, townhouses and villas for sale in Wadi Yemm, Ras El Hekma, by Modon, with official unit offers and 8-year plans: {count} units from EGP {min}.",
+      "short": "The first district under way in the new Ras El Hekma city, by Modon, with golf, international hotels and a beach.",
+      "where": "Ras El Hekma, North Coast, about 3 hours from Cairo and 2 from Alexandria (Modon)",
+      "intro": "Wadi Yemm is the first district of the new Ras El Hekma city to move into active delivery, developed by [Modon Holding](/en/properties/developers/modon/), the city's master developer. We list {count} units ({kinds}) from EGP {min}, most with Modon's official unit offer including the unit code and payment schedule.",
+      "sections": [
+        {
+          "h": "Location and amenities",
+          "p": [
+            "Wadi Yemm is inside the Ras El Hekma city on the Mediterranean ([North Coast](/en/properties/north-coast/)). Modon's official fact sheet describes a coastline of more than 44 km, about three hours from Cairo and two from Alexandria. Modon lists Yemm Beach Plaza, a beach, shops and restaurants, golf and equestrian clubs, a clubhouse, natural lakes, a nature reserve, hotels and resorts. AGBI reported in June 2026 that Modon awarded the district's infrastructure contract, covering two golf courses, a country club and a 10,000-seat open-air theatre; Montage Ras El Hekma (about 200 keys and 96 branded villas) is planned inside it."
+          ]
+        },
+        {
+          "h": "Zones, units and payment",
+          "p": [
+            "Our listings span Boulevard (one- to three-bedroom apartments, some with terraces or gardens), Wadi East (three- to five-bedroom standalone villas among the lagoons, including Spanish-style designs), Wadi West (three-bedroom townhouses), Yemm Views (sea-view villas) and a golf-view Montage villa.",
+            "Official offers we hold run to eight years with 5% down and a further 5% after three months, plus a maintenance deposit you need to budget for; see a real schedule in the [installment calculator](/guides/installment-calculator/) and read the [Ras El Hekma investment guide](/guides/ras-el-hekma-investment-2026/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who develops Wadi Yemm?",
+          "a": "Modon Holding, appointed by ADQ as master developer of the Ras El Hekma city."
+        },
+        {
+          "q": "What is the payment plan in Wadi Yemm?",
+          "a": "The official offers we list are 5% down, 5% after three months and the balance over eight years, plus the maintenance deposit."
+        }
+      ]
+    }
+  },
+  "mountain-view-ras-el-hekma": {
+    "nameEn": "Mountain View Ras El Hekma",
+    "developer": "mountain-view",
+    "sources": [
+      [
+        "مواد تسويق ماونتن فيو (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات للبيع في ماونتن فيو رأس الحكمة الساحل الشمالي بالتقسيط",
+      "title": "ماونتن فيو رأس الحكمة {year} – شاليهات بالتقسيط",
+      "desc": "شاليهات للبيع في ماونتن فيو رأس الحكمة بالساحل الشمالي بالتقسيط، أسعار تبدأ من {min} جنيه، والموقع والمميزات ومشروع هوتيل إنديجو.",
+      "short": "منتجع ماونتن فيو في رأس الحكمة على الساحل الشمالي، وجواه هوتيل إنديجو.",
+      "where": "رأس الحكمة – الساحل الشمالي، حوالين الكيلو 200",
+      "intro": "ماونتن فيو رأس الحكمة هو منتجع [ماونتن فيو](/properties/developers/mountain-view/) في رأس الحكمة، المنطقة اللي بقت أهم عنوان على [الساحل الشمالي](/properties/north-coast/). عندنا {count} وحدة ({kinds}) بسعر يبدأ من {min} جنيه بالتقسيط.",
+      "sections": [
+        {
+          "h": "موقع ماونتن فيو رأس الحكمة",
+          "p": [
+            "المشروع في رأس الحكمة حوالين الكيلو 200 على الطريق الدولي الساحلي، قريب من منطقة تطوير مدينة رأس الحكمة الجديدة. وجوه نفس المشروع، ماونتن فيو بتطوّر [هوتيل إنديجو](/properties/hotel-indigo-mountain-view/) على آخر قطعة ليها على البحر هناك."
+          ]
+        },
+        {
+          "h": "ليه رأس الحكمة؟",
+          "p": [
+            "بعد صفقة رأس الحكمة مع ADQ في فبراير 2024، المنطقة بقت عليها طلب استثماري كبير، لأنها مش مجرد مصيف لكن مدينة كاملة مخططة. وجود مشروع من مطور كبير زي ماونتن فيو هناك بيدي ثقة في التسليم ومستوى الخدمات.",
+            "الوحدة المتاحة عندنا شاليه بالتقسيط. ولو بتقارن بمشروعات تانية في رأس الحكمة، شوف [وادي يم](/properties/wadi-yemm-modon-ras-el-hekma/) و[هاسيندا رأس الحكمة](/properties/hacienda-ras-el-hekma/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ماونتن فيو رأس الحكمة فين؟",
+          "a": "في رأس الحكمة على الساحل الشمالي حوالين الكيلو 200، وجواه مشروع هوتيل إنديجو."
+        },
+        {
+          "q": "إيه الفرق بين ماونتن فيو رأس الحكمة وهوتيل إنديجو؟",
+          "a": "هوتيل إنديجو مشروع وحدات فندقية براندد جوه ماونتن فيو رأس الحكمة، بإدارة IHG وشاطئ خاص."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Chalets for Sale in Mountain View Ras El Hekma, North Coast",
+      "title": "Mountain View Ras El Hekma {year} – Chalets for Sale",
+      "desc": "Chalets for sale in Mountain View Ras El Hekma on the North Coast, on installments from EGP {min}, with location and the Hotel Indigo project.",
+      "short": "Mountain View's Ras El Hekma resort on the North Coast, home to the Hotel Indigo residences.",
+      "where": "Ras El Hekma, North Coast, around km 200",
+      "intro": "Mountain View Ras El Hekma is [Mountain View](/en/properties/developers/mountain-view/)'s resort in Ras El Hekma, now the [North Coast](/en/properties/north-coast/)'s most talked-about address. We list {count} unit ({kinds}) from EGP {min} on installments.",
+      "sections": [
+        {
+          "h": "About the resort",
+          "p": [
+            "The resort sits around kilometre 200 of the International Coastal Road, near the new Ras El Hekma city development. Inside it, Mountain View is building [Hotel Indigo Residences](/en/properties/hotel-indigo-mountain-view/) on its last beachfront plot there. Since the February 2024 ADQ deal, Ras El Hekma has drawn strong investor demand as a planned city rather than a summer strip. Compare [Wadi Yemm](/en/properties/wadi-yemm-modon-ras-el-hekma/) and [Hacienda Ras El Hekma](/en/properties/hacienda-ras-el-hekma/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the difference between Mountain View Ras El Hekma and Hotel Indigo?",
+          "a": "Hotel Indigo is a branded-residence project inside Mountain View Ras El Hekma, managed by IHG with a private beach."
+        }
+      ]
+    }
+  },
+  "hotel-indigo-mountain-view": {
+    "nameEn": "Hotel Indigo Residences, Mountain View Ras El Hekma",
+    "developer": "mountain-view",
+    "sources": [
+      [
+        "مواد تسويق ماونتن فيو (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات فندقية للبيع في هوتيل إنديجو ماونتن فيو رأس الحكمة",
+      "title": "هوتيل إنديجو ماونتن فيو رأس الحكمة {year} – شاليهات",
+      "desc": "شاليهات فندقية متشطبة للبيع في هوتيل إنديجو براندد ريزيدنسز بإدارة IHG داخل ماونتن فيو رأس الحكمة، شاطئ خاص 200 متر: تبدأ من {min} جنيه.",
+      "short": "وحدات فندقية براندد بإدارة IHG جوه ماونتن فيو رأس الحكمة، على 15 فدان بشاطئ خاص 200 متر.",
+      "where": "الكيلو 200 رأس الحكمة – الساحل الشمالي، جوه ماونتن فيو رأس الحكمة",
+      "size": "15 فدان و200 متر شاطئ خاص (حسب المطور)",
+      "intro": "هوتيل إنديجو براندد ريزيدنسز مشروع مختلف على [الساحل الشمالي](/properties/north-coast/): وحدات متشطبة بخدمات فندقية تحت إدارة IHG، جوه [ماونتن فيو رأس الحكمة](/properties/mountain-view-ras-el-hekma/). عندنا {count} وحدة ({kinds}) بسعر يبدأ من {min} جنيه بالتقسيط.",
+      "sections": [
+        {
+          "h": "عن مشروع هوتيل إنديجو",
+          "p": [
+            "حسب [ماونتن فيو](/properties/developers/mountain-view/)، ده أول مشروع Hotel Indigo Branded Residences في العالم، بإدارة مجموعة IHG، على 15 فدان و200 متر شاطئ خاص، والوحدات كلها متشطبة بالكامل بخدمات فندقية. والمشروع على آخر قطعة لماونتن فيو على البحر في رأس الحكمة عند الكيلو 200."
+          ]
+        },
+        {
+          "h": "يعني إيه وحدة فندقية براندد؟",
+          "p": [
+            "يعني إنك بتملك الوحدة، بس الخدمات (النضافة والصيانة والاستقبال وغيرها) بتديرها علامة فندقية عالمية. ده بيريحك من إدارة الوحدة لو مش هتقعد فيها طول السنة، وغالبًا بيرفع قيمتها في الإيجار والبيع.",
+            "الوحدة المتاحة عندنا شاليه 72 م² بالتقسيط. قارن مع مشروعات رأس الحكمة التانية زي [وادي يم](/properties/wadi-yemm-modon-ras-el-hekma/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مين بيدير هوتيل إنديجو ماونتن فيو؟",
+          "a": "مجموعة IHG للفنادق، حسب ماونتن فيو."
+        },
+        {
+          "q": "هوتيل إنديجو فيه شاطئ خاص؟",
+          "a": "أيوه، حسب المطور المشروع على 15 فدان بشاطئ خاص طوله 200 متر."
+        },
+        {
+          "q": "الوحدات متشطبة؟",
+          "a": "أيوه، كل الوحدات متشطبة بالكامل بخدمات فندقية حسب ماونتن فيو."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Hotel Indigo Branded Residences for Sale, Mountain View Ras El Hekma",
+      "title": "Hotel Indigo Mountain View Ras El Hekma {year}",
+      "desc": "Finished branded chalets for sale in Hotel Indigo Residences, managed by IHG inside Mountain View Ras El Hekma, with a 200 m private beach, from EGP {min}.",
+      "short": "IHG-managed branded residences inside Mountain View Ras El Hekma, on 15 feddans with a 200 m private beach.",
+      "where": "Km 200 Ras El Hekma, North Coast, inside Mountain View Ras El Hekma",
+      "size": "15 feddans and a 200 m private beach (developer figures)",
+      "intro": "Hotel Indigo Branded Residences offers finished homes with hotel services managed by IHG, inside [Mountain View Ras El Hekma](/en/properties/mountain-view-ras-el-hekma/) on the [North Coast](/en/properties/north-coast/). We list {count} unit ({kinds}) from EGP {min} on installments.",
+      "sections": [
+        {
+          "h": "About the project",
+          "p": [
+            "[Mountain View](/en/properties/developers/mountain-view/) describes it as the world's first Hotel Indigo Branded Residences, managed by IHG, on 15 feddans with 200 metres of private beach, with all units fully finished and serviced, on its last beachfront plot in Ras El Hekma at km 200.",
+            "Branded residences mean you own the unit while a hotel brand runs housekeeping, maintenance and reception, which helps if you will not live there year-round. The unit we list is a 72 m² chalet on installments."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who manages Hotel Indigo Residences?",
+          "a": "IHG Hotels & Resorts, according to Mountain View."
+        }
+      ]
+    }
+  },
+  "hacienda-ras-el-hekma": {
+    "nameEn": "Hacienda Ras El Hekma by Palm Hills",
+    "developer": "palm-hills",
+    "sources": [
+      [
+        "مواد تسويق بالم هيلز (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات للبيع في هاسيندا رأس الحكمة بالم هيلز – الكيلو 238",
+      "title": "هاسيندا رأس الحكمة بالم هيلز {year} – شاليهات",
+      "desc": "شاليهات للبيع في هاسيندا رأس الحكمة من بالم هيلز عند الكيلو 238، 1,400 فدان وشاطئ 4.8 كم و97% من الوحدات على المية: {count} وحدة تبدأ من {min} جنيه.",
+      "short": "منتجع بالم هيلز في رأس الحكمة على 1,400 فدان بشاطئ 4.8 كم عند الكيلو 238.",
+      "where": "الكيلو 238 الساحل الشمالي – رأس الحكمة",
+      "size": "1,400 فدان وشاطئ 4.8 كم (حسب المطور)",
+      "intro": "هاسيندا رأس الحكمة هو أكبر منتجع لـ [بالم هيلز](/properties/developers/palm-hills/) في رأس الحكمة، وامتداد لعائلة هاسيندا المعروفة على [الساحل الشمالي](/properties/north-coast/). عندنا {count} وحدة ({kinds}) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "موقع ومساحة هاسيندا رأس الحكمة",
+          "p": [
+            "حسب بالم هيلز، المشروع عند الكيلو 238 على الساحل الشمالي في رأس الحكمة، على 1,400 فدان بشاطئ طوله 4.8 كم، وفيه خليجين طبيعيين. يعني جوه أهم منطقة استثمارية على الساحل دلوقتي."
+          ]
+        },
+        {
+          "h": "مميزات هاسيندا رأس الحكمة",
+          "p": [
+            "المطور بيقول إن 97% من الوحدات على المية، وإن المشروع فيه 3 فنادق. الخليجين الطبيعيين بيدوا مية هادية مناسبة للعوم، وده فرق كبير في الساحل الشمالي اللي بحره ساعات بيبقى عالي.",
+            "وبالم هيلز عندها سجل طويل في الساحل من هاسيندا باي، فاسم هاسيندا معروف عند اللي بيدوروا على مصيف."
+          ]
+        },
+        {
+          "h": "الوحدات المتاحة",
+          "p": [
+            "عندنا شاليهات بأنظمة تقسيط. قارن مع مشروعات هاسيندا التانية: [هاسيندا ووترز](/properties/hacienda-waters/) عند الكيلو 191 و[هاسيندا بلو](/properties/hacienda-blue/) عند الكيلو 165، ومع [وادي يم](/properties/wadi-yemm-modon-ras-el-hekma/) في رأس الحكمة."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "هاسيندا رأس الحكمة عند كيلو كام؟",
+          "a": "عند الكيلو 238 على الساحل الشمالي، حسب بالم هيلز."
+        },
+        {
+          "q": "هاسيندا رأس الحكمة مساحتها قد إيه؟",
+          "a": "حسب المطور، 1,400 فدان بشاطئ طوله 4.8 كم."
+        },
+        {
+          "q": "الوحدات في هاسيندا رأس الحكمة على البحر؟",
+          "a": "المطور بيقول إن 97% من الوحدات على المية، والمشروع فيه خليجين طبيعيين."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Chalets for Sale in Hacienda Ras El Hekma by Palm Hills",
+      "title": "Hacienda Ras El Hekma Palm Hills {year} – Chalets",
+      "desc": "Chalets for sale in Hacienda Ras El Hekma by Palm Hills at km 238: 1,400 feddans, a 4.8 km beach and 97% of units on the water. {count} units from EGP {min}.",
+      "short": "Palm Hills' 1,400-feddan Ras El Hekma resort with a 4.8 km beach at km 238.",
+      "where": "Km 238, North Coast – Ras El Hekma",
+      "size": "1,400 feddans, 4.8 km beach (developer figures)",
+      "intro": "Hacienda Ras El Hekma is [Palm Hills](/en/properties/developers/palm-hills/)' largest Ras El Hekma resort and part of the well-known Hacienda family on the [North Coast](/en/properties/north-coast/). We list {count} units ({kinds}) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About the resort",
+          "p": [
+            "Palm Hills places it at kilometre 238 in Ras El Hekma on 1,400 feddans with a 4.8 km beach and two natural bays, says 97% of units are on the water and plans three hotels. The bays give calmer water for swimming. Compare [Hacienda Waters](/en/properties/hacienda-waters/) at km 191, [Hacienda Blue](/en/properties/hacienda-blue/) at km 165 and [Wadi Yemm](/en/properties/wadi-yemm-modon-ras-el-hekma/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "At which kilometre is Hacienda Ras El Hekma?",
+          "a": "Kilometre 238 of the North Coast road, according to Palm Hills."
+        }
+      ]
+    }
+  },
+  "hacienda-waters": {
+    "nameEn": "Hacienda Waters by Palm Hills",
+    "developer": "palm-hills",
+    "sources": [
+      [
+        "مواد تسويق بالم هيلز (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات للبيع في هاسيندا ووترز بالم هيلز الساحل – تقسيط 12 سنة",
+      "title": "هاسيندا ووترز بالم هيلز {year} – شاليهات تقسيط 12 سنة",
+      "desc": "شاليهات للبيع في هاسيندا ووترز من بالم هيلز عند الكيلو 191 الساحل الشمالي، لاجونات ووحدات على المية وتقسيط 12 سنة: تبدأ من {min} جنيه.",
+      "short": "منتجع بالم هيلز على 161 فدان عند الكيلو 191 الساحل الشمالي، فيه لاجونات وشاطئ.",
+      "where": "الكيلو 191 الساحل الشمالي",
+      "size": "161 فدان (حسب المطور)",
+      "intro": "هاسيندا ووترز منتجع [بالم هيلز](/properties/developers/palm-hills/) عند الكيلو 191 على [الساحل الشمالي](/properties/north-coast/)، ومن أطول خطط السداد في الساحل. عندنا {count} وحدة ({kinds}) بسعر يبدأ من {min} جنيه بتقسيط لحد 12 سنة.",
+      "sections": [
+        {
+          "h": "عن هاسيندا ووترز",
+          "p": [
+            "حسب بالم هيلز، المشروع على 161 فدان عند الكيلو 191، وفيه لاجونات وشاطئ ووحدات على المية. الموقع قبل رأس الحكمة بشوية، فبتاخد قرب المنطقة اللي عليها الطلب بسعر غالبًا أقل.",
+            "اسم هاسيندا من أنجح أسماء المصايف عند بالم هيلز من أيام هاسيندا باي."
+          ]
+        },
+        {
+          "h": "الوحدات وخطة السداد",
+          "p": [
+            "الوحدة المتاحة عندنا شاليه بخطة 12 سنة، وده بيخلي القسط خفيف جدًا مقارنة بسعر الوحدة، ومناسب للي عايز مصيف من غير ضغط على ميزانيته. قارن مع [هاسيندا رأس الحكمة](/properties/hacienda-ras-el-hekma/) و[هاسيندا بلو](/properties/hacienda-blue/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "هاسيندا ووترز عند كيلو كام؟",
+          "a": "عند الكيلو 191 على الساحل الشمالي، حسب بالم هيلز."
+        },
+        {
+          "q": "أطول تقسيط في هاسيندا ووترز كام؟",
+          "a": "الوحدة المتاحة عندنا بخطة سداد 12 سنة."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Chalets for Sale in Hacienda Waters by Palm Hills – 12-Year Plan",
+      "title": "Hacienda Waters Palm Hills {year} – Chalets for Sale",
+      "desc": "Chalets for sale in Hacienda Waters by Palm Hills at km 191 on the North Coast, with lagoons, waterfront units and a 12-year plan, from EGP {min}.",
+      "short": "161-feddan Palm Hills resort at km 191 on the North Coast, with lagoons and a beach.",
+      "where": "Km 191, North Coast",
+      "size": "161 feddans (developer figure)",
+      "intro": "Hacienda Waters is [Palm Hills](/en/properties/developers/palm-hills/)' resort at kilometre 191 on the [North Coast](/en/properties/north-coast/), with one of the longest payment plans on the coast. We list {count} unit ({kinds}) from EGP {min} over up to 12 years.",
+      "sections": [
+        {
+          "h": "About Hacienda Waters",
+          "p": [
+            "Palm Hills describes 161 feddans at km 191 with lagoons, a beach and waterfront units, a little before Ras El Hekma. The chalet we list comes with a 12-year plan, keeping installments light. Compare [Hacienda Ras El Hekma](/en/properties/hacienda-ras-el-hekma/) and [Hacienda Blue](/en/properties/hacienda-blue/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "At which kilometre is Hacienda Waters?",
+          "a": "Kilometre 191 of the North Coast road, according to Palm Hills."
+        }
+      ]
+    }
+  },
+  "hacienda-blue": {
+    "nameEn": "Hacienda Blue by Palm Hills",
+    "developer": "palm-hills",
+    "sources": [
+      [
+        "مواد تسويق بالم هيلز (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات للبيع في هاسيندا بلو بالم هيلز الساحل الشمالي – الكيلو 165",
+      "title": "هاسيندا بلو بالم هيلز الساحل {year} – شاليهات",
+      "desc": "شاليهات للبيع في هاسيندا بلو من بالم هيلز عند الكيلو 165 الساحل الشمالي، 118.5 فدان وشاطئ 560 متر: تبدأ من {min} جنيه بالتقسيط.",
+      "short": "منتجع بالم هيلز على 118.5 فدان عند الكيلو 165 الساحل الشمالي بشاطئ 560 متر.",
+      "where": "الكيلو 165 الساحل الشمالي",
+      "size": "118.5 فدان وشاطئ 560 متر (حسب المطور)",
+      "intro": "هاسيندا بلو منتجع [بالم هيلز](/properties/developers/palm-hills/) عند الكيلو 165 على [الساحل الشمالي](/properties/north-coast/)، أصغر وأهدى من مشروعات هاسيندا التانية. عندنا {count} وحدة ({kinds}) بسعر يبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "عن هاسيندا بلو",
+          "p": [
+            "حسب بالم هيلز، المشروع على 118.5 فدان عند الكيلو 165، بشاطئ طوله 560 متر. الحجم الأصغر معناه منتجع أهدى وعدد سكان أقل على الشاطئ، وده بيفضله ناس كتير في المصيف.",
+            "الموقع في منطقة الساحل اللي بين سيدي عبد الرحمن ورأس الحكمة، فقريب من مراسي والعلمين من ناحية ورأس الحكمة من الناحية التانية."
+          ]
+        },
+        {
+          "h": "الوحدة المتاحة",
+          "p": [
+            "عندنا شاليه بالتقسيط. قارن مع [هاسيندا ووترز](/properties/hacienda-waters/) عند الكيلو 191 و[هاسيندا رأس الحكمة](/properties/hacienda-ras-el-hekma/) عند الكيلو 238، ومع [كريستا](/properties/crysta-mountain-view/) عند الكيلو 120."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "هاسيندا بلو عند كيلو كام؟",
+          "a": "عند الكيلو 165 على الساحل الشمالي، حسب بالم هيلز."
+        },
+        {
+          "q": "شاطئ هاسيندا بلو طوله قد إيه؟",
+          "a": "حسب المطور، 560 متر على مشروع مساحته 118.5 فدان."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Chalets for Sale in Hacienda Blue by Palm Hills, North Coast",
+      "title": "Hacienda Blue Palm Hills North Coast {year} – Chalets",
+      "desc": "Chalets for sale in Hacienda Blue by Palm Hills at km 165 on the North Coast: 118.5 feddans with a 560 m beach, from EGP {min} on installments.",
+      "short": "118.5-feddan Palm Hills resort at km 165 on the North Coast with a 560 m beach.",
+      "where": "Km 165, North Coast",
+      "size": "118.5 feddans, 560 m beach (developer figures)",
+      "intro": "Hacienda Blue is [Palm Hills](/en/properties/developers/palm-hills/)' smaller, quieter resort at kilometre 165 on the [North Coast](/en/properties/north-coast/). We list {count} unit ({kinds}) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Hacienda Blue",
+          "p": [
+            "Palm Hills describes 118.5 feddans with a 560-metre beach. A smaller resort means fewer people on the beach, which many summer buyers prefer. It sits between Sidi Abdel Rahman and Ras El Hekma. Compare [Hacienda Waters](/en/properties/hacienda-waters/), [Hacienda Ras El Hekma](/en/properties/hacienda-ras-el-hekma/) and [Crysta](/en/properties/crysta-mountain-view/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How long is Hacienda Blue's beach?",
+          "a": "560 metres, on a 118.5-feddan resort, according to Palm Hills."
+        }
+      ]
+    }
+  },
+  "crysta-mountain-view": {
+    "nameEn": "Crysta by Mountain View",
+    "developer": "mountain-view",
+    "sources": [
+      [
+        "مواد تسويق ماونتن فيو (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات وفيلات للبيع في كريستا ماونتن فيو الساحل الشمالي – سيدي عبد الرحمن",
+      "title": "كريستا ماونتن فيو الساحل {year} – شاليهات وفيلات",
+      "desc": "كابانا وشاليهات وفيلات دور واحد للبيع في كريستا ماونتن فيو عند الكيلو 120 سيدي عبد الرحمن، كل الوحدات متشطبة: تبدأ من {min} جنيه.",
+      "short": "منتجع ماونتن فيو على 470 فدان على البحر في سيدي عبد الرحمن، بـ 3 جزر ولاجونات كريستال.",
+      "where": "الكيلو 120 طريق إسكندرية مطروح – سيدي عبد الرحمن، دقايق من مراسي",
+      "size": "470 فدان (حسب المطور)",
+      "intro": "كريستا منتجع [ماونتن فيو](/properties/developers/mountain-view/) في سيدي عبد الرحمن على [الساحل الشمالي](/properties/north-coast/)، والميزة الكبيرة إن أغلب الوحدات على المية وكلها متشطبة. عندنا {count} وحدة ({kinds}) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "موقع كريستا",
+          "p": [
+            "حسب ماونتن فيو، كريستا عند الكيلو 120 طريق إسكندرية مطروح في سيدي عبد الرحمن، على بعد دقايق من مراسي. سيدي عبد الرحمن من أرقى مناطق الساحل وأقربها للعلمين الجديدة."
+          ]
+        },
+        {
+          "h": "مميزات كريستا",
+          "p": [
+            "المشروع على 470 فدان على البحر مباشرة، وفيه 3 جزر أولها Kin Island، وفنادق بوتيك، ولاجونات كريستال، وأكتر من 90% من الوحدات على المية، وكل الوحدات متشطبة، حسب مواد المطور.",
+            "التشطيب الكامل في الساحل ميزة مهمة، لأنك بتستلم وتستخدم الوحدة في نفس الصيف من غير ما تتعب في تشطيب بعيد عن القاهرة."
+          ]
+        },
+        {
+          "h": "الوحدات المتاحة",
+          "p": [
+            "عندنا كابانا شاليه 50 م² بالتقسيط، وفيلا دور واحد 235 م² صف أول بروف 130 م². الكابانا مدخل مناسب لمشروع في سيدي عبد الرحمن بميزانية أقل، والفيلا للي عايز مساحة وخصوصية. قارن مع [هاسيندا بلو](/properties/hacienda-blue/) عند الكيلو 165."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "كريستا ماونتن فيو فين؟",
+          "a": "عند الكيلو 120 طريق إسكندرية مطروح في سيدي عبد الرحمن، دقايق من مراسي حسب ماونتن فيو."
+        },
+        {
+          "q": "وحدات كريستا متشطبة؟",
+          "a": "أيوه، حسب المطور كل الوحدات في كريستا متشطبة."
+        },
+        {
+          "q": "كريستا فيها كام جزيرة؟",
+          "a": "حسب ماونتن فيو، 3 جزر أولها Kin Island."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Chalets and Villas for Sale in Crysta by Mountain View, Sidi Abdel Rahman",
+      "title": "Crysta Mountain View North Coast {year} – Chalets",
+      "desc": "Cabanas, chalets and one-storey villas for sale in Crysta by Mountain View at km 120, Sidi Abdel Rahman, all units finished, from EGP {min}.",
+      "short": "470-feddan beachfront Mountain View resort in Sidi Abdel Rahman with three islands and crystal lagoons.",
+      "where": "Km 120 Alexandria–Matrouh Road, Sidi Abdel Rahman, minutes from Marassi",
+      "size": "470 feddans (developer figure)",
+      "intro": "Crysta is [Mountain View](/en/properties/developers/mountain-view/)'s resort in Sidi Abdel Rahman on the [North Coast](/en/properties/north-coast/); most units are on the water and all are finished. We list {count} units ({kinds}) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Crysta",
+          "p": [
+            "Mountain View places Crysta at km 120 of the Alexandria–Matrouh Road, minutes from Marassi. The 470-feddan beachfront resort has three islands (the first is Kin Island), boutique hotels, crystal lagoons and more than 90% of units on the water, all delivered finished.",
+            "Our listings include a 50 m² cabana chalet on installments and a 235 m² front-row one-storey villa with a 130 m² roof. Compare [Hacienda Blue](/en/properties/hacienda-blue/) at km 165."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are Crysta units finished?",
+          "a": "Yes, Mountain View delivers all Crysta units finished."
+        }
+      ]
+    }
+  },
+  "the-novelist": {
+    "nameEn": "The Novelist Mokattam",
+    "developer": "ghoneim-developments",
+    "sources": [
+      [
+        "مواد تسويق غنيم للتطوير العقاري (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Daily News Egypt – GDG targets EGP 11bn in sales from The Novelist (فبراير 2026)",
+        "https://www.dailynewsegypt.com/2026/02/22/gdg-targets-egp-11bn-in-sales-from-the-novelist-project-by-2026-end/"
+      ],
+      [
+        "Zawya Projects – Ghoneim Developments 2026 launches",
+        "https://www.zawya.com/en/projects/construction/egypts-ghoniem-developments-targets-three-major-launches-in-2026-vjs7gfa8"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في كمبوند ذا نوفليست المقطم بالتقسيط – أسعار {year}",
+      "title": "كمبوند ذا نوفليست المقطم {year} – أسعار وتقسيط 9 سنين",
+      "desc": "شقق ودوبلكس وجاردن للبيع في ذا نوفليست على كورنيش المقطم الجديد من غنيم GDG بتقسيط لحد 9 سنين: {count} وحدة تبدأ من {min} جنيه.",
+      "short": "كمبوند 30 فدان من غنيم للتطوير العقاري على كورنيش المقطم الجديد، قدام أب تاون كايرو.",
+      "where": "كورنيش المقطم الجديد (محور عبد المجيد محمود)، أمام أب تاون كايرو ومدرسة AIS",
+      "size": "30 فدان، أرضي + 6 أدوار (حسب المطور)",
+      "intro": "ذا نوفليست هو أول كمبوند متكامل بالحجم ده في المقطم العليا، من [غنيم للتطوير العقاري GDG](/properties/developers/ghoneim-developments/). لو بتدور على **شقق للبيع في المقطم** في كمبوند بخدمات جوه السور، عندنا {count} وحدة ({kinds}) بأسعار تبدأ من {min} جنيه وتقسيط لحد 9 سنين.",
+      "sections": [
+        {
+          "h": "موقع كمبوند ذا نوفليست وإزاي توصله",
+          "p": [
+            "حسب غنيم للتطوير العقاري، ذا نوفليست على كورنيش [المقطم](/properties/mokattam/) الجديد (محور عبد المجيد محمود)، أمام أب تاون كايرو من إعمار ومدرسة AIS الأمريكية مباشرة، وقريب من شارع 9 وشارع 17 في المقطم.",
+            "والمسافات حسب المطور: حوالي 5 دقايق من المعادي و10 دقايق من التجمع الخامس ومدينة نصر، مع سهولة الوصول لمحور الشهيد ومحور المشير والطريق الدائري وصلاح سالم."
+          ]
+        },
+        {
+          "h": "مميزات وخدمات ذا نوفليست",
+          "p": [
+            "الكمبوند على 30 فدان بواجهة 1,000 متر على الكورنيش، والمباني أرضي + 6 أدوار، وفيه 4 بوابات وكلوب هاوس وملاعب ونادي تعليمي ومساحات خضرا وWater Features. وأهم معالمه منطقة **عين موسى** (Water Creek) على 3 فدان.",
+            "وجوه المشروع منطقة [ذا وان](/properties/the-one-mall-mokattam/) التجارية والإدارية والطبية، يعني الصيدلية والعيادة والمحلات جوه الكمبوند. وحسب تصريحات الشركة، المشروع فيه 1,694 وحدة والتصميم لمكتب Azure Architects."
+          ]
+        },
+        {
+          "h": "أنواع الوحدات والمساحات",
+          "p": [
+            "عندنا استوديو، وشقق غرفتين و3 غرف بمساحات من حوالي 114 لـ 165 م²، وشقق أرضي بجاردن على اللاجون، وشقق على الكورنيش مباشرة، ودوبلكس جاردن 176 م². الجدول تحت فيه كل وحدة بمساحتها وسعرها ومقدمها.",
+            "الوحدات بفيوهات مختلفة: لاندسكيب أو لاجون أو كورنيش أو عين موسى، والفيو بيفرق في السعر."
+          ]
+        },
+        {
+          "h": "أنظمة السداد ومعاد التسليم",
+          "p": [
+            "العروض المتاحة عندنا فيها تقسيط لحد 9 سنين، وتفاصيل المقدم لكل وحدة مكتوبة في صفحتها. والشركة أعلنت إن المرحلة التالتة من المشروع هتنطرح في 2026، وده معناه إن المراحل الأولى سابقة في التنفيذ.",
+            "سعر المتر في ذا نوفليست غالبًا أقل من كمبوندات التجمع الخامس، مع موقع أقرب لوسط القاهرة. شوف جدول المقارنة في [صفحة المقطم](/properties/mokattam/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ذا نوفليست تبع أنهي شركة؟",
+          "a": "ذا نوفليست من غنيم للتطوير العقاري GDG، مجموعة عائلية مقرها المقطم."
+        },
+        {
+          "q": "ذا نوفليست فين بالظبط؟",
+          "a": "على كورنيش المقطم الجديد (محور عبد المجيد محمود) أمام أب تاون كايرو ومدرسة AIS، قريب من شارع 9 وشارع 17."
+        },
+        {
+          "q": "يعني إيه عين موسى في ذا نوفليست؟",
+          "a": "عين موسى منطقة مائية (Water Creek) على 3 فدان جوه الكمبوند، وفيه شقق بفيو عليها."
+        },
+        {
+          "q": "ذا نوفليست فيه كام وحدة؟",
+          "a": "حسب تصريحات الشركة، 1,694 وحدة سكنية على 30 فدان."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in The Novelist Mokattam",
+      "title": "The Novelist Mokattam {year} – Prices & 9-Year Plans",
+      "desc": "Apartments, duplexes and garden units for sale in The Novelist on the New Mokattam Corniche by GDG, with plans up to 9 years: {count} units from EGP {min}.",
+      "short": "30-feddan compound by Ghoneim Developments on the New Mokattam Corniche, opposite Uptown Cairo.",
+      "where": "New Mokattam Corniche (Abdel Meguid Mahmoud Axis), opposite Uptown Cairo and AIS",
+      "size": "30 feddans, ground + 6 floors (developer figures)",
+      "intro": "The Novelist is the first fully serviced compound of its size in Upper Mokattam, developed by [Ghoneim Developments (GDG)](/en/properties/developers/ghoneim-developments/). For **apartments for sale in Mokattam** inside a gated community, we list {count} units ({kinds}) from EGP {min} with plans of up to nine years.",
+      "sections": [
+        {
+          "h": "Location",
+          "p": [
+            "GDG places The Novelist on the New [Mokattam](/en/properties/mokattam/) Corniche (Abdel Meguid Mahmoud Axis), directly opposite Emaar's Uptown Cairo and the AIS American school, near Streets 9 and 17, about five minutes from Maadi and ten from New Cairo and Nasr City."
+          ]
+        },
+        {
+          "h": "Amenities and units",
+          "p": [
+            "The 30-feddan compound has a 1,000-metre Corniche frontage, ground-plus-six buildings, four gates, a clubhouse, sports courts, an educational club, green areas and water features, centred on the 3-feddan Ain Moussa water creek. Its own commercial, office and medical zone is [The One](/en/properties/the-one-mall-mokattam/). The company says the project has 1,694 homes designed by Azure Architects.",
+            "We list studios, two- and three-bedroom apartments of about 114–165 m², ground-floor garden units on the lagoon, Corniche-front apartments and a 176 m² garden duplex, on plans of up to nine years. GDG has announced Phase 3 for 2026."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who is the developer of The Novelist?",
+          "a": "Ghoneim Developments Group (GDG), a family-owned group based in Mokattam."
+        },
+        {
+          "q": "What is Ain Moussa in The Novelist?",
+          "a": "A 3-feddan water creek inside the compound, with apartments overlooking it."
+        }
+      ]
+    }
+  },
+  "the-one-mall-mokattam": {
+    "nameEn": "The One Mall Mokattam",
+    "developer": "ghoneim-developments",
+    "sources": [
+      [
+        "مواد تسويق غنيم للتطوير العقاري (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "محلات وعيادات ومكاتب للبيع في ذا وان مول المقطم – كورنيش المقطم الجديد",
+      "title": "محلات للبيع في ذا وان مول المقطم {year} – تقسيط 8 سنين",
+      "desc": "محلات وصيدلية وعيادات ومكاتب إدارية للبيع في ذا وان مول بكمبوند ذا نوفليست على كورنيش المقطم الجديد، تقسيط لحد 8 سنين: تبدأ من {min} جنيه.",
+      "short": "المنطقة التجارية والإدارية والطبية جوه ذا نوفليست على كورنيش المقطم الجديد.",
+      "where": "جوه كمبوند ذا نوفليست على كورنيش المقطم الجديد",
+      "intro": "ذا وان هي المنطقة التجارية والإدارية والطبية جوه [كمبوند ذا نوفليست](/properties/the-novelist/) من [غنيم للتطوير العقاري](/properties/developers/ghoneim-developments/). لو بتدور على **محل للبيع في المقطم** أو عيادة أو مكتب، عندنا {count} وحدة ({kinds}) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "موقع ذا وان مول",
+          "p": [
+            "ذا وان جوه ذا نوفليست على كورنيش [المقطم](/properties/mokattam/) الجديد (محور عبد المجيد محمود)، أمام أب تاون كايرو ومدرسة AIS. يعني بتخدم سكان الكمبوند (1,694 وحدة حسب الشركة) وسكان المقطم العليا وزوار الكورنيش."
+          ]
+        },
+        {
+          "h": "أنواع الوحدات المتاحة",
+          "p": [
+            "عندنا محلات 43 م² في الأرضي قصاد الكورنيش وفي الدور الأول بفيو كورنيش، وصيدلية 75 م² على البلازا، ومكاتب إدارية بمساحات زي 149 م² بتقسيط لحد 8 سنين. والوحدات الطبية والإدارية مناسبة للأطباء والشركات اللي عايزة مكان جديد في المقطم.",
+            "المحل أو الصيدلية جوه كمبوند سكني كبير بيستفيد من جمهور ثابت بيزيد مع كل مرحلة بتتسلم في ذا نوفليست."
+          ]
+        },
+        {
+          "h": "الاستثمار التجاري في المقطم",
+          "p": [
+            "المقطم العليا لسه في بداية تطورها، والمشروعات التجارية الحديثة فيها قليلة، فاللي بيشتري بدري بياخد مكان في المنطقة قبل ما تتعمر. والشركة أعلنت كمان عن مشروع تجاري وإداري تاني في المقطم ضمن خطة 2026."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ذا وان مول فين؟",
+          "a": "جوه كمبوند ذا نوفليست على كورنيش المقطم الجديد، أمام أب تاون كايرو."
+        },
+        {
+          "q": "إيه الوحدات المتاحة في ذا وان؟",
+          "a": "محلات وصيدلية وعيادات ومكاتب إدارية، بتقسيط لحد 8 سنين في بعض العروض."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Shops, Clinics and Offices for Sale in The One Mall Mokattam",
+      "title": "Shops for Sale in The One Mall Mokattam {year}",
+      "desc": "Shops, a pharmacy, clinics and offices for sale in The One inside The Novelist on the New Mokattam Corniche, with plans up to 8 years, from EGP {min}.",
+      "short": "Commercial, office and medical zone inside The Novelist on the New Mokattam Corniche.",
+      "where": "Inside The Novelist, New Mokattam Corniche",
+      "intro": "The One is the commercial, office and medical zone inside [The Novelist](/en/properties/the-novelist/) by [Ghoneim Developments](/en/properties/developers/ghoneim-developments/). For a **shop for sale in Mokattam**, a clinic or an office, we list {count} units ({kinds}) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About The One",
+          "p": [
+            "The One sits on the New [Mokattam](/en/properties/mokattam/) Corniche opposite Uptown Cairo and AIS, serving The Novelist's residents (1,694 homes according to GDG), Upper Mokattam and Corniche visitors. We list 43 m² shops on the ground floor facing the Corniche and on the first floor with Corniche views, a 75 m² pharmacy on the plaza and offices such as a 149 m² unit on up to eight years. Its audience grows with every phase of The Novelist that is delivered."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What units are available in The One?",
+          "a": "Shops, a pharmacy, clinics and administrative offices, some with installments of up to eight years."
+        }
+      ]
+    }
+  },
+  "palm-hills-alexandria": {
+    "nameEn": "Palm Hills Alexandria",
+    "developer": "palm-hills",
+    "sources": [
+      [
+        "مواد تسويق بالم هيلز (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في كمبوند بالم هيلز الإسكندرية سموحة الجديدة بالتقسيط",
+      "title": "بالم هيلز الإسكندرية سموحة {year} – شقق بالتقسيط",
+      "desc": "شقق للبيع في بالم هيلز الإسكندرية بسموحة الجديدة جنب وادي دجلة، 160 فدان بملاعب ومدارس: وحدات تبدأ من {min} جنيه بالتقسيط.",
+      "short": "كمبوند بالم هيلز على 160 فدان في سموحة الجديدة جنب وادي دجلة.",
+      "where": "سموحة الجديدة، جنب وادي دجلة – الإسكندرية",
+      "size": "160 فدان (حسب المطور)",
+      "intro": "بالم هيلز الإسكندرية من الكمبوندات القليلة المتكاملة في [الإسكندرية](/properties/alexandria/)، من [بالم هيلز](/properties/developers/palm-hills/). عندنا {count} وحدة ({kinds}) بأسعار تبدأ من {min} جنيه بالتقسيط.",
+      "sections": [
+        {
+          "h": "موقع بالم هيلز الإسكندرية",
+          "p": [
+            "حسب بالم هيلز، الكمبوند في سموحة الجديدة جنب وادي دجلة. سموحة من أرقى أحياء الإسكندرية، وفيها نادي سموحة ومولات ومدارس، فالكمبوند في منطقة خدماتها جاهزة."
+          ]
+        },
+        {
+          "h": "مميزات الكمبوند",
+          "p": [
+            "المشروع على 160 فدان، وفيه ملاعب ومدارس ومساحات خضرا، حسب مواد المطور. يعني بيدي العيلة السكندرية حاجة لسه قليلة في المدينة: كمبوند مسوّر بخدمات جوه السور بدل العمارات المنفردة.",
+            "الوحدات المتاحة عندنا شقق بأنظمة تقسيط من المطور، والتفاصيل في الجدول تحت."
+          ]
+        },
+        {
+          "h": "لمين يناسب بالم هيلز الإسكندرية؟",
+          "p": [
+            "مناسب للعيلة اللي عايزة سكن دائم في الإسكندرية بخدمات وأمن جوه السور، وكمان للمصريين المقيمين برا اللي عايزين بيت في مدينتهم بيتدار ويتصان كويس وهم مسافرين. ولو مقيم برا، اقرا [دليل الشراء من الخارج](/guides/buying-property-in-egypt-from-abroad/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "بالم هيلز الإسكندرية فين؟",
+          "a": "في سموحة الجديدة جنب وادي دجلة، حسب بالم هيلز."
+        },
+        {
+          "q": "بالم هيلز الإسكندرية مساحته قد إيه؟",
+          "a": "حسب المطور، 160 فدان."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in Palm Hills Alexandria, New Smouha",
+      "title": "Palm Hills Alexandria New Smouha {year} – Apartments",
+      "desc": "Apartments for sale in Palm Hills Alexandria in New Smouha next to Wadi Degla, a 160-feddan compound with sports courts and schools, from EGP {min}.",
+      "short": "160-feddan Palm Hills compound in New Smouha next to Wadi Degla.",
+      "where": "New Smouha, next to Wadi Degla, Alexandria",
+      "size": "160 feddans (developer figure)",
+      "intro": "Palm Hills Alexandria is one of the few fully serviced compounds in [Alexandria](/en/properties/alexandria/), developed by [Palm Hills](/en/properties/developers/palm-hills/). We list {count} units ({kinds}) from EGP {min} on installments.",
+      "sections": [
+        {
+          "h": "About Palm Hills Alexandria",
+          "p": [
+            "Palm Hills places it in New Smouha next to Wadi Degla, in one of the city's most upscale districts. The 160-feddan compound has sports courts, schools and green areas, offering something still scarce in Alexandria: a gated community with services inside rather than a stand-alone building."
+          ]
+        },
+        {
+          "h": "Who is it for?",
+          "p": [
+            "Families who want a permanent home in Alexandria with services and security inside the gate, and Egyptians abroad who want a well-managed home in their city while they are away. Buying from abroad? See our [guide](/guides/buying-property-in-egypt-from-abroad/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Palm Hills Alexandria?",
+          "a": "In New Smouha next to Wadi Degla, according to Palm Hills."
+        }
+      ]
+    }
+  }
+}

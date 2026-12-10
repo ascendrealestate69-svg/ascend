@@ -1,0 +1,881 @@
+{
+  "_comment": "Editorial content for area hubs /properties/<slug>/ and /en/properties/<slug>/. Distances in minutes come from developer materials and are labelled as such; no number without a source. Prices always come from properties.json. Placeholders: {year} {count} {min} {max} {kinds}.",
+  "new-cairo": {
+    "nameEn": "New Cairo (Fifth Settlement)",
+    "sources": [
+      [
+        "مواد تسويق المطورين (ماونتن فيو، كايرو بيزنس بارك، هايد بارك) – المذكورة في إعلانات الوحدات",
+        ""
+      ],
+      [
+        "Zawya – Cairo Business Park location (Misr Italia)",
+        "https://www.zawya.com/en/press-release/companies-news/misr-italia-properties-launches-fourth-floor-offices-at-cairo-business-park-with-delivery-set-for-2026-vmeh3s3q"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وفيلات للبيع في التجمع الخامس بالتقسيط – أسعار {year}",
+      "title": "شقق للبيع في التجمع الخامس {year} – فيلات وأسعار وتقسيط",
+      "desc": "شقق وفيلات ومكاتب للبيع في التجمع الخامس بالتقسيط: {count} وحدة في هايد بارك وماونتن فيو وبالم هيلز وميفيدا تبدأ من {min} جنيه، مع دليل المنطقة والطرق والخدمات.",
+      "short": "أكبر سوق للكمبوندات في شرق القاهرة، على التسعين والدائري والدائري الأوسطي.",
+      "governorate": "القاهرة",
+      "intro": "التجمع الخامس (القاهرة الجديدة) هو أكتر منطقة الناس بتدور فيها على **شقق للبيع** و**فيلات للبيع** في شرق القاهرة، لأنه بيجمع بين الكمبوندات الكبيرة والجامعات والمولات وشارع التسعين. عندنا دلوقتي {count} وحدة متاحة للبيع في التجمع ({kinds}) بأسعار تبدأ من {min} جنيه، أغلبها بالتقسيط من المطور مباشرة وفيها وحدات استلام فوري.",
+      "sections": [
+        {
+          "h": "موقع التجمع الخامس وأهم الطرق",
+          "p": [
+            "التجمع الخامس جزء من مدينة القاهرة الجديدة شرق القاهرة، وبيتربط بباقي المدينة بالطريق الدائري وطريق السويس ومحور محمد بن زايد ومحور المشير طنطاوي. وجوه التجمع نفسه، شارع التسعين الشمالي والجنوبي هو العمود الفقري، والدائري الأوسطي بيربط جنوب التجمع بمستقبل سيتي والعاصمة الإدارية.",
+            "المسافات حسب مواد المطورين: كايرو بيزنس بارك على بعد حوالي 15 دقيقة من مطار القاهرة، وماونتن فيو 1.1 على بعد حوالي 20 دقيقة من العاصمة الإدارية و10 دقايق من الجامعة الأمريكية."
+          ]
+        },
+        {
+          "h": "الخدمات في التجمع الخامس",
+          "p": [
+            "التجمع فيه كل اللي العيلة محتاجاه من غير ما تخرج منه: الجامعة الأمريكية بالقاهرة وجامعات خاصة تانية، مدارس دولية كتير، مستشفيات خاصة، ومولات كبيرة زي كايرو فستيفال سيتي وجاردن 8 والمحلات على التسعين. وكمان مجمعات أعمال زي [كايرو بيزنس بارك](/properties/cairo-business-park/) وHyde Park Business District اللي خلّت ناس كتير تشتغل جنب بيتها.",
+            "وده سبب إن الطلب على الإيجار في التجمع ثابت، خصوصًا قرب الجامعة الأمريكية والتسعين والمربع الذهبي."
+          ]
+        },
+        {
+          "h": "أشهر الكمبوندات اللي فيها وحدات للبيع في التجمع",
+          "p": [
+            "عندنا وحدات في [هايد بارك نيو كايرو](/properties/hyde-park-new-cairo/) وأرضه الجديدة [هايد بارك وان](/properties/hyde-park-one/) على التسعين الجنوبي، ومشروعات ماونتن فيو: [ماونتن فيو 1.1](/properties/mountain-view-1-1/) و[كريك فيو](/properties/mountain-view-creek-view/) و[آي سيتي](/properties/mountain-view-icity/).",
+            "ومن بالم هيلز: [بالم هيلز نيو كايرو](/properties/palm-hills-new-cairo/) و[97 هيلز](/properties/97-hills/) على الدائري الأوسطي. وكمان [الباتيو تاون](/properties/el-patio-town/) من لافيستا، وعيادات ومكاتب في [ذا بليس ميفيدا](/properties/mivida-the-place/) وكايرو بيزنس بارك."
+          ]
+        },
+        {
+          "h": "أنواع العقارات في التجمع الخامس",
+          "p": [
+            "التجمع فيه كل الأنواع تقريبًا: شقق من استوديو لـ 4 غرف، وآي فيلا وتاون هاوس وتوين هاوس وفيلات مستقلة، ومكاتب إدارية وعيادات ومحلات. الشقق بالتقسيط هي الأكثر طلبًا، والفيلات الاستلام الفوري سعرها أعلى بس بتريحك من سنين الانتظار. الجدول تحت بيوضح أقل سعر لكل نوع عندنا."
+          ]
+        },
+        {
+          "h": "ليه التجمع الخامس استثمار كويس؟",
+          "p": [
+            "التجمع منطقة مكتملة الخدمات وفيها سكان فعليين من سنين، فالوحدة فيها بتتأجر وبتتباع بسهولة أكتر من مناطق لسه بتتبني. والفرق بين سعر وحدة تحت الإنشاء ووحدة جاهزة في نفس الكمبوند بيدي فرصة للي عايز يشتري بدري ويستفيد من فرق السعر وقت الاستلام. لو ميزانيتك أقل، [مستقبل سيتي](/properties/mostakbal-city/) جنب التجمع على الدائري الأوسطي وأسعارها أقل غالبًا."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "إيه أهم الطرق في التجمع الخامس؟",
+          "a": "شارع التسعين الشمالي والجنوبي جوه التجمع، والطريق الدائري وطريق السويس ومحور محمد بن زايد ومحور المشير طنطاوي، والدائري الأوسطي اللي بيربط التجمع بمستقبل سيتي والعاصمة."
+        },
+        {
+          "q": "إيه الفرق بين التجمع الخامس والقاهرة الجديدة؟",
+          "a": "القاهرة الجديدة هي المدينة كلها، والتجمع الخامس أشهر أحيائها وأكبرها، وأغلب الكمبوندات الكبيرة زي هايد بارك وميفيدا وماونتن فيو فيه."
+        },
+        {
+          "q": "فين أقرب جامعات ومولات في التجمع؟",
+          "a": "الجامعة الأمريكية بالقاهرة في التجمع الخامس، ومن المولات كايرو فستيفال سيتي وجاردن 8، وفيه مدارس دولية ومستشفيات خاصة كتير."
+        },
+        {
+          "q": "التجمع الخامس ولا مستقبل سيتي؟",
+          "a": "التجمع مكتمل الخدمات وبيتأجر بسهولة بس أغلى، ومستقبل سيتي أرخص وأوسع ولسه بتتبني. لو هتسكن على طول التجمع أريح، ولو بتستثمر بميزانية أقل قارن الاتنين."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Villas for Sale in New Cairo (Fifth Settlement)",
+      "title": "Property for Sale in New Cairo {year} – Apartments & Villas",
+      "desc": "Apartments, villas and offices for sale in New Cairo's Fifth Settlement: {count} units in Hyde Park, Mountain View, Palm Hills and Mivida from EGP {min}, plus an area guide.",
+      "short": "East Cairo's largest compound market, along 90th Street, the Ring Road and the Middle Ring Road.",
+      "governorate": "Cairo",
+      "intro": "New Cairo's Fifth Settlement is where most buyers in East Cairo start their search: it combines large gated compounds with universities, malls and the 90th Street business strip. We currently list {count} units here ({kinds}) starting from EGP {min}, mostly on developer installment plans, with some ready to move.",
+      "sections": [
+        {
+          "h": "Location and roads",
+          "p": [
+            "The Fifth Settlement is part of New Cairo City, east of central Cairo. It connects to the rest of the city through the Ring Road, the Suez Road, the Mohamed Bin Zayed Axis and the Moshir Tantawy Axis. Inside the district, North and South 90th Street form the spine, while the Middle Ring Road links the south of New Cairo to Mostakbal City and the New Capital.",
+            "Developer materials put Cairo Business Park about 15 minutes from Cairo Airport, and Mountain View 1.1 about 20 minutes from the New Capital and 10 minutes from the American University in Cairo."
+          ]
+        },
+        {
+          "h": "Living in New Cairo",
+          "p": [
+            "Everything a family needs is inside the district: the American University in Cairo and other private universities, many international schools, private hospitals, and malls such as Cairo Festival City and Garden 8. Business parks such as [Cairo Business Park](/en/properties/cairo-business-park/) mean many residents work close to home, which keeps rental demand steady, especially near AUC, 90th Street and the Golden Square."
+          ]
+        },
+        {
+          "h": "Compounds with units for sale",
+          "p": [
+            "We list units in [Hyde Park New Cairo](/en/properties/hyde-park-new-cairo/) and [Hyde Park One](/en/properties/hyde-park-one/); Mountain View's [Mountain View 1.1](/en/properties/mountain-view-1-1/), [Creek View](/en/properties/mountain-view-creek-view/) and [iCity](/en/properties/mountain-view-icity/); Palm Hills' [Palm Hills New Cairo](/en/properties/palm-hills-new-cairo/) and [97 Hills](/en/properties/97-hills/); La Vista's [El Patio Town](/en/properties/el-patio-town/); and clinics and offices in [The Place Mivida](/en/properties/mivida-the-place/) and Cairo Business Park."
+          ]
+        },
+        {
+          "h": "Is New Cairo a good investment?",
+          "p": [
+            "Because New Cairo is fully serviced and long inhabited, homes here rent and resell more easily than in districts still under construction. Buying off-plan in an established compound lets you benefit from the price gap at delivery. On a tighter budget, compare neighbouring [Mostakbal City](/en/properties/mostakbal-city/) on the Middle Ring Road."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the difference between New Cairo and the Fifth Settlement?",
+          "a": "New Cairo is the whole city; the Fifth Settlement is its largest and best-known district, home to most of the big compounds such as Hyde Park, Mivida and Mountain View."
+        },
+        {
+          "q": "Which main roads serve New Cairo?",
+          "a": "North and South 90th Street inside the district, plus the Ring Road, the Suez Road, the Mohamed Bin Zayed Axis, the Moshir Tantawy Axis and the Middle Ring Road."
+        }
+      ]
+    }
+  },
+  "mostakbal-city": {
+    "nameEn": "Mostakbal City",
+    "sources": [
+      [
+        "مواد تسويق المطورين (ماونتن فيو أليفا، بالم هيلز كابيتال جاردنز) – المذكورة في إعلانات الوحدات",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وآي فيلا للبيع في مستقبل سيتي بالتقسيط – أسعار {year}",
+      "title": "شقق للبيع في مستقبل سيتي {year} – أسعار وتقسيط",
+      "desc": "شقق وآي فيلا للبيع في مستقبل سيتي بالتقسيط: {count} وحدة في أليفا ماونتن فيو وكابيتال جاردنز بالم هيلز تبدأ من {min} جنيه، ودليل الموقع والطرق.",
+      "short": "مدينة جديدة بين التجمع الخامس والعاصمة الإدارية على طريق السويس والدائري الأوسطي.",
+      "governorate": "القاهرة",
+      "intro": "مستقبل سيتي من أسرع المناطق نموًا في شرق القاهرة، وبتجذب اللي عايز يكون قريب من التجمع والعاصمة الإدارية بسعر أقل. عندنا {count} وحدة متاحة للبيع في مستقبل سيتي ({kinds}) بأسعار تبدأ من {min} جنيه، كلها بالتقسيط من المطور.",
+      "sections": [
+        {
+          "h": "موقع مستقبل سيتي",
+          "p": [
+            "مستقبل سيتي في شرق القاهرة الجديدة، بين التجمع الخامس والعاصمة الإدارية، وأهم طرقها طريق القاهرة السويس والدائري الأوسطي. مثلًا [كابيتال جاردنز](/properties/capital-gardens/) عند الكيلو 45 طريق السويس قصاد بوابة الشروق 2، و[أليفا](/properties/aliva-mountain-view/) على بعد دقايق من التجمع والعاصمة حسب ماونتن فيو.",
+            "المدينة متقسمة لقطع أراضي كبيرة واخداها شركات تطوير كبيرة، فأغلب السكن فيها هيبقى جوه كمبوندات متكاملة."
+          ]
+        },
+        {
+          "h": "الكمبوندات والمطورين في مستقبل سيتي",
+          "p": [
+            "الوحدات اللي عندنا في [أليفا من ماونتن فيو](/properties/aliva-mountain-view/) بمراحلها Central Park وClub Park وLagoon Park وRiver Park، وفي [كابيتال جاردنز من بالم هيلز](/properties/capital-gardens/). وفي المدينة مطورين كبار تانيين زي مصر إيطاليا بمشروع IL Bosco City وإعمار مصر بميفيدا جاردنز."
+          ]
+        },
+        {
+          "h": "أنواع الوحدات والخدمات",
+          "p": [
+            "أغلب المعروض شقق وآي فيلا (جاردن وروف) وبيتش هاوس جوه كمبوندات فيها لاجونات ومساحات خضرا ونوادي. الخدمات العامة لسه بتكتمل، والكمبوندات نفسها بتعوض ده بخدمات جوه السور زي المحلات والنوادي، والتجمع الخامس على بعد دقايق لكل حاجة تانية."
+          ]
+        },
+        {
+          "h": "ليه تشتري في مستقبل سيتي؟",
+          "p": [
+            "مستقبل سيتي مناسبة للي ميزانيته مش بتوصل لأسعار التجمع وعايز وحدة كبيرة بمساحة خارجية. سعر المتر فيها غالبًا أقل من التجمع، والأقساط ممتدة على سنين طويلة. العيب إن المدينة لسه بتتبني، فالإيجار والبيع هيبقوا أبطأ من التجمع لحد ما السكن يكتمل. قارن بنفسك مع [التجمع الخامس](/properties/new-cairo/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مستقبل سيتي فين بالظبط؟",
+          "a": "مستقبل سيتي شرق القاهرة الجديدة بين التجمع الخامس والعاصمة الإدارية، على طريق القاهرة السويس والدائري الأوسطي."
+        },
+        {
+          "q": "إيه أشهر الكمبوندات في مستقبل سيتي؟",
+          "a": "من الكمبوندات المعروفة أليفا من ماونتن فيو، وكابيتال جاردنز من بالم هيلز، وIL Bosco City من مصر إيطاليا، وميفيدا جاردنز من إعمار مصر."
+        },
+        {
+          "q": "مستقبل سيتي أرخص من التجمع؟",
+          "a": "غالبًا أيوه، سعر المتر في مستقبل سيتي أقل من التجمع الخامس، بس الخدمات العامة لسه بتكتمل. شوف جداول الأسعار في الصفحتين للمقارنة."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments and iVillas for Sale in Mostakbal City",
+      "title": "Property for Sale in Mostakbal City {year} – Installments",
+      "desc": "Apartments and iVillas for sale in Mostakbal City on installments: {count} units in Aliva by Mountain View and Capital Gardens by Palm Hills from EGP {min}.",
+      "short": "New city between New Cairo and the New Capital, on the Suez Road and the Middle Ring Road.",
+      "governorate": "Cairo",
+      "intro": "Mostakbal City is one of East Cairo's fastest-growing districts, drawing buyers who want to be near New Cairo and the New Capital at a lower price. We list {count} units here ({kinds}) from EGP {min}, all on developer installment plans.",
+      "sections": [
+        {
+          "h": "Where is Mostakbal City?",
+          "p": [
+            "Mostakbal City lies east of New Cairo, between the Fifth Settlement and the New Capital, served mainly by the Cairo–Suez Road and the Middle Ring Road. [Capital Gardens](/en/properties/capital-gardens/) sits at kilometre 45 of the Suez Road opposite El Shorouk Gate 2, and Mountain View describes [Aliva](/en/properties/aliva-mountain-view/) as minutes from New Cairo and the New Capital.",
+            "The city is divided into large plots held by major developers, so most homes will sit inside fully serviced compounds. Besides Aliva and Capital Gardens, Misr Italia (IL Bosco City) and Emaar Misr (Mivida Gardens) are also active here."
+          ]
+        },
+        {
+          "h": "Who should buy here?",
+          "p": [
+            "Mostakbal City suits buyers who cannot stretch to New Cairo prices but want more space, such as an iVilla with a garden or roof. Price per square metre is usually lower and payment plans long. The trade-off is that the city is still being built, so renting and reselling will be slower than in [New Cairo](/en/properties/new-cairo/) until it fills up."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where exactly is Mostakbal City?",
+          "a": "East of New Cairo, between the Fifth Settlement and the New Administrative Capital, along the Cairo–Suez Road and the Middle Ring Road."
+        },
+        {
+          "q": "Is Mostakbal City cheaper than New Cairo?",
+          "a": "Usually yes on price per square metre, but public services are still being completed. Compare the price tables on both pages."
+        }
+      ]
+    }
+  },
+  "madinaty": {
+    "nameEn": "Madinaty",
+    "sources": [
+      [
+        "Egyptian Streets – TMG projects overview",
+        "https://egyptianstreets.com/?p=102689"
+      ],
+      [
+        "Talaat Moustafa Group – الموقع الرسمي",
+        "https://talaatmoustafa.com/"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في مدينتي بالتقسيط – بريفادو وأسعار {year}",
+      "title": "شقق للبيع في مدينتي {year} – بريفادو بالتقسيط",
+      "desc": "شقق للبيع في مدينتي بالتقسيط من طلعت مصطفى: وحدات في بريفادو تبدأ من {min} جنيه، ودليل مدينتي: الموقع والطرق والخدمات ونادي مدينتي.",
+      "short": "مدينة متكاملة من طلعت مصطفى على طريق القاهرة السويس، على حوالي 8,000 فدان.",
+      "governorate": "القاهرة",
+      "intro": "مدينتي من أشهر المدن الخاصة في مصر، واللي بيدور على **شقة للبيع في مدينتي** غالبًا بيدور على مجتمع كامل بخدماته ونواديه ومولاته جوه سور واحد. الوحدات المتاحة عندنا حاليًا في [بريفادو](/properties/privado-madinaty/) جوه مدينتي ({count} وحدة) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "موقع مدينتي",
+          "p": [
+            "مدينتي على طريق القاهرة السويس شرق القاهرة الجديدة، قريبة من الشروق وبدر ومستقبل سيتي والعاصمة الإدارية. والوصول ليها من التجمع الخامس سهل عن طريق طريق السويس والدائري الأوسطي.",
+            "المدينة من تطوير مجموعة طلعت مصطفى، وهي على حوالي 8,000 فدان ومخطط لها تستوعب حوالي 700 ألف ساكن."
+          ]
+        },
+        {
+          "h": "الخدمات في مدينتي",
+          "p": [
+            "ميزة مدينتي الأساسية إن كل الخدمات جوه المدينة: نادي مدينتي الرياضي، ومدارس، ومناطق تجارية ومولات، وجوامع وكنايس، ومساحات خضرا ضخمة، وأتوبيسات داخلية. وده بيخليها مناسبة جدًا للعيلات اللي عايزة حياة كاملة من غير ما تخرج كتير.",
+            "وطلعت مصطفى بتطوّر كمان مشروعات جديدة جوه مدينتي زي The Spine وفندق فورسيزونز، وده بيرفع قيمة المدينة على المدى الطويل."
+          ]
+        },
+        {
+          "h": "بريفادو: منطقة خاصة جوه مدينتي",
+          "p": [
+            "[بريفادو](/properties/privado-madinaty/) مشروع طرحته طلعت مصطفى في 2019 جوه مدينتي، بتخطيط مقفول وأكتر خصوصية من باقي المدينة، مع الاستفادة من كل خدمات مدينتي. مناسب للي عايز الهدوء والخصوصية من غير ما يتنازل عن خدمات المدينة."
+          ]
+        },
+        {
+          "h": "هل مدينتي استثمار كويس؟",
+          "p": [
+            "مدينتي مسكونة وفيها طلب إيجار وبيع ثابت لأنها مكتملة الخدمات، والمطور واحد كبير ومقيد في البورصة. العيب الوحيد إن الأسعار فيها مش رخيصة مقارنة بالمناطق الجديدة، بس بتدفع تمن مدينة جاهزة. قارن مع [مستقبل سيتي](/properties/mostakbal-city/) و[التجمع الخامس](/properties/new-cairo/)."
+          ]
+        },
+        {
+          "h": "شقة في مدينتي ولا في التجمع؟",
+          "p": [
+            "مدينتي مدينة مقفولة كاملة: كل حاجة جواها وتنقلاتها الداخلية سهلة، وده بيناسب العيلة اللي عايزة حياة يومية من غير ما تخرج كتير. التجمع الخامس بيديك اختيارات أكتر في المطورين والكمبوندات، وقرب أكتر من الجامعة الأمريكية ومناطق الشغل على التسعين.",
+            "لو شغلك في العاصمة الإدارية أو مستقبل سيتي، مدينتي أقرب ليك من أغلب التجمع. ولو شغلك في مدينة نصر أو مصر الجديدة، التجمع غالبًا أسهل. شوف أسعار [التجمع الخامس](/properties/new-cairo/) وقارن بنفسك."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مدينتي تبع أنهي شركة؟",
+          "a": "مدينتي من تطوير مجموعة طلعت مصطفى القابضة، أكبر مطور عقاري مقيد في البورصة المصرية."
+        },
+        {
+          "q": "مدينتي مساحتها قد إيه؟",
+          "a": "مدينتي على حوالي 8,000 فدان، ومخطط لها تستوعب حوالي 700 ألف ساكن."
+        },
+        {
+          "q": "مدينتي فين بالظبط؟",
+          "a": "على طريق القاهرة السويس شرق القاهرة الجديدة، قريبة من الشروق ومستقبل سيتي والعاصمة الإدارية."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in Madinaty – Privado",
+      "title": "Apartments for Sale in Madinaty {year} – Privado",
+      "desc": "Apartments for sale in Madinaty by Talaat Moustafa Group: Privado units from EGP {min}, with a guide to Madinaty's location, services and club.",
+      "short": "Talaat Moustafa's integrated city on the Cairo–Suez Road, covering about 8,000 feddans.",
+      "governorate": "Cairo",
+      "intro": "Madinaty is one of Egypt's best-known private cities. Buyers here are usually looking for a complete community, with clubs, malls and services behind one gate. The units we currently list are in [Privado](/en/properties/privado-madinaty/) inside Madinaty ({count} units from EGP {min}).",
+      "sections": [
+        {
+          "h": "Location and services",
+          "p": [
+            "Madinaty is on the Cairo–Suez Road east of New Cairo, close to El Shorouk, Badr, Mostakbal City and the New Capital. Developed by Talaat Moustafa Group, it covers about 8,000 feddans and is planned for around 700,000 residents.",
+            "Everything is inside the city: Madinaty Sporting Club, schools, retail and malls, mosques and churches, large green areas and internal buses. TMG is also building new projects within it, such as The Spine and a Four Seasons hotel."
+          ]
+        },
+        {
+          "h": "Privado",
+          "p": [
+            "[Privado](/en/properties/privado-madinaty/), launched by TMG in 2019, is a more private, gated district inside Madinaty that shares all of the city's services. Madinaty's established population keeps rental and resale demand steady, though prices are higher than in newer districts such as [Mostakbal City](/en/properties/mostakbal-city/)."
+          ]
+        },
+        {
+          "h": "Madinaty or New Cairo?",
+          "p": [
+            "Madinaty is a self-contained gated city where daily life happens inside its walls, which suits families who prefer not to commute much. New Cairo offers more developers and compounds and is closer to AUC and the 90th Street offices. If you work in the New Capital or Mostakbal City, Madinaty is closer than most of New Cairo; compare prices on the [New Cairo page](/en/properties/new-cairo/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who developed Madinaty?",
+          "a": "Talaat Moustafa Group Holding, Egypt's largest listed real estate developer."
+        },
+        {
+          "q": "How big is Madinaty?",
+          "a": "About 8,000 feddans, planned for roughly 700,000 residents."
+        }
+      ]
+    }
+  },
+  "new-capital": {
+    "nameEn": "New Administrative Capital",
+    "sources": [
+      [
+        "الوطن – تصريحات وزير الإسكان عن العاصمة الإدارية",
+        "https://www.elwatannews.com/news/details/2353031"
+      ],
+      [
+        "سكاي نيوز عربية – العاصمة الإدارية",
+        "https://www.skynewsarabia.com/middle-east/1599472"
+      ]
+    ],
+    "ar": {
+      "h1": "فيلات وشقق للبيع في العاصمة الإدارية الجديدة بالتقسيط {year}",
+      "title": "فيلات للبيع في العاصمة الإدارية {year} – أسعار وتقسيط",
+      "desc": "فيلات وشقق للبيع في العاصمة الإدارية الجديدة بالتقسيط: وحدات في فيلدج دي لا كابيتال بالم هيلز وجراند فاليز ماونتن فيو تبدأ من {min} جنيه، ودليل العاصمة بالأرقام.",
+      "short": "العاصمة الجديدة لمصر شرق القاهرة، مخطط لها على 170 ألف فدان وتتنفذ على 3 مراحل.",
+      "governorate": "القاهرة",
+      "intro": "العاصمة الإدارية الجديدة بقت مقر الحكومة والوزارات، وده خلّى الطلب على السكن فيها يزيد خصوصًا من الموظفين والمستثمرين. عندنا {count} وحدة متاحة للبيع في العاصمة ({kinds}) بأسعار تبدأ من {min} جنيه، في مشروعات بالم هيلز وماونتن فيو.",
+      "sections": [
+        {
+          "h": "موقع العاصمة الإدارية وإزاي توصلها",
+          "p": [
+            "العاصمة الإدارية على بعد حوالي 45 كم من وسط القاهرة، وقريبة من القاهرة الجديدة والشروق وبدر ومستقبل سيتي. وبيوصلها محور محمد بن زايد الشمالي والجنوبي وطريق السويس والدائري الأوسطي، وكمان القطار الكهربائي الخفيف (LRT) اللي بيربطها بشرق القاهرة.",
+            "مثلًا [فيلدج دي لا كابيتال](/properties/village-de-la-capitale/) في منطقة R4 على محور محمد بن زايد الجنوبي، و[جراند فاليز](/properties/grand-valleys-mountain-view/) على بعد حوالي 5 دقايق من التسعين الجنوبي حسب ماونتن فيو."
+          ]
+        },
+        {
+          "h": "الخدمات والمشروعات الكبرى في العاصمة",
+          "p": [
+            "العاصمة فيها الحي الحكومي اللي انتقلت ليه الوزارات، وحي المال والأعمال (CBD) اللي فيه البرج الأيقوني، ومناطق سكنية مقسمة لأحياء (R1 لحد R8 وغيرها)، وجامعات دولية ومستشفيات. والمطورين الكبار زي بالم هيلز وماونتن فيو ومصر إيطاليا ولافيستا عندهم مشروعات فيها."
+          ]
+        },
+        {
+          "h": "أنواع العقارات المتاحة عندنا",
+          "p": [
+            "الوحدات اللي عندنا في العاصمة شقق وفيلات: شقق وفيلات في [فيلدج دي لا كابيتال من بالم هيلز](/properties/village-de-la-capitale/) بماستر بلان من مكتب SWA العالمي، وفيلات في [جراند فاليز من ماونتن فيو](/properties/grand-valleys-mountain-view/)، وهو مجتمع فيلات بس بنسبة مباني قليلة جدًا."
+          ]
+        },
+        {
+          "h": "الاستثمار في العاصمة الإدارية",
+          "p": [
+            "انتقال الحكومة للعاصمة بيخلق طلب حقيقي على السكن القريب من الشغل، وأسعار الطرح فيها لسه بتتحرك مع اكتمال الخدمات. بس خلي بالك إن المدينة كبيرة جدًا، فمكان الوحدة جوه العاصمة بيفرق كتير في سهولة البيع والإيجار. تفاصيل وأرقام أكتر في الجزء اللي تحت."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "العاصمة الإدارية بعيدة عن القاهرة قد إيه؟",
+          "a": "حوالي 45 كم من وسط القاهرة، وقريبة من القاهرة الجديدة والشروق ومستقبل سيتي."
+        },
+        {
+          "q": "إزاي أوصل العاصمة الإدارية؟",
+          "a": "عن طريق محور محمد بن زايد الشمالي والجنوبي وطريق السويس والدائري الأوسطي، أو بالقطار الكهربائي الخفيف LRT من شرق القاهرة."
+        },
+        {
+          "q": "فيه فيلات للبيع في العاصمة الإدارية؟",
+          "a": "أيوه، عندنا فيلات في فيلدج دي لا كابيتال من بالم هيلز وجراند فاليز من ماونتن فيو، بأنظمة تقسيط من المطور."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Villas and Apartments for Sale in the New Administrative Capital",
+      "title": "Villas for Sale in the New Capital Egypt {year}",
+      "desc": "Villas and apartments for sale in Egypt's New Administrative Capital: units in Village de la Capitale (Palm Hills) and Grand Valleys (Mountain View) from EGP {min}.",
+      "short": "Egypt's new seat of government east of Cairo, planned on 170,000 feddans in three phases.",
+      "governorate": "Cairo",
+      "intro": "The New Administrative Capital now hosts the government and ministries, which has lifted demand for homes from employees and investors. We list {count} units here ({kinds}) starting from EGP {min}, in Palm Hills and Mountain View projects.",
+      "sections": [
+        {
+          "h": "Location and access",
+          "p": [
+            "The New Capital is about 45 km from central Cairo, close to New Cairo, El Shorouk, Badr and Mostakbal City. It is reached via the north and south Mohamed Bin Zayed Axis, the Suez Road and the Middle Ring Road, and by the LRT light railway from East Cairo. [Village de la Capitale](/en/properties/village-de-la-capitale/) is in district R4 on the southern Mohamed Bin Zayed Axis; Mountain View places [Grand Valleys](/en/properties/grand-valleys-mountain-view/) about five minutes from South 90th Street.",
+            "The city includes the Government District, the Central Business District with the Iconic Tower, residential districts, international universities and hospitals."
+          ]
+        },
+        {
+          "h": "Investing in the New Capital",
+          "p": [
+            "The move of government creates real demand for homes near work, and launch prices continue to move as services are completed. The city is very large, though, so where a unit sits within it matters a great deal for resale and rental."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How far is the New Capital from Cairo?",
+          "a": "About 45 km from central Cairo, next to New Cairo, El Shorouk and Mostakbal City."
+        },
+        {
+          "q": "How do you get to the New Capital?",
+          "a": "Via the Mohamed Bin Zayed Axis, the Suez Road and the Middle Ring Road, or by the LRT light railway from East Cairo."
+        }
+      ]
+    }
+  },
+  "sheikh-zayed": {
+    "nameEn": "Sheikh Zayed & New Zayed",
+    "sources": [
+      [
+        "مواد تسويق جريان (ماونتن فيو وبالم هيلز) – المذكورة في إعلانات الوحدات",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في الشيخ زايد الجديدة بالتقسيط – جريان {year}",
+      "title": "شقق للبيع في الشيخ زايد {year} – جريان بالتقسيط",
+      "desc": "شقق متشطبة للبيع في الشيخ زايد الجديدة بالتقسيط في مدينة جريان من ماونتن فيو وبالم هيلز: وحدات تبدأ من {min} جنيه، ودليل المنطقة والطرق.",
+      "short": "من أرقى مناطق غرب القاهرة، والامتداد الجديد ليها الشيخ زايد الجديدة على محور 26 يوليو.",
+      "governorate": "الجيزة",
+      "intro": "الشيخ زايد من أرقى مناطق غرب القاهرة وأهداها، والامتداد الجديد ليها **الشيخ زايد الجديدة** بقى عليه طلب كبير بسبب المشروعات الكبيرة اللي نزلت فيه. عندنا {count} وحدة متاحة للبيع ({kinds}) بأسعار تبدأ من {min} جنيه، كلها في مدينة جريان.",
+      "sections": [
+        {
+          "h": "موقع الشيخ زايد والشيخ زايد الجديدة",
+          "p": [
+            "الشيخ زايد في غرب القاهرة جنب 6 أكتوبر، وبيوصلها محور 26 يوليو وطريق مصر إسكندرية الصحراوي ومحور الشيخ زايد. والشيخ زايد الجديدة امتداد شمال المدينة، وبتتربط بنفس المحاور، ومشروع [جريان](/properties/jirian-palm-hills/) فيها على محور الشيخ زايد قريب من الصحراوي ومحور 26 يوليو حسب المطورين.",
+            "المنطقة معروفة بهدوئها ومساحاتها الواسعة، وده خلّاها مفضلة للعيلات اللي عايزة سكن بعيد عن زحمة وسط البلد."
+          ]
+        },
+        {
+          "h": "الخدمات في الشيخ زايد",
+          "p": [
+            "الشيخ زايد مدينة مكتملة فيها مولات كبيرة ومدارس دولية وجامعات خاصة ومستشفيات وأندية، وأحياء سكنية قديمة ومستقرة. والشيخ زايد الجديدة بتعتمد على الخدمات دي لحد ما مشروعاتها تكتمل، وكل مشروع كبير فيها بيبني خدماته جوه السور."
+          ]
+        },
+        {
+          "h": "جريان: المشروع اللي عندنا وحداته",
+          "p": [
+            "جريان مدينة متكاملة في الشيخ زايد الجديدة بالشراكة بين ماونتن فيو وبالم هيلز ونيشنز أوف سكاي، وفكرتها الأساسية الإطلالة على مسار النيل الجديد ومساحات خضرا ومائية ونادي ومدرسة، وكل الوحدات متشطبة حسب المطورين. الوحدات اللي عندنا موزعة على [جريان من بالم هيلز](/properties/jirian-palm-hills/) و[جريان من ماونتن فيو](/properties/jirian-mountain-view/)."
+          ]
+        },
+        {
+          "h": "ليه تشتري في الشيخ زايد الجديدة؟",
+          "p": [
+            "اللي بيشتري في زايد الجديدة بيراهن على امتداد منطقة راقية ومجربة، وعلى إن المشروعات الكبيرة اللي فيها هتعمل مجتمع جديد بسرعة. ميزة الشقق المتشطبة إنك توفر وقت ومصاريف التشطيب. ولو عايز تقارن بغرب القاهرة كله شوف [6 أكتوبر](/properties/6th-of-october/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "إيه الفرق بين الشيخ زايد والشيخ زايد الجديدة؟",
+          "a": "الشيخ زايد المدينة الأصلية المكتملة الخدمات، والشيخ زايد الجديدة امتدادها شمالًا على نفس المحاور، وفيها مشروعات جديدة كبيرة زي جريان."
+        },
+        {
+          "q": "جريان تبع أنهي شركة؟",
+          "a": "جريان شراكة بين ماونتن فيو وبالم هيلز ونيشنز أوف سكاي، وكل مطور بيطرح وحداته جوه نفس المدينة."
+        },
+        {
+          "q": "إيه أهم الطرق في الشيخ زايد؟",
+          "a": "محور 26 يوليو وطريق مصر إسكندرية الصحراوي ومحور الشيخ زايد."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in New Sheikh Zayed – Jirian",
+      "title": "Apartments for Sale in Sheikh Zayed {year} – Jirian",
+      "desc": "Finished apartments for sale in New Sheikh Zayed in the Jirian city by Mountain View and Palm Hills, from EGP {min}, with an area guide.",
+      "short": "One of West Cairo's most upscale districts, now extending north into New Sheikh Zayed along the 26th of July Axis.",
+      "governorate": "Giza",
+      "intro": "Sheikh Zayed is one of West Cairo's quietest upscale districts, and its northern extension, **New Sheikh Zayed**, has seen strong demand as major projects launched there. We list {count} units ({kinds}) from EGP {min}, all in the Jirian city.",
+      "sections": [
+        {
+          "h": "Location and services",
+          "p": [
+            "Sheikh Zayed lies west of Cairo next to 6th of October, reached via the 26th of July Axis, the Cairo–Alexandria Desert Road and the Sheikh Zayed Axis. New Sheikh Zayed extends north along the same corridors; the developers place [Jirian](/en/properties/jirian-palm-hills/) on the Sheikh Zayed Axis near the Desert Road.",
+            "The original city is fully serviced with malls, international schools, private universities, hospitals and clubs, which New Zayed relies on while its own projects build in-compound services."
+          ]
+        },
+        {
+          "h": "Jirian",
+          "p": [
+            "Jirian is an integrated city in New Sheikh Zayed developed in partnership by Mountain View, Palm Hills and Nations of Sky, planned around views of a new Nile waterway with green and water areas, a club and a school; the developers say all units are delivered finished. Our listings are split between [Jirian by Palm Hills](/en/properties/jirian-palm-hills/) and [Jirian by Mountain View](/en/properties/jirian-mountain-view/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the difference between Sheikh Zayed and New Sheikh Zayed?",
+          "a": "Sheikh Zayed is the original, fully serviced city; New Sheikh Zayed is its northern extension on the same roads, with large new projects such as Jirian."
+        },
+        {
+          "q": "Who develops Jirian?",
+          "a": "Jirian is a partnership between Mountain View, Palm Hills and Nations of Sky."
+        }
+      ]
+    }
+  },
+  "6th-of-october": {
+    "nameEn": "6th of October City",
+    "sources": [
+      [
+        "مواد تسويق المطورين (بالم هيلز بادية وPX، ماونتن فيو) – المذكورة في إعلانات الوحدات",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وفيلات للبيع في 6 أكتوبر بالتقسيط – أسعار {year}",
+      "title": "شقق وفيلات للبيع في 6 أكتوبر {year} – أسعار وتقسيط",
+      "desc": "شقق وفيلات وتاون هاوس للبيع في 6 أكتوبر بالتقسيط: {count} وحدة في بادية وPX بالم هيلز وآي سيتي وتشيل أوت بارك ماونتن فيو تبدأ من {min} جنيه.",
+      "short": "أكبر مدن غرب القاهرة، على طريق الواحات ومحور 26 يوليو والطريق الصحراوي.",
+      "governorate": "الجيزة",
+      "intro": "6 أكتوبر هي قلب غرب القاهرة، وفيها مشروعات من أكبر مشروعات بالم هيلز وماونتن فيو. لو بتدور على **شقق للبيع في أكتوبر** أو **فيلات للبيع في أكتوبر** بالتقسيط، عندنا دلوقتي {count} وحدة ({kinds}) بأسعار تبدأ من {min} جنيه، منها وحدات استلام فوري.",
+      "sections": [
+        {
+          "h": "موقع 6 أكتوبر وأهم الطرق",
+          "p": [
+            "مدينة 6 أكتوبر في غرب القاهرة في محافظة الجيزة، وبيخدمها محور 26 يوليو وطريق الواحات وطريق مصر إسكندرية الصحراوي والطريق الدائري، وقريبة من الأهرامات والمتحف المصري الكبير.",
+            "مثلًا [بادية](/properties/badya-palm-hills/) على طريق الواحات، و[ماونتن فيو 4](/properties/mountain-view-4/) جنب نيو جيزة على بعد دقايق من الصحراوي، و[آي سيتي أكتوبر](/properties/mountain-view-icity-october/) قريب من محور 26 يوليو وطريق الواحات حسب المطورين."
+          ]
+        },
+        {
+          "h": "الخدمات في 6 أكتوبر",
+          "p": [
+            "أكتوبر مدينة كبيرة ومكتملة فيها مولات زي مول مصر ومول العرب، وجامعات خاصة كتير، ومدارس دولية، ومستشفيات، ومنطقة صناعية بتوفر فرص شغل. والكمبوندات الكبيرة فيها زي بالم هيلز أكتوبر عاملة مجتمعات كاملة بنواديها وخدماتها."
+          ]
+        },
+        {
+          "h": "الكمبوندات اللي فيها وحدات للبيع في أكتوبر",
+          "p": [
+            "من بالم هيلز: [بادية](/properties/badya-palm-hills/)، المدينة المتكاملة على طريق الواحات، و[PX](/properties/px-palm-hills/) جوه بالم هيلز أكتوبر بفيو على الأهرامات. ومن ماونتن فيو: [آي سيتي أكتوبر (MV Park)](/properties/mountain-view-icity-october/) و[تشيل أوت بارك](/properties/chillout-park-mountain-view/) و[ماونتن فيو 4](/properties/mountain-view-4/) اللي فيه فيلات استلام فوري."
+          ]
+        },
+        {
+          "h": "أنواع العقارات والاستثمار في أكتوبر",
+          "p": [
+            "في أكتوبر هتلاقي شقق متشطبة وغير متشطبة، وتاون هاوس وتوين وفيلات مستقلة، وموديلات زي One Villa وLake House. أسعار أكتوبر غالبًا أقل من التجمع الخامس لنفس المساحة ونفس المطور، وده بيخليها جذابة للي عايز فيلا بميزانية معقولة. والطلب فيها قوي من سكان غرب القاهرة والجيزة. لو عايز تقارن، شوف [الشيخ زايد](/properties/sheikh-zayed/) جنبها."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "إيه أهم الطرق في 6 أكتوبر؟",
+          "a": "محور 26 يوليو وطريق الواحات وطريق مصر إسكندرية الصحراوي والطريق الدائري."
+        },
+        {
+          "q": "إيه أشهر كمبوندات أكتوبر اللي فيها وحدات للبيع؟",
+          "a": "بادية وPX من بالم هيلز، وآي سيتي أكتوبر وتشيل أوت بارك وماونتن فيو 4 من ماونتن فيو."
+        },
+        {
+          "q": "أكتوبر أرخص من التجمع؟",
+          "a": "غالبًا أيوه لنفس المساحة ونفس مستوى المطور، بس قارن سعر المتر في جداول الصفحتين لأن الفرق بيختلف حسب المشروع."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Villas for Sale in 6th of October City",
+      "title": "Property for Sale in 6th of October {year} – Villas",
+      "desc": "Apartments, villas and townhouses for sale in 6th of October on installments: {count} units in Badya, PX, iCity October and Chillout Park from EGP {min}.",
+      "short": "West Cairo's largest city, served by the Wahat Road, the 26th of July Axis and the Desert Road.",
+      "governorate": "Giza",
+      "intro": "6th of October is the heart of West Cairo and home to some of the biggest Palm Hills and Mountain View communities. We list {count} units here ({kinds}) starting from EGP {min}, including some ready to move.",
+      "sections": [
+        {
+          "h": "Location and roads",
+          "p": [
+            "6th of October City is in Giza Governorate, served by the 26th of July Axis, the Wahat Road, the Cairo–Alexandria Desert Road and the Ring Road, and close to the Pyramids and the Grand Egyptian Museum. [Badya](/en/properties/badya-palm-hills/) is on the Wahat Road; Mountain View places [Mountain View 4](/en/properties/mountain-view-4/) next to New Giza and [iCity October](/en/properties/mountain-view-icity-october/) near the 26th of July Axis.",
+            "The city is fully serviced with malls such as Mall of Egypt and Mall of Arabia, private universities, international schools, hospitals and an industrial zone that supplies jobs."
+          ]
+        },
+        {
+          "h": "Compounds and value",
+          "p": [
+            "Palm Hills: [Badya](/en/properties/badya-palm-hills/) and [PX](/en/properties/px-palm-hills/) with its Pyramids views. Mountain View: [iCity October](/en/properties/mountain-view-icity-october/), [Chillout Park](/en/properties/chillout-park-mountain-view/) and Mountain View 4. October prices are usually below New Cairo for the same size and developer, which makes it attractive for buyers who want a villa on a sensible budget."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Which compounds in 6th of October have units for sale?",
+          "a": "Badya and PX by Palm Hills, and iCity October, Chillout Park and Mountain View 4 by Mountain View."
+        },
+        {
+          "q": "Is 6th of October cheaper than New Cairo?",
+          "a": "Usually yes for the same size and developer tier, but compare the price per square metre on both pages."
+        }
+      ]
+    }
+  },
+  "north-coast": {
+    "nameEn": "North Coast (Sahel)",
+    "sources": [
+      [
+        "المكتب الإعلامي لحكومة أبوظبي – ADQ-led consortium to invest USD35bn in Egypt (فبراير 2024)",
+        "https://www.mediaoffice.abudhabi/en/economy/adq-led-consortium-to-invest-usd35bn-in-egypt/"
+      ],
+      [
+        "مواد تسويق المطورين (مدن، بالم هيلز، ماونتن فيو) – المذكورة في إعلانات الوحدات",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات وفيلات للبيع في الساحل الشمالي بالتقسيط – رأس الحكمة {year}",
+      "title": "شاليهات للبيع في الساحل الشمالي {year} – رأس الحكمة",
+      "desc": "شاليهات وشقق وفيلات للبيع في الساحل الشمالي ورأس الحكمة بالتقسيط: {count} وحدة في وادي يم وهاسيندا وكريستا وماونتن فيو تبدأ من {min} جنيه.",
+      "short": "ساحل البحر المتوسط من إسكندرية لمطروح، وأهم مناطقه دلوقتي رأس الحكمة وسيدي عبد الرحمن.",
+      "governorate": "مطروح",
+      "intro": "الساحل الشمالي بقى سوق مختلف بعد مشروع رأس الحكمة، وبقى فيه ناس بتشتري للمصيف وناس بتشتري للاستثمار والإيجار. عندنا {count} وحدة للبيع في الساحل ({kinds}) بأسعار تبدأ من {min} جنيه، في مشروعات مدن وبالم هيلز وماونتن فيو، وأغلبها بتقسيط طويل.",
+      "sections": [
+        {
+          "h": "الساحل الشمالي: المناطق والكيلومترات",
+          "p": [
+            "الساحل الشمالي هو شريط البحر المتوسط غرب الإسكندرية لحد مرسى مطروح، والمشروعات بتتعرف بالكيلو على الطريق الدولي الساحلي. عندنا وحدات من الكيلو 120 في سيدي عبد الرحمن ([كريستا](/properties/crysta-mountain-view/))، والكيلو 165 ([هاسيندا بلو](/properties/hacienda-blue/))، والكيلو 191 ([هاسيندا ووترز](/properties/hacienda-waters/))، لحد رأس الحكمة حوالين الكيلو 200 و238 ([ماونتن فيو رأس الحكمة](/properties/mountain-view-ras-el-hekma/) و[هاسيندا رأس الحكمة](/properties/hacienda-ras-el-hekma/)).",
+            "حسب الـ Fact Sheet الرسمي من مدن، مدينة رأس الحكمة على بعد حوالي 3 ساعات بالعربية من القاهرة وساعتين من الإسكندرية."
+          ]
+        },
+        {
+          "h": "رأس الحكمة: ليه كل الكلام عليها؟",
+          "p": [
+            "في فبراير 2024 وقّعت الحكومة المصرية مع تحالف بقيادة ADQ من أبوظبي اتفاق استثمار بإجمالي 35 مليار دولار، منها 24 مليار دولار مقابل حقوق تطوير رأس الحكمة. وبعدها اتعينت [مدن القابضة](/properties/developers/modon/) مطور رئيسي للمدينة، وأول منطقة بتتنفذ فيها هي [وادي يم](/properties/wadi-yemm-modon-ras-el-hekma/).",
+            "ده خلّى رأس الحكمة مش مجرد مصيف، لكن مدينة مخططة فيها فنادق عالمية وجولف ومطار، وده اللي بيخلي الطلب الاستثماري عليها عالي."
+          ]
+        },
+        {
+          "h": "أنواع الوحدات في الساحل",
+          "p": [
+            "هتلاقي شاليهات وكابانات صغيرة، وشقق غرفة وغرفتين وتلاتة، وتاون هاوس وفيلات مستقلة، ووحدات فندقية براندد زي [هوتيل إنديجو](/properties/hotel-indigo-mountain-view/). كتير من المشروعات بتسلّم الوحدات متشطبة، وفيه مشروعات زي هاسيندا وكريستا أغلب وحداتها على المية مباشرة حسب المطور."
+          ]
+        },
+        {
+          "h": "قبل ما تشتري في الساحل",
+          "p": [
+            "أغلب المعروض تحت الإنشاء والاستلام بعد كام سنة، فاحسب إن فلوسك هتفضل في الأقساط من غير عائد لحد الاستلام. واحسب وديعة الصيانة، لأنها في الساحل ممكن تكون مبلغ كبير. اقرا [دليل الاستثمار في رأس الحكمة](/guides/ras-el-hekma-investment-2026/) واستخدم [حاسبة التقسيط](/guides/installment-calculator/) قبل ما تقرر، وشوف كمان [عقارات رأس الحكمة](/properties/north-coast/ras-el-hekma/) لوحدها."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "رأس الحكمة بعيدة عن القاهرة قد إيه؟",
+          "a": "حسب مدن، حوالي 3 ساعات بالعربية من القاهرة وساعتين من الإسكندرية."
+        },
+        {
+          "q": "إيه أشهر مشروعات رأس الحكمة؟",
+          "a": "وادي يم من مدن، وهاسيندا رأس الحكمة من بالم هيلز، وماونتن فيو رأس الحكمة وهوتيل إنديجو من ماونتن فيو."
+        },
+        {
+          "q": "الشاليهات في الساحل بتتسلم متشطبة؟",
+          "a": "في مشروعات كتير أيوه، زي كريستا وهوتيل إنديجو اللي المطور بيقول إن كل وحداتهم متشطبة. التشطيب مكتوب في صفحة كل وحدة."
+        },
+        {
+          "q": "الساحل الشمالي استثمار ولا مصيف؟",
+          "a": "الاتنين. ناس بتشتري للمصيف وبتأجر باقي الموسم، وناس بتشتري في رأس الحكمة كاستثمار طويل مع تطور المدينة. احسب فترة الانتظار لحد الاستلام ووديعة الصيانة قبل القرار."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Chalets and Villas for Sale on Egypt's North Coast and Ras El Hekma",
+      "title": "Chalets for Sale North Coast Egypt {year} – Ras El Hekma",
+      "desc": "Chalets, apartments and villas for sale on Egypt's North Coast and in Ras El Hekma: {count} units in Wadi Yemm, Hacienda, Crysta and Mountain View from EGP {min}.",
+      "short": "Egypt's Mediterranean coast from Alexandria to Marsa Matrouh, now led by Ras El Hekma and Sidi Abdel Rahman.",
+      "governorate": "Matrouh",
+      "intro": "The North Coast became a different market after the Ras El Hekma deal: some buyers want a summer home, others an investment to rent out. We list {count} units here ({kinds}) from EGP {min}, in Modon, Palm Hills and Mountain View projects, mostly on long installment plans.",
+      "sections": [
+        {
+          "h": "Kilometre by kilometre",
+          "p": [
+            "The North Coast is the Mediterranean strip west of Alexandria to Marsa Matrouh, and projects are identified by their kilometre on the International Coastal Road. Our listings run from km 120 at Sidi Abdel Rahman ([Crysta](/en/properties/crysta-mountain-view/)), km 165 ([Hacienda Blue](/en/properties/hacienda-blue/)) and km 191 ([Hacienda Waters](/en/properties/hacienda-waters/)) to Ras El Hekma around km 200 and km 238 ([Mountain View Ras El Hekma](/en/properties/mountain-view-ras-el-hekma/), [Hacienda Ras El Hekma](/en/properties/hacienda-ras-el-hekma/)). Modon's official fact sheet puts Ras El Hekma about three hours' drive from Cairo and two from Alexandria."
+          ]
+        },
+        {
+          "h": "Why Ras El Hekma?",
+          "p": [
+            "In February 2024 Egypt signed a $35 billion investment agreement with an ADQ-led consortium, $24 billion of it for the development rights to Ras El Hekma. [Modon Holding](/en/properties/developers/modon/) was later appointed master developer, and [Wadi Yemm](/en/properties/wadi-yemm-modon-ras-el-hekma/) is the first district under way. That turns Ras El Hekma from a resort strip into a planned city with international hotels, golf and an airport, which drives investor demand.",
+            "Most stock is off-plan with delivery several years out, so budget for a period with no income and for the maintenance deposit. Read our [Ras El Hekma investment guide](/guides/ras-el-hekma-investment-2026/) first."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How far is Ras El Hekma from Cairo?",
+          "a": "According to Modon, about three hours by car from Cairo and two from Alexandria."
+        },
+        {
+          "q": "Are North Coast chalets delivered finished?",
+          "a": "In many projects, yes; Mountain View says all units in Crysta and Hotel Indigo are delivered finished. Each unit page states its finishing."
+        }
+      ]
+    }
+  },
+  "mokattam": {
+    "nameEn": "Mokattam",
+    "sources": [
+      [
+        "مواد تسويق غنيم للتطوير العقاري (ذا نوفليست) – المذكورة في إعلانات الوحدات",
+        ""
+      ],
+      [
+        "Daily News Egypt – GDG and Upper Mokattam (فبراير 2026)",
+        "https://www.dailynewsegypt.com/2026/02/22/gdg-targets-egp-11bn-in-sales-from-the-novelist-project-by-2026-end/"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في المقطم بالتقسيط – كورنيش المقطم الجديد {year}",
+      "title": "شقق للبيع في المقطم {year} – ذا نوفليست بالتقسيط",
+      "desc": "شقق ومحلات وعيادات للبيع في المقطم بالتقسيط على كورنيش المقطم الجديد: {count} وحدة في ذا نوفليست وذا وان مول تبدأ من {min} جنيه، ودليل المنطقة.",
+      "short": "هضبة فوق القاهرة قريبة من المعادي ومدينة نصر والتجمع، ومحورها الجديد كورنيش المقطم.",
+      "governorate": "القاهرة",
+      "intro": "المقطم من المناطق القليلة جوه القاهرة اللي بتجمع بين الارتفاع والفيو والهوا النضيف والقرب من كل حاجة. ومع كورنيش المقطم الجديد بقى فيها كمبوندات حقيقية. عندنا {count} وحدة للبيع في المقطم ({kinds}) بأسعار تبدأ من {min} جنيه، شقق بتقسيط لحد 9 سنين ومحلات وعيادات ومكاتب.",
+      "sections": [
+        {
+          "h": "موقع المقطم وإزاي توصلها",
+          "p": [
+            "المقطم هضبة شرق وسط القاهرة، بتطل على المدينة، وبيوصلها طريق الأوتوستراد وصلاح سالم والطريق الدائري ومحور الشهيد ومحور المشير. والجديد فيها **كورنيش المقطم الجديد** (محور المستشار عبد المجيد محمود)، اللي عليه أب تاون كايرو من إعمار ومدرسة AIS الأمريكية.",
+            "حسب غنيم للتطوير العقاري، [ذا نوفليست](/properties/the-novelist/) على الكورنيش الجديد قريب من شارع 9 وشارع 17، وعلى بعد حوالي 5 دقايق من المعادي و10 دقايق من التجمع الخامس ومدينة نصر."
+          ]
+        },
+        {
+          "h": "الخدمات في المقطم",
+          "p": [
+            "المقطم حي قديم ومسكون، فيه مدارس ومستشفيات ونوادي ومحلات على شارع 9 وشارع 10 وغيرهم، وقريب من خدمات المعادي ومدينة نصر. والمقطم العليا، حوالين الكورنيش الجديد، بتتطور دلوقتي بمشروعات أحدث زي أب تاون كايرو وذا نوفليست وميدان غنيم."
+          ]
+        },
+        {
+          "h": "الكمبوندات اللي فيها وحدات للبيع في المقطم",
+          "p": [
+            "الوحدات اللي عندنا في [كمبوند ذا نوفليست](/properties/the-novelist/) من [غنيم للتطوير العقاري](/properties/developers/ghoneim-developments/): شقق من استوديو لـ 3 غرف ودوبلكسات وجاردن على اللاجون والكورنيش. وفي [ذا وان مول](/properties/the-one-mall-mokattam/)، المنطقة التجارية والإدارية والطبية جوه المشروع: محلات وصيدلية وعيادات ومكاتب إدارية."
+          ]
+        },
+        {
+          "h": "ليه تشتري في المقطم؟",
+          "p": [
+            "المقطم بتديك موقع وسط القاهرة بسعر متر أقل غالبًا من التجمع الخامس، مع فيو مفتوح وهوا أنضف. والمقطم العليا لسه في بداية تطورها، وده معناه إن اللي بيشتري بدري بيستفيد من تطور المنطقة. والمحلات والعيادات في ذا وان بتستفيد من سكان الكمبوند والمنطقة حواليه. قارن الأسعار مع [التجمع الخامس](/properties/new-cairo/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "يعني إيه كورنيش المقطم الجديد؟",
+          "a": "هو محور المستشار عبد المجيد محمود في المقطم العليا، وعليه أب تاون كايرو ومدرسة AIS وكمبوند ذا نوفليست."
+        },
+        {
+          "q": "المقطم قريبة من فين؟",
+          "a": "حسب غنيم للتطوير العقاري، ذا نوفليست على بعد حوالي 5 دقايق من المعادي و10 دقايق من التجمع الخامس ومدينة نصر."
+        },
+        {
+          "q": "فيه كمبوندات في المقطم؟",
+          "a": "أيوه، زي أب تاون كايرو من إعمار مصر، وذا نوفليست من غنيم للتطوير العقاري على الكورنيش الجديد."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in Mokattam – New Mokattam Corniche",
+      "title": "Apartments for Sale in Mokattam {year} – The Novelist",
+      "desc": "Apartments, shops and clinics for sale in Mokattam on the New Mokattam Corniche: {count} units in The Novelist and The One from EGP {min}, with an area guide.",
+      "short": "A plateau above central Cairo, close to Maadi, Nasr City and New Cairo, now opened up by the New Mokattam Corniche.",
+      "governorate": "Cairo",
+      "intro": "Mokattam is one of the few places inside Cairo that combines height, views and cleaner air with a central location, and the New Mokattam Corniche has brought genuine gated compounds to it. We list {count} units here ({kinds}) from EGP {min}: apartments on plans of up to nine years, plus shops, clinics and offices.",
+      "sections": [
+        {
+          "h": "Location and access",
+          "p": [
+            "Mokattam is a plateau east of central Cairo, reached via the Autostrad, Salah Salem, the Ring Road and the Al Shaheed and Al Moshir axes. The newest artery is the **New Mokattam Corniche** (Counselor Abdel Meguid Mahmoud Axis), home to Emaar's Uptown Cairo and the AIS American school. Ghoneim Developments places [The Novelist](/en/properties/the-novelist/) near Streets 9 and 17, about five minutes from Maadi and ten from New Cairo and Nasr City.",
+            "Lower Mokattam is an established neighbourhood with schools, hospitals, clubs and shops; Upper Mokattam around the Corniche is being redeveloped with projects such as Uptown Cairo and The Novelist."
+          ]
+        },
+        {
+          "h": "Why buy in Mokattam?",
+          "p": [
+            "Mokattam offers a central location usually at a lower price per square metre than New Cairo, with open views. Our listings are in [The Novelist](/en/properties/the-novelist/) by [Ghoneim Developments](/en/properties/developers/ghoneim-developments/), and in [The One](/en/properties/the-one-mall-mokattam/), its commercial, office and medical zone, where shops and clinics benefit from the compound's residents."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the New Mokattam Corniche?",
+          "a": "The Counselor Abdel Meguid Mahmoud Axis in Upper Mokattam, home to Uptown Cairo, the AIS school and The Novelist."
+        },
+        {
+          "q": "Are there gated compounds in Mokattam?",
+          "a": "Yes, including Uptown Cairo by Emaar Misr and The Novelist by Ghoneim Developments on the New Corniche."
+        }
+      ]
+    }
+  },
+  "alexandria": {
+    "nameEn": "Alexandria",
+    "sources": [
+      [
+        "مواد تسويق بالم هيلز (بالم هيلز الإسكندرية) – المذكورة في إعلانات الوحدات",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في الإسكندرية بالتقسيط – سموحة الجديدة {year}",
+      "title": "شقق للبيع في الإسكندرية {year} – بالم هيلز سموحة",
+      "desc": "شقق للبيع في الإسكندرية بالتقسيط في كمبوند بالم هيلز الإسكندرية بسموحة الجديدة: وحدات تبدأ من {min} جنيه، ودليل المنطقة والخدمات.",
+      "short": "تاني أكبر مدينة في مصر، والكمبوندات الحديثة فيها بتتركز في مناطق زي سموحة الجديدة.",
+      "governorate": "الإسكندرية",
+      "intro": "الإسكندرية سوق كبير لوحده، والطلب فيها بقى يتجه للكمبوندات المسوّرة اللي فيها خدمات وأمن بدل العمارات المنفردة. عندنا {count} وحدة متاحة للبيع في الإسكندرية ({kinds}) بأسعار تبدأ من {min} جنيه، في [بالم هيلز الإسكندرية](/properties/palm-hills-alexandria/) بسموحة الجديدة.",
+      "sections": [
+        {
+          "h": "سموحة الجديدة: الموقع",
+          "p": [
+            "سموحة من أرقى أحياء الإسكندرية وأحدثها تخطيطًا، وفيها نادي سموحة ومولات ومدارس وجامعات خاصة. وسموحة الجديدة امتدادها، وفيها [بالم هيلز الإسكندرية](/properties/palm-hills-alexandria/) على حوالي 160 فدان جنب وادي دجلة حسب المطور."
+          ]
+        },
+        {
+          "h": "الخدمات وأنواع العقارات",
+          "p": [
+            "الإسكندرية مدينة مكتملة الخدمات من مستشفيات وجامعات ومدارس ومولات وبحر، فاللي بيسكن في كمبوند فيها بياخد خدمات الكمبوند وخدمات المدينة الاتنين. والوحدات المتاحة عندنا شقق جوه كمبوند بملاعب ومدارس ومساحات خضرا."
+          ]
+        },
+        {
+          "h": "ليه كمبوند في الإسكندرية؟",
+          "p": [
+            "أغلب سكن الإسكندرية عمارات قديمة أو منفردة، فالكمبوند المتكامل لسه عرضه قليل مقارنة بالقاهرة، وده بيخلي الطلب عليه ثابت من العيلات اللي عايزة أمن وخدمات وهدوء. ومشروع من مطور زي [بالم هيلز](/properties/developers/palm-hills/) بيديك ضمان سجل تسليم طويل."
+          ]
+        },
+        {
+          "h": "نصايح قبل ما تشتري شقة في كمبوند بالإسكندرية",
+          "p": [
+            "اتأكد من ميعاد التسليم المكتوب في العقد للمرحلة اللي هتشتري فيها، مش ميعاد المشروع كله. واسأل عن وديعة الصيانة ونسبتها من سعر الوحدة وإمتى بتتدفع، لأنها مبلغ لازم يبقى محسوب من الأول.",
+            "وقارن سعر المتر في الكمبوند بسعر المتر في العمارات الجديدة في سموحة نفسها: الفرق بيوريك قد إيه بتدفع زيادة تمن الخدمات والأمن والمساحات الخضرا. ولو مقيم برا مصر، اقرا [دليل الشراء من الخارج](/guides/buying-property-in-egypt-from-abroad/) قبل ما تعمل التوكيل."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "فين بالم هيلز الإسكندرية؟",
+          "a": "في سموحة الجديدة جنب وادي دجلة، على حوالي 160 فدان حسب بالم هيلز."
+        },
+        {
+          "q": "فيه كمبوندات في الإسكندرية؟",
+          "a": "أيوه، والعرض لسه أقل من القاهرة، ومن أشهرها بالم هيلز الإسكندرية في سموحة الجديدة."
+        },
+        {
+          "q": "إيه اللي لازم أسأل عليه قبل ما أشتري في كمبوند بالإسكندرية؟",
+          "a": "ميعاد تسليم المرحلة نفسها في العقد، ونسبة وديعة الصيانة وميعاد دفعها، وخطة السداد مكتوبة من المطور."
+        }
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in Alexandria – New Smouha",
+      "title": "Apartments for Sale in Alexandria {year} – Palm Hills",
+      "desc": "Apartments for sale in Alexandria on installments in Palm Hills Alexandria, New Smouha, from EGP {min}, with a guide to the area.",
+      "short": "Egypt's second city, where modern gated compounds cluster in districts such as New Smouha.",
+      "governorate": "Alexandria",
+      "intro": "Alexandria is a large market in its own right, and demand is moving toward gated compounds with services and security rather than stand-alone buildings. We list {count} units here ({kinds}) from EGP {min}, in [Palm Hills Alexandria](/en/properties/palm-hills-alexandria/) in New Smouha.",
+      "sections": [
+        {
+          "h": "New Smouha",
+          "p": [
+            "Smouha is one of Alexandria's most upscale and best-planned districts, with Smouha Sporting Club, malls, schools and private universities. New Smouha extends it, and Palm Hills says its 160-feddan Palm Hills Alexandria sits there next to Wadi Degla.",
+            "Most Alexandrian housing is older or stand-alone buildings, so fully serviced compounds remain scarce compared with Cairo, keeping demand steady from families who want security and amenities, here from a developer with a long delivery record, [Palm Hills](/en/properties/developers/palm-hills/)."
+          ]
+        },
+        {
+          "h": "Before you buy in an Alexandria compound",
+          "p": [
+            "Check the contractual delivery date for your specific phase, ask how the maintenance deposit is calculated and when it is due, and compare the compound's price per square metre with new buildings in Smouha itself to see what you pay for services and security. Buying from abroad? Read our [guide to buying from abroad](/guides/buying-property-in-egypt-from-abroad/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Palm Hills Alexandria?",
+          "a": "In New Smouha next to Wadi Degla, on about 160 feddans according to Palm Hills."
+        }
+      ]
+    }
+  }
+}

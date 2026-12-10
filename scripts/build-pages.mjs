@@ -42,6 +42,16 @@ const img = (u) => {
 };
 
 const props = JSON.parse(fs.readFileSync('properties.json', 'utf8'));
+
+// ---------- editorial content for developer / compound / area pages (content/*.json, keyed by slug) ----------
+// Written by hand from sourced research; prices, counts and unit lists always come from properties.json.
+const readContent = (f) => {
+  if (!fs.existsSync(f)) return {};
+  try { const o = JSON.parse(fs.readFileSync(f, 'utf8')); return Object.fromEntries(Object.entries(o).filter(([k]) => !k.startsWith('_'))); }
+  catch (e) { console.log(`::warning file=${f}::${f} is not valid JSON (${e.message}); its pages are built as placeholders.`); return {}; }
+};
+const C = { developers: readContent('content/developers.json'), compounds: readContent('content/compounds.json'), areas: readContent('content/areas.json') };
+const MISSING = { developers: new Set(), compounds: new Set(), areas: new Set() };
 // Never publish EOI (expression of interest) wording on the site, even if it comes back in a listing from the admin panel.
 const NO_EOI = (s) => String(s || '').split('\n').filter((l) => !/^\s*[•\-*]?\s*EOI\b/i.test(l)).join('\n').replace(/,?\s*with a fully refundable EOI for priority booking/gi, '').replace(/[،,]?\s*(?:مع\s+)?EOI[^\n.،]*/g, '');
 for (const p of props) { p.description = NO_EOI(p.description); p.descriptionEn = NO_EOI(p.descriptionEn); }
@@ -115,6 +125,25 @@ const plain = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
 const cut = (s, n) => { s = plain(s); return s.length > n ? s.slice(0, n - 1).trim() + '…' : s; };
 const money = (n) => Number(n || 0).toLocaleString('en-US');
 const ld = (o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u' + '003c')}</script>`;
+
+// ---------- editorial content rendering ----------
+// Content strings may use {year} {count} {min} {max} {kinds} placeholders, **bold** and [link text](/path/) links.
+const fill = (s, ctx = {}) => String(s ?? '').replace(/\{(\w+)\}/g, (m, k) => (ctx[k] !== undefined ? String(ctx[k]) : m));
+const inline = (s, ctx) => esc(fill(s, ctx)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[([^\]]+)\]\(((?:\/|https:\/\/)[^)\s]*)\)/g, (m, t, u) => `<a class="g hover:underline" href="${u}"${u.startsWith('http') ? ' rel="noopener" target="_blank"' : ''}>${t}</a>`);
+const textOnly = (s, ctx) => fill(s, ctx).replace(/\*\*(.+?)\*\*/g, '$1').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
+const sectionsHtml = (secs = [], ctx = {}, dir = 'rtl') => secs.map((s) => `<section class="leading-8 mt-10">
+<h2 class="text-xl font-bold mb-3">${inline(s.h, ctx)}</h2>
+${(s.p || []).map((x) => `<p class="text-white/85 mb-4">${inline(x, ctx)}</p>`).join('\n')}
+${s.ul && s.ul.length ? `<ul class="list-disc ${dir === 'rtl' ? 'pr-6' : 'pl-6'} text-white/85 mb-4">${s.ul.map((x) => `<li>${inline(x, ctx)}</li>`).join('')}</ul>` : ''}
+</section>`).join('\n');
+const factsHtml = (rows, dir = 'rtl') => rows.filter((r) => r[1]).length ? `<table class="w-full text-sm border border-white/10 mb-8"><tbody>${rows.filter((r) => r[1]).map(([k, v]) => `<tr class="border-b border-white/10"><th class="${dir === 'rtl' ? 'text-right' : 'text-left'} p-3 w-48 bg-white/5">${esc(k)}</th><td class="p-3">${v}</td></tr>`).join('')}</tbody></table>` : '';
+const sourcesHtml = (src = [], label = 'المصادر') => src.length ? `<p class="text-xs text-white/50 mt-8">${label}: ${src.map(([t, u]) => u ? `<a href="${esc(u)}" rel="nofollow noopener" target="_blank" class="hover:underline">${esc(t)}</a>` : esc(t)).join(' · ')}</p>` : '';
+const mergeFaq = (...lists) => { const seen = new Set(); return lists.flat().filter((f) => f && f.q && f.a && !seen.has(f.q) && seen.add(f.q)); };
+const faqOf = (block, ctx) => (block?.faq || []).map((f) => ({ q: textOnly(f.q, ctx), a: textOnly(f.a, ctx) }));
+const PRICE_NOTE_AR = 'الأسعار قابلة للتغيير. كل الأسعار في الصفحة دي "تبدأ من" ومحسوبة من الوحدات المتاحة عندنا وقت آخر تحديث، والسعر النهائي وخطة السداد بيتأكدوا مع المطور وقت الحجز.';
+const PRICE_NOTE_EN = 'Prices are subject to change. Every price on this page is a "starting from" figure calculated from the units we currently list, and the final price and payment plan are confirmed with the developer at booking.';
+const warnMissing = (kind, slug, name) => { MISSING[kind].add(`${slug} (${name})`); };
+
 
 // ---------- keyword dictionaries ----------
 const AREAS = [
@@ -190,9 +219,28 @@ const BY_TYPE = {
   apartment: { ar: 'شقة', pl: 'شقق', en: 'apartment' },
 };
 
+// New compounds can be added from content/compounds.json alone: give them "match" (a regex tested on the listing title) and they are recognised before the built-in list.
+{
+  const known = new Set(COMPOUNDS.map((c) => c[2]));
+  const extra = Object.entries(C.compounds).filter(([slug, c]) => !known.has(slug) && c.match).map(([slug, c]) => { try { return [new RegExp(c.match, 'i'), c.nameAr || slug, slug]; } catch { console.log(`::warning::content/compounds.json: bad "match" regex for ${slug}`); return null; } }).filter(Boolean);
+  COMPOUNDS.unshift(...extra);
+}
+const slugify = (s) => plain(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const hay = (p) => `${p.titleEn || ''} ${p.title || ''}`.toLowerCase();
-const areaOf = (p) => AREAS.find((a) => a.re.test(`${p.location || ''} ${p.locationEn || ''}`)) || { ar: plain(p.location) || 'مصر', en: 'egypt' };
-const compoundOf = (p) => { const c = COMPOUNDS.find(([re]) => re.test(hay(p))); return c ? { ar: c[1], en: c[2] } : null; };
+// Unknown area: fall back to the first part of the listing's location ("Area - Compound") so a new area still gets its own page.
+const areaOf = (p) => AREAS.find((a) => a.re.test(`${p.location || ''} ${p.locationEn || ''}`)) || (() => {
+  const ar = plain(String(p.location || '').split(' - ')[0]), en = slugify(String(p.locationEn || '').split(' - ')[0]);
+  return en ? { ar: ar || en, en, q: ar } : { ar: plain(p.location) || 'مصر', en: 'egypt' };
+})();
+// Unknown compound: use the last part of the location when it looks like a project name (not the area itself, a km marker or a plot code).
+const compoundOf = (p) => {
+  const c = COMPOUNDS.find(([re]) => re.test(hay(p))); if (c) return { ar: c[1], en: c[2] };
+  const ar = String(p.location || '').split(' - '), en = String(p.locationEn || '').split(' - ');
+  if (ar.length < 2 || en.length < 2) return null;
+  const nAr = plain(ar[ar.length - 1]), nEn = plain(en[en.length - 1]), slug = slugify(nEn);
+  if (!slug || /^(km|kilo|r\d|new cairo|fifth settlement|north coast|6th of october|sheikh zayed|new zayed|new capital|new administrative capital|mostakbal city|madinaty|mokattam|alexandria|ras el hekma)\b/i.test(nEn) || /الكيلو|كيلو/.test(nAr)) return null;
+  return { ar: nAr, en: slug };
+};
 const kindOf = (p) => KINDS.find((k) => k.re.test(`${p.category || ''} ${p.type === 'office' ? 'office' : ''} ${p.title || ''}`.slice(0, 80))) || BY_TYPE[p.type] || BY_TYPE.apartment;
 const payOf = (p) => {
   const t = `${p.title || ''} ${p.description || ''}`;
@@ -357,17 +405,21 @@ for (const p of props) {
 }
 
 // ---------- developers and filter pages (type × area, ready-to-move, installments) ----------
-// Only developers whose projects are certain; compounds not listed here get no developer page.
+// Developer of each compound: the "developer" field in content/compounds.json wins; this regex list is the fallback for compounds without content.
 const DEVELOPERS = [
   { en: 'mountain-view', ar: 'ماونتن فيو', enName: 'Mountain View', re: /mountain-view|^aliva|icity/ },
-  { en: 'palm-hills', ar: 'بالم هيلز', enName: 'Palm Hills Developments', re: /palm-hills|^hacienda|^capital-gardens/ },
+  { en: 'palm-hills', ar: 'بالم هيلز', enName: 'Palm Hills Developments', re: /palm-hills|^hacienda|^capital-gardens|^97-hills|^village-de-la-capitale/ },
   { en: 'hyde-park', ar: 'هايد بارك', enName: 'Hyde Park Developments', re: /^hyde-park/ },
   { en: 'la-vista', ar: 'لافيستا', enName: 'La Vista', re: /^el-patio/ },
   { en: 'talaat-moustafa', ar: 'طلعت مصطفى', enName: 'Talaat Moustafa Group', re: /^privado/ },
   { en: 'emaar-misr', ar: 'إعمار مصر', enName: 'Emaar Misr', re: /^mivida/ },
   { en: 'modon', ar: 'مدن القابضة', enName: 'Modon Holding', re: /^wadi-yemm/ },
+  { en: 'ghoneim-developments', ar: 'غنيم للتطوير العقاري', enName: 'Ghoneim Developments Group', re: /^the-novelist|^the-one-mall/ },
+  { en: 'misr-italia', ar: 'مصر إيطاليا', enName: 'Misr Italia Properties', re: /^cairo-business-park/ },
 ];
-const devOf = (p) => { const c = compoundOf(p); return c ? DEVELOPERS.find((d) => d.re.test(c.en)) || null : null; };
+const devMeta = (slug) => { const k = C.developers[slug], d = DEVELOPERS.find((x) => x.en === slug); return { en: slug, ar: k?.nameAr || d?.ar || slug, enName: k?.nameEn || d?.enName || slug }; };
+const devSlugOfCompound = (cEn) => C.compounds[cEn]?.developer || DEVELOPERS.find((d) => d.re.test(cEn))?.en || '';
+const devOf = (p) => { const c = compoundOf(p); const s = c ? devSlugOfCompound(c.en) : ''; return s ? devMeta(s) : null; };
 const FAMILIES = [
   { en: 'apartments', pl: 'شقق', kinds: ['apartment', 'studio', 'duplex', 'penthouse'] },
   { en: 'villas', pl: 'فيلات', kinds: ['villa', 'twin-house', 'townhouse', 'ivilla'] },
@@ -447,7 +499,7 @@ ${/ras-el-hekma|north-coast/.test(key) ? '<p class="mb-3"><a class="g hover:unde
 </section>`;
 };
 const filterByDir = new Map(filters.map((f) => [f.dir, f]));
-const devGroups = DEVELOPERS.map((d) => ({ ...d, list: props.filter((p) => devOf(p)?.en === d.en) })).filter((d) => d.list.length);
+const devGroups = (() => { const m = new Map(); for (const p of props) { const d = devOf(p); if (!d) continue; if (!m.has(d.en)) m.set(d.en, { ...d, list: [] }); m.get(d.en).list.push(p); } return [...m.values()].sort((x, y) => y.list.length - x.list.length); })();
 
 // ---------- English versions exist only where the listing has a real English description ----------
 const EN_DIR = 'en/properties';
@@ -455,6 +507,15 @@ const hasEn = (p) => plain(p.descriptionEn).length > 80;
 const enAreaSet = new Set([...areas.values()].filter((a) => a.list.some(hasEn)).map((a) => a.en));
 const enCompSet = new Set([...compounds.values()].filter((c) => c.list.some(hasEn)).map((c) => c.en));
 const enUrlOf = (p) => `${SITE}/${EN_DIR}/${slugOf(p)}.html`;
+// An area / compound / developer page has an English version when its content has an "en" block (always indexable),
+// or (areas and compounds only) when some of its listings have English descriptions (indexable only in EN_INDEX_AREAS).
+const hasArEntity = (kind, slug) => !!C[kind][slug]?.ar;
+const EN_ENTITY = {
+  areas: (a) => ({ exists: !!C.areas[a.en]?.en || enAreaSet.has(a.en), index: (!!C.areas[a.en]?.en && hasArEntity('areas', a.en)) || (enAreaSet.has(a.en) && EN_INDEX_AREAS.has(a.en)) }),
+  compounds: (c) => ({ exists: !!C.compounds[c.en]?.en || enCompSet.has(c.en), index: (!!C.compounds[c.en]?.en && hasArEntity('compounds', c.en)) || (enCompSet.has(c.en) && EN_INDEX_AREAS.has(c.area.en)) }),
+  developers: (d) => ({ exists: !!C.developers[d.en]?.en, index: !!C.developers[d.en]?.en && hasArEntity('developers', d.en) }),
+};
+const enEntityUrl = (kind, x) => `${SITE}/${EN_DIR}/${kind === 'developers' ? 'developers/' : ''}${x.en}/`;
 
 // ---------- unique numbers for each unit: payment example + comparison with the other units in the same project ----------
 const pctOf = (dn) => { const s = String(dn || ''); const m = s.match(/(\d+(?:\.\d+)?)\s*%/); return m ? Number(m[1]) : (/بدون مقدم/.test(s) ? 0 : null); };
@@ -500,6 +561,7 @@ const unitExtra = (p, c, a, dn, yrs) => {
   return parts.join('\n');
 };
 
+const pre = (c) => /mall|business-park|hacienda/.test(c.en) ? '' : 'كمبوند ';
 // ---------- property pages ----------
 for (const p of props) {
   const images = (Array.isArray(p.images) && p.images.length ? p.images : [p.img]).filter(Boolean).map(img);
@@ -581,6 +643,15 @@ ${p.titleEn || p.descriptionEn ? `<section lang="en" dir="ltr" class="leading-7 
 <h2 class="text-xl font-bold mb-4">أسئلة عن الوحدة</h2>
 ${lfaq.map((f) => `<details class="border border-white/10 rounded-xl p-4 mb-3"><summary class="font-bold cursor-pointer">${esc(f.q)}</summary><p class="mt-3 text-white/80 leading-8">${esc(f.a)}</p></details>`).join('\n')}
 </section>
+${(() => {
+  const short = (kind, slug) => C[kind][slug]?.ar?.short ? ' – ' + esc(textOnly(C[kind][slug].ar.short)) : '';
+  const items = [
+    c ? `<li><a class="g hover:underline font-bold" href="/${OUT_DIR}/${c.en}/">${esc(pre(c) + c.ar)}</a>${short('compounds', c.en)}</li>` : '',
+    d0 ? `<li><a class="g hover:underline font-bold" href="/${OUT_DIR}/developers/${d0.en}/">شركة ${esc(d0.ar)}</a>${short('developers', d0.en)}</li>` : '',
+    `<li><a class="g hover:underline font-bold" href="/${OUT_DIR}/${a.en}/">منطقة ${esc(a.ar)}</a>${short('areas', a.en)}</li>`,
+  ].filter(Boolean);
+  return `<section class="border-t border-white/10 pt-8 mb-10"><h2 class="text-xl font-bold mb-3">اعرف أكتر عن المشروع والمطور والمنطقة</h2><ul class="list-disc pr-6 leading-8 text-white/85">${items.join('')}</ul></section>`;
+})()}
 ${hasEn(p) ? `<p class="mb-8 text-sm"><a href="${enUrlOf(p)}" lang="en" class="g hover:underline">Read this listing in English</a></p>` : ''}
 ${related.length ? `<section class="border-t border-white/10 pt-8">
 <h2 class="text-xl font-bold mb-4">${c ? `وحدات تانية للبيع في ${esc(c.ar)}` : `عقارات تانية للبيع في ${esc(a.ar)}`}</h2>
@@ -647,11 +718,29 @@ const compoundFaq = (c) => {
   return out;
 };
 
+// Approximate map points (project or area centre), used by Place schema and the Meta catalog feed.
+const GEO = {
+  'the-novelist': [30.0170, 31.3010], 'the-one-mall-mokattam': [30.0150, 31.3060], 'hyde-park-new-cairo': [30.0045, 31.4870], 'hyde-park-one': [30.0045, 31.4870],
+  'mountain-view-1-1': [30.0170, 31.4740], 'mountain-view-creek-view': [30.0160, 31.4800], 'mountain-view-icity': [30.0280, 31.5130], 'mountain-view': [30.0170, 31.4740],
+  'palm-hills-new-cairo': [30.0233, 31.4975], 'cairo-business-park': [30.0287, 31.4330], '97-hills': [30.0009, 31.5600], 'el-patio-town': [30.0336, 31.5076],
+  'mivida-the-place': [30.0081, 31.5133], 'aliva-mountain-view': [30.1216, 31.6250], 'capital-gardens': [30.1050, 31.6600], 'privado-madinaty': [30.1060, 31.6420],
+  'grand-valleys-mountain-view': [29.9900, 31.7200], 'village-de-la-capitale': [30.0100, 31.7400], 'badya-palm-hills': [29.9480, 30.8900], 'px-palm-hills': [29.9900, 30.9360],
+  'mountain-view-4': [29.9710, 30.9480], 'mountain-view-icity-october': [29.9710, 30.9480], 'chillout-park-mountain-view': [29.9960, 31.0100],
+  'jirian-palm-hills': [30.0900, 30.9700], 'jirian-mountain-view': [30.0900, 30.9700], 'wadi-yemm-modon-ras-el-hekma': [31.2050, 27.8700],
+  'mountain-view-ras-el-hekma': [31.2000, 27.8900], 'hotel-indigo-mountain-view': [31.2000, 27.8900], 'hacienda-ras-el-hekma': [31.1900, 27.9300],
+  'hacienda-waters': [31.1900, 27.9300], 'hacienda-blue': [30.9800, 28.6500], 'crysta-mountain-view': [30.9750, 28.7200], 'palm-hills-alexandria': [31.1800, 29.9900],
+};
+const AREA_GEO = {
+  'mokattam': [30.0131, 31.3119], 'new-cairo': [30.0300, 31.4700], 'mostakbal-city': [30.1200, 31.6300], 'madinaty': [30.1060, 31.6420], 'new-capital': [30.0080, 31.7300],
+  'sheikh-zayed': [30.0500, 30.9800], '6th-of-october': [29.9700, 30.9500], 'north-coast': [31.0500, 28.4000], 'alexandria': [31.2050, 29.9650], 'egypt': [30.0444, 31.2357],
+};
+const geoLd = (pt) => pt ? { '@type': 'GeoCoordinates', latitude: pt[0], longitude: pt[1] } : undefined;
+
 // ---------- hub pages ----------
-const hub = ({ dir, h1, title, desc, intro, list, trail, links, extra = '', faq = [], noindex = false, en = '' }) => {
+const hub = ({ dir, h1, title, desc, intro, list, trail, links, extra = '', faq = [], noindex = false, en = '', top = '', gridTitle = '', bottom = '', ldExtra = [], note = '' }) => {
   fs.mkdirSync(path.join(OUT_DIR, dir), { recursive: true });
   const canonical = `${SITE}/${OUT_DIR}/${dir}/`;
-  const itemList = { '@context': 'https://schema.org', '@type': 'ItemList', name: h1, itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: urlOf(p), name: seoTitleOf(p) })) };
+  const itemList = { '@context': 'https://schema.org', '@type': 'ItemList', name: gridTitle || h1, numberOfItems: list.length, itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: urlOf(p), name: seoTitleOf(p) })) };
   fs.writeFileSync(path.join(OUT_DIR, dir, 'index.html'), `${head(title, desc, canonical, img(list[0]?.img), (noindex ? '<meta name="robots" content="noindex,follow">\n' : '') + alt(canonical, en))}
 <body>
 ${nav}
@@ -660,18 +749,23 @@ ${crumbs(trail)}
 <h1 class="text-2xl md:text-3xl font-bold mb-3">${esc(h1)}</h1>
 <p class="text-white/80 leading-8 mb-6">${intro}</p>
 ${links ? `<div class="flex flex-wrap gap-2 mb-6">${links}</div>` : ''}
+${top}
+${gridTitle ? `<h2 class="text-xl font-bold mb-4 mt-10">${esc(gridTitle)}</h2>` : ''}
 <div class="grid gap-4 md:grid-cols-3">
 ${list.map(card).join('\n')}
 </div>
 ${extra}
+${note ? `<p class="text-sm text-white/60 border border-white/10 rounded-xl p-4 mt-8">${esc(note)}</p>` : ''}
 ${faq.length ? `<section class="border-t border-white/10 pt-8 mt-10">
 <h2 class="text-xl font-bold mb-4">أسئلة شائعة</h2>
 ${faq.map((f) => `<details class="border border-white/10 rounded-xl p-4 mb-3"><summary class="font-bold cursor-pointer">${esc(f.q)}</summary><p class="mt-3 text-white/80 leading-8">${esc(f.a)}</p></details>`).join('\n')}
 </section>` : ''}
+${bottom}
 </main>
 ${footer()}
 ${ld(itemList)}
 ${faq.length ? ld({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }) : ''}
+${ldExtra.filter(Boolean).map(ld).join('\n')}
 </body>
 </html>
 `);
@@ -679,7 +773,6 @@ ${faq.length ? ld({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
 };
 
 
-const pre = (c) => /mall|business-park|hacienda/.test(c.en) ? '' : 'كمبوند ';
 // ---------- keyword content for hub pages ----------
 const linesWith = (list, mark) => {
   const out = [];
@@ -705,7 +798,7 @@ const table = (head1, rows) => `<div class="overflow-x-auto"><table class="w-ful
 const tags = (arr) => `<div class="flex flex-wrap gap-2">${[...new Set(arr)].map((t) => `<span class="bg-white/5 rounded-full px-3 py-1 text-xs text-white/70">${esc(t)}</span>`).join('')}</div>`;
 const strip = (t) => t.replace(/^ليه [^؟]*؟\s*/, '').replace(/^الموقع:\s*/, '');
 
-const compoundContent = (c, kp) => {
+const compoundContent = (c, kp, hasContent = false) => {
   const about = linesWith(c.list, '🏡').map(strip);
   const loc = linesWith(c.list, '📍').map(strip);
   const pay = linesWith(c.list, '💳');
@@ -723,7 +816,7 @@ const compoundContent = (c, kp) => {
   ].filter(Boolean);
   const faq = [
     { q: `كام أسعار ${kp} في ${name} ${YEAR}؟`, a: rows.map(([k, r]) => `${k} ${sizeTxt(r) !== '—' ? sizeTxt(r) + ' ' : ''}يبدأ من ${money(r.min)} جنيه`).join('، ') + '. الأسعار قابلة للتغيير حسب المتاح وقت الحجز.' },
-    { q: `فين موقع ${name}؟ (${name} لوكيشن)`, a: loc[0] || `${name} في ${c.area.ar}.` },
+    hasContent ? null : { q: `فين موقع ${name}؟ (${name} لوكيشن)`, a: loc[0] || `${name} في ${c.area.ar}.` },
     pay.length ? { q: `إيه أنظمة السداد في ${name}؟`, a: pay.slice(0, 3).join(' — ') } : null,
     { q: `إيه أنواع الوحدات المتاحة للبيع في ${name}؟`, a: rows.map(([k, r]) => `${k} (${r.n} عرض)`).join('، ') + '.' },
     { q: `هل فيه وحدات استلام فوري في ${name}؟`, a: rtm ? `أيوه، فيه وحدات استلام فوري متاحة في ${name}.` : `العروض المتاحة حاليًا في ${name} تحت الإنشاء بأنظمة تقسيط؛ تواصل معنا لمعرفة أقرب ميعاد استلام.` },
@@ -732,8 +825,8 @@ const compoundContent = (c, kp) => {
   ].filter(Boolean);
   const kws = [`${pre(c)}${name}`, `أسعار ${name} ${YEAR}`, `${kp} للبيع في ${name}`, `${name} لوكيشن`, `موقع ${name}`, `${name} ${c.area.ar}`, `${name} بالتقسيط`, `مساحات ${name}`, `أنظمة سداد ${name}`, ...rows.map(([k]) => `${k} للبيع في ${name}`), rtm ? `${name} استلام فوري` : `${name} تحت الإنشاء`];
   const extra = `<section class="border-t border-white/10 pt-8 mt-10 leading-8">
-${about.length ? `<h2 class="text-xl font-bold mb-3">عن ${esc(pre(c) + name)}</h2><p class="text-white/80 mb-6">${esc(about[0])}</p>` : ''}
-${loc.length ? `<h2 class="text-xl font-bold mb-3">موقع ${esc(name)}</h2><p class="text-white/80 mb-6">${esc(loc[0])}</p>` : ''}
+${about.length && !hasContent ? `<h2 class="text-xl font-bold mb-3">عن ${esc(pre(c) + name)}</h2><p class="text-white/80 mb-6">${esc(about[0])}</p>` : ''}
+${loc.length && !hasContent ? `<h2 class="text-xl font-bold mb-3">موقع ${esc(name)}</h2><p class="text-white/80 mb-6">${esc(loc[0])}</p>` : ''}
 <h2 class="text-xl font-bold mb-3">أسعار ${esc(kp)} في ${esc(name)} ${YEAR}</h2>
 ${table('نوع الوحدة', rows)}
 ${rowsB.length > 1 ? `<h2 class="text-xl font-bold mt-8 mb-3">أسعار ${esc(name)} حسب عدد الغرف</h2>${table('الوحدة', rowsB)}` : ''}
@@ -766,39 +859,79 @@ ${cs.length ? `<h2 class="text-xl font-bold mt-8 mb-3">أسعار الكمبون
 
 const hubUrls = [];
 
+// ---------- area / compound / developer pages: editorial content (content/*.json) + live numbers from our listings ----------
+const devHref = (d) => `/${OUT_DIR}/developers/${d.en}/`;
+const lstats = (list) => {
+  const prices = list.map((p) => Number(p.price) || 0).filter(Boolean), sizes = list.map((p) => Number(p.area) || 0).filter(Boolean);
+  const downs = list.map((p) => pctOf(downOf(p))).filter((v) => v !== null), years = list.map(yearsOf).filter(Boolean);
+  return { n: list.length, minP: prices.length ? Math.min(...prices) : 0, maxP: prices.length ? Math.max(...prices) : 0, minA: sizes.length ? Math.min(...sizes) : 0, maxA: sizes.length ? Math.max(...sizes) : 0, minDown: downs.length ? Math.min(...downs) : null, maxYears: years.length ? Math.max(...years) : 0, rtm: list.filter(isRTM).length };
+};
+const ctxOf = (list) => { const s = lstats(list); return { year: YEAR, count: s.n, min: money(s.minP), max: money(s.maxP), kinds: kindsPhrase(list) }; };
+const rangeAr = (a, b, u = '') => (a && b ? (a === b ? `${money(a)}${u}` : `من ${money(a)} لحد ${money(b)}${u}`) : '');
+const typesOf = (list) => priceRows(list, (p) => kindOf(p).ar).map(([k, r]) => `${k} (${r.n})`).join('، ');
+const deliveriesOf = (list) => [...new Set(list.map(deliveryOf).filter(Boolean))].slice(0, 4).join('، ');
+const statRowsAr = (list) => { const s = lstats(list); return [
+  ['أنواع الوحدات المتاحة عندنا', esc(typesOf(list))], ['نطاق المساحات', esc(rangeAr(s.minA, s.maxA, ' م²'))], ['نطاق الأسعار', esc(rangeAr(s.minP, s.maxP, ' جنيه'))],
+  ['أقل مقدم في عروضنا', s.minDown !== null ? `${s.minDown}%` : ''], ['أطول مدة تقسيط', s.maxYears ? esc(yrsTxt(s.maxYears)) : ''],
+]; };
+const linkList = (items) => items.map(([href, t]) => `<a class="g hover:underline" href="${href}">${esc(t)}</a>`).join('، ');
+
 for (const a of areas.values()) {
   const kp = kindsPhrase(a.list);
   const cs = [...compounds.values()].filter((c) => c.area.en === a.en);
   const min = Math.min(...a.list.map((p) => Number(p.price) || Infinity));
   const ac = areaContent(a, kp, cs);
+  const K = C.areas[a.en], A = K?.ar, ctx = ctxOf(a.list);
+  if (!A) warnMissing('areas', a.en, a.ar);
+  const arIndex = !!A || a.list.length >= MIN_INDEX, enI = EN_ENTITY.areas(a);
+  const devs = [...new Map(a.list.map(devOf).filter(Boolean).map((d) => [d.en, d])).values()];
+  const top = A ? factsHtml([
+    ['المحافظة', esc(A.governorate || '')], ['الكمبوندات اللي فيها وحدات عندنا', linkList(cs.map((c) => [`/${OUT_DIR}/${c.en}/`, c.ar]))],
+    ['المطورين', linkList(devs.map((d) => [devHref(d), d.ar]))], ...statRowsAr(a.list),
+  ]) + sectionsHtml(A.sections, ctx) : '';
   hubUrls.push(hub({
-    extra: guideHtml(a.en) + ac.extra, faq: ac.faq,
-    en: enAreaSet.has(a.en) && EN_INDEX_AREAS.has(a.en) ? `${SITE}/${EN_DIR}/${a.en}/` : '',
+    extra: guideHtml(a.en) + ac.extra + (K ? sourcesHtml(K.sources) : ''), faq: mergeFaq(faqOf(A, ctx), ac.faq),
+    en: enI.index && arIndex ? enEntityUrl('areas', a) : '', noindex: !arIndex, top, note: PRICE_NOTE_AR,
+    gridTitle: A ? `${kp} متاحة للبيع في ${a.ar} (${a.list.length})` : '',
     dir: a.en,
-    h1: `${kp} للبيع في ${a.ar} بالتقسيط`,
-    title: cut(`${kp} للبيع في ${a.ar} بالتقسيط`, 64) + ` | ${BRAND}`,
-    desc: cut(`${a.list.length} عرض ${kp} للبيع في ${a.ar} بالتقسيط${a.list.some((p) => payOf(p) === 'استلام فوري') ? ' واستلام فوري' : ''}${cs.length ? ' في ' + cs.map((c) => c.ar).join(' و') : ''}، تبدأ من ${money(min)} جنيه. أسعار وخطط سداد رسمية من المطورين.`, 158),
-    intro: `${a.list.length} عرض ${esc(kp)} للبيع في ${esc(a.ar)}${cs.length ? ' داخل ' + cs.map((c) => `<a class="g hover:underline" href="/${OUT_DIR}/${c.en}/">${esc(c.ar)}</a>`).join(' و') : ''}، الأسعار تبدأ من ${money(min)} جنيه بمقدمات وأقساط مباشرة من المطور. كل عرض فيه المساحة والسعر وخطة السداد وصور الوحدة.`,
+    h1: A?.h1 ? fill(A.h1, ctx) : `${kp} للبيع في ${a.ar} بالتقسيط`,
+    title: (A?.title ? cut(fill(A.title, ctx), 64) : cut(`${kp} للبيع في ${a.ar} بالتقسيط`, 64)) + ` | ${BRAND}`,
+    desc: A?.desc ? cut(textOnly(A.desc, ctx), 158) : cut(`${a.list.length} عرض ${kp} للبيع في ${a.ar} بالتقسيط${a.list.some((p) => payOf(p) === 'استلام فوري') ? ' واستلام فوري' : ''}${cs.length ? ' في ' + cs.map((c) => c.ar).join(' و') : ''}، تبدأ من ${money(min)} جنيه. أسعار وخطط سداد رسمية من المطورين.`, 158),
+    intro: A?.intro ? inline(A.intro, ctx) : `${a.list.length} عرض ${esc(kp)} للبيع في ${esc(a.ar)}${cs.length ? ' داخل ' + cs.map((c) => `<a class="g hover:underline" href="/${OUT_DIR}/${c.en}/">${esc(c.ar)}</a>`).join(' و') : ''}، الأسعار تبدأ من ${money(min)} جنيه بمقدمات وأقساط مباشرة من المطور. كل عرض فيه المساحة والسعر وخطة السداد وصور الوحدة.`,
     list: a.list,
     trail: [{ name: 'الرئيسية', href: '/' }, { name: 'عقارات للبيع', href: `/${OUT_DIR}/` }, { name: `عقارات للبيع في ${a.ar}`, href: `/${OUT_DIR}/${a.en}/` }],
-    links: [...filters.filter((f) => f.area && f.area.en === a.en).map((f) => chip(`/${OUT_DIR}/${f.dir}/`, `${f.chip || (f.fam ? f.fam.pl : f.sub ? f.sub.ar : f.pay === 'rtm' ? 'استلام فوري' : 'بالتقسيط')} (${f.list.length})`)), ...cs.map((c) => chip(`/${OUT_DIR}/${c.en}/`, `${c.ar} (${c.list.length})`))].join(''),
+    links: [...filters.filter((f) => f.area && f.area.en === a.en).map((f) => chip(`/${OUT_DIR}/${f.dir}/`, `${f.chip || (f.fam ? f.fam.pl : f.sub ? f.sub.ar : f.pay === 'rtm' ? 'استلام فوري' : 'بالتقسيط')} (${f.list.length})`)), ...cs.map((c) => chip(`/${OUT_DIR}/${c.en}/`, `${c.ar} (${c.list.length})`)), ...devs.map((d) => chip(devHref(d), `مشروعات ${d.ar}`))].join(''),
+    ldExtra: [{ '@context': 'https://schema.org', '@type': 'Place', '@id': `${SITE}/${OUT_DIR}/${a.en}/#place`, name: a.ar, alternateName: K?.nameEn || undefined, description: A?.desc ? cut(textOnly(A.desc, ctx), 300) : undefined, url: `${SITE}/${OUT_DIR}/${a.en}/`, geo: geoLd(AREA_GEO[a.en]), address: { '@type': 'PostalAddress', addressLocality: a.ar, addressRegion: A?.governorate || undefined, addressCountry: 'EG' }, containedInPlace: { '@type': 'Country', name: 'Egypt' } }],
   }));
 }
 
 for (const c of compounds.values()) {
   const kp = kindsPhrase(c.list);
   const min = Math.min(...c.list.map((p) => Number(p.price) || Infinity));
-  const cc = compoundContent(c, kp);
+  const K = C.compounds[c.en], A = K?.ar, ctx = ctxOf(c.list);
+  if (!A) warnMissing('compounds', c.en, c.ar);
+  const cc = compoundContent(c, kp, !!A);
+  const d = devOf(c.list[0]);
+  if (!d) console.log(`::warning::Compound "${c.en}" (${c.ar}) has no developer: add "developer" to content/compounds.json.`);
+  const arIndex = !!A || c.list.length >= MIN_INDEX, enI = EN_ENTITY.compounds(c);
+  const sameDev = d ? [...compounds.values()].filter((o) => o.en !== c.en && devSlugOfCompound(o.en) === d.en) : [];
+  const top = A ? factsHtml([
+    ['المطور', d ? `<a class="g hover:underline" href="${devHref(d)}">${esc(d.ar)}</a>` : ''], ['المنطقة', `<a class="g hover:underline" href="/${OUT_DIR}/${c.area.en}/">${esc(c.area.ar)}</a>`],
+    ['الموقع', esc(A.where || '')], ['مساحة المشروع', esc(A.size || '')], ['الاستلام', esc(A.delivery || deliveriesOf(c.list))], ...statRowsAr(c.list),
+  ]) + sectionsHtml(A.sections, ctx) : '';
+  const bottom = (sameDev.length || A) ? `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-lg font-bold mb-3">روابط مهمة عن ${esc(c.ar)}</h2><div class="flex flex-wrap gap-2">${[d ? chip(devHref(d), `كل مشروعات ${d.ar}`) : '', chip(`/${OUT_DIR}/${c.area.en}/`, `عقارات للبيع في ${c.area.ar}`), ...sameDev.map((o) => chip(`/${OUT_DIR}/${o.en}/`, o.ar))].join('')}</div></section>` : '';
   hubUrls.push(hub({
-    extra: cc.extra + compoundExtra(c), faq: [...cc.faq, ...compoundFaq(c)],
+    extra: cc.extra + compoundExtra(c) + (K ? sourcesHtml(K.sources) : ''), faq: mergeFaq(faqOf(A, ctx), cc.faq, compoundFaq(c)),
+    top, bottom, note: PRICE_NOTE_AR, noindex: !arIndex, gridTitle: A ? `الوحدات المتاحة للبيع في ${c.ar} (${c.list.length})` : '',
     dir: c.en,
-    h1: `${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`,
-    en: enCompSet.has(c.en) && EN_INDEX_AREAS.has(c.area.en) ? `${SITE}/${EN_DIR}/${c.en}/` : '',
-    title: (((sd) => [sd ? `${kp} للبيع في ${c.ar} – أسعار ${monthAr(sd)} بالتقسيط` : '', sd ? `${kp} للبيع في ${c.ar} – أسعار ${monthAr(sd)}` : '', sd ? `${pre(c)}${c.ar} ${c.area.ar} – أسعار ${monthAr(sd)} (${c.list.length} عرض)` : '', sd ? `${pre(c)}${c.ar} – أسعار ${monthAr(sd)} (${c.list.length} عرض)` : '', `${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`, `${kp} للبيع في ${pre(c)}${c.ar}`].find((t) => t && t.length <= 64) || `${pre(c)}${c.ar}`)(latestSrc(c.list))) + ` | ${BRAND}`,
-    desc: cut(`أسعار ${kp} للبيع في ${c.ar} ${c.area.ar}${latestSrc(c.list) ? ` (${monthAr(latestSrc(c.list))})` : ''} تبدأ من ${money(min)} جنيه${minPpm(c.list) ? `، وسعر المتر من حوالي ${money(minPpm(c.list))} جنيه` : ''}. ${c.list.length} وحدة متاحة بالمساحات وخطط السداد والصور الرسمية.`, 158),
-    intro: `${esc(kp)} للبيع في ${esc(c.ar)} (${c.list.length} عرض متاح) في <a class="g hover:underline" href="/${OUT_DIR}/${c.area.en}/">${esc(c.area.ar)}</a>${((d) => d ? ` من <a class="g hover:underline" href="/${OUT_DIR}/developers/${d.en}/">${esc(d.ar)}</a>` : '')(devOf(c.list[0]))}، الأسعار تبدأ من ${money(min)} جنيه. اختار الوحدة المناسبة واطلب عرض السعر الرسمي على واتساب.`,
+    h1: A?.h1 ? fill(A.h1, ctx) : `${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`,
+    en: enI.index && arIndex ? enEntityUrl('compounds', c) : '',
+    title: (A?.title ? cut(fill(A.title, ctx), 64) : (((sd) => [sd ? `${kp} للبيع في ${c.ar} – أسعار ${monthAr(sd)} بالتقسيط` : '', sd ? `${kp} للبيع في ${c.ar} – أسعار ${monthAr(sd)}` : '', sd ? `${pre(c)}${c.ar} ${c.area.ar} – أسعار ${monthAr(sd)} (${c.list.length} عرض)` : '', sd ? `${pre(c)}${c.ar} – أسعار ${monthAr(sd)} (${c.list.length} عرض)` : '', `${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`, `${kp} للبيع في ${pre(c)}${c.ar}`].find((t) => t && t.length <= 64) || `${pre(c)}${c.ar}`)(latestSrc(c.list)))) + ` | ${BRAND}`,
+    desc: A?.desc ? cut(textOnly(A.desc, ctx), 158) : cut(`أسعار ${kp} للبيع في ${c.ar} ${c.area.ar}${latestSrc(c.list) ? ` (${monthAr(latestSrc(c.list))})` : ''} تبدأ من ${money(min)} جنيه${minPpm(c.list) ? `، وسعر المتر من حوالي ${money(minPpm(c.list))} جنيه` : ''}. ${c.list.length} وحدة متاحة بالمساحات وخطط السداد والصور الرسمية.`, 158),
+    intro: A?.intro ? inline(A.intro, ctx) : `${esc(kp)} للبيع في ${esc(c.ar)} (${c.list.length} عرض متاح) في <a class="g hover:underline" href="/${OUT_DIR}/${c.area.en}/">${esc(c.area.ar)}</a>${d ? ` من <a class="g hover:underline" href="${devHref(d)}">${esc(d.ar)}</a>` : ''}، الأسعار تبدأ من ${money(min)} جنيه. اختار الوحدة المناسبة واطلب عرض السعر الرسمي على واتساب.`,
     list: c.list,
     trail: [{ name: 'الرئيسية', href: '/' }, { name: 'عقارات للبيع', href: `/${OUT_DIR}/` }, { name: `عقارات للبيع في ${c.area.ar}`, href: `/${OUT_DIR}/${c.area.en}/` }, { name: c.ar, href: `/${OUT_DIR}/${c.en}/` }],
+    ldExtra: [{ '@context': 'https://schema.org', '@type': 'Place', '@id': `${SITE}/${OUT_DIR}/${c.en}/#place`, name: c.ar, alternateName: K?.nameEn || undefined, description: A?.desc ? cut(textOnly(A.desc, ctx), 300) : undefined, url: `${SITE}/${OUT_DIR}/${c.en}/`, geo: geoLd(GEO[c.en] || AREA_GEO[c.area.en]), address: { '@type': 'PostalAddress', addressLocality: c.area.ar, addressCountry: 'EG' }, containedInPlace: { '@type': 'Place', name: c.area.ar, url: `${SITE}/${OUT_DIR}/${c.area.en}/` } }],
   }));
 }
 
@@ -848,46 +981,58 @@ for (const f of filters) {
 {
   const devHubs = [];
   for (const d of devGroups) {
-    const cs = [...compounds.values()].filter((c) => devOf(c.list[0])?.en === d.en);
+    const cs = [...compounds.values()].filter((c) => devSlugOfCompound(c.en) === d.en);
     const ar = [...new Set(d.list.map((p) => areaOf(p).ar))];
     const kp = kindsPhrase(d.list);
     const min = Math.min(...d.list.map((p) => Number(p.price) || Infinity));
+    const K = C.developers[d.en], A = K?.ar, ctx = ctxOf(d.list);
+    if (!A) warnMissing('developers', d.en, d.ar);
     const rowsC = priceRows(d.list, (p) => { const c = compoundOf(p); return `<a class="g hover:underline" href="/${OUT_DIR}/${c.en}/">${esc(c.ar)}</a>`; });
     const faq = [
       { q: `إيه مشروعات ${d.ar} المتاح فيها وحدات للبيع؟`, a: cs.map((c) => `${c.ar} في ${c.area.ar} (${c.list.length} عرض)`).join('، ') + '.' },
-      { q: `كام أسعار وحدات ${d.ar} ${YEAR}؟`, a: `أقل سعر متاح حاليًا في مشروعات ${d.ar} يبدأ من ${money(min)} جنيه، والتفاصيل حسب كل مشروع في الجدول.` },
+      { q: `كام أسعار وحدات ${d.ar} ${YEAR}؟`, a: `أقل سعر متاح حاليًا في مشروعات ${d.ar} يبدأ من ${money(min)} جنيه، والتفاصيل حسب كل مشروع في الجدول. الأسعار قابلة للتغيير.` },
       { q: `${d.ar} عندها مشروعات في أنهي مناطق؟`, a: `العروض المتاحة عندنا من ${d.ar} في ${ar.join(' و')}.` },
     ];
-    const kws = [`مشروعات ${d.ar}`, `${d.ar} للتطوير العقاري`, `أسعار ${d.ar} ${YEAR}`, `${d.enName}`, ...cs.map((c) => c.ar), ...ar.map((x) => `${d.ar} ${x}`)];
     const extra = `<section class="border-t border-white/10 pt-8 mt-10 leading-8">
-<h2 class="text-xl font-bold mb-3">أسعار مشروعات ${esc(d.ar)} ${YEAR}</h2>
+<h2 class="text-xl font-bold mb-3">أسعار مشروعات ${esc(d.ar)} ${YEAR} من وحداتنا المتاحة</h2>
 ${table('المشروع', rowsC)}
-</section>`;
+</section>${K ? sourcesHtml(K.sources) : ''}`;
     const dir = `developers/${d.en}`;
     devHubs.push(d);
-    const devNoindex = d.list.length < MIN_INDEX;
+    const arIndex = !!A || d.list.length >= MIN_INDEX, enI = EN_ENTITY.developers(d);
+    const top = A ? factsHtml([
+      ['الاسم بالإنجليزي', esc(d.enName)], ['سنة التأسيس', esc(A.founded || '')], ['الشركة أو المجموعة التابع ليها', esc(A.parent || '')], ['المقر الرئيسي', esc(A.hq || '')],
+      ['الموقع الرسمي', K.website ? `<a class="g hover:underline" href="${esc(K.website)}" rel="nofollow noopener" target="_blank">${esc(K.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</a>` : ''],
+      ['مشروعاته اللي عندنا فيها وحدات', linkList(cs.map((c) => [`/${OUT_DIR}/${c.en}/`, c.ar]))], ['المناطق', linkList([...new Map(cs.map((c) => [c.area.en, c.area])).values()].map((x) => [`/${OUT_DIR}/${x.en}/`, x.ar]))],
+    ]) + sectionsHtml(A.sections, ctx) : '';
+    const others = devGroups.filter((x) => x.en !== d.en);
     const devUrl = (hub({
-      noindex: devNoindex, extra, faq, dir, list: d.list,
-      h1: `مشروعات ${d.ar} (${d.enName}) – ${kp} للبيع`,
-      title: cut(`مشروعات ${d.ar} ${YEAR} – أسعار ${kp} للبيع`, 64) + ` | ${BRAND}`,
-      desc: cut(`${d.list.length} عرض في مشروعات ${d.ar}: ${cs.map((c) => c.ar).join('، ')}. ${kp} للبيع تبدأ من ${money(min)} جنيه بأنظمة سداد رسمية.`, 158),
-      intro: `وحدات للبيع في ${cs.length} ${cs.length > 2 ? 'مشروعات' : 'مشروع'} من ${esc(d.ar)} في ${esc(ar.join(' و'))}، الأسعار تبدأ من ${money(min)} جنيه.`,
+      noindex: !arIndex, extra, faq: mergeFaq(faqOf(A, ctx), faq), dir, list: d.list, top, note: PRICE_NOTE_AR,
+      gridTitle: `وحداتنا المتاحة من ${d.ar} (${d.list.length})`,
+      en: enI.index && arIndex ? enEntityUrl('developers', d) : '',
+      h1: A?.h1 ? fill(A.h1, ctx) : `مشروعات ${d.ar} (${d.enName}) – ${kp} للبيع`,
+      title: (A?.title ? cut(fill(A.title, ctx), 64) : cut(`مشروعات ${d.ar} ${YEAR} – أسعار ${kp} للبيع`, 64)) + ` | ${BRAND}`,
+      desc: A?.desc ? cut(textOnly(A.desc, ctx), 158) : cut(`${d.list.length} عرض في مشروعات ${d.ar}: ${cs.map((c) => c.ar).join('، ')}. ${kp} للبيع تبدأ من ${money(min)} جنيه بأنظمة سداد رسمية.`, 158),
+      intro: A?.intro ? inline(A.intro, ctx) : `وحدات للبيع في ${cs.length} ${cs.length > 2 ? 'مشروعات' : 'مشروع'} من ${esc(d.ar)} في ${esc(ar.join(' و'))}، الأسعار تبدأ من ${money(min)} جنيه.`,
       trail: [{ name: 'الرئيسية', href: '/' }, { name: 'عقارات للبيع', href: `/${OUT_DIR}/` }, { name: 'المطورين', href: `/${OUT_DIR}/developers/` }, { name: `مشروعات ${d.ar}`, href: `/${OUT_DIR}/${dir}/` }],
       links: cs.map((c) => chip(`/${OUT_DIR}/${c.en}/`, `${c.ar} (${c.list.length})`)).join(''),
+      bottom: `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-lg font-bold mb-3">مطورين تانيين عندنا وحداتهم</h2><div class="flex flex-wrap gap-2">${others.map((x) => chip(devHref(x), x.ar)).join('')}${chip(`/${OUT_DIR}/developers/`, 'كل المطورين')}</div></section>`,
+      ldExtra: [{ '@context': 'https://schema.org', '@type': 'Organization', '@id': `${SITE}/${OUT_DIR}/${dir}/#org`, name: d.enName, alternateName: d.ar, url: K?.website || undefined, foundingDate: K?.foundingDate || undefined, description: A?.desc ? cut(textOnly(A.desc, ctx), 300) : undefined, parentOrganization: K?.parentEn ? { '@type': 'Organization', name: K.parentEn } : undefined, address: K?.hqEn ? { '@type': 'PostalAddress', addressLocality: K.hqEn, addressCountry: 'EG' } : undefined, sameAs: K?.sameAs || undefined }],
     }));
-    if (!devNoindex) hubUrls.push(devUrl);
+    if (arIndex) hubUrls.push(devUrl);
   }
   // developers index
   fs.mkdirSync(path.join(OUT_DIR, 'developers'), { recursive: true });
   const dCanon = `${SITE}/${OUT_DIR}/developers/`;
-  fs.writeFileSync(path.join(OUT_DIR, 'developers', 'index.html'), `${head(`شركات التطوير العقاري ومشروعاتها – وحدات للبيع | ${BRAND}`, `وحدات للبيع في مشروعات ${devHubs.map((d) => d.ar).join(' و')} بالأسعار وخطط السداد الرسمية.`, dCanon, img(props[0]?.img))}
+  const blurb = (d) => C.developers[d.en]?.ar?.short ? textOnly(C.developers[d.en].ar.short) : `${d.list.length} عرض`;
+  fs.writeFileSync(path.join(OUT_DIR, 'developers', 'index.html'), `${head(`شركات التطوير العقاري في مصر ومشروعاتها – وحدات للبيع | ${BRAND}`, `نبذة عن ${devHubs.map((d) => d.ar).join(' و')} ووحداتهم المتاحة للبيع بالأسعار وخطط السداد الرسمية.`, dCanon, img(props[0]?.img), alt(dCanon, devHubs.some((d) => EN_ENTITY.developers(d).index) ? `${SITE}/${EN_DIR}/developers/` : ''))}
 <body>
 ${nav}
 <main class="max-w-5xl mx-auto px-4 py-8">
 ${crumbs([{ name: 'الرئيسية', href: '/' }, { name: 'عقارات للبيع', href: `/${OUT_DIR}/` }, { name: 'المطورين', href: `/${OUT_DIR}/developers/` }])}
 <h1 class="text-2xl md:text-3xl font-bold mb-6">شركات التطوير العقاري – مشروعات ووحدات للبيع</h1>
 <div class="grid gap-4 md:grid-cols-2">
-${devHubs.map((d) => `<a href="/${OUT_DIR}/developers/${d.en}/" class="block border border-white/10 rounded-xl p-5 hover:border-white/30"><h2 class="text-xl font-bold mb-1">${esc(d.ar)}</h2><p class="text-sm text-white/60">${esc(d.enName)} · ${d.list.length} عرض</p></a>`).join('\n')}
+${devHubs.map((d) => `<a href="/${OUT_DIR}/developers/${d.en}/" class="block border border-white/10 rounded-xl p-5 hover:border-white/30"><h2 class="text-xl font-bold mb-1">${esc(d.ar)}</h2><p class="text-sm text-white/60">${esc(d.enName)} · ${d.list.length} عرض</p><p class="text-sm text-white/70 mt-2 leading-7">${esc(blurb(d))}</p></a>`).join('\n')}
 </div>
 </main>
 ${footer()}
@@ -1131,8 +1276,8 @@ ${footer()}
   const AREA_EN = { 'mokattam': 'Mokattam', 'mostakbal-city': 'Mostakbal City', 'madinaty': 'Madinaty', 'new-capital': 'New Administrative Capital', 'sheikh-zayed': 'Sheikh Zayed', '6th-of-october': '6th of October', 'north-coast': 'North Coast', 'alexandria': 'Alexandria', 'new-cairo': 'New Cairo' };
   const COMP_EN = { 'px-palm-hills': 'PX Palm Hills', 'the-one-mall-mokattam': 'The One Mall Mokattam', 'mountain-view-1-1': 'Mountain View 1.1', 'mountain-view-icity': 'Mountain View iCity', 'mountain-view-icity-october': 'Mountain View iCity October', 'wadi-yemm-modon-ras-el-hekma': 'Wadi Yemm Ras El Hekma', 'el-patio-town': 'El Patio Town', 'mivida-the-place': 'The Place Mivida', 'cairo-business-park': 'Cairo Business Park' };
   const tc = (s) => s.replace(/-/g, ' ').replace(/\b[a-z]/g, (ch) => ch.toUpperCase());
-  const areaEn = (a) => AREA_EN[a.en] || tc(a.en);
-  const compEn = (c) => COMP_EN[c.en] || tc(c.en);
+  const areaEn = (a) => C.areas[a.en]?.nameEn || AREA_EN[a.en] || tc(a.en);
+  const compEn = (c) => C.compounds[c.en]?.nameEn || COMP_EN[c.en] || tc(c.en);
   const KIND_EN = { apartment: ['Apartment', 'Apartments'], villa: ['Villa', 'Villas'], 'twin-house': ['Twin House', 'Twin Houses'], townhouse: ['Townhouse', 'Townhouses'], ivilla: ['iVilla', 'iVillas'], chalet: ['Chalet', 'Chalets'], studio: ['Studio', 'Studios'], duplex: ['Duplex', 'Duplexes'], penthouse: ['Penthouse', 'Penthouses'], office: ['Office', 'Offices'], shop: ['Shop', 'Shops'], clinic: ['Clinic', 'Clinics'] };
   const kEn = (p) => KIND_EN[kindOf(p).en] || KIND_EN.apartment;
   const kindsEn = (list) => { const cnt = new Map(); for (const p of list) { const k = kEn(p)[1]; cnt.set(k, (cnt.get(k) || 0) + 1); } const pls = [...cnt.entries()].sort((x, y) => y[1] - x[1]).map((e) => e[0]).slice(0, 3); return pls.length > 1 ? pls.slice(0, -1).join(', ') + ' & ' + pls[pls.length - 1] : pls[0]; };
@@ -1174,7 +1319,7 @@ ${crumbs(trail)}
 ${body}
 </main>
 ${footerEn}
-${ldObj ? ld(ldObj) : ''}
+${[].concat(ldObj || []).filter(Boolean).map(ld).join('\n')}
 </body>
 </html>
 `);
@@ -1205,52 +1350,127 @@ ${images.map((src, i) => `<img src="${esc(src)}" alt="${esc(t)} – photo ${i + 
 ${rows.map(([k, v]) => `<tr class="border-b border-white/10"><th class="text-left p-3 w-48 bg-white/5">${esc(k)}</th><td class="p-3">${esc(v)}</td></tr>`).join('\n')}
 </tbody></table></section>
 <section class="leading-8 mb-10"><h2 class="text-xl font-bold mb-3">About this ${esc(kEn(p)[0].toLowerCase())}</h2><p>${esc(p.descriptionEn).replace(/\n/g, '<br>')}</p></section>
+${(() => {
+  const L = (kind, x, label) => { const e = EN_ENTITY[kind](x).exists, href = e ? enEntityUrl(kind, x).replace(SITE, '') : `/${OUT_DIR}/${kind === 'developers' ? 'developers/' : ''}${x.en}/`, sh = C[kind][x.en]?.en?.short; return `<li><a class="g hover:underline font-bold" href="${href}"${e ? '' : ' lang="ar"'}>${esc(label)}</a>${sh ? ' – ' + esc(textOnly(sh)) : ''}</li>`; };
+  return `<section class="border-t border-white/10 pt-8 mb-10"><h2 class="text-xl font-bold mb-3">About the compound, developer and area</h2><ul class="list-disc pl-6 leading-8 text-white/85">${[c ? L('compounds', compounds.get(c.en), compEn(c)) : '', d0 ? L('developers', d0, d0.enName) : '', L('areas', a, areaEn(a))].join('')}</ul></section>`;
+})()}
 ${related.length ? `<section class="border-t border-white/10 pt-8"><h2 class="text-xl font-bold mb-4">More properties for sale in ${esc(c ? compEn(c) : areaEn(a))}</h2><div class="grid gap-4 md:grid-cols-3">${related.map(cardEn).join('\n')}</div></section>` : ''}`,
       ldObj: { '@context': 'https://schema.org', '@type': 'RealEstateListing', name: t, description: plain(p.descriptionEn), url: canonical, image: images, inLanguage: 'en', offers: { '@type': 'Offer', price: Number(p.price) || undefined, priceCurrency: 'EGP', availability: 'https://schema.org/InStock' }, address: { '@type': 'PostalAddress', addressLocality: plain(p.locationEn || ''), addressCountry: 'EG' }, floorSize: Number(p.area) > 0 ? { '@type': 'QuantitativeValue', value: Number(p.area), unitCode: 'MTK' } : undefined, numberOfRooms: Number(p.beds) || undefined },
     }));
   }
-  // hub pages
-  const hubEn = ({ dir, arDir, h1, title, desc, intro, list, trail, extra = '', links = '', noindex = false }) => page({
+  // hub pages: area / compound / developer, with editorial content when content/*.json has an "en" block
+  const chipEn = (href, text) => `<a href="${href}" class="border border-white/20 rounded-full px-4 py-1 text-sm hover:border-white/50">${esc(text)}</a>`;
+  const cardAnyEn = (p) => hasEn(p) ? cardEn(p) : `<a href="${urlOf(p).replace(SITE, '')}" lang="ar" class="block rounded-xl border border-white/10 overflow-hidden hover:border-white/30">
+<img src="${esc(img(p.img || (p.images || [])[0] || ''))}" alt="${esc(plain(p.titleEn) || seoTitleOf(p))}" class="w-full h-48 object-cover" loading="lazy">
+<div class="p-4"><h3 class="font-bold mb-1" lang="en">${esc(plain(p.titleEn) || seoTitleOf(p))}</h3><p class="text-sm text-white/60">${esc(p.locationEn || p.location || '')} · Arabic listing</p><p class="g font-bold mt-2">From EGP ${money(p.price)}</p></div></a>`;
+  const hrefEn = (kind, x) => (EN_ENTITY[kind](x).exists ? enEntityUrl(kind, x) : `${SITE}/${OUT_DIR}/${kind === 'developers' ? 'developers/' : ''}${x.en}/`).replace(SITE, '');
+  const linkListEn = (items) => items.map(([href, t]) => `<a class="g hover:underline" href="${href}">${esc(t)}</a>`).join(', ');
+  const yrsEn = (n) => `${n} years`;
+  const rangeEn = (a, b, pre = '', u = '') => (a && b ? (a === b ? `${pre}${money(a)}${u}` : `${pre}${money(a)} – ${pre}${money(b)}${u}`) : '');
+  const statRowsEn = (list) => { const s = lstats(list); return [
+    ['Unit types we list', esc(priceRows(list, (p) => kEn(p)[0]).map(([k, r]) => `${k} (${r.n})`).join(', '))], ['Size range', esc(rangeEn(s.minA, s.maxA, '', ' m²'))], ['Price range', esc(rangeEn(s.minP, s.maxP, 'EGP '))],
+    ['Lowest down payment in our listings', s.minDown !== null ? `${s.minDown}%` : ''], ['Longest installment plan', s.maxYears ? yrsEn(s.maxYears) : ''],
+  ]; };
+  const ctxEn = (list) => { const s = lstats(list); return { year: YEAR, count: s.n, min: money(s.minP), max: money(s.maxP), kinds: kindsEn(list) }; };
+  const faqHtmlEn = (faq) => faq.length ? `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-4">Frequently asked questions</h2>${faq.map((f) => `<details class="border border-white/10 rounded-xl p-4 mb-3"><summary class="font-bold cursor-pointer">${esc(f.q)}</summary><p class="mt-3 text-white/80 leading-8">${esc(f.a)}</p></details>`).join('\n')}</section>` : '';
+  const faqLd = (faq) => faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) } : null;
+  const hubEn = ({ dir, arDir, h1, title, desc, intro, list, trail, extra = '', links = '', noindex = false, top = '', gridTitle = '', faq = [], bottom = '', ldExtra = [] }) => page({
     noindex, file: path.join(EN_DIR, dir, 'index.html'), canonical: `${SITE}/${EN_DIR}/${dir}/`, arUrl: `${SITE}/${OUT_DIR}/${arDir}/`, image: img(list[0]?.img), title, desc, trail,
     body: `<h1 class="text-2xl md:text-3xl font-bold mb-3">${esc(h1)}</h1>
 <p class="text-white/80 leading-8 mb-6">${intro}</p>
 ${links ? `<div class="flex flex-wrap gap-2 mb-6">${links}</div>` : ''}
-<div class="grid gap-4 md:grid-cols-3">${list.map(cardEn).join('\n')}</div>
-${extra}`,
-    ldObj: { '@context': 'https://schema.org', '@type': 'ItemList', name: h1, itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: enUrlOf(p), name: ET.get(p.id) })) },
+${top}
+${gridTitle ? `<h2 class="text-xl font-bold mb-4 mt-10">${esc(gridTitle)}</h2>` : ''}
+<div class="grid gap-4 md:grid-cols-3">${list.map(cardAnyEn).join('\n')}</div>
+${extra}
+<p class="text-sm text-white/60 border border-white/10 rounded-xl p-4 mt-8">${esc(PRICE_NOTE_EN)}</p>
+${faqHtmlEn(faq)}
+${bottom}`,
+    ldObj: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: gridTitle || h1, numberOfItems: list.length, itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: hasEn(p) ? enUrlOf(p) : urlOf(p), name: ET.get(p.id) || plain(p.titleEn) || seoTitleOf(p) })) }, faqLd(faq), ...ldExtra],
   });
-  const chipEn = (href, text) => `<a href="${href}" class="border border-white/20 rounded-full px-4 py-1 text-sm hover:border-white/50">${esc(text)}</a>`;
   for (const a of areas.values()) {
-    if (!enAreaSet.has(a.en)) continue;
-    const list = a.list.filter(hasEn), cs = [...compounds.values()].filter((c) => c.area.en === a.en && enCompSet.has(c.en));
-    const min = Math.min(...list.map((p) => Number(p.price) || Infinity)), kp = kindsEn(list), sd = latestSrc(list);
+    const e = EN_ENTITY.areas(a); if (!e.exists) continue;
+    const K = C.areas[a.en], E = K?.en;
+    const list = E ? a.list : a.list.filter(hasEn), cs = [...compounds.values()].filter((c) => c.area.en === a.en && (E || enCompSet.has(c.en)));
+    const min = Math.min(...list.map((p) => Number(p.price) || Infinity)), kp = kindsEn(list), sd = latestSrc(list), ctx = ctxEn(list);
+    const devs = [...new Map(list.map(devOf).filter(Boolean).map((d) => [d.en, d])).values()];
+    const faq = E ? mergeFaq(faqOf(E, ctx), [
+      { q: `How much do properties cost in ${areaEn(a)} in ${YEAR}?`, a: priceRows(list, (p) => kEn(p)[0]).map(([k, r]) => `${k}s from EGP ${money(r.min)}`).join(', ') + ' among the units we list. Prices are subject to change.' },
+      cs.length ? { q: `Which compounds in ${areaEn(a)} have units for sale with Ascend?`, a: cs.map((c) => `${compEn(c)} (${c.list.length})`).join(', ') + '.' } : null,
+    ]) : [];
     enUrls.push(hubEn({
-      dir: a.en, arDir: a.en, list, noindex: !EN_INDEX_AREAS.has(a.en),
-      h1: `${kp} for Sale in ${areaEn(a)}, Egypt`,
-      title: ([`${kp} for Sale in ${areaEn(a)} – Installments`, `${kp} for Sale in ${areaEn(a)}`].find((t) => t.length <= 64) || `Property for Sale in ${areaEn(a)}`) + ' | Ascend',
-      desc: cut(`${list.length} ${kp.toLowerCase()} for sale in ${areaEn(a)}${cs.length ? ' in ' + cs.map(compEn).join(', ') : ''}, from EGP ${money(min)}${sd ? ` (price lists of ${monthEn(sd)})` : ''}. Developer payment plans and official photos.`, 158),
-      intro: `${list.length} listings for sale in ${esc(areaEn(a))}${cs.length ? ` across ${cs.length} compound${cs.length > 1 ? 's' : ''}` : ''}, starting from EGP ${money(min)}. Every listing shows the size, the developer's starting price, the payment plan and the source of the price${sd ? ` (latest price list: ${monthEn(sd)})` : ''}.`,
+      dir: a.en, arDir: a.en, list, noindex: !e.index, faq,
+      gridTitle: E ? `${kp} for sale in ${areaEn(a)} (${list.length})` : '',
+      top: E ? factsHtml([['Governorate', esc(E.governorate || '')], ['Compounds with our listings', linkListEn(cs.map((c) => [hrefEn('compounds', c), compEn(c)]))], ['Developers', linkListEn(devs.map((d) => [hrefEn('developers', d), d.enName]))], ...statRowsEn(list)], 'ltr') + sectionsHtml(E.sections, ctx, 'ltr') : '',
+      h1: E?.h1 ? fill(E.h1, ctx) : `${kp} for Sale in ${areaEn(a)}, Egypt`,
+      title: (E?.title ? cut(fill(E.title, ctx), 64) : ([`${kp} for Sale in ${areaEn(a)} – Installments`, `${kp} for Sale in ${areaEn(a)}`].find((t) => t.length <= 64) || `Property for Sale in ${areaEn(a)}`)) + ' | Ascend',
+      desc: E?.desc ? cut(textOnly(E.desc, ctx), 158) : cut(`${list.length} ${kp.toLowerCase()} for sale in ${areaEn(a)}${cs.length ? ' in ' + cs.map(compEn).join(', ') : ''}, from EGP ${money(min)}${sd ? ` (price lists of ${monthEn(sd)})` : ''}. Developer payment plans and official photos.`, 158),
+      intro: E?.intro ? inline(E.intro, ctx) : `${list.length} listings for sale in ${esc(areaEn(a))}${cs.length ? ` across ${cs.length} compound${cs.length > 1 ? 's' : ''}` : ''}, starting from EGP ${money(min)}. Every listing shows the size, the developer's starting price, the payment plan and the source of the price${sd ? ` (latest price list: ${monthEn(sd)})` : ''}.`,
       trail: [T0, T1, { name: `Properties for sale in ${areaEn(a)}`, href: `/${EN_DIR}/${a.en}/` }],
-      links: cs.map((c) => chipEn(`/${EN_DIR}/${c.en}/`, compEn(c))).join(''),
-      extra: `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-3">${esc(areaEn(a))} property prices by unit type</h2>${tableEn('Unit type', priceRows(list, (p) => kEn(p)[0]))}</section>`,
+      links: cs.map((c) => chipEn(hrefEn('compounds', c), compEn(c))).join(''),
+      extra: `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-3">${esc(areaEn(a))} property prices by unit type</h2>${tableEn('Unit type', priceRows(list, (p) => kEn(p)[0]))}</section>${K && E ? sourcesHtml(K.sources, 'Sources') : ''}`,
+      ldExtra: E ? [{ '@context': 'https://schema.org', '@type': 'Place', name: areaEn(a), alternateName: a.ar, url: `${SITE}/${EN_DIR}/${a.en}/`, geo: geoLd(AREA_GEO[a.en]), address: { '@type': 'PostalAddress', addressLocality: areaEn(a), addressCountry: 'EG' }, containedInPlace: { '@type': 'Country', name: 'Egypt' } }] : [],
     }));
   }
   for (const c of compounds.values()) {
-    if (!enCompSet.has(c.en)) continue;
-    const list = c.list.filter(hasEn), d0 = devOf(c.list[0]), sd = latestSrc(list), ppm = minPpm(list);
+    const e = EN_ENTITY.compounds(c); if (!e.exists) continue;
+    const K = C.compounds[c.en], E = K?.en;
+    const list = E ? c.list : c.list.filter(hasEn), d0 = devOf(c.list[0]), sd = latestSrc(list), ppm = minPpm(list), ctx = ctxEn(list);
     const min = Math.min(...list.map((p) => Number(p.price) || Infinity)), kp = kindsEn(list);
+    const sameDev = d0 ? [...compounds.values()].filter((o) => o.en !== c.en && devSlugOfCompound(o.en) === d0.en) : [];
+    const faq = E ? mergeFaq(faqOf(E, ctx), [
+      { q: `What are ${compEn(c)} prices in ${YEAR}?`, a: priceRows(list, (p) => kEn(p)[0]).map(([k, r]) => `${k}s ${r.amax ? (r.amin === r.amax ? `of ${r.amin} m² ` : `of ${r.amin}–${r.amax} m² `) : ''}from EGP ${money(r.min)}`).join(', ') + '. Prices are subject to change and are confirmed at booking.' },
+      { q: `Who is the developer of ${compEn(c)}?`, a: d0 ? `${compEn(c)} is developed by ${d0.enName}.` : '' },
+    ]) : [];
     enUrls.push(hubEn({
-      dir: c.en, arDir: c.en, list, noindex: !EN_INDEX_AREAS.has(c.area.en),
-      h1: `${compEn(c)} – ${kp} for Sale${sd ? `, Prices ${monthEn(sd)}` : ''}`,
-      title: ([`${compEn(c)} Prices ${sd ? monthEn(sd) : YEAR} – ${kp} for Sale`, `${compEn(c)} – ${kp} for Sale`, `${compEn(c)} Prices ${sd ? monthEn(sd) : YEAR} – Property for Sale`, `${compEn(c)} – Property for Sale`, compEn(c)].find((t) => t.length <= 64) || compEn(c)) + ' | Ascend',
-      desc: cut(`${list.length} units for sale in ${compEn(c)}, ${areaEn(c.area)}${d0 ? ` by ${d0.enName}` : ''}, from EGP ${money(min)}${ppm ? `; price per m² from about EGP ${money(ppm)}` : ''}. Payment plans and official photos.`, 158),
-      intro: `${list.length} listings in ${esc(compEn(c))}, ${esc(areaEn(c.area))}${d0 ? ` by ${esc(d0.enName)}` : ''}, starting from EGP ${money(min)}${ppm ? ` – the lowest price per square metre among our listings is about EGP ${money(ppm)}` : ''}.${sd ? ` Prices follow the developer's price list of ${sd.d} ${MONTH_EN[sd.m]} ${sd.y} and are confirmed at booking.` : ''}`,
-      trail: [T0, T1, enAreaSet.has(c.area.en) ? { name: `Properties for sale in ${areaEn(c.area)}`, href: `/${EN_DIR}/${c.area.en}/` } : null, { name: compEn(c), href: `/${EN_DIR}/${c.en}/` }].filter(Boolean),
-      extra: `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-3">${esc(compEn(c))} prices by unit type</h2>${tableEn('Unit type', priceRows(list, (p) => kEn(p)[0] + (Number(p.beds) > 0 && !NO_ROOMS.includes(kindOf(p).en) ? ` – ${p.beds} bed` : '')))}</section>`,
+      dir: c.en, arDir: c.en, list, noindex: !e.index, faq,
+      gridTitle: E ? `Units for sale in ${compEn(c)} (${list.length})` : '',
+      top: E ? factsHtml([['Developer', d0 ? `<a class="g hover:underline" href="${hrefEn('developers', d0)}">${esc(d0.enName)}</a>` : ''], ['District', `<a class="g hover:underline" href="${hrefEn('areas', c.area)}">${esc(areaEn(c.area))}</a>`], ['Location', esc(E.where || '')], ['Project size', esc(E.size || '')], ['Delivery', esc(E.delivery || '')], ...statRowsEn(list)], 'ltr') + sectionsHtml(E.sections, ctx, 'ltr') : '',
+      bottom: E ? `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-lg font-bold mb-3">Related pages</h2><div class="flex flex-wrap gap-2">${[d0 ? chipEn(hrefEn('developers', d0), `All ${d0.enName} projects`) : '', chipEn(hrefEn('areas', c.area), `Property for sale in ${areaEn(c.area)}`), ...sameDev.map((o) => chipEn(hrefEn('compounds', o), compEn(o)))].join('')}</div></section>` : '',
+      h1: E?.h1 ? fill(E.h1, ctx) : `${compEn(c)} – ${kp} for Sale${sd ? `, Prices ${monthEn(sd)}` : ''}`,
+      title: (E?.title ? cut(fill(E.title, ctx), 64) : ([`${compEn(c)} Prices ${sd ? monthEn(sd) : YEAR} – ${kp} for Sale`, `${compEn(c)} – ${kp} for Sale`, `${compEn(c)} Prices ${sd ? monthEn(sd) : YEAR} – Property for Sale`, `${compEn(c)} – Property for Sale`, compEn(c)].find((t) => t.length <= 64) || compEn(c))) + ' | Ascend',
+      desc: E?.desc ? cut(textOnly(E.desc, ctx), 158) : cut(`${list.length} units for sale in ${compEn(c)}, ${areaEn(c.area)}${d0 ? ` by ${d0.enName}` : ''}, from EGP ${money(min)}${ppm ? `; price per m² from about EGP ${money(ppm)}` : ''}. Payment plans and official photos.`, 158),
+      intro: E?.intro ? inline(E.intro, ctx) : `${list.length} listings in ${esc(compEn(c))}, ${esc(areaEn(c.area))}${d0 ? ` by ${esc(d0.enName)}` : ''}, starting from EGP ${money(min)}${ppm ? ` – the lowest price per square metre among our listings is about EGP ${money(ppm)}` : ''}.${sd ? ` Prices follow the developer's price list of ${sd.d} ${MONTH_EN[sd.m]} ${sd.y} and are confirmed at booking.` : ''}`,
+      trail: [T0, T1, EN_ENTITY.areas(c.area).exists ? { name: `Properties for sale in ${areaEn(c.area)}`, href: `/${EN_DIR}/${c.area.en}/` } : null, { name: compEn(c), href: `/${EN_DIR}/${c.en}/` }].filter(Boolean),
+      extra: `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-3">${esc(compEn(c))} prices by unit type</h2>${tableEn('Unit type', priceRows(list, (p) => kEn(p)[0] + (Number(p.beds) > 0 && !NO_ROOMS.includes(kindOf(p).en) ? ` – ${p.beds} bed` : '')))}</section>${K && E ? sourcesHtml(K.sources, 'Sources') : ''}`,
+      ldExtra: E ? [{ '@context': 'https://schema.org', '@type': 'Place', name: compEn(c), alternateName: c.ar, url: `${SITE}/${EN_DIR}/${c.en}/`, geo: geoLd(GEO[c.en] || AREA_GEO[c.area.en]), address: { '@type': 'PostalAddress', addressLocality: areaEn(c.area), addressCountry: 'EG' }, containedInPlace: { '@type': 'Place', name: areaEn(c.area) } }] : [],
+    }));
+  }
+  const enDevs = devGroups.filter((d) => EN_ENTITY.developers(d).exists);
+  for (const d of enDevs) {
+    const e = EN_ENTITY.developers(d), K = C.developers[d.en], E = K.en, list = d.list, ctx = ctxEn(list);
+    const cs = [...compounds.values()].filter((c) => devSlugOfCompound(c.en) === d.en);
+    const faq = mergeFaq(faqOf(E, ctx), [
+      { q: `Which ${d.enName} projects have units for sale with Ascend?`, a: cs.map((c) => `${compEn(c)} in ${areaEn(c.area)} (${c.list.length})`).join(', ') + '.' },
+      { q: `How much do ${d.enName} units cost in ${YEAR}?`, a: `The lowest price among the ${d.enName} units we list starts from EGP ${ctx.min}. Prices are subject to change.` },
+    ]);
+    enUrls.push(hubEn({
+      dir: `developers/${d.en}`, arDir: `developers/${d.en}`, list, noindex: !e.index, faq,
+      gridTitle: `Our available units from ${d.enName} (${list.length})`,
+      top: factsHtml([['Arabic name', esc(d.ar)], ['Founded', esc(E.founded || '')], ['Parent company / group', esc(E.parent || '')], ['Headquarters', esc(E.hq || '')], ['Official website', K.website ? `<a class="g hover:underline" href="${esc(K.website)}" rel="nofollow noopener" target="_blank">${esc(K.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</a>` : ''], ['Projects with our listings', linkListEn(cs.map((c) => [hrefEn('compounds', c), compEn(c)]))]], 'ltr') + sectionsHtml(E.sections, ctx, 'ltr'),
+      h1: E.h1 ? fill(E.h1, ctx) : `${d.enName} – Projects and Units for Sale`,
+      title: (E.title ? cut(fill(E.title, ctx), 64) : cut(`${d.enName} Projects ${YEAR} – Units for Sale`, 64)) + ' | Ascend',
+      desc: E.desc ? cut(textOnly(E.desc, ctx), 158) : cut(`${d.enName} projects in Egypt and ${list.length} units for sale from EGP ${ctx.min}.`, 158),
+      intro: E.intro ? inline(E.intro, ctx) : `${list.length} units for sale from ${esc(d.enName)}.`,
+      trail: [T0, T1, { name: 'Developers', href: `/${EN_DIR}/developers/` }, { name: d.enName, href: `/${EN_DIR}/developers/${d.en}/` }],
+      links: cs.map((c) => chipEn(hrefEn('compounds', c), compEn(c))).join(''),
+      extra: `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-3">${esc(d.enName)} prices by project</h2>${tableEn('Project', priceRows(list, (p) => { const c = compounds.get(compoundOf(p).en); return `<a class="g hover:underline" href="${hrefEn('compounds', c)}">${esc(compEn(c))}</a>`; }))}</section>${sourcesHtml(K.sources, 'Sources')}`,
+      bottom: `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-lg font-bold mb-3">Other developers we list</h2><div class="flex flex-wrap gap-2">${enDevs.filter((x) => x.en !== d.en).map((x) => chipEn(`/${EN_DIR}/developers/${x.en}/`, x.enName)).join('')}${chipEn(`/${EN_DIR}/developers/`, 'All developers')}</div></section>`,
+      ldExtra: [{ '@context': 'https://schema.org', '@type': 'Organization', name: d.enName, alternateName: d.ar, url: K.website || undefined, foundingDate: K.foundingDate || undefined, parentOrganization: K.parentEn ? { '@type': 'Organization', name: K.parentEn } : undefined, address: K.hqEn ? { '@type': 'PostalAddress', addressLocality: K.hqEn, addressCountry: 'EG' } : undefined, sameAs: K.sameAs || undefined }],
+    }));
+  }
+  if (enDevs.length) {
+    const any = enDevs.some((d) => EN_ENTITY.developers(d).index);
+    enUrls.push(page({
+      file: path.join(EN_DIR, 'developers', 'index.html'), canonical: `${SITE}/${EN_DIR}/developers/`, arUrl: `${SITE}/${OUT_DIR}/developers/`, image: img(props[0]?.img), noindex: !any,
+      title: 'Real Estate Developers in Egypt – Projects and Units for Sale | Ascend', desc: `Profiles of ${enDevs.map((d) => d.enName).join(', ')} and the units we list from each, with prices and payment plans.`,
+      trail: [T0, T1, { name: 'Developers', href: `/${EN_DIR}/developers/` }],
+      body: `<h1 class="text-2xl md:text-3xl font-bold mb-6">Real estate developers in Egypt</h1><div class="grid gap-4 md:grid-cols-2">${enDevs.map((d) => `<a href="/${EN_DIR}/developers/${d.en}/" class="block border border-white/10 rounded-xl p-5 hover:border-white/30"><h2 class="text-xl font-bold mb-1">${esc(d.enName)}</h2><p class="text-sm text-white/60">${esc(d.ar)} · ${d.list.length} listings</p>${C.developers[d.en]?.en?.short ? `<p class="text-sm text-white/70 mt-2 leading-7">${esc(textOnly(C.developers[d.en].en.short))}</p>` : ''}</a>`).join('\n')}</div>`,
     }));
   }
   // index
-  const secs = [...areas.values()].filter((a) => enAreaSet.has(a.en)).map((a) => { const l = a.list.filter(hasEn); return `<section class="mb-10"><h2 class="text-xl font-bold mb-4"><a href="/${EN_DIR}/${a.en}/" class="hover:underline">${esc(kindsEn(l))} for sale in ${esc(areaEn(a))}</a></h2><div class="grid gap-4 md:grid-cols-3">${l.slice(0, 6).map(cardEn).join('\n')}</div></section>`; }).join('\n');
+  const enAreasAll = [...areas.values()].filter((a) => EN_ENTITY.areas(a).exists);
+  const secs = enAreasAll.map((a) => { const l = C.areas[a.en]?.en ? a.list : a.list.filter(hasEn); return `<section class="mb-10"><h2 class="text-xl font-bold mb-4"><a href="/${EN_DIR}/${a.en}/" class="hover:underline">${esc(kindsEn(l))} for sale in ${esc(areaEn(a))}</a></h2><div class="grid gap-4 md:grid-cols-3">${l.slice(0, 6).map(cardAnyEn).join('\n')}</div></section>`; }).join('\n');
   enUrls.unshift(page({
     file: path.join(EN_DIR, 'index.html'), canonical: `${SITE}/${EN_DIR}/`, arUrl: `${SITE}/${OUT_DIR}/`, image: img(props[0]?.img),
     title: 'Property for Sale in Egypt – New Cairo, Ras El Hekma, Sheikh Zayed | Ascend',
@@ -1258,7 +1478,8 @@ ${extra}`,
     trail: [T0, T1],
     body: `<h1 class="text-2xl md:text-3xl font-bold mb-4">Property for sale in Egypt</h1>
 <p class="text-white/80 leading-8 mb-6">${enProps.length} apartments, villas and chalets for sale from Egypt's developers, with each listing's starting price, payment plan and the date of the developer price list it comes from. Ascend Real Estate is a registered brokerage (Commercial Register ${BIZ.cr}) serving buyers in Egypt, the Gulf and abroad.</p>
-<div class="flex flex-wrap gap-2 mb-8">${[...areas.values()].filter((a) => enAreaSet.has(a.en)).map((a) => chipEn(`/${EN_DIR}/${a.en}/`, `Property for sale in ${areaEn(a)}`)).join('')}</div>
+<div class="flex flex-wrap gap-2 mb-4">${enAreasAll.map((a) => chipEn(`/${EN_DIR}/${a.en}/`, `Property for sale in ${areaEn(a)}`)).join('')}</div>
+${enDevs.length ? `<div class="flex flex-wrap gap-2 mb-8">${chipEn(`/${EN_DIR}/developers/`, 'Developers')}${enDevs.map((d) => chipEn(`/${EN_DIR}/developers/${d.en}/`, d.enName)).join('')}</div>` : ''}
 ${secs}`,
   }));
   globalThis.__enUrls = enUrls.filter(Boolean);
@@ -1463,22 +1684,6 @@ ${ld({ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#we
   const csv = (rows) => String.fromCharCode(0xFEFF) + rows.map((r) => r.map(cell).join(',')).join('\r\n') + '\r\n';
   const siteImg = (u) => { u = String(u || ''); return u.startsWith(RAW_IMG) ? `${SITE}/images/${u.slice(RAW_IMG.length)}` : u; };
   const photos = (p) => [...new Set([p.img, ...(p.images || [])].filter(Boolean).map(siteImg))];
-  // Approximate map points (project or area centre) for the catalog's required latitude/longitude.
-  const GEO = {
-    'the-novelist': [30.0170, 31.3010], 'the-one-mall-mokattam': [30.0150, 31.3060], 'hyde-park-new-cairo': [30.0045, 31.4870], 'hyde-park-one': [30.0045, 31.4870],
-    'mountain-view-1-1': [30.0170, 31.4740], 'mountain-view-creek-view': [30.0160, 31.4800], 'mountain-view-icity': [30.0280, 31.5130], 'mountain-view': [30.0170, 31.4740],
-    'palm-hills-new-cairo': [30.0233, 31.4975], 'cairo-business-park': [30.0287, 31.4330], '97-hills': [30.0009, 31.5600], 'el-patio-town': [30.0336, 31.5076],
-    'mivida-the-place': [30.0081, 31.5133], 'aliva-mountain-view': [30.1216, 31.6250], 'capital-gardens': [30.1050, 31.6600], 'privado-madinaty': [30.1060, 31.6420],
-    'grand-valleys-mountain-view': [29.9900, 31.7200], 'village-de-la-capitale': [30.0100, 31.7400], 'badya-palm-hills': [29.9480, 30.8900], 'px-palm-hills': [29.9900, 30.9360],
-    'mountain-view-4': [29.9710, 30.9480], 'mountain-view-icity-october': [29.9710, 30.9480], 'chillout-park-mountain-view': [29.9960, 31.0100],
-    'jirian-palm-hills': [30.0900, 30.9700], 'jirian-mountain-view': [30.0900, 30.9700], 'wadi-yemm-modon-ras-el-hekma': [31.2050, 27.8700],
-    'mountain-view-ras-el-hekma': [31.2000, 27.8900], 'hotel-indigo-mountain-view': [31.2000, 27.8900], 'hacienda-ras-el-hekma': [31.1900, 27.9300],
-    'hacienda-waters': [31.1900, 27.9300], 'hacienda-blue': [30.9800, 28.6500], 'crysta-mountain-view': [30.9750, 28.7200], 'palm-hills-alexandria': [31.1800, 29.9900],
-  };
-  const AREA_GEO = {
-    'mokattam': [30.0131, 31.3119], 'new-cairo': [30.0300, 31.4700], 'mostakbal-city': [30.1200, 31.6300], 'madinaty': [30.1060, 31.6420], 'new-capital': [30.0080, 31.7300],
-    'sheikh-zayed': [30.0500, 30.9800], '6th-of-october': [29.9700, 30.9500], 'north-coast': [31.0500, 28.4000], 'alexandria': [31.2050, 29.9650], 'egypt': [30.0444, 31.2357],
-  };
   const CITY = { 'mokattam': ['Cairo', 'Cairo'], 'new-cairo': ['New Cairo', 'Cairo'], 'mostakbal-city': ['Mostakbal City', 'Cairo'], 'madinaty': ['Madinaty', 'Cairo'],
     'new-capital': ['New Administrative Capital', 'Cairo'], 'sheikh-zayed': ['Sheikh Zayed', 'Giza'], '6th-of-october': ['6th of October', 'Giza'],
     'north-coast': ['North Coast', 'Matrouh'], 'alexandria': ['Alexandria', 'Alexandria'], 'egypt': ['Cairo', 'Cairo'] };
@@ -1530,4 +1735,6 @@ ${ld({ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#we
 // ---------- IndexNow payload (sent by the workflow after deploy) ----------
 fs.writeFileSync('indexnow.json', JSON.stringify({ host: 'ascendrealestates.com', key: INDEXNOW_KEY, keyLocation: `${SITE}/${INDEXNOW_KEY}.txt`, urlList: urls }));
 
+// ---------- missing editorial content: build continues with placeholder pages, but list what still needs writing ----------
+for (const [kind, set] of Object.entries(MISSING)) if (set.size) console.log(`::warning title=Missing ${kind} content::No content/${kind}.json entry for: ${[...set].join(', ')}. Placeholder pages were built; research and add the content (see content/README.md).`);
 console.log(`Built ${props.length} property pages, ${hubUrls.length} hub pages, index and sitemap.`);
