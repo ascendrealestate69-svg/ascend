@@ -170,7 +170,7 @@ const YEAR = new Date().getFullYear();
 const COMPOUNDS = [
   [/hyde park one|هايد بارك وان/, 'هايد بارك وان', 'hyde-park-one'],
   [/hyde park|هايد بارك/, 'هايد بارك نيو كايرو', 'hyde-park-new-cairo'],
-  [/novelist|نوفليست/, 'ذا نوفليست', 'the-novelist'],
+  [/novelist|novalist|نوفليست|نوفاليست/, 'ذا نوفليست', 'the-novelist'],
   [/one mall|the one|ذا وان/, 'ذا وان مول المقطم', 'the-one-mall-mokattam'],
   [/badya|بادية/, 'بادية بالم هيلز', 'badya-palm-hills'],
   [/\bpx\b/, 'PX بالم هيلز', 'px-palm-hills'],
@@ -417,7 +417,7 @@ const DEVELOPERS = [
   { en: 'talaat-moustafa', ar: 'طلعت مصطفى', enName: 'Talaat Moustafa Group', re: /^privado/ },
   { en: 'emaar-misr', ar: 'إعمار مصر', enName: 'Emaar Misr', re: /^mivida/ },
   { en: 'modon', ar: 'مدن القابضة', enName: 'Modon Holding', re: /^wadi-yemm/ },
-  { en: 'ghoneim-developments', ar: 'غنيم للتطوير العقاري', enName: 'Ghoneim Developments Group', re: /^the-novelist|^the-one-mall/ },
+  { en: 'ghoneim-developments', ar: 'الغنيم للتطوير العقاري GDG', enName: 'Ghoneim Developments Group', re: /^the-novelist|^the-one-mall/ },
   { en: 'misr-italia', ar: 'مصر إيطاليا', enName: 'Misr Italia Properties', re: /^cairo-business-park/ },
 ];
 const devMeta = (slug) => { const k = C.developers[slug], d = DEVELOPERS.find((x) => x.en === slug); return { en: slug, ar: k?.nameAr || d?.ar || slug, enName: k?.nameEn || d?.enName || slug }; };
