@@ -1000,6 +1000,10 @@
       [
         "Madinet Masr – Talala",
         "https://madinetmasr.com/growth"
+      ],
+      [
+        "Daily News Egypt – Rock Developments unveils Rock Green",
+        "https://www.dailynewsegypt.com/2025/07/06/rock-developments-unveils-rock-green-project-in-new-heliopolis-with-egp-7bn-investment/"
       ]
     ],
     "ar": {
@@ -1008,7 +1012,7 @@
       "desc": "شقق وفيلات للبيع في هليوبوليس الجديدة بالتقسيط لحد 15 سنة، {count} وحدة في تلالا من مدينة مصر تبدأ من {min} جنيه.",
       "short": "مدينة جديدة شرق القاهرة قريبة من الشروق ومدينتي وبدر.",
       "governorate": "القاهرة",
-      "intro": "هليوبوليس الجديدة بقت اسم بيدور عليه اللي عايز سعر أقل من [التجمع الخامس](/properties/new-cairo/) وتقسيط طويل، وقريب من مدن قايمة زي [مدينتي](/properties/madinaty/) والشروق. عندنا {count} وحدة في [تلالا](/properties/talala-mnhd/) تبدأ من {min} جنيه.",
+      "intro": "هليوبوليس الجديدة بقت اسم بيدور عليه اللي عايز سعر أقل من [التجمع الخامس](/properties/new-cairo/) وتقسيط طويل، وقريب من مدن قايمة زي [مدينتي](/properties/madinaty/) و[الشروق](/properties/el-shorouk/). عندنا {count} وحدة في [تلالا](/properties/talala-mnhd/) و[روك وايت](/properties/rock-white/) و[روك جرين](/properties/rock-green/) تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "موقع هليوبوليس الجديدة",
@@ -1030,7 +1034,7 @@
         },
         {
           "q": "إيه المشروعات المتاحة عندكم فيها؟",
-          "a": "تلالا من مدينة مصر، بشقق وفيلات وتقسيط لحد 15 سنة."
+          "a": "تلالا من مدينة مصر بتقسيط لحد 15 سنة، وروك وايت وروك جرين من روك للتطوير العقاري بمقدم 15% وتقسيط 10 سنين."
         }
       ],
       "aliases": [
@@ -1045,7 +1049,7 @@
       "desc": "Apartments and villas for sale in New Heliopolis with installments up to 15 years: {count} units in Talala by Madinet Masr from EGP {min}.",
       "short": "New city east of Cairo near El Shorouk, Madinaty and Badr.",
       "governorate": "Cairo",
-      "intro": "New Heliopolis appeals to buyers seeking lower prices than [New Cairo](/en/properties/new-cairo/) and long payment plans. We list {count} units in [Talala](/en/properties/talala-mnhd/) from EGP {min}.",
+      "intro": "New Heliopolis appeals to buyers seeking lower prices than [New Cairo](/en/properties/new-cairo/) and long payment plans. We list {count} units in [Talala](/en/properties/talala-mnhd/), [Rock White](/en/properties/rock-white/) and [Rock Green](/en/properties/rock-green/) from EGP {min}.",
       "sections": [
         {
           "h": "About New Heliopolis",
@@ -1063,6 +1067,214 @@
       "aliases": [
         "New Heliopolis",
         "هليوبوليس الجديدة"
+      ]
+    }
+  },
+  "ain-sokhna": {
+    "nameAr": "العين السخنة",
+    "nameEn": "Ain Sokhna",
+    "sources": [
+      [
+        "La Vista – Ain Sokhna availability and summary sheets (April 2026)",
+        ""
+      ],
+      [
+        "Nawy – IL Monte Galala, Ain Sokhna",
+        "https://www.nawy.com/blog/76409-whos-the-developer-of-monte-galala-sokhna-its-time-to-know"
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات للبيع في العين السخنة بالتقسيط",
+      "title": "شاليهات للبيع في العين السخنة {year} – لافيستا",
+      "desc": "شاليهات وتوين هاوس للبيع في العين السخنة بالتقسيط واستلام فوري، {count} وحدة في قرى لافيستا تبدأ من {min} جنيه.",
+      "short": "أقرب ساحل للقاهرة على البحر الأحمر، ومصيف ينفع طول السنة.",
+      "governorate": "السويس",
+      "intro": "العين السخنة اختيار اللي عايز بحر قريب من القاهرة ويقدر يروحه ويرجع في نفس اليوم. عندنا {count} وحدة في [لافيستا 6](/properties/la-vista-6-sokhna/) و[لافيستا توباز](/properties/la-vista-topaz/) تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "ليه العين السخنة؟",
+          "p": [
+            "السخنة على خليج السويس، والجو فيها معتدل في الشتا، فبتتستخدم كمصيف وكمان كمكان للويك إند طول السنة. والقرى فيها متقسمة على طريق الزعفرانة، وأغلب قرى لافيستا بتتحدد بالمسافة من بورتو السخنة."
+          ]
+        },
+        {
+          "h": "المتاح عندنا",
+          "p": [
+            "شاليهات في المرحلة الجديدة من لافيستا 6 بمقدم 5% وتقسيط 8 سنين، وشاليهات متشطبة جاهزة في لافيستا توباز."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "العين السخنة بعيدة عن القاهرة قد إيه؟",
+          "a": "المسافة بتختلف حسب القرية؛ قرى لافيستا محسوبة بالكيلو من بورتو السخنة."
+        },
+        {
+          "q": "فيه استلام فوري في السخنة؟",
+          "a": "أيوه، في لافيستا توباز."
+        }
+      ],
+      "aliases": [
+        "السخنة",
+        "Ain Sokhna",
+        "العين السخنه"
+      ]
+    },
+    "en": {
+      "h1": "Chalets for Sale in Ain Sokhna with Installments",
+      "title": "Chalets for Sale in Ain Sokhna {year} – La Vista",
+      "desc": "Chalets and twin houses for sale in Ain Sokhna with installments and ready units: {count} units in La Vista resorts from EGP {min}.",
+      "short": "The closest Red Sea coast to Cairo, usable year-round.",
+      "governorate": "Suez",
+      "intro": "Ain Sokhna suits buyers wanting the sea close to Cairo. We list {count} units in [La Vista 6](/en/properties/la-vista-6-sokhna/) and [La Vista Topaz](/en/properties/la-vista-topaz/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Ain Sokhna",
+          "p": [
+            "On the Gulf of Suez with mild winters, used for summers and weekends year-round. Available: new-phase chalets at La Vista 6 with 5% down over 8 years and ready, finished chalets at La Vista Topaz."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are there ready units in Sokhna?",
+          "a": "Yes, at La Vista Topaz."
+        }
+      ],
+      "aliases": [
+        "Ain Sokhna",
+        "العين السخنة"
+      ]
+    }
+  },
+  "el-shorouk": {
+    "nameAr": "الشروق",
+    "nameEn": "El Shorouk",
+    "sources": [
+      [
+        "Aqarmap – Mayan El Shorouk",
+        "https://aqarmap.com.eg/en/listing/7112484-projects-mayan-elshorouk"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في الشروق بالتقسيط",
+      "title": "شقق للبيع في الشروق {year} – ميان الشروق",
+      "desc": "شقق متشطبة للبيع في مدينة الشروق على طريق السويس بالتقسيط، {count} وحدة في ميان الشروق تبدأ من {min} جنيه.",
+      "short": "مدينة قايمة شرق القاهرة على طريق السويس قدام مدينتي.",
+      "governorate": "القاهرة",
+      "intro": "الشروق مدينة مسكونة وخدماتها قايمة، وأسعارها أقل من [التجمع الخامس](/properties/new-cairo/) و[مدينتي](/properties/madinaty/). عندنا {count} وحدة في [ميان الشروق](/properties/mayan-el-shorouk/) تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "ليه الشروق؟",
+          "p": [
+            "الشروق على طريق القاهرة السويس قريبة من مدينتي ومستقبل سيتي وهليوبوليس الجديدة، وفيها مدارس وجامعات وخدمات قايمة. وحسب Aqarmap ميان الشروق عند مدخل الشروق 2 بواجهة حوالي كيلو على طريق السويس."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "الشروق قريبة من إيه؟",
+          "a": "من مدينتي ومستقبل سيتي والتجمع، وكلها على طريق السويس."
+        }
+      ],
+      "aliases": [
+        "مدينة الشروق",
+        "El Shorouk City",
+        "الشروق 2"
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in El Shorouk",
+      "title": "Apartments for Sale in El Shorouk {year} – Mayan",
+      "desc": "Finished apartments for sale in El Shorouk on Suez Road with installments: {count} units in Mayan El Shorouk from EGP {min}.",
+      "short": "Established city east of Cairo on Suez Road opposite Madinaty.",
+      "governorate": "Cairo",
+      "intro": "El Shorouk is an inhabited city priced below [New Cairo](/en/properties/new-cairo/) and [Madinaty](/en/properties/madinaty/). We list {count} units in [Mayan El Shorouk](/en/properties/mayan-el-shorouk/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About El Shorouk",
+          "p": [
+            "On Cairo–Suez Road near Madinaty, Mostakbal City and New Heliopolis with established schools and services. Aqarmap places Mayan El Shorouk at the El Shorouk 2 entrance on Suez Road."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is El Shorouk near?",
+          "a": "Madinaty, Mostakbal City and New Cairo."
+        }
+      ],
+      "aliases": [
+        "El Shorouk",
+        "الشروق"
+      ]
+    }
+  },
+  "heliopolis": {
+    "nameAr": "مصر الجديدة",
+    "nameEn": "Heliopolis",
+    "sources": [
+      [
+        "Rock Developments – official site",
+        "https://rock-developments.com/?p=4527"
+      ],
+      [
+        "Zawya – Rock Developments projects incl. Rock Yard in Sheraton",
+        "https://www.zawya.com/en/press-release/companies-news/rock-developments-set-to-launch-its-latest-project-in-new-heliopolis-featuring-over-85-green-spaces-flzeuvm9"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في مصر الجديدة وشيراتون بالتقسيط",
+      "title": "شقق للبيع في مصر الجديدة {year} – شيراتون",
+      "desc": "شقق جديدة للبيع في شيراتون مصر الجديدة بالتقسيط، {count} وحدة في روك يارد تبدأ من {min} جنيه.",
+      "short": "من أقدم أحياء القاهرة وأكثرها طلبًا، وشيراتون جنب المطار.",
+      "governorate": "القاهرة",
+      "intro": "شقة جديدة بالتقسيط في [مصر الجديدة](/properties/heliopolis/) حاجة نادرة، لأن الحي قديم ومليان. عندنا {count} وحدة في [روك يارد](/properties/rock-yard/) بشيراتون تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "ليه شيراتون مصر الجديدة؟",
+          "p": [
+            "شيراتون جنب مطار القاهرة وقريبة من مدينة نصر والتجمع عن طريق الدائري، والحي مخدوم بالكامل. وحسب Zawya روك للتطوير العقاري عندها مشروع روك يارد في شيراتون."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "فيه شقق جديدة بالتقسيط في مصر الجديدة؟",
+          "a": "أيوه، في روك يارد بشيراتون بمقدم 15% وتقسيط 8 سنين."
+        }
+      ],
+      "aliases": [
+        "شيراتون",
+        "Heliopolis",
+        "شيراتون مصر الجديدة",
+        "هليوبوليس"
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in Heliopolis and Sheraton",
+      "title": "Apartments for Sale in Heliopolis {year} – Sheraton",
+      "desc": "New apartments for sale in Sheraton Heliopolis with installments: {count} units in Rock Yard from EGP {min}.",
+      "short": "One of Cairo’s oldest, most sought-after districts; Sheraton sits next to the airport.",
+      "governorate": "Cairo",
+      "intro": "New apartments on installments are rare in [Heliopolis](/en/properties/heliopolis/). We list {count} units in [Rock Yard](/en/properties/rock-yard/) in Sheraton from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Sheraton Heliopolis",
+          "p": [
+            "Next to Cairo Airport and linked to Nasr City and New Cairo by the Ring Road; Zawya lists Rock Yard in Sheraton among Rock Developments projects."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are there new installment apartments in Heliopolis?",
+          "a": "Yes, at Rock Yard, 15% down over 8 years."
+        }
+      ],
+      "aliases": [
+        "Heliopolis",
+        "مصر الجديدة"
       ]
     }
   }

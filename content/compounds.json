@@ -4594,5 +4594,2238 @@
         "آيفوري إيست"
       ]
     }
+  },
+  "sun-capital-arabia": {
+    "nameAr": "صن كابيتال",
+    "nameEn": "Sun Capital",
+    "developer": "arabia-holding",
+    "match": "sun capital|صن كابيتال",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – Arabia Holding",
+        "https://www.nawy.com/developer/68"
+      ],
+      [
+        "Enterprise – Arabia Developments hotel plans at Sun Capital",
+        "https://enterpriseam.com/egypt/?p=670722"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وفيلات للبيع في صن كابيتال – حدائق أكتوبر قدام الأهرامات",
+      "title": "صن كابيتال أكتوبر {year} – شقق وفيلات Westwood",
+      "desc": "شقق ودوبلكس وبنتهاوس وفيلات Westwood للبيع في صن كابيتال من أرابيا هولدنج قدام المتحف المصري الكبير، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "أكبر مشروعات أرابيا هولدنج في غرب القاهرة، مسكون ومطل على الأهرامات والمتحف المصري الكبير.",
+      "where": "حدائق أكتوبر قدام الأهرامات والمتحف المصري الكبير",
+      "size": "557 فدان (حسب Nawy)",
+      "intro": "صن كابيتال من المشروعات القليلة في [6 أكتوبر](/properties/6th-of-october/) اللي بتجمع بين السكن الفعلي والفيو المفتوح على الأهرامات. المشروع من [أرابيا هولدنج](/properties/developers/arabia-holding/)، وعندنا {count} وحدة فيه بين شقق وفيلات بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "موقع صن كابيتال",
+          "p": [
+            "المشروع في حدائق أكتوبر قدام الأهرامات والمتحف المصري الكبير، وحسب المطور على بعد حوالي ربع ساعة من قلب الشيخ زايد ووصلة دهشور و20 دقيقة من مطار سفنكس."
+          ]
+        },
+        {
+          "h": "المشروع ومراحله",
+          "p": [
+            "حسب Nawy المشروع على مساحة 557 فدان. فيه مرحلة Cyra للشقق الجاهزة، وفيلات Westwood من تصميم المعماري هاني سعد واستلامها خلال شهور، وحسب Enterprise الشركة بتخطط لغرف فندقية وشقق مخدومة جوه المشروع."
+          ]
+        },
+        {
+          "h": "أنظمة السداد",
+          "p": [
+            "الشقق معروضة بمقدم 10% و5% بعد 6 شهور وتقسيط على 8 سنين، وفيلات Westwood بمقدم 10% على 7 سنين، حسب آخر رسائل المطور في نوفمبر 2026."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "صن كابيتال مسكون؟",
+          "a": "أيوه، حسب المطور المشروع مسكون والغاز واصل للوحدات."
+        },
+        {
+          "q": "إيه هي Westwood؟",
+          "a": "مرحلة فيلات جوه صن كابيتال فيها تاون هاوس وتوين وفيلات مستقلة من تصميم هاني سعد."
+        },
+        {
+          "q": "مين مطور صن كابيتال؟",
+          "a": "أرابيا هولدنج."
+        }
+      ],
+      "aliases": [
+        "صن كابيتال أكتوبر",
+        "كمبوند صن كابيتال",
+        "Sun Capital October",
+        "ويست وود صن كابيتال"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Villas for Sale in Sun Capital, October Gardens",
+      "title": "Sun Capital October {year} – Apartments and Westwood Villas",
+      "desc": "Apartments, duplexes, penthouses and Westwood villas for sale in Sun Capital by Arabia Holding facing the Grand Egyptian Museum: {count} units from EGP {min}.",
+      "short": "Arabia Holding's flagship in West Cairo, inhabited and overlooking the Pyramids and the Grand Egyptian Museum.",
+      "where": "October Gardens, facing the Pyramids and the Grand Egyptian Museum",
+      "size": "557 acres (per Nawy)",
+      "intro": "Sun Capital combines an already lived-in community in [6th of October](/en/properties/6th-of-october/) with open views of the Pyramids. Developed by [Arabia Holding](/en/properties/developers/arabia-holding/), it has {count} units listed from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Sun Capital",
+          "p": [
+            "Nawy puts the project at 557 acres in October Gardens facing the Pyramids and the Grand Egyptian Museum. It includes the ready Cyra apartment phase and Westwood villas by architect Hany Saad, and Enterprise reports plans for hotel rooms and serviced apartments. Apartments are offered with 10% down, 5% after 6 months and 8 years; Westwood villas with 10% down over 7 years (November 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Sun Capital inhabited?",
+          "a": "Yes, per the developer, with gas connected to the units."
+        }
+      ],
+      "aliases": [
+        "Sun Capital October",
+        "صن كابيتال"
+      ]
+    }
+  },
+  "elora-arabia": {
+    "nameAr": "إيلورا",
+    "nameEn": "Elora",
+    "developer": "arabia-holding",
+    "match": "elora|إيلورا",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – Arabia Holding",
+        "https://www.nawy.com/developer/68"
+      ]
+    ],
+    "ar": {
+      "h1": "فيلات وتاون هاوس للبيع في إيلورا – الشيخ زايد الجديدة",
+      "title": "إيلورا زايد الجديدة {year} – فيلات بمقدم 5%",
+      "desc": "تاون هاوس وتوين وفيلات مستقلة للبيع في إيلورا من أرابيا هولدنج على طريق الضبعة، بمقدم 5% وتقسيط 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مجتمع فيلات من أرابيا هولدنج على 227 فدان في الشيخ زايد الجديدة.",
+      "where": "الشيخ زايد الجديدة على طريق الضبعة والدائري الأوسطي",
+      "size": "227 فدان (حسب المطور)",
+      "intro": "إيلورا هو مشروع الفيلات الجديد من [أرابيا هولدنج](/properties/developers/arabia-holding/) في [الشيخ زايد](/properties/sheikh-zayed/)، على طريق الضبعة جنب مشروعات كبيرة. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "موقع إيلورا",
+          "p": [
+            "حسب المطور المشروع مباشرة على طريق الضبعة والدائري الأوسطي، جنب سولانا ويست وسوديك ڤاي، يعني على المحاور اللي بتربط زايد الجديدة بالساحل والقاهرة."
+          ]
+        },
+        {
+          "h": "الوحدات ونظام السداد",
+          "p": [
+            "المشروع على 227 فدان وفيه تاون هاوس بنوعين A وB وتوين هاوس وفيلات مستقلة، والمطور بيقول إن فيه فيلا مستقلة مبنية للمعاينة. السداد بمقدم 5% وتقسيط على 10 سنين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "إيلورا فين بالظبط؟",
+          "a": "في الشيخ زايد الجديدة على طريق الضبعة والدائري الأوسطي جنب سولانا ويست."
+        },
+        {
+          "q": "أقل مقدم في إيلورا كام؟",
+          "a": "حسب آخر عرض من المطور المقدم 5% والتقسيط على 10 سنين."
+        }
+      ],
+      "aliases": [
+        "إيلورا زايد",
+        "Elora New Zayed",
+        "كمبوند إيلورا"
+      ]
+    },
+    "en": {
+      "h1": "Villas and Townhouses for Sale in Elora, New Zayed",
+      "title": "Elora New Zayed {year} – Villas with 5% Down",
+      "desc": "Townhouses, twin houses and standalone villas for sale in Elora by Arabia Holding on Dabaa Road, 5% down over 10 years: {count} units from EGP {min}.",
+      "short": "Arabia Holding's 227-acre villa community in New Zayed.",
+      "where": "New Zayed, on Dabaa Road",
+      "size": "227 acres (developer figure)",
+      "intro": "Elora is the new villa community by [Arabia Holding](/en/properties/developers/arabia-holding/) in [Sheikh Zayed](/en/properties/sheikh-zayed/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Elora",
+          "p": [
+            "Per the developer, Elora sits directly on Dabaa Road and the Middle Ring Road next to Solana West and SODIC VYE, covers 227 acres, and offers A and B townhouses, twin houses and standalones with a built show villa. Payment is 5% down over 10 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Elora?",
+          "a": "In New Zayed on Dabaa Road next to Solana West."
+        }
+      ],
+      "aliases": [
+        "Elora New Zayed",
+        "إيلورا"
+      ]
+    }
+  },
+  "galleria-moon-valley": {
+    "nameAr": "جاليريا مون فالي",
+    "nameEn": "Galleria Moon Valley",
+    "developer": "arabia-holding",
+    "match": "galleria|جاليريا",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Property Finder – Galleria Moon Valley",
+        "https://www.propertyfinder.eg/en/new-projects/arabia-developments/galleria-moon-valey"
+      ],
+      [
+        "Nawy – Arabia Holding",
+        "https://www.nawy.com/developer/68"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق استلام فوري للبيع في جاليريا مون فالي – الجولدن سكوير",
+      "title": "جاليريا مون فالي التجمع {year} – شقق استلام فوري",
+      "desc": "شقق وبنتهاوس استلام فوري للبيع في جاليريا مون فالي من أرابيا هولدنج بالجولدن سكوير، بمقدم 2.5%، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "كمبوند قليل الكثافة في الجولدن سكوير من أرابيا هولدنج، وحداته استلام فوري.",
+      "where": "الجولدن سكوير – جنوب المستثمرين",
+      "size": "حوالي 73 فدان (حسب المطور)",
+      "delivery": "استلام فوري",
+      "intro": "جاليريا مون فالي اختيار للي عايز يسكن على طول في [التجمع الخامس](/properties/new-cairo/) ومن غير مقدم كبير. المشروع من [أرابيا هولدنج](/properties/developers/arabia-holding/)، وعندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "موقع جاليريا",
+          "p": [
+            "المشروع في الجولدن سكوير بمنطقة جنوب المستثمرين، وحسب المطور بين ميفيدا وڤيليت وليك ڤيو."
+          ]
+        },
+        {
+          "h": "المشروع والخدمات",
+          "p": [
+            "المطور بيقول إن المشروع على حوالي 73 فدان في 7 مناطق، مبانيه أرضي + 3 أدوار بأسانسير وجراج تحت الأرض، وفيه كلوب هاوس و4 حمامات سباحة وشريط تجاري ومركز طبي ومسجد."
+          ]
+        },
+        {
+          "h": "أنظمة السداد",
+          "p": [
+            "الوحدات استلام فوري بمقدم 2.5% وتقسيط على 8 سنين حسب عرض نوفمبر 2026."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "جاليريا مون فالي استلام فوري؟",
+          "a": "أيوه، الوحدات المعروضة عندنا استلام فوري."
+        },
+        {
+          "q": "المقدم كام في جاليريا؟",
+          "a": "حسب آخر عرض من المطور 2.5% والتقسيط على 8 سنين."
+        }
+      ],
+      "aliases": [
+        "جاليريا التجمع",
+        "Galleria Moon Valley",
+        "جاليريا ريزيدنس",
+        "كمبوند جاليريا"
+      ]
+    },
+    "en": {
+      "h1": "Ready-to-Move Apartments for Sale in Galleria Moon Valley, Golden Square",
+      "title": "Galleria Moon Valley {year} – Ready to Move Apartments",
+      "desc": "Ready-to-move apartments and penthouses for sale in Galleria Moon Valley by Arabia Holding in Golden Square, 2.5% down: {count} units from EGP {min}.",
+      "short": "Low-density Arabia Holding compound in Golden Square with ready-to-move units.",
+      "where": "Golden Square, South Investors Area",
+      "size": "About 73 acres (developer figure)",
+      "delivery": "Ready to move",
+      "intro": "Galleria Moon Valley suits buyers who want to move in now in [New Cairo](/en/properties/new-cairo/) with a small down payment. Developed by [Arabia Holding](/en/properties/developers/arabia-holding/); we list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Galleria",
+          "p": [
+            "Property Finder describes a low-density community in the South Investors Area of New Cairo. The developer cites about 73 acres in 7 zones of G+3 buildings with elevators and underground parking, a clubhouse, 4 pools, a commercial strip, medical centre and mosque. Units are ready to move with 2.5% down over 8 years (November 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Galleria ready to move?",
+          "a": "Yes, the units we list are ready to move."
+        }
+      ],
+      "aliases": [
+        "Galleria Moon Valley",
+        "جاليريا"
+      ]
+    }
+  },
+  "kor-new-capital": {
+    "nameAr": "كور الحي المالي",
+    "nameEn": "KOR Financial District",
+    "developer": "arabia-holding",
+    "match": "kor financial|كور الحي",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – Arabia Holding",
+        "https://www.nawy.com/developer/68"
+      ]
+    ],
+    "ar": {
+      "h1": "مكاتب إدارية للبيع في كور – الحي المالي بالعاصمة الإدارية",
+      "title": "كور الحي المالي {year} – مكاتب تقسيط 15 سنة",
+      "desc": "مكاتب إدارية للبيع في كور من أرابيا هولدنج بالحي المالي في العاصمة الإدارية، بمقدم 15% وتقسيط 15 سنة، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع مكاتب من أرابيا هولدنج على 26 فدان في الحي المالي بالعاصمة.",
+      "where": "الحي المالي – العاصمة الإدارية الجديدة",
+      "size": "26 فدان (حسب المطور)",
+      "intro": "كور مشروع إداري من [أرابيا هولدنج](/properties/developers/arabia-holding/) في الحي المالي بـ[العاصمة الإدارية](/properties/new-capital/)، وموجه للي عايز مقر شركة أو استثمار إداري بتقسيط طويل. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "موقع كور",
+          "p": [
+            "حسب المطور المشروع في الحي المالي مباشرة على المحور الرئاسي، جنب مبنى البورصة ومدينة الفنون ومحطة الـLRT."
+          ]
+        },
+        {
+          "h": "المشروع",
+          "p": [
+            "المطور بيقول إن المشروع على 26 فدان وفيه 7 أبراج أرضي + 20 دور، بنسبة بناء 21.5% وجراج تحت الأرض وبلازا في النص، وإن الإنشاءات وصلت الدور السابع بعد 6 شهور من الطرح."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "نظام السداد في كور؟",
+          "a": "مقدم 15% وتقسيط على 15 سنة حسب عرض نوفمبر 2026."
+        },
+        {
+          "q": "كور فين؟",
+          "a": "في الحي المالي بالعاصمة الإدارية على المحور الرئاسي."
+        }
+      ],
+      "aliases": [
+        "كور العاصمة",
+        "KOR New Capital",
+        "مكاتب كور أرابيا"
+      ]
+    },
+    "en": {
+      "h1": "Offices for Sale in KOR, New Capital Financial District",
+      "title": "KOR Financial District {year} – Offices over 15 Years",
+      "desc": "Offices for sale in KOR by Arabia Holding in the New Capital Financial District, 15% down over 15 years: {count} units from EGP {min}.",
+      "short": "Arabia Holding's 26-acre office project in the New Capital Financial District.",
+      "where": "Financial District, New Capital",
+      "size": "26 acres (developer figure)",
+      "intro": "KOR is an office project by [Arabia Holding](/en/properties/developers/arabia-holding/) in the [New Capital](/en/properties/new-capital/) Financial District. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About KOR",
+          "p": [
+            "Per the developer, KOR is on the Presidential Axis next to the stock exchange, the City of Arts and the LRT, covers 26 acres with seven G+20 towers at a 21.5% footprint, and reached the seventh floor six months after launch. Payment is 15% down over 15 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the payment plan at KOR?",
+          "a": "15% down over 15 years (November 2026)."
+        }
+      ],
+      "aliases": [
+        "KOR New Capital",
+        "كور"
+      ]
+    }
+  },
+  "r-five-new-capital": {
+    "nameAr": "آر فايف",
+    "nameEn": "R.Five",
+    "developer": "hdp",
+    "match": "\\br\\.? ?five|آر فايف",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Property Finder – R Five by Housing and Development Company",
+        "https://www.propertyfinder.eg/en/new-projects/housing-and-development-company-for-real-estate/r-five"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق متشطبة للبيع في آر فايف R5 – العاصمة الإدارية",
+      "title": "آر فايف العاصمة {year} – شقق متشطبة بتكييفات",
+      "desc": "شقق متشطبة بتكييفات VRF للبيع في R.Five بحي R5 في العاصمة الإدارية، تقسيط لحد 15 سنة وخصم للكاش، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع ضخم في حي R5 بالعاصمة مملوك لهيئة المجتمعات العمرانية وبتسوقه HDP.",
+      "where": "حي R5 – العاصمة الإدارية الجديدة",
+      "size": "885 فدان (حسب Property Finder)",
+      "intro": "آر فايف من أكبر المشروعات السكنية في [العاصمة الإدارية](/properties/new-capital/)، والمميز فيه إن الشقق متشطبة بالكامل بالتكييفات وفيه وحدات استلام فوري. التسويق من [HDP](/properties/developers/hdp/)، وعندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "مين ورا آر فايف؟",
+          "p": [
+            "حسب مواد البيع المشروع ملك هيئة المجتمعات العمرانية الجديدة، والتسويق والبيع عن طريق HDP وCity Edge وFounders، والاستشاري ECG، والتنفيذ مع شركات مقاولات كبيرة زي حسن علام وأوراسكوم والمراسم."
+          ]
+        },
+        {
+          "h": "المشروع والتشطيب",
+          "p": [
+            "Property Finder بيذكر إن المشروع على 885 فدان ونسبة البناء 18% بس والباقي لاندسكيب وخدمات. الشقق متشطبة بالكامل بتكييفات VRF، والمساحات من غرفة لحد 4 غرف."
+          ]
+        },
+        {
+          "h": "الأسعار والسداد",
+          "p": [
+            "المقدم 5% و5% بعد 3 شهور والتقسيط لحد 15 سنة، وفيه خصم للكاش بيوصل 40% حسب قايمة ديسمبر 2026."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "آر فايف متشطب؟",
+          "a": "أيوه، الشقق متشطبة بالكامل بتكييفات VRF."
+        },
+        {
+          "q": "آر فايف تبع مين؟",
+          "a": "المشروع ملك هيئة المجتمعات العمرانية الجديدة، والتسويق عن طريق HDP وشركاء تانيين."
+        },
+        {
+          "q": "فيه استلام فوري؟",
+          "a": "أيوه، فيه وحدات جاهزة في بعض الكلاسترات."
+        }
+      ],
+      "aliases": [
+        "R5 العاصمة",
+        "R Five",
+        "آر 5",
+        "مشروع R5 الإسكان والتعمير"
+      ]
+    },
+    "en": {
+      "h1": "Finished Apartments for Sale in R.Five, R5 New Capital",
+      "title": "R.Five New Capital {year} – Finished Apartments with ACs",
+      "desc": "Fully finished apartments with VRF ACs for sale in R.Five, R5 district of the New Capital, up to 15 years and cash discounts: {count} units from EGP {min}.",
+      "short": "Large NUCA-owned community in the R5 district, marketed by HDP.",
+      "where": "R5 district, New Capital",
+      "size": "885 acres (per Property Finder)",
+      "intro": "R.Five is one of the largest residential communities in the [New Capital](/en/properties/new-capital/), with fully finished apartments and ready units, marketed by [HDP](/en/properties/developers/hdp/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About R.Five",
+          "p": [
+            "Property Finder puts R.Five at 885 acres with an 18% building footprint. Per sales materials, NUCA owns the project, HDP, City Edge and Founders sell it, ECG is the consultant and contractors include Hassan Allam, Orascom and Al Marasem. Apartments come fully finished with VRF AC; payment is 5% down, 5% after 3 months and up to 15 years, with up to 40% cash discount (December 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are R.Five apartments finished?",
+          "a": "Yes, fully finished with VRF air conditioning."
+        }
+      ],
+      "aliases": [
+        "R Five",
+        "R5 New Capital",
+        "آر فايف"
+      ]
+    }
+  },
+  "bloomfields-tatweer": {
+    "nameAr": "بلوم فيلدز",
+    "nameEn": "Bloomfields",
+    "developer": "tatweer-misr",
+    "match": "bloomfields|بلوم فيلدز",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – Tatweer Misr",
+        "https://www.nawy.com/en/developer/33-tatweer-misr"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في بلوم فيلدز تطوير مصر – مستقبل سيتي",
+      "title": "بلوم فيلدز مستقبل سيتي {year} – شقق استلام فوري",
+      "desc": "شقق للبيع في بلوم فيلدز من تطوير مصر في مستقبل سيتي، منها استلام فوري بمقدم 5%، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "أول مشروع سكني لتطوير مصر، مشروع متكامل في قلب مستقبل سيتي.",
+      "where": "مستقبل سيتي",
+      "intro": "بلوم فيلدز هو أول مشروع سكني لـ[تطوير مصر](/properties/developers/tatweer-misr/) في [مستقبل سيتي](/properties/mostakbal-city/)، وفيه وحدات جاهزة للي عايز يسكن قريب. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب Nawy بلوم فيلدز مشروع متكامل فيه خدمات تعليمية وترفيهية وطبية جوه الكمبوند، وتطوير مصر بتقدمه كأول مشروع ليها في السكن الدائم بعد مشروعاتها الساحلية."
+          ]
+        },
+        {
+          "h": "الموقع",
+          "p": [
+            "المشروع في مستقبل سيتي بين الجولدن سكوير والعاصمة الإدارية."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "بلوم فيلدز فيه استلام فوري؟",
+          "a": "أيوه، عندنا شقة جاهزة للاستلام بمقدم 5% وتقسيط 10 سنين."
+        },
+        {
+          "q": "مين مطور بلوم فيلدز؟",
+          "a": "تطوير مصر."
+        }
+      ],
+      "aliases": [
+        "بلوم فيلدز",
+        "Bloomfields Mostakbal City",
+        "بلومفيلدز"
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in Bloomfields by Tatweer Misr, Mostakbal City",
+      "title": "Bloomfields Mostakbal City {year} – Ready Apartments",
+      "desc": "Apartments for sale in Bloomfields by Tatweer Misr in Mostakbal City, including ready units with 5% down: {count} units from EGP {min}.",
+      "short": "Tatweer Misr's first residential community, an integrated project in Mostakbal City.",
+      "where": "Mostakbal City",
+      "intro": "Bloomfields is [Tatweer Misr](/en/properties/developers/tatweer-misr/)’s first residential project in [Mostakbal City](/en/properties/mostakbal-city/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Bloomfields",
+          "p": [
+            "Nawy describes Bloomfields as an integrated community with educational, recreational and medical amenities inside the compound, located in Mostakbal City between Golden Square and the New Capital."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who developed Bloomfields?",
+          "a": "Tatweer Misr."
+        }
+      ],
+      "aliases": [
+        "Bloomfields",
+        "بلوم فيلدز"
+      ]
+    }
+  },
+  "scenes-tatweer": {
+    "nameAr": "سينز",
+    "nameEn": "Scenes",
+    "developer": "tatweer-misr",
+    "match": "scenes|سينز",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – Tatweer Misr",
+        "https://www.nawy.com/en/developer/33-tatweer-misr"
+      ]
+    ],
+    "ar": {
+      "h1": "فيلات وتاون هاوس للبيع في سينز تطوير مصر – مستقبل سيتي",
+      "title": "سينز مستقبل سيتي {year} – فيلات تطوير مصر",
+      "desc": "تاون هاوس وفيلات مستقلة للبيع في سينز من تطوير مصر في مستقبل سيتي، استلام خلال سنتين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مجتمع فيلات من تطوير مصر في مستقبل سيتي.",
+      "where": "مستقبل سيتي",
+      "delivery": "خلال سنتين تقريبًا (حسب المطور)",
+      "intro": "سينز هو مشروع الفيلات من [تطوير مصر](/properties/developers/tatweer-misr/) في [مستقبل سيتي](/properties/mostakbal-city/). عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع والوحدات",
+          "p": [
+            "سينز مخصص للفيلات بس: تاون هاوس وتوين وفيلات مستقلة، والتسليم كور آند شل خلال حوالي سنتين حسب عروض المطور في 2026."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "سينز فيه شقق؟",
+          "a": "المعروض عندنا فيلات وتاون هاوس بس."
+        },
+        {
+          "q": "الاستلام في سينز إمتى؟",
+          "a": "حسب المطور خلال حوالي سنتين، كور آند شل."
+        }
+      ],
+      "aliases": [
+        "سينز تطوير مصر",
+        "Scenes Mostakbal City"
+      ]
+    },
+    "en": {
+      "h1": "Villas and Townhouses for Sale in Scenes by Tatweer Misr",
+      "title": "Scenes Mostakbal City {year} – Tatweer Misr Villas",
+      "desc": "Townhouses and standalone villas for sale in Scenes by Tatweer Misr, Mostakbal City, about 2-year delivery: {count} units from EGP {min}.",
+      "short": "Tatweer Misr villa community in Mostakbal City.",
+      "where": "Mostakbal City",
+      "intro": "Scenes is the villa community by [Tatweer Misr](/en/properties/developers/tatweer-misr/) in [Mostakbal City](/en/properties/mostakbal-city/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Scenes",
+          "p": [
+            "A villas-only community of townhouses, twin houses and standalones delivered core and shell in about two years, per 2026 developer offers."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "When is delivery at Scenes?",
+          "a": "In about two years, core and shell, per the developer."
+        }
+      ],
+      "aliases": [
+        "Scenes",
+        "سينز"
+      ]
+    }
+  },
+  "la-vista-ras-el-hekma": {
+    "nameAr": "لافيستا رأس الحكمة",
+    "nameEn": "La Vista Ras El Hekma",
+    "developer": "la-vista",
+    "match": "la vista ras el hekma|لافيستا رأس الحكمة",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات للبيع في لافيستا رأس الحكمة – Seavia",
+      "title": "لافيستا رأس الحكمة {year} – شاليهات Seavia",
+      "desc": "شاليهات للبيع في لافيستا رأس الحكمة مرحلة Seavia بمقدم 10% وتقسيط 7 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "قرية لافيستا في رأس الحكمة، والمرحلة المطروحة Seavia في الصف السادس.",
+      "where": "رأس الحكمة – الساحل الشمالي",
+      "delivery": "يناير 2028 (Seavia)",
+      "intro": "لافيستا رأس الحكمة من قرى [الساحل الشمالي](/properties/north-coast/) المعروفة لـ[لافيستا](/properties/developers/la-vista/). عندنا {count} وحدة في مرحلة Seavia تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "مرحلة Seavia",
+          "p": [
+            "Seavia في الصف السادس ومبانيها أرضي + دورين، وفيها شاليهات 3 غرف أرضي بجاردن وأول، وشاليهات غرفتين في الدور التاني بروف، بفيو حمام سباحة أو لاندسكيب. السداد مقدم 10% وتقسيط 7 سنين والاستلام يناير 2028، حسب قايمة أبريل 2026."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "إمتى استلام Seavia؟",
+          "a": "حسب قايمة المطور يناير 2028."
+        }
+      ],
+      "aliases": [
+        "لافيستا راس الحكمة",
+        "La Vista Ras El Hikma",
+        "سي فيا لافيستا"
+      ]
+    },
+    "en": {
+      "h1": "Chalets for Sale in La Vista Ras El Hekma – Seavia",
+      "title": "La Vista Ras El Hekma {year} – Seavia Chalets",
+      "desc": "Chalets for sale in the Seavia phase of La Vista Ras El Hekma, 10% down over 7 years: {count} units from EGP {min}.",
+      "short": "La Vista's Ras El Hekma resort; the current phase is Seavia on the sixth row.",
+      "where": "Ras El Hekma, North Coast",
+      "intro": "La Vista Ras El Hekma is one of [La Vista](/en/properties/developers/la-vista/)’s [North Coast](/en/properties/north-coast/) resorts. We list {count} Seavia units from EGP {min}.",
+      "sections": [
+        {
+          "h": "Seavia",
+          "p": [
+            "Sixth-row G+2 buildings with 3-bedroom ground and first-floor chalets and 2-bedroom second-floor chalets with roofs; 10% down over 7 years, delivery January 2028 (April 2026 sheet)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "When is Seavia delivered?",
+          "a": "January 2028, per the developer sheet."
+        }
+      ],
+      "aliases": [
+        "La Vista Ras El Hikma",
+        "لافيستا رأس الحكمة"
+      ]
+    }
+  },
+  "la-vista-6-sokhna": {
+    "nameAr": "لافيستا 6",
+    "nameEn": "La Vista 6",
+    "developer": "la-vista",
+    "match": "la vista 6|لافيستا 6",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات وتوين هاوس للبيع في لافيستا 6 – العين السخنة",
+      "title": "لافيستا 6 السخنة {year} – شاليهات بمقدم 5%",
+      "desc": "شاليهات وتوين هاوس للبيع في لافيستا 6 بالعين السخنة بمقدم 5% وتقسيط 8 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "قرية لافيستا على 325 فدان بشاطئ 1300 متر بعد بورتو السخنة.",
+      "where": "العين السخنة – 5 كم بعد بورتو السخنة",
+      "size": "325 فدان (حسب المطور)",
+      "delivery": "يناير 2029 (المرحلة الجديدة)",
+      "intro": "لافيستا 6 من أكبر قرى [لافيستا](/properties/developers/la-vista/) في [العين السخنة](/properties/ain-sokhna/)، والمرحلة الجديدة فيها بمقدم صغير. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "القرية",
+          "p": [
+            "حسب ملف المطور القرية على 325 فدان بواجهة شاطئ 1300 متر وعمق 1050 متر، حوالي 5 كم بعد بورتو السخنة."
+          ]
+        },
+        {
+          "h": "المرحلة الجديدة",
+          "p": [
+            "المرحلة الجديدة أرضي + دورين، فيها شاليهات 3 غرف 130 م² وتوين هاوس صف تاني 180 م²، والسعر بيختلف حسب الدور والفيو. السداد مقدم 5% و5% على أول قسطين والباقي على 8 سنين، والاستلام يناير 2029."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "لافيستا 6 فين؟",
+          "a": "في العين السخنة، حوالي 5 كم بعد بورتو السخنة."
+        },
+        {
+          "q": "مقدم المرحلة الجديدة كام؟",
+          "a": "5% و5% على أول قسطين والباقي على 8 سنين."
+        }
+      ],
+      "aliases": [
+        "لافيستا 6 السخنة",
+        "La Vista 6 Sokhna",
+        "لافيستا سته"
+      ]
+    },
+    "en": {
+      "h1": "Chalets and Twin Houses for Sale in La Vista 6, Ain Sokhna",
+      "title": "La Vista 6 Sokhna {year} – Chalets with 5% Down",
+      "desc": "Chalets and twin houses for sale in La Vista 6, Ain Sokhna, 5% down over 8 years: {count} units from EGP {min}.",
+      "short": "A 325-acre La Vista resort with a 1,300 m beach past Porto Sokhna.",
+      "where": "Ain Sokhna, 5 km past Porto Sokhna",
+      "size": "325 acres (developer figure)",
+      "intro": "La Vista 6 is one of [La Vista](/en/properties/developers/la-vista/)’s largest resorts in [Ain Sokhna](/en/properties/ain-sokhna/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About La Vista 6",
+          "p": [
+            "Per the developer, 325 acres with a 1,300 m beachfront about 5 km past Porto Sokhna. The new G+2 phase has 3-bedroom chalets of 130 sqm and second-row twin houses of 180 sqm; 5% down, 5% over the first two installments, the rest over 8 years, delivery January 2029."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is La Vista 6?",
+          "a": "Ain Sokhna, about 5 km past Porto Sokhna."
+        }
+      ],
+      "aliases": [
+        "La Vista 6 Sokhna",
+        "لافيستا 6"
+      ]
+    }
+  },
+  "la-vista-topaz": {
+    "nameAr": "لافيستا توباز",
+    "nameEn": "La Vista Topaz",
+    "developer": "la-vista",
+    "match": "la vista topaz|لافيستا توباز",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات استلام فوري للبيع في لافيستا توباز – العين السخنة",
+      "title": "لافيستا توباز السخنة {year} – شاليهات جاهزة",
+      "desc": "شاليهات متشطبة استلام فوري للبيع في لافيستا توباز بالعين السخنة، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "قرية لافيستا على 140 فدان في العين السخنة، كل وحداتها متشطبة.",
+      "where": "العين السخنة – 11 كم بعد بورتو السخنة",
+      "size": "140 فدان (حسب المطور)",
+      "delivery": "استلام فوري",
+      "intro": "لافيستا توباز قرية من [لافيستا](/properties/developers/la-vista/) في [العين السخنة](/properties/ain-sokhna/) وحداتها متشطبة بالكامل، وفيها وحدات جاهزة. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "القرية",
+          "p": [
+            "حسب ملف المطور القرية على 140 فدان بواجهة شاطئ 520 متر، حوالي 11 كم بعد بورتو السخنة، وكل الوحدات متشطبة بالكامل. الوحدات الجاهزة بمقدم 10% وتقسيط 5 سنين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "لافيستا توباز متشطبة؟",
+          "a": "أيوه، حسب المطور كل الوحدات متشطبة بالكامل."
+        }
+      ],
+      "aliases": [
+        "La Vista Topaz",
+        "لافيستا توباز السخنة"
+      ]
+    },
+    "en": {
+      "h1": "Ready Chalets for Sale in La Vista Topaz, Ain Sokhna",
+      "title": "La Vista Topaz Sokhna {year} – Ready Chalets",
+      "desc": "Finished, ready-to-move chalets for sale in La Vista Topaz, Ain Sokhna: {count} units from EGP {min}.",
+      "short": "A 140-acre La Vista resort in Ain Sokhna where all units are finished.",
+      "where": "Ain Sokhna, 11 km past Porto Sokhna",
+      "size": "140 acres (developer figure)",
+      "intro": "La Vista Topaz is a fully finished [La Vista](/en/properties/developers/la-vista/) resort in [Ain Sokhna](/en/properties/ain-sokhna/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Topaz",
+          "p": [
+            "Per the developer, 140 acres with a 520 m beachfront about 11 km past Porto Sokhna; ready units with 10% down over 5 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are Topaz units finished?",
+          "a": "Yes, all units are fully finished per the developer."
+        }
+      ],
+      "aliases": [
+        "La Vista Topaz",
+        "لافيستا توباز"
+      ]
+    }
+  },
+  "solare-ras-el-hekma": {
+    "nameAr": "سولاري",
+    "nameEn": "Solare",
+    "developer": "misr-italia",
+    "match": "solare|سولاري",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات وفيلات للبيع في سولاري مصر إيطاليا – رأس الحكمة",
+      "title": "سولاري رأس الحكمة {year} – شاليهات وفيلات",
+      "desc": "شاليهات وتاون هاوس وفيلات للبيع في سولاري من مصر إيطاليا برأس الحكمة، بمقدم 5% وتقسيط 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "منتجع مصر إيطاليا في رأس الحكمة بمناطق متعددة من الشاليهات للفيلات.",
+      "where": "رأس الحكمة – الساحل الشمالي",
+      "intro": "سولاري هو منتجع [مصر إيطاليا](/properties/developers/misr-italia/) في رأس الحكمة على [الساحل الشمالي](/properties/north-coast/)، وفيه اختيارات من شاليه غرفة لحد فيلا مستقلة. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "مناطق سولاري",
+          "p": [
+            "حسب مواد المطور المنتجع مقسم لمناطق منها Hilltop وLumera وOlive Oasis على المية وCielo للتاون هاوس وCiano للفيلات، غير Maison Solare للشقق الفندقية."
+          ]
+        },
+        {
+          "h": "التشطيب والسداد",
+          "p": [
+            "الوحدات متشطبة من غير تكييفات ومطبخ، والسداد مقدم 5% و5% بعد 3 شهور والباقي على 10 سنين، والاستلام بين 2028 و2030 حسب المنطقة (قايمة مايو 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "سولاري متشطب؟",
+          "a": "أيوه متشطب، لكن من غير تكييفات ومطبخ حسب المطور."
+        },
+        {
+          "q": "أقل سعر في سولاري؟",
+          "a": "عندنا شاليهات غرفة تبدأ من {min} جنيه."
+        }
+      ],
+      "aliases": [
+        "سولاري الساحل",
+        "Solare Ras El Hekma",
+        "سولاري مصر ايطاليا"
+      ]
+    },
+    "en": {
+      "h1": "Chalets and Villas for Sale in Solare by Misr Italia, Ras El Hekma",
+      "title": "Solare Ras El Hekma {year} – Chalets and Villas",
+      "desc": "Chalets, townhouses and villas for sale in Solare by Misr Italia, Ras El Hekma, 5% down over 10 years: {count} units from EGP {min}.",
+      "short": "Misr Italia's Ras El Hekma resort with zones from chalets to villas.",
+      "where": "Ras El Hekma, North Coast",
+      "intro": "Solare is [Misr Italia](/en/properties/developers/misr-italia/)’s resort in Ras El Hekma on the [North Coast](/en/properties/north-coast/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Solare",
+          "p": [
+            "Zones include Hilltop, Lumera, Olive Oasis on the water, Cielo townhouses and Ciano villas, plus the Maison Solare serviced apartments. Units are finished without ACs and kitchens; 5% down, 5% after 3 months, the rest over 10 years; delivery 2028–2030 by zone (May 2026 sheet)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are Solare units finished?",
+          "a": "Yes, without ACs and kitchen, per the developer."
+        }
+      ],
+      "aliases": [
+        "Solare Ras El Hekma",
+        "سولاري"
+      ]
+    }
+  },
+  "il-bosco-new-capital": {
+    "nameAr": "إل بوسكو",
+    "nameEn": "IL Bosco",
+    "developer": "misr-italia",
+    "match": "il bosco|إل بوسكو",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وفيلات للبيع في إل بوسكو مصر إيطاليا – العاصمة الإدارية",
+      "title": "إل بوسكو العاصمة {year} – شقق استلام فوري",
+      "desc": "شقق استلام فوري وتوين هاوس للبيع في إل بوسكو من مصر إيطاليا بالعاصمة الإدارية، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع مصر إيطاليا على 210 فدان على محور محمد بن زايد في العاصمة.",
+      "where": "العاصمة الإدارية – محور محمد بن زايد",
+      "size": "210 فدان (حسب المطور)",
+      "intro": "إل بوسكو من أشهر مشروعات [مصر إيطاليا](/properties/developers/misr-italia/) في [العاصمة الإدارية](/properties/new-capital/)، وفيه شقق جاهزة. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب المطور المشروع على 210 فدان على محور محمد بن زايد، 70% منه فيلات و30% شقق ودوبلكس، والماستر بلان من Callison RTKL، وفيه منطقة Radical 1 التجارية وVertical Forest بشقق فندقية من ماريوت ونادي رياضي."
+          ]
+        },
+        {
+          "h": "السداد",
+          "p": [
+            "مقدم 10% وتقسيط 10 سنين، ومتاح كمان نظام من غير مقدم حسب قايمة أبريل 2026."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "إل بوسكو فيه استلام فوري؟",
+          "a": "أيوه، فيه شقق جاهزة غرفتين و3 غرف."
+        }
+      ],
+      "aliases": [
+        "ال بوسكو",
+        "IL Bosco New Capital",
+        "إل بوسكو سيتي"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Villas for Sale in IL Bosco, New Capital",
+      "title": "IL Bosco New Capital {year} – Ready Apartments",
+      "desc": "Ready apartments and twin houses for sale in IL Bosco by Misr Italia, New Capital: {count} units from EGP {min}.",
+      "short": "Misr Italia's 210-acre project on Mohamed Bin Zayed Axis.",
+      "where": "New Capital, Bin Zayed Axis",
+      "size": "210 acres (developer figure)",
+      "intro": "IL Bosco is a [Misr Italia](/en/properties/developers/misr-italia/) project in the [New Capital](/en/properties/new-capital/) with ready apartments. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About IL Bosco",
+          "p": [
+            "Per the developer: 210 acres on Bin Zayed Axis, 70% villas and 30% apartments and duplexes, masterplanned by Callison RTKL, with the Radical 1 hub, the Marriott-serviced Vertical Forest and a sports club. 10% down over 10 years or a no-down plan (April 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are there ready units in IL Bosco?",
+          "a": "Yes, 2- and 3-bedroom apartments."
+        }
+      ],
+      "aliases": [
+        "IL Bosco",
+        "إل بوسكو"
+      ]
+    }
+  },
+  "vinci-new-capital": {
+    "nameAr": "فينشي",
+    "nameEn": "Vinci",
+    "developer": "misr-italia",
+    "match": "vinci|فينشي",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وتاون هاوس للبيع في فينشي مصر إيطاليا – العاصمة الإدارية",
+      "title": "فينشي العاصمة {year} – شقق متشطبة وتاون هاوس",
+      "desc": "شقق متشطبة وتاون هاوس للبيع في فينشي من مصر إيطاليا بالعاصمة الإدارية، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع مصر إيطاليا في العاصمة فيه شقق متشطبة وفيلات ومنطقة Como Town.",
+      "where": "العاصمة الإدارية الجديدة",
+      "intro": "فينشي مشروع سكني من [مصر إيطاليا](/properties/developers/misr-italia/) في [العاصمة الإدارية](/properties/new-capital/). عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "فينشي فيه شقق متشطبة وكور آند شل ودوبلكس وتاون هاوس وفيلات، ومنطقة Como Town، والسداد مقدم 10% وتقسيط 10 سنين حسب قايمة أبريل 2026."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "فينشي فيه شقق متشطبة؟",
+          "a": "أيوه، عندنا شقة غرفتين متشطبة بالكامل."
+        }
+      ],
+      "aliases": [
+        "فينشي مصر ايطاليا",
+        "Vinci New Capital"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Townhouses for Sale in Vinci, New Capital",
+      "title": "Vinci New Capital {year} – Finished Apartments",
+      "desc": "Finished apartments and townhouses for sale in Vinci by Misr Italia, New Capital: {count} units from EGP {min}.",
+      "short": "Misr Italia New Capital community with finished apartments, villas and Como Town.",
+      "where": "New Capital",
+      "intro": "Vinci is a [Misr Italia](/en/properties/developers/misr-italia/) community in the [New Capital](/en/properties/new-capital/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Vinci",
+          "p": [
+            "Finished and core-and-shell apartments, duplexes, townhouses and villas, plus the Como Town zone; 10% down over 10 years (April 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does Vinci have finished apartments?",
+          "a": "Yes."
+        }
+      ],
+      "aliases": [
+        "Vinci",
+        "فينشي"
+      ]
+    }
+  },
+  "mayan-new-cairo": {
+    "nameAr": "ميان التجمع",
+    "nameEn": "Mayan New Cairo",
+    "developer": "stm",
+    "match": "mayan new cairo|ميان التجمع",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – Mayan New Cairo",
+        "https://www.nawy.com/compound/2001-mayan"
+      ],
+      [
+        "Nawy – STM Developments",
+        "https://www.nawy.com/developer/524-stm-developments"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق متشطبة للبيع في ميان التجمع – طريق السويس",
+      "title": "ميان التجمع {year} – شقق متشطبة استلام قريب",
+      "desc": "شقق متشطبة بالكامل للبيع في ميان التجمع من STM على طريق السويس، تقسيط 10 سنين واستلام خلال شهور، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع STM في التجمع الخامس بشقق متشطبة واستلام قريب.",
+      "where": "التجمع الخامس – طريق القاهرة السويس",
+      "intro": "ميان هو المشروع الأشهر لـ[STM](/properties/developers/stm/) في [التجمع الخامس](/properties/new-cairo/)، شققه متشطبة بالكامل والاستلام قريب. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "الموقع",
+          "p": [
+            "حسب Nawy المشروع في التجمع الخامس مباشرة على طريق القاهرة السويس، وقريب من الجامعة الأمريكية والرحاب وكايرو فستيفال سيتي، والوصول له من الدائري والتسعين ومحور محمد نجيب."
+          ]
+        },
+        {
+          "h": "الوحدات والسداد",
+          "p": [
+            "شقق غرفتين و3 غرف متشطبة بالكامل، بمقدم 10% وتقسيط 10 سنين واستلام خلال 9 شهور لسنة حسب عرض سبتمبر 2026."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ميان التجمع متشطب؟",
+          "a": "أيوه، الشقق متشطبة بالكامل."
+        },
+        {
+          "q": "مين مطور ميان؟",
+          "a": "STM للتطوير العقاري."
+        }
+      ],
+      "aliases": [
+        "ميان",
+        "Mayan New Cairo",
+        "ميان ريزيدنس",
+        "كمبوند ميان"
+      ]
+    },
+    "en": {
+      "h1": "Finished Apartments for Sale in Mayan New Cairo",
+      "title": "Mayan New Cairo {year} – Finished, Near Delivery",
+      "desc": "Fully finished apartments for sale in Mayan New Cairo by STM on Suez Road, 10-year plans and delivery within months: {count} units from EGP {min}.",
+      "short": "STM project in New Cairo with finished apartments and near delivery.",
+      "where": "Fifth Settlement, Cairo–Suez Road",
+      "intro": "Mayan is [STM](/en/properties/developers/stm/)’s best-known project in [New Cairo](/en/properties/new-cairo/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Mayan",
+          "p": [
+            "Nawy places Mayan in the Fifth Settlement directly on Cairo–Suez Road near AUC, Rehab and Cairo Festival City. Apartments are fully finished, with 10% down over 10 years and delivery in 9–12 months (September 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who developed Mayan?",
+          "a": "STM Developments."
+        }
+      ],
+      "aliases": [
+        "Mayan New Cairo",
+        "ميان"
+      ]
+    }
+  },
+  "mayan-el-shorouk": {
+    "nameAr": "ميان الشروق",
+    "nameEn": "Mayan El Shorouk",
+    "developer": "stm",
+    "match": "mayan el shorouk|ميان الشروق",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Aqarmap – Mayan El Shorouk",
+        "https://aqarmap.com.eg/en/listing/7112484-projects-mayan-elshorouk"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في ميان الشروق – طريق السويس قدام مدينتي",
+      "title": "ميان الشروق {year} – شقق متشطبة بالتقسيط",
+      "desc": "شقق متشطبة بالكامل للبيع في ميان الشروق من STM على طريق السويس عند مدخل الشروق 2، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع STM عند مدخل الشروق على طريق السويس، شققه متشطبة.",
+      "where": "الشروق – مدخل الشروق 2 على طريق السويس",
+      "size": "36 فدان (حسب المطور)",
+      "intro": "ميان الشروق اختيار أوفر من التجمع على نفس طريق السويس، من [STM](/properties/developers/stm/) في [الشروق](/properties/el-shorouk/). عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "الموقع",
+          "p": [
+            "حسب Aqarmap المشروع عند مدخل الشروق 2 بواجهة حوالي كيلو على طريق السويس، وقريب من مدينتي ومستقبل سيتي والطريق الإقليمي."
+          ]
+        },
+        {
+          "h": "المشروع",
+          "p": [
+            "المطور بيقول إن المشروع على 36 فدان وفيه 68 عمارة، ومولين ونادي اجتماعي وحمامات سباحة وملاعب ومسجد، والشقق متشطبة بالكامل بتقسيط لحد 10 سنين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ميان الشروق فين؟",
+          "a": "على طريق السويس عند مدخل الشروق 2 قدام مدينتي."
+        },
+        {
+          "q": "الشقق متشطبة؟",
+          "a": "أيوه متشطبة بالكامل."
+        }
+      ],
+      "aliases": [
+        "ميان الشروق",
+        "Mayan El Shorouk",
+        "كمبوند ميان الشروق"
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in Mayan El Shorouk, Suez Road",
+      "title": "Mayan El Shorouk {year} – Finished Apartments",
+      "desc": "Fully finished apartments for sale in Mayan El Shorouk by STM on Suez Road at the El Shorouk 2 entrance: {count} units from EGP {min}.",
+      "short": "STM project at the El Shorouk entrance on Suez Road with finished apartments.",
+      "where": "El Shorouk, Suez Road",
+      "size": "36 acres (developer figure)",
+      "intro": "Mayan El Shorouk by [STM](/en/properties/developers/stm/) in [El Shorouk](/en/properties/el-shorouk/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Mayan El Shorouk",
+          "p": [
+            "Aqarmap places it at the El Shorouk 2 entrance with about 1 km of frontage on Suez Road near Madinaty. The developer cites 36 acres and 68 buildings with malls, a club and pools; apartments are fully finished with up to 10 years of installments."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Mayan El Shorouk?",
+          "a": "On Suez Road at the El Shorouk 2 entrance, opposite Madinaty."
+        }
+      ],
+      "aliases": [
+        "Mayan El Shorouk",
+        "ميان الشروق"
+      ]
+    }
+  },
+  "la-vista-city-stm": {
+    "nameAr": "لافيستا سيتي",
+    "nameEn": "La Vista City",
+    "developer": "stm",
+    "match": "la vista city|لافيستا سيتي",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – La Vista City by STM",
+        "https://www.nawy.com/compound/2003-la-vista-city"
+      ]
+    ],
+    "ar": {
+      "h1": "فيلات استلام فوري للبيع في لافيستا سيتي – العاصمة الإدارية",
+      "title": "لافيستا سيتي العاصمة {year} – فيلات متشطبة",
+      "desc": "تاون هاوس وتوين هاوس متشطبة استلام فوري للبيع في لافيستا سيتي من STM ولافيستا بالعاصمة الإدارية، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع STM بالشراكة مع لافيستا في حي R4 بالعاصمة، فيلات جاهزة متشطبة.",
+      "where": "حي R4 – العاصمة الإدارية الجديدة",
+      "delivery": "استلام فوري",
+      "intro": "لافيستا سيتي فيها فيلات جاهزة ومتشطبة في [العاصمة الإدارية](/properties/new-capital/)، والوحدات المعروضة من [STM](/properties/developers/stm/) شريكة [لافيستا](/properties/developers/la-vista/) في المشروع. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "الموقع والشراكة",
+          "p": [
+            "حسب Nawy المشروع في حي R4 بالعاصمة على الدائري الأوسطي وقريب من محور محمد بن زايد، وهو شراكة بين STM ولافيستا للتطوير العقاري."
+          ]
+        },
+        {
+          "h": "الوحدات",
+          "p": [
+            "تاون هاوس وتوين هاوس بتصميم Classic وModern، استلام فوري ومتشطبة بالكامل، بمقدم 10% وتقسيط 10 سنين حسب عرض أكتوبر 2026."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "لافيستا سيتي استلام فوري؟",
+          "a": "الفيلات المعروضة عندنا استلام فوري ومتشطبة بالكامل."
+        },
+        {
+          "q": "لافيستا سيتي تبع مين؟",
+          "a": "شراكة بين STM ولافيستا."
+        }
+      ],
+      "aliases": [
+        "لافيستا سيتي",
+        "La Vista City New Capital",
+        "لافيستا العاصمة"
+      ]
+    },
+    "en": {
+      "h1": "Ready Villas for Sale in La Vista City, New Capital",
+      "title": "La Vista City New Capital {year} – Finished Villas",
+      "desc": "Ready, fully finished townhouses and twin houses for sale in La Vista City by STM and La Vista, New Capital: {count} units from EGP {min}.",
+      "short": "STM and La Vista partnership in R4 with ready, finished villas.",
+      "where": "R4, New Capital",
+      "delivery": "Ready to move",
+      "intro": "La Vista City offers ready, finished villas in the [New Capital](/en/properties/new-capital/), sold by [STM](/en/properties/developers/stm/), partner of [La Vista](/en/properties/developers/la-vista/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About La Vista City",
+          "p": [
+            "Nawy places it in R4 on the Middle Ring Road near Bin Zayed Axis as an STM–La Vista partnership. Classic and Modern townhouses and twin houses, ready and fully finished, 10% down over 10 years (October 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is La Vista City ready to move?",
+          "a": "The villas we list are ready and finished."
+        }
+      ],
+      "aliases": [
+        "La Vista City",
+        "لافيستا سيتي"
+      ]
+    }
+  },
+  "rock-white": {
+    "nameAr": "روك وايت",
+    "nameEn": "Rock White",
+    "developer": "rock-developments",
+    "match": "rock white|روك وايت",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Rock Developments – official site",
+        "https://rock-developments.com/?p=4527"
+      ],
+      [
+        "Invest-Gate – Rock Developments offer on four projects",
+        "https://invest-gate.me/news/rock-developments-returning-old-prices-by-launching-units-cash-and-2-year-plans/"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق متشطبة للبيع في روك وايت – هليوبوليس الجديدة",
+      "title": "روك وايت هليوبوليس الجديدة {year} – شقق متشطبة",
+      "desc": "شقق وبنتهاوس متشطبة للبيع في روك وايت من روك للتطوير العقاري بهليوبوليس الجديدة، مقدم 15% وتقسيط 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع روك في هليوبوليس الجديدة بشقق متشطبة ومساحات خضرا كبيرة.",
+      "where": "هليوبوليس الجديدة",
+      "intro": "روك وايت من مشروعات [روك للتطوير العقاري](/properties/developers/rock-developments/) في [هليوبوليس الجديدة](/properties/new-heliopolis/)، وشققه متشطبة بالكامل بسعر أقل من التجمع. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب المطور المشروع هادي وقليل الكثافة ومعظم مساحته مساحات خضرا وبحيرات، والشقق بتتسلم متشطبة بالكامل في 2028، بمقدم 15% وتقسيط 10 سنين (قايمة أكتوبر 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "روك وايت متشطب؟",
+          "a": "أيوه، الشقق متشطبة بالكامل."
+        },
+        {
+          "q": "الاستلام إمتى؟",
+          "a": "حسب قايمة المطور في 2028."
+        }
+      ],
+      "aliases": [
+        "روك وايت",
+        "Rock White New Heliopolis"
+      ]
+    },
+    "en": {
+      "h1": "Finished Apartments for Sale in Rock White, New Heliopolis",
+      "title": "Rock White New Heliopolis {year} – Finished Apartments",
+      "desc": "Finished apartments and penthouses for sale in Rock White by Rock Developments, New Heliopolis, 15% down over 10 years: {count} units from EGP {min}.",
+      "short": "Rock Developments project in New Heliopolis with finished apartments and large green areas.",
+      "where": "New Heliopolis",
+      "intro": "Rock White by [Rock Developments](/en/properties/developers/rock-developments/) in [New Heliopolis](/en/properties/new-heliopolis/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Rock White",
+          "p": [
+            "A quiet low-density community where most of the land is greenery and lakes, per the developer; finished apartments delivering 2028, 15% down over 10 years (October 2026 sheet)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Rock White finished?",
+          "a": "Yes, fully finished."
+        }
+      ],
+      "aliases": [
+        "Rock White",
+        "روك وايت"
+      ]
+    }
+  },
+  "rock-green": {
+    "nameAr": "روك جرين",
+    "nameEn": "Rock Green",
+    "developer": "rock-developments",
+    "match": "rock green|روك جرين",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Daily News Egypt – Rock Developments unveils Rock Green",
+        "https://www.dailynewsegypt.com/2025/07/06/rock-developments-unveils-rock-green-project-in-new-heliopolis-with-egp-7bn-investment/"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وتاون هاوس للبيع في روك جرين – هليوبوليس الجديدة",
+      "title": "روك جرين هليوبوليس الجديدة {year} – شقق بالتقسيط",
+      "desc": "شقق وتاون هاوس للبيع في روك جرين أحدث مشروعات روك بهليوبوليس الجديدة، مقدم 15% وتقسيط 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "أحدث مشروعات روك في هليوبوليس الجديدة، باستثمارات 7 مليار جنيه حسب Daily News Egypt.",
+      "where": "هليوبوليس الجديدة",
+      "intro": "روك جرين هو أحدث مشروع لـ[روك للتطوير العقاري](/properties/developers/rock-developments/) في [هليوبوليس الجديدة](/properties/new-heliopolis/). عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب Daily News Egypt الشركة أطلقت روك جرين في يوليو 2025 باستثمارات إجمالية 7 مليار جنيه. والمشروع فيه شقق وفيلات، والاستلام ديسمبر 2029، بمقدم 15% وتقسيط 10 سنين (قايمة أكتوبر 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "روك جرين استلام إمتى؟",
+          "a": "حسب قايمة المطور ديسمبر 2029."
+        }
+      ],
+      "aliases": [
+        "روك جرين",
+        "Rock Green New Heliopolis"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Townhouses for Sale in Rock Green, New Heliopolis",
+      "title": "Rock Green New Heliopolis {year} – Installment Homes",
+      "desc": "Apartments and townhouses for sale in Rock Green, the newest Rock project in New Heliopolis, 15% down over 10 years: {count} units from EGP {min}.",
+      "short": "Newest Rock Developments project in New Heliopolis, an EGP 7bn investment per Daily News Egypt.",
+      "where": "New Heliopolis",
+      "intro": "Rock Green is the newest project by [Rock Developments](/en/properties/developers/rock-developments/) in [New Heliopolis](/en/properties/new-heliopolis/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Rock Green",
+          "p": [
+            "Launched in July 2025 with total investments of EGP 7bn per Daily News Egypt; apartments and villas delivering December 2029, 15% down over 10 years (October 2026 sheet)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "When is Rock Green delivered?",
+          "a": "December 2029 per the developer sheet."
+        }
+      ],
+      "aliases": [
+        "Rock Green",
+        "روك جرين"
+      ]
+    }
+  },
+  "rock-vera": {
+    "nameAr": "روك فيرا",
+    "nameEn": "Rock Vera",
+    "developer": "rock-developments",
+    "match": "rock vera|روك فيرا",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – Rock Developments",
+        "https://www.nawy.com/developer/447-rock-developments"
+      ],
+      [
+        "Invest-Gate – Rock Developments offer on four projects",
+        "https://invest-gate.me/news/rock-developments-returning-old-prices-by-launching-units-cash-and-2-year-plans/"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق استلام فوري للبيع في روك فيرا – التجمع الخامس",
+      "title": "روك فيرا التجمع {year} – شقق استلام فوري",
+      "desc": "شقق استلام فوري للبيع في روك فيرا من روك للتطوير العقاري بالتجمع الخامس، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "كمبوند بطابع إيطالي من روك في التجمع الخامس، وحداته جاهزة.",
+      "where": "التجمع الخامس",
+      "intro": "روك فيرا كمبوند جاهز من [روك للتطوير العقاري](/properties/developers/rock-developments/) في [التجمع الخامس](/properties/new-cairo/). عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب Nawy المشروع على 45 ألف م² في التجمع الخامس، وطرازه مستوحى من المدن الإيطالية، وفيه حمامات سباحة كبيرة وتراك للجري. وحسب Invest-Gate فيه وحدات جاهزة للسكن."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "روك فيرا استلام فوري؟",
+          "a": "أيوه، الوحدات المعروضة عندنا جاهزة."
+        }
+      ],
+      "aliases": [
+        "روك فيرا",
+        "Rock Vera New Cairo"
+      ]
+    },
+    "en": {
+      "h1": "Ready-to-Move Apartments for Sale in Rock Vera, New Cairo",
+      "title": "Rock Vera New Cairo {year} – Ready Apartments",
+      "desc": "Ready-to-move apartments for sale in Rock Vera by Rock Developments, Fifth Settlement: {count} units from EGP {min}.",
+      "short": "Italian-inspired Rock compound in New Cairo with ready units.",
+      "where": "Fifth Settlement",
+      "intro": "Rock Vera is a ready compound by [Rock Developments](/en/properties/developers/rock-developments/) in [New Cairo](/en/properties/new-cairo/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Rock Vera",
+          "p": [
+            "Nawy cites 45,000 sqm in the Fifth Settlement with an Italian-inspired design, large pools and a jogging track; Invest-Gate notes ready-to-move units."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Rock Vera ready?",
+          "a": "Yes, the units we list are ready."
+        }
+      ],
+      "aliases": [
+        "Rock Vera",
+        "روك فيرا"
+      ]
+    }
+  },
+  "rock-eden": {
+    "nameAr": "روك إيدن",
+    "nameEn": "Rock Eden",
+    "developer": "rock-developments",
+    "match": "rock eden|روك إيدن",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Rock Developments – official site",
+        "https://rock-developments.com/?p=4527"
+      ],
+      [
+        "Invest-Gate – Rock Developments offer on four projects",
+        "https://invest-gate.me/news/rock-developments-returning-old-prices-by-launching-units-cash-and-2-year-plans/"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وفيلات استلام فوري للبيع في روك إيدن – حدائق أكتوبر",
+      "title": "روك إيدن أكتوبر {year} – استلام فوري",
+      "desc": "شقق وفيلات استلام فوري للبيع في روك إيدن من روك للتطوير العقاري بحدائق أكتوبر، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "كمبوند مخدوم من روك في حدائق أكتوبر، وحداته جاهزة.",
+      "where": "حدائق أكتوبر",
+      "intro": "روك إيدن كمبوند جاهز ومخدوم من [روك للتطوير العقاري](/properties/developers/rock-developments/) في [6 أكتوبر](/properties/6th-of-october/). عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع والموقع",
+          "p": [
+            "حسب المطور المشروع في قلب حدائق أكتوبر قدام دريم لاند ومول مصر وجنب مدينة زويل، وفيه كلوب هاوس ومول وسوبر ماركت، والمرافق كلها واصلة. وحسب Invest-Gate فيه وحدات جاهزة للسكن."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "روك إيدن فين؟",
+          "a": "في حدائق أكتوبر قدام دريم لاند ومول مصر حسب المطور."
+        }
+      ],
+      "aliases": [
+        "روك ايدن",
+        "Rock Eden October"
+      ]
+    },
+    "en": {
+      "h1": "Ready Apartments and Villas for Sale in Rock Eden, October Gardens",
+      "title": "Rock Eden October {year} – Ready to Move",
+      "desc": "Ready-to-move apartments and villas for sale in Rock Eden by Rock Developments, October Gardens: {count} units from EGP {min}.",
+      "short": "Serviced Rock compound in October Gardens with ready units.",
+      "where": "October Gardens",
+      "intro": "Rock Eden is a ready, serviced compound by [Rock Developments](/en/properties/developers/rock-developments/) in [6th of October](/en/properties/6th-of-october/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Rock Eden",
+          "p": [
+            "Per the developer, in central October Gardens opposite Dream Land and Mall of Egypt next to Zewail City, with a clubhouse, mall and connected utilities; Invest-Gate notes ready units."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Rock Eden?",
+          "a": "October Gardens, opposite Dream Land."
+        }
+      ],
+      "aliases": [
+        "Rock Eden",
+        "روك إيدن"
+      ]
+    }
+  },
+  "rock-yard": {
+    "nameAr": "روك يارد",
+    "nameEn": "Rock Yard",
+    "developer": "rock-developments",
+    "match": "rock yard|روك يارد",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Rock Developments – official site",
+        "https://rock-developments.com/?p=4527"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في روك يارد – شيراتون مصر الجديدة",
+      "title": "روك يارد شيراتون {year} – شقق بالتقسيط",
+      "desc": "شقق للبيع في روك يارد من روك للتطوير العقاري في شيراتون مصر الجديدة، مقدم 15% وتقسيط 8 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع روك في شيراتون مصر الجديدة، قريب من المطار.",
+      "where": "شيراتون – مصر الجديدة",
+      "intro": "روك يارد فرصة نادرة لشقة جديدة بالتقسيط في [مصر الجديدة](/properties/heliopolis/)، من [روك للتطوير العقاري](/properties/developers/rock-developments/) اللي بتقول إنها أكبر مطور في شيراتون. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "المشروع في شيراتون مصر الجديدة، والشقق نص تشطيب، والسداد مقدم 15% وتقسيط 8 سنين، والاستلام خلال حوالي سنة ونص حسب المطور (قايمة أكتوبر 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "روك يارد متشطب؟",
+          "a": "الشقق المعروضة نص تشطيب."
+        }
+      ],
+      "aliases": [
+        "روك يارد شيراتون",
+        "Rock Yard Sheraton"
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in Rock Yard, Sheraton Heliopolis",
+      "title": "Rock Yard Sheraton {year} – Installment Apartments",
+      "desc": "Apartments for sale in Rock Yard by Rock Developments in Sheraton Heliopolis, 15% down over 8 years: {count} units from EGP {min}.",
+      "short": "Rock Developments project in Sheraton Heliopolis near the airport.",
+      "where": "Sheraton, Heliopolis",
+      "intro": "Rock Yard offers new apartments on installments in [Heliopolis](/en/properties/heliopolis/), by [Rock Developments](/en/properties/developers/rock-developments/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Rock Yard",
+          "p": [
+            "Semi-finished apartments in Sheraton Heliopolis, 15% down over 8 years, delivery in about 18 months per the developer (October 2026 sheet)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are Rock Yard units finished?",
+          "a": "They are semi-finished."
+        }
+      ],
+      "aliases": [
+        "Rock Yard",
+        "روك يارد"
+      ]
+    }
+  },
+  "rock-gold": {
+    "nameAr": "روك جولد",
+    "nameEn": "Rock Gold",
+    "developer": "rock-developments",
+    "match": "rock gold|روك جولد",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Rock Developments – official site",
+        "https://rock-developments.com/?p=4527"
+      ],
+      [
+        "Invest-Gate – Rock Developments offer on four projects",
+        "https://invest-gate.me/news/rock-developments-returning-old-prices-by-launching-units-cash-and-2-year-plans/"
+      ]
+    ],
+    "ar": {
+      "h1": "مكاتب إدارية استلام فوري للبيع في روك جولد – التجمع الخامس",
+      "title": "روك جولد التجمع {year} – مكاتب استلام فوري",
+      "desc": "مكاتب إدارية استلام فوري للبيع في روك جولد مول الذهب بالجولدن سكوير، بإدارة JLL، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مول تجاري وإداري من روك متخصص في الذهب والمجوهرات بالجولدن سكوير.",
+      "where": "الجولدن سكوير – التجمع الخامس",
+      "intro": "روك جولد مول جاهز من [روك للتطوير العقاري](/properties/developers/rock-developments/) في [التجمع الخامس](/properties/new-cairo/)، والإدارة من JLL. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب المطور المول متخصص في الدهب والفضة والمجوهرات، وفي الجولدن سكوير على امتداد محور بن زايد قريب من محطة المونوريل والتسعين الجنوبي، والإدارة والتشغيل من JLL. المكاتب استلام فوري بمقدم 20% وتقسيط 6 سنين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مين بيدير روك جولد؟",
+          "a": "JLL حسب المطور."
+        }
+      ],
+      "aliases": [
+        "روك جولد مول",
+        "Rock Gold Mall"
+      ]
+    },
+    "en": {
+      "h1": "Ready Offices for Sale in Rock Gold, New Cairo",
+      "title": "Rock Gold New Cairo {year} – Ready Offices",
+      "desc": "Ready offices for sale in Rock Gold, the gold and jewellery mall in Golden Square, managed by JLL: {count} units from EGP {min}.",
+      "short": "Rock commercial and office mall specialised in gold and jewellery in Golden Square.",
+      "where": "Golden Square, New Cairo",
+      "intro": "Rock Gold is a ready mall by [Rock Developments](/en/properties/developers/rock-developments/) in [New Cairo](/en/properties/new-cairo/), managed by JLL. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Rock Gold",
+          "p": [
+            "Per the developer, a gold, silver and jewellery mall in Golden Square on the Bin Zayed extension near the monorail, operated by JLL. Ready offices with 20% down over 6 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who manages Rock Gold?",
+          "a": "JLL, per the developer."
+        }
+      ],
+      "aliases": [
+        "Rock Gold Mall",
+        "روك جولد"
+      ]
+    }
+  },
+  "nyoum-mostakbal": {
+    "nameAr": "نيوم مستقبل سيتي",
+    "nameEn": "Nyoum Mostakbal City",
+    "developer": "arab-developers-holding",
+    "match": "nyoum mostakbal|نيوم مستقبل",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Aqarmap – Nyoum Mostakbal City",
+        "https://aqarmap.com.eg/en/listing/7446821-projects-nyoum-mostakbal-city/"
+      ],
+      [
+        "Nawy – Arab Developers Holding",
+        "https://www.nawy.com/developer/240-arab-developers-holding"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وفيلات للبيع في نيوم مستقبل سيتي – على الجولف",
+      "title": "نيوم مستقبل سيتي {year} – فيلات تقسيط 12 سنة",
+      "desc": "شقق وتاون هاوس وتوين وفيلات للبيع في نيوم مستقبل من Arab Developers Holding، تقسيط لحد 12 سنة، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع شقق وفيلات على ملاعب جولف في مستقبل سيتي من Arab Developers Holding.",
+      "where": "مستقبل سيتي – محور الأمل",
+      "size": "حوالي 151 فدان (حسب Aqarmap)",
+      "intro": "نيوم مستقبل مشروع كبير لـ[Arab Developers Holding](/properties/developers/arab-developers-holding/) في [مستقبل سيتي](/properties/mostakbal-city/)، فيه وحدات بفيو جولف وتقسيط طويل. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "الموقع والمساحة",
+          "p": [
+            "حسب Aqarmap المشروع على حوالي 151 فدان قريب من طريق السويس والعاصمة، وفيه حوالي 3000 شقة و490 فيلا. والمطور بيقول إنه مباشرة على محور الأمل وخلف مدينتي."
+          ]
+        },
+        {
+          "h": "السداد والاستلام",
+          "p": [
+            "مقدم 10% و10% بعد 4 سنين والتقسيط لحد 12 سنة، والاستلام كور آند شل خلال 3 سنين حسب عرض أكتوبر 2026."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "نيوم مستقبل فين؟",
+          "a": "في مستقبل سيتي على محور الأمل خلف مدينتي."
+        },
+        {
+          "q": "أطول تقسيط كام؟",
+          "a": "لحد 12 سنة حسب المطور."
+        }
+      ],
+      "aliases": [
+        "نيوم المستقبل",
+        "Nyoum Mostakbal City",
+        "كمبوند نيوم"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Villas for Sale in Nyoum Mostakbal City",
+      "title": "Nyoum Mostakbal City {year} – Villas over 12 Years",
+      "desc": "Apartments, townhouses, twin houses and villas for sale in Nyoum Mostakbal by Arab Developers Holding, up to 12 years: {count} units from EGP {min}.",
+      "short": "Golf-side apartments and villas in Mostakbal City by Arab Developers Holding.",
+      "where": "Mostakbal City, El Amal Axis",
+      "size": "About 151 acres (per Aqarmap)",
+      "intro": "Nyoum Mostakbal is a large [Arab Developers Holding](/en/properties/developers/arab-developers-holding/) community in [Mostakbal City](/en/properties/mostakbal-city/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Nyoum Mostakbal",
+          "p": [
+            "Aqarmap cites about 151 acres with some 3,000 apartments and 490 villas near Suez Road and the New Capital; the developer places it on El Amal Axis behind Madinaty. 10% down, 10% after 4 years and up to 12 years; core and shell within 3 years (October 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Nyoum Mostakbal?",
+          "a": "Mostakbal City on El Amal Axis behind Madinaty."
+        }
+      ],
+      "aliases": [
+        "Nyoum Mostakbal City",
+        "نيوم مستقبل"
+      ]
+    }
+  },
+  "nyoum-october": {
+    "nameAr": "نيوم أكتوبر",
+    "nameEn": "Nyoum October",
+    "developer": "arab-developers-holding",
+    "match": "nyoum october|نيوم أكتوبر",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Invest-Gate – Arab Developers Holding launches Nyoum and Sia",
+        "https://invest-gate.me/?p=43134"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وفيلات للبيع في نيوم أكتوبر",
+      "title": "نيوم أكتوبر {year} – شقق وفيلات استلام قريب",
+      "desc": "شقق وتوين وفيلات للبيع في نيوم أكتوبر من Arab Developers Holding، مراحل Little Rome وNapoli، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع Arab Developers Holding في التوسعات الشمالية بأكتوبر.",
+      "where": "التوسعات الشمالية – 6 أكتوبر",
+      "intro": "نيوم أكتوبر من مشروعات علامة نيوم السكنية لـ[Arab Developers Holding](/properties/developers/arab-developers-holding/) في [6 أكتوبر](/properties/6th-of-october/). عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب Invest-Gate الشركة جمعت مشروعاتها السكنية تحت اسم نيوم ومنها نيوم أكتوبر. المشروع فيه مرحلة Little Rome للشقق ومرحلة Napoli للفيلات، ووحدات استلام خلال سنة أو أقل حسب عروض 2026."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "فيه استلام قريب في نيوم أكتوبر؟",
+          "a": "أيوه، فيه شقق متشطبة استلام 6 شهور وتوين استلام سنة حسب المطور."
+        }
+      ],
+      "aliases": [
+        "نيوم اكتوبر",
+        "Nyoum October"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Villas for Sale in Nyoum October",
+      "title": "Nyoum October {year} – Near-Delivery Homes",
+      "desc": "Apartments, twin houses and villas for sale in Nyoum October by Arab Developers Holding, Little Rome and Napoli phases: {count} units from EGP {min}.",
+      "short": "Arab Developers Holding project in the Northern Expansions of October.",
+      "where": "Northern Expansions, 6th of October",
+      "intro": "Nyoum October is part of the Nyoum residential brand of [Arab Developers Holding](/en/properties/developers/arab-developers-holding/) in [6th of October](/en/properties/6th-of-october/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Nyoum October",
+          "p": [
+            "Invest-Gate reports the Nyoum brand groups the company’s residential projects including Nyoum October. Phases include Little Rome apartments and Napoli villas, with some units delivering within a year (2026 offers)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are there near-delivery units?",
+          "a": "Yes, per the developer."
+        }
+      ],
+      "aliases": [
+        "Nyoum October",
+        "نيوم أكتوبر"
+      ]
+    }
+  },
+  "sia-lagoons": {
+    "nameAr": "سيا لاجونز",
+    "nameEn": "Sia Lagoons",
+    "developer": "arab-developers-holding",
+    "match": "sia lagoon|سيا لاجون",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Invest-Gate – Arab Developers Holding launches Nyoum and Sia",
+        "https://invest-gate.me/?p=43134"
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات للبيع في سيا لاجونز – العلمين الجديدة",
+      "title": "سيا لاجونز العلمين {year} – شاليهات على اللاجون",
+      "desc": "شاليهات للبيع في سيا لاجونز من Arab Developers Holding على كريستال لاجون في العلمين الجديدة، استلام سنة، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مرحلة شاليهات على كريستال لاجون جوه بورتو جولف مارينا في العلمين الجديدة.",
+      "where": "العلمين الجديدة – الكيلو 107",
+      "intro": "سيا لاجونز من أرخص مداخل [الساحل الشمالي](/properties/north-coast/) لشاليه على لاجون، من [Arab Developers Holding](/properties/developers/arab-developers-holding/) في العلمين الجديدة. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب Invest-Gate علامة سيا هي اللي الشركة بتقدم تحتها مشروعاتها الساحلية. والمطور بيقول إن سيا لاجونز مرحلة مسورة جوه بورتو جولف مارينا عند الكيلو 107 على كريستال لاجون، والسداد مقدم 10% و10% بعد 4 سنين على 6 سنين واستلام سنة (يونيو 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "سيا لاجونز فين؟",
+          "a": "في العلمين الجديدة جوه بورتو جولف مارينا عند الكيلو 107 حسب المطور."
+        }
+      ],
+      "aliases": [
+        "سيا لاجون",
+        "Sia Lagoons Alamein",
+        "سيا لاجونز بورتو جولف"
+      ]
+    },
+    "en": {
+      "h1": "Chalets for Sale in Sia Lagoons, New Alamein",
+      "title": "Sia Lagoons New Alamein {year} – Lagoon Chalets",
+      "desc": "Chalets for sale in Sia Lagoons by Arab Developers Holding on a crystal lagoon in New Alamein, 1-year delivery: {count} units from EGP {min}.",
+      "short": "Lagoon chalets inside Porto Golf Marina, New Alamein.",
+      "where": "New Alamein, km 107",
+      "intro": "Sia Lagoons is an affordable route to a lagoon chalet on the [North Coast](/en/properties/north-coast/), by [Arab Developers Holding](/en/properties/developers/arab-developers-holding/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Sia Lagoons",
+          "p": [
+            "Invest-Gate reports Sia is the company’s coastal brand. Per the developer, a gated phase inside Porto Golf Marina at km 107 on a crystal lagoon; 10% down, 10% after 4 years, over 6 years, 1-year delivery (June 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Sia Lagoons?",
+          "a": "New Alamein, inside Porto Golf Marina at km 107, per the developer."
+        }
+      ],
+      "aliases": [
+        "Sia Lagoons",
+        "سيا لاجونز"
+      ]
+    }
+  },
+  "fifth-square-marasem": {
+    "nameAr": "فيفث سكوير",
+    "nameEn": "Fifth Square",
+    "developer": "al-marasem",
+    "match": "fifth square|فيفث سكوير",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – Al Marasem Development",
+        "https://nawy.com/developer/62"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في فيفث سكوير المراسم – التجمع الخامس",
+      "title": "فيفث سكوير التجمع {year} – شقق بجاردن وروف",
+      "desc": "شقق بجاردن وروف للبيع في فيفث سكوير من المراسم بالتجمع الخامس، استلام فوري ومرحلة Moon Residences، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "المشروع الأشهر للمراسم في التجمع الخامس على 158 فدان.",
+      "where": "التجمع الخامس",
+      "size": "158 فدان (حسب Nawy)",
+      "intro": "فيفث سكوير من أشهر كمبوندات [التجمع الخامس](/properties/new-cairo/)، وهو أول مشروع لـ[المراسم](/properties/developers/al-marasem/). عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب Nawy المشروع على 158 فدان وكان أول مشروع للمراسم في التطوير سنة 2017، وفيه مول وكلوب هاوس للشقق وتاني للفلل. والمتاح عندنا شقق استلام فوري بجاردن ومرحلة Moon Residences استلام سنة."
+          ]
+        },
+        {
+          "h": "أنظمة السداد",
+          "p": [
+            "الاستلام الفوري بمقدم 25% وتقسيط 6 سنين، وMoon Residences بمقدم 5% وتقسيط 8 سنين (ديسمبر 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "فيفث سكوير فيه استلام فوري؟",
+          "a": "أيوه، فيه شقق جاهزة بجاردن."
+        },
+        {
+          "q": "إيه هي Moon Residences؟",
+          "a": "مرحلة جوه فيفث سكوير استلامها خلال سنة."
+        }
+      ],
+      "aliases": [
+        "فيفث سكوير",
+        "Fifth Square New Cairo",
+        "فيفث سكوير المراسم",
+        "مون ريزيدنس"
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in Fifth Square by Al Marasem, New Cairo",
+      "title": "Fifth Square New Cairo {year} – Garden and Roof Apartments",
+      "desc": "Garden and roof apartments for sale in Fifth Square by Al Marasem, New Cairo, ready units and Moon Residences: {count} units from EGP {min}.",
+      "short": "Al Marasem's flagship 158-acre New Cairo compound.",
+      "where": "Fifth Settlement",
+      "size": "158 acres (per Nawy)",
+      "intro": "Fifth Square is one of [New Cairo](/en/properties/new-cairo/)’s best-known compounds and the first project of [Al Marasem](/en/properties/developers/al-marasem/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Fifth Square",
+          "p": [
+            "Nawy cites 158 acres, launched in 2017 as Al Marasem’s first development, with a mall and separate clubhouses. Ready units: 25% down over 6 years; Moon Residences (1-year delivery): 5% down over 8 years (December 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are there ready units?",
+          "a": "Yes, garden apartments."
+        }
+      ],
+      "aliases": [
+        "Fifth Square",
+        "فيفث سكوير"
+      ]
+    }
+  },
+  "marbay-ras-el-hekma": {
+    "nameAr": "مار باي",
+    "nameEn": "MarBay",
+    "developer": "al-marasem",
+    "match": "marbay|mar bay|مار باي",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Eleqtisade News – Al Marasem launches Mar Bay at km 191",
+        "https://eleqtisadenews.com/?p=142751"
+      ],
+      [
+        "Nawy – Al Marasem Development",
+        "https://nawy.com/developer/62"
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات وفيلات متشطبة للبيع في مار باي – رأس الحكمة",
+      "title": "مار باي رأس الحكمة {year} – شاليهات متشطبة بالتكييفات",
+      "desc": "شاليهات وبنتهاوس وفيلات متشطبة بالتكييفات للبيع في مار باي من المراسم برأس الحكمة، تقسيط لحد 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "منتجع المراسم عند الكيلو 191 في رأس الحكمة، كل وحداته متشطبة بالتكييفات والمطبخ.",
+      "where": "رأس الحكمة – الكيلو 191",
+      "size": "640 فدان (حسب المطور)",
+      "intro": "مار باي هو منتجع [المراسم](/properties/developers/al-marasem/) على [الساحل الشمالي](/properties/north-coast/)، ومميز إن الوحدات بتتسلم متشطبة بالتكييفات والمطبخ. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "الموقع",
+          "p": [
+            "حسب Eleqtisade News المشروع عند الكيلو 191 على طريق إسكندرية مطروح في رأس الحكمة، والمراسم هي المطور الوحيد ليه."
+          ]
+        },
+        {
+          "h": "المشروع",
+          "p": [
+            "المطور بيقول إن المشروع على 640 فدان بشاطئ رملي 1.2 كم ولاجونات للعوم على 220 ألف م² ونسبة بناء 16%. السداد مقدم 5% و5% وتقسيط لحد 10 سنين، والاستلام خلال 3.5 لـ 4 سنين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مار باي متشطب؟",
+          "a": "أيوه، كل الوحدات متشطبة بالكامل بالتكييفات والمطبخ حسب المطور."
+        },
+        {
+          "q": "مار باي فين؟",
+          "a": "عند الكيلو 191 في رأس الحكمة."
+        }
+      ],
+      "aliases": [
+        "مارباي",
+        "Mar Bay Ras El Hekma",
+        "مار باي المراسم"
+      ]
+    },
+    "en": {
+      "h1": "Finished Chalets and Villas for Sale in MarBay, Ras El Hekma",
+      "title": "MarBay Ras El Hekma {year} – Finished Chalets with ACs",
+      "desc": "Chalets, penthouses and villas finished with ACs for sale in MarBay by Al Marasem, Ras El Hekma, up to 10 years: {count} units from EGP {min}.",
+      "short": "Al Marasem's resort at km 191, all units finished with ACs and kitchens.",
+      "where": "Ras El Hekma, km 191",
+      "size": "640 acres (developer figure)",
+      "intro": "MarBay is [Al Marasem](/en/properties/developers/al-marasem/)’s [North Coast](/en/properties/north-coast/) resort with units delivered finished with ACs and kitchens. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About MarBay",
+          "p": [
+            "Eleqtisade News places it at km 191 on the Alexandria–Matrouh road, developed solely by Al Marasem. The developer cites 640 acres, a 1.2 km sandy beach, 220,000 sqm of lagoons and a 16% footprint; 5% + 5% down and up to 10 years; delivery in 3.5–4 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are MarBay units finished?",
+          "a": "Yes, with ACs and kitchens per the developer."
+        }
+      ],
+      "aliases": [
+        "Mar Bay",
+        "مار باي"
+      ]
+    }
+  },
+  "marville-new-zayed": {
+    "nameAr": "مارفيل",
+    "nameEn": "MarVille",
+    "developer": "al-marasem",
+    "match": "marville|mar ville|مارفيل",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Daily News Egypt – AlMarasem launches Mar Ville in New Sheikh Zayed",
+        "https://www.dailynewsegypt.com/?p=845067"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق متشطبة للبيع في مارفيل المراسم – الشيخ زايد الجديدة",
+      "title": "مارفيل زايد الجديدة {year} – شقق متشطبة",
+      "desc": "شقق متشطبة للبيع في مارفيل من المراسم بالشيخ زايد الجديدة على نهر صناعي، مقدم 5% وتقسيط 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع المراسم في الشيخ زايد الجديدة على 111 فدان ونهر 1.8 كم.",
+      "where": "الشيخ زايد الجديدة – الكيلو 46 الصحراوي",
+      "size": "111 فدان (حسب المطور)",
+      "intro": "مارفيل هو توسع [المراسم](/properties/developers/al-marasem/) في غرب القاهرة، في [الشيخ زايد](/properties/sheikh-zayed/) الجديدة. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب Daily News Egypt المراسم أطلقت مارفيل في زايد الجديدة ضمن خطة توسع في غرب القاهرة. والمطور بيقول إن المشروع عند الكيلو 46 طريق مصر إسكندرية الصحراوي على 111 فدان بنهر صناعي 1.8 كم ونسبة بناء 18%، والشقق G+2 متشطبة بجراج تحت الأرض."
+          ]
+        },
+        {
+          "h": "السداد",
+          "p": [
+            "مقدم 5% و5% وتقسيط على 10 سنين حسب عرض ديسمبر 2026."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مارفيل فين؟",
+          "a": "الشيخ زايد الجديدة عند الكيلو 46 طريق مصر إسكندرية الصحراوي."
+        },
+        {
+          "q": "الشقق متشطبة؟",
+          "a": "أيوه."
+        }
+      ],
+      "aliases": [
+        "مار فيل",
+        "MarVille New Zayed",
+        "مارفيل المراسم"
+      ]
+    },
+    "en": {
+      "h1": "Finished Apartments for Sale in MarVille, New Zayed",
+      "title": "MarVille New Zayed {year} – Finished Apartments",
+      "desc": "Finished apartments for sale in MarVille by Al Marasem in New Zayed on a water river, 5% down over 10 years: {count} units from EGP {min}.",
+      "short": "Al Marasem's 111-acre New Zayed project with a 1.8 km river.",
+      "where": "New Zayed, km 46 Desert Road",
+      "size": "111 acres (developer figure)",
+      "intro": "MarVille is [Al Marasem](/en/properties/developers/al-marasem/)’s West Cairo expansion in [Sheikh Zayed](/en/properties/sheikh-zayed/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About MarVille",
+          "p": [
+            "Daily News Egypt reports the launch as part of Al Marasem’s West Cairo expansion. Per the developer: km 46 Cairo–Alexandria Desert Road, 111 acres, a 1.8 km river, 18% footprint, finished G+2 apartments with underground parking; 5% + 5% down over 10 years (December 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is MarVille?",
+          "a": "New Zayed, km 46 of the Desert Road."
+        }
+      ],
+      "aliases": [
+        "MarVille",
+        "مارفيل"
+      ]
+    }
+  },
+  "maresidence-rotana": {
+    "nameAr": "مارزيدنس سيجنتشر",
+    "nameEn": "MAResidence Signature",
+    "developer": "al-marasem",
+    "match": "maresidence|مارزيدنس",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق فندقية مفروشة للبيع في مارزيدنس بإدارة روتانا – زايد الجديدة",
+      "title": "مارزيدنس روتانا {year} – شقق فندقية مفروشة",
+      "desc": "استوديوهات وشقق فندقية مفروشة بإدارة روتانا للبيع في مارزيدنس جوه مارفيل قدام مطار سفنكس، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "شقق فندقية من المراسم بإدارة روتانا جوه مارفيل في زايد الجديدة.",
+      "where": "الشيخ زايد الجديدة – جوه مارفيل قدام مطار سفنكس",
+      "intro": "مارزيدنس موجه للمستثمر اللي عايز وحدة فندقية مفروشة بإدارة فندقية في [الشيخ زايد](/properties/sheikh-zayed/)، من [المراسم](/properties/developers/al-marasem/). عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب المطور الشقق جوه [مارفيل](/properties/marville-new-zayed/) قدام مطار سفنكس، متشطبة ومفروشة بالتكييفات والأجهزة، والإدارة من روتانا، وفيه سبا وهيلث كلوب ومطاعم ولاجونات. السداد على 8 سنين والاستلام خلال حوالي 3.5 سنة."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مين بيدير مارزيدنس؟",
+          "a": "روتانا حسب المطور."
+        },
+        {
+          "q": "الوحدات مفروشة؟",
+          "a": "أيوه، متشطبة ومفروشة بالكامل."
+        }
+      ],
+      "aliases": [
+        "مار ريزيدنس",
+        "MAResidence Rotana",
+        "روتانا زايد"
+      ]
+    },
+    "en": {
+      "h1": "Furnished Serviced Apartments for Sale in MAResidence by Rotana",
+      "title": "MAResidence Rotana {year} – Furnished Serviced Units",
+      "desc": "Rotana-managed furnished studios and serviced apartments for sale in MAResidence inside MarVille, opposite Sphinx Airport: {count} units from EGP {min}.",
+      "short": "Al Marasem serviced apartments managed by Rotana inside MarVille, New Zayed.",
+      "where": "New Zayed, inside MarVille",
+      "intro": "MAResidence targets investors seeking hotel-managed furnished units in [Sheikh Zayed](/en/properties/sheikh-zayed/), by [Al Marasem](/en/properties/developers/al-marasem/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About MAResidence",
+          "p": [
+            "Per the developer, inside [MarVille](/en/properties/marville-new-zayed/) opposite Sphinx Airport, finished and furnished with appliances, managed by Rotana, with a spa, health club and lagoons; 8-year plans and delivery in about 3.5 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who manages MAResidence?",
+          "a": "Rotana, per the developer."
+        }
+      ],
+      "aliases": [
+        "MAResidence",
+        "مارزيدنس"
+      ]
+    }
   }
 }
