@@ -2865,5 +2865,1734 @@
         "بالم هيلز الاسكندرية"
       ]
     }
+  },
+  "address-east-dorra": {
+    "nameAr": "ذا أدرس إيست درة",
+    "nameEn": "Address East by Dorra",
+    "developer": "dorra-developments",
+    "match": "address east|أدرس إيست",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Forbes Middle East – Dorra Developers",
+        "https://www.forbesmiddleeast.com/lists/top-real-estate-developers-in-mena/dorra-developers/"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق استلام فوري للبيع في ذا أدرس إيست درة – التجمع الخامس",
+      "title": "ذا أدرس إيست التجمع {year} – شقق استلام فوري",
+      "desc": "شقق متشطبة استلام فوري للبيع في ذا أدرس إيست من درة للتطوير العقاري بالجولدن سكوير، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "كمبوند بوتيك من درة على 60 فدان في امتداد الجولدن سكوير، شققه متشطبة واستلام فوري.",
+      "where": "امتداد الجولدن سكوير جنب بالم هيلز نيو كايرو وآي سيتي",
+      "size": "60 فدان (حسب المطور)",
+      "delivery": "استلام فوري",
+      "intro": "ذا أدرس إيست من أقرب الاختيارات للي عايز يسكن على طول في [التجمع الخامس](/properties/new-cairo/): شقق متشطبة بالكامل ومشروع مسكون من [درة للتطوير العقاري](/properties/developers/dorra-developments/). عندنا {count} وحدة من آخر طرح بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "موقع ذا أدرس إيست",
+          "p": [
+            "المشروع على طريق داخلي من الدائري الأوسطي في امتداد الجولدن سكوير، جنب بالم هيلز نيو كايرو وآي سيتي، يعني قريب من شارع التسعين والجامعة الأمريكية ومن غير زحمة الشوارع الرئيسية."
+          ]
+        },
+        {
+          "h": "المشروع والخدمات",
+          "p": [
+            "حسب درة، المشروع على 60 فدان ومبني على حوالي 20% بس من الأرض، والمباني أرضي + 4 أدوار، وفيه خط تجاري على 3 فدان بيديره المطور. الكلوب هاوس فيه جزء اجتماعي بمطعم وحمام سباحة وجزء رياضي بملاعب كورة وتنس وجيم وسبا، وسعر الوحدة شامل اشتراكه.",
+            "الفيلات والتوين والدوبلكسات اتباعت، والمتاح دلوقتي شقق 3 غرف متشطبة بالكامل (من غير تكييفات) بمساحات من 140 لـ 171 م²، والدفع كاش."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ذا أدرس إيست استلام فوري؟",
+          "a": "أيوه، حسب درة كل المراحل استلام فوري والشقق بتتسلم متشطبة بالكامل."
+        },
+        {
+          "q": "الكلوب هاوس في ذا أدرس إيست بفلوس إضافية؟",
+          "a": "حسب المطور سعر الوحدة شامل اشتراك الكلوب هاوس، والصيانة 7% والجراج تحت الأرض اختياري بسعر منفصل."
+        },
+        {
+          "q": "مين المطور؟",
+          "a": "درة للتطوير العقاري، ذراع التطوير في مجموعة درة."
+        }
+      ],
+      "aliases": [
+        "ذا ادرس ايست",
+        "أدرس إيست التجمع",
+        "كمبوند ذا أدرس إيست",
+        "The Address East"
+      ]
+    },
+    "en": {
+      "h1": "Ready-to-Move Apartments for Sale in Address East by Dorra, New Cairo",
+      "title": "Address East New Cairo {year} – Ready to Move",
+      "desc": "Finished, ready-to-move apartments for sale in Address East by Dorra Developments, Golden Square extension: {count} units from EGP {min}.",
+      "short": "Boutique 60-acre Dorra compound in the Golden Square extension with finished, ready-to-move homes.",
+      "where": "Golden Square extension, next to Palm Hills New Cairo and iCity",
+      "size": "60 acres (developer figure)",
+      "delivery": "Ready to move",
+      "intro": "Address East suits buyers who want to move in now in [New Cairo](/en/properties/new-cairo/): finished apartments in a lived-in compound by [Dorra Developments](/en/properties/developers/dorra-developments/). We list {count} units from the latest release, from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Address East",
+          "p": [
+            "Dorra says the 60-acre compound covers only about 20% of its land with ground-plus-four buildings, adds a 3-acre retail strip and a clubhouse with a pool, gym, spa and sports courts whose membership is included in the price. Villas, twin houses and duplexes are sold out; the current release is finished 3-bedroom apartments of 140–171 sqm, cash only."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Address East ready to move?",
+          "a": "Yes. Dorra delivers all phases immediately, fully finished."
+        }
+      ],
+      "aliases": [
+        "The Address East",
+        "ذا أدرس إيست"
+      ]
+    }
+  },
+  "ranches-dorra": {
+    "nameAr": "رانشيز درة",
+    "nameEn": "Ranches by Dorra",
+    "developer": "dorra-developments",
+    "match": "ranches|رانشيز",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "فيلات وتاون هاوس للبيع في رانشيز درة – الشيخ زايد الجديدة",
+      "title": "رانشيز درة الشيخ زايد الجديدة {year} – أسعار",
+      "desc": "رانشيز أحدث مشروعات درة في الشيخ زايد الجديدة: تاون هاوس وتوين وفيلات بمقدم 5% وتقسيط 9 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مجتمع فيلات جديد من درة في الشيخ زايد الجديدة فيه نادي فروسية وفندق بوتيك.",
+      "where": "الشيخ زايد الجديدة",
+      "delivery": "بعد 4 سنين (حسب المطور)",
+      "intro": "رانشيز هو طرح [درة للتطوير العقاري](/properties/developers/dorra-developments/) الجديد في [الشيخ زايد](/properties/sheikh-zayed/)، ومبني على فكرة الحياة الهادية حوالين الخيل والمساحات المفتوحة. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "إيه اللي في رانشيز؟",
+          "p": [
+            "المرحلة الأولى فيها بيوت دور واحد وفيلات مستقلة وتوين هاوس وتاون هاوس بمساحات من 250 لـ 450 م². وحسب درة المشروع هيضم فندق بوتيك من JAZ، ومركز ويلنس من Premedion، ونادي رياضي، وكلوب هاوس وسبا، ومدرسة دولية وحضانة، ونادي وأكاديمية فروسية بتشغيل SID، ومركز خدمات للحي."
+          ]
+        },
+        {
+          "h": "الأسعار وأنظمة السداد",
+          "p": [
+            "أسعار البداية المعلنة: التاون هاوس من 24 مليون، والتوين من 32 مليون، والمستقل من 44 مليون جنيه، بمقدم 5% وتقسيط 9 سنين واستلام بعد 4 سنين. جدية الحجز مستردة."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "رانشيز درة فين؟",
+          "a": "في الشيخ زايد الجديدة غرب القاهرة."
+        },
+        {
+          "q": "رانشيز فيها نادي خيل؟",
+          "a": "أيوه، حسب درة فيه نادي وأكاديمية فروسية بتشغيل SID."
+        }
+      ],
+      "aliases": [
+        "رانشيز زايد",
+        "Ranches New Zayed",
+        "كمبوند رانشيز"
+      ]
+    },
+    "en": {
+      "h1": "Villas and Townhouses for Sale in Ranches by Dorra, New Zayed",
+      "title": "Ranches by Dorra New Zayed {year} – Prices",
+      "desc": "Ranches, the newest Dorra launch in New Zayed: townhouses, twin houses and villas with 5% down over 9 years, {count} units from EGP {min}.",
+      "short": "New Dorra villa community in New Zayed with an equestrian club and a boutique hotel.",
+      "where": "New Zayed",
+      "intro": "Ranches is [Dorra Developments](/en/properties/developers/dorra-developments/)’ new community in [Sheikh Zayed](/en/properties/sheikh-zayed/), built around horses and open space. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Ranches",
+          "p": [
+            "Phase I offers one-storey homes, standalone villas, twin houses and townhouses of 250–450 sqm, with a JAZ boutique hotel, a Premedion wellness centre, a sports club, clubhouse and spa, an international school and an SID-run equestrian club. Launch prices start at EGP 24M for townhouses, 32M for twin houses and 44M for standalones, with 5% down over 9 years and delivery in 4 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Ranches by Dorra?",
+          "a": "In New Zayed, West Cairo."
+        }
+      ],
+      "aliases": [
+        "Ranches New Zayed",
+        "رانشيز"
+      ]
+    }
+  },
+  "the-valleys-hassan-allam": {
+    "nameAr": "ذا فاليز حسن علام",
+    "nameEn": "The Valleys by Hassan Allam",
+    "developer": "hassan-allam-properties",
+    "match": "the valleys|ذا فاليز",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – The Valleys by Hassan Allam Properties",
+        "https://nawy.com/new-launches/43-the-valleys-by-hassan-allam-properties"
+      ]
+    ],
+    "ar": {
+      "h1": "فيلات متشطبة للبيع في ذا فاليز حسن علام – مستقبل سيتي",
+      "title": "ذا فاليز حسن علام مستقبل سيتي {year} – فيلات",
+      "desc": "تاون هاوس وتوين وفيلات متشطبة استلام سنتين في ذا فاليز من حسن علام للعقارات بمستقبل سيتي، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مجتمع فيلات low-rise من حسن علام في مستقبل سيتي، متشطب واستلام قريب.",
+      "where": "مستقبل سيتي",
+      "delivery": "خلال سنتين تعاقديًا (حسب المطور)",
+      "intro": "ذا فاليز من مشروعات [حسن علام للعقارات](/properties/developers/hassan-allam-properties/) في [مستقبل سيتي](/properties/mostakbal-city/)، ومخصص للفيلات بس. ميزته الأهم إن الفيلات متشطبة بالكامل واستلامها قريب. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "ليه ذا فاليز؟",
+          "p": [
+            "حسن علام بتقدمه كمجتمع بوتيك low-rise هادي، والفيلات بتتسلم متشطبة بالكامل بتسليم تعاقدي خلال سنتين، والإنشاءات ماشية في الموقع. ده بيفرق مع اللي مش عايز يستنى 4 أو 5 سنين ولا يدخل في مصاريف تشطيب.",
+            "المتاح: تاون هاوس ميدل 195 م² وكورنر 200 م²، وتوين 218–223 م²، وفيلات مستقلة 240 و300 م²."
+          ]
+        },
+        {
+          "h": "عرض 0% مقدم",
+          "p": [
+            "في ديسمبر 2026 أعلنت حسن علام عرض بدون مقدم بنظام سداد مؤجل على مشروعات مختارة، منها ذا فاليز، والمقدم الفعلي في العرض بيبدأ من 400 ألف جنيه حسب الوحدة. اسألنا عن تفاصيل الحسبة."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "فيلات ذا فاليز متشطبة؟",
+          "a": "أيوه، حسب حسن علام الفيلات متشطبة بالكامل."
+        },
+        {
+          "q": "استلام ذا فاليز امتى؟",
+          "a": "التسليم التعاقدي خلال سنتين حسب آخر طرح من المطور."
+        }
+      ],
+      "aliases": [
+        "ذا فاليز مستقبل سيتي",
+        "The Valleys HAP",
+        "كمبوند ذا فاليز"
+      ]
+    },
+    "en": {
+      "h1": "Finished Villas for Sale in The Valleys by Hassan Allam, Mostakbal City",
+      "title": "The Valleys Hassan Allam {year} – Finished Villas",
+      "desc": "Finished townhouses, twin houses and villas with 2-year delivery in The Valleys by Hassan Allam Properties, Mostakbal City: {count} units from EGP {min}.",
+      "short": "Low-rise Hassan Allam villa community in Mostakbal City, finished with near delivery.",
+      "where": "Mostakbal City",
+      "intro": "The Valleys is a villa-only community by [Hassan Allam Properties](/en/properties/developers/hassan-allam-properties/) in [Mostakbal City](/en/properties/mostakbal-city/), delivered fully finished. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About The Valleys",
+          "p": [
+            "Hassan Allam positions it as a boutique low-rise community with fully finished villas, a 2-year contractual delivery and construction under way. Current stock covers 195–200 sqm townhouses, 218–223 sqm twin houses and 240 and 300 sqm standalones; a 0% down, back-loaded offer was announced in December 2026."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are The Valleys villas finished?",
+          "a": "Yes, Hassan Allam delivers them fully finished."
+        }
+      ],
+      "aliases": [
+        "The Valleys HAP",
+        "ذا فاليز"
+      ]
+    }
+  },
+  "zoya-ghazala-bay": {
+    "nameAr": "زويا غزالة باي",
+    "nameEn": "Zoya Ghazala Bay",
+    "developer": "lmd",
+    "match": "zoya|زويا",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Zawya – LMD launches Zoya Ghazala Bay",
+        "https://www.zawya.com/en/press-release/companies-news/lmd-launches-zoya-ghazala-bay-in-the-most-exclusive-location-of-ghazala-bay-north-coast-jyn2hqmd"
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات وفيلات للبيع في زويا غزالة باي – الساحل الشمالي",
+      "title": "زويا غزالة باي الساحل {year} – شاليهات وتاون",
+      "desc": "شاليهات وكبائن وتاون هاوس للبيع في زويا غزالة باي من LMD عند الكيلو 142 بالساحل، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "منتجع LMD في خليج غزالة بالساحل الشمالي، فيه فندق Villa Coconut ولاجونات.",
+      "where": "الكيلو 142 – خليج غزالة، قريب من سيدي عبد الرحمن",
+      "size": "134 فدان (حسب المطور)",
+      "intro": "زويا غزالة باي هو منتجع [LMD](/properties/developers/lmd/) على [الساحل الشمالي](/properties/north-coast/)، وجزء كبير منه مبني وشغال بخدماته. عندنا {count} وحدة من كبائن وشقق فندقية لحد تاون هاوس على اللاجون، تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "موقع زويا ومميزاتها",
+          "p": [
+            "حسب LMD، زويا عند الكيلو 142 في خليج غزالة على 134 فدان بواجهة شاطئ حوالي 550 متر. فيها فندق Villa Coconut، ومطعم ولاونج Rituals، وجيم LA7، وشاطئ رملي ولاجونات بمية البحر، والتصميم من Alchemy Architecture."
+          ]
+        },
+        {
+          "h": "أنواع الوحدات",
+          "p": [
+            "Island Cabanas بمساحة 66 م²، وشقق Rituals Village الفندقية بخدمة الفندق، وCoconut Village على اللاجون التاني، وتاون هاوس وفيلات Isle Vil وSea Vil. الاستلامات بين 2027 و2029 حسب المرحلة، وفيه وحدات مبنية جاهزة للمعاينة."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "زويا غزالة باي في أنهي كيلو؟",
+          "a": "حسب LMD عند الكيلو 142 في خليج غزالة بالساحل الشمالي."
+        },
+        {
+          "q": "زويا فيها وحدات مبنية؟",
+          "a": "أيوه، فيه تاون هاوس وفيلات صف أول مبنية بالفعل حسب عروض المطور."
+        }
+      ],
+      "aliases": [
+        "زويا الساحل",
+        "زويا غزالة",
+        "Zoya North Coast"
+      ]
+    },
+    "en": {
+      "h1": "Chalets and Villas for Sale in Zoya Ghazala Bay, North Coast",
+      "title": "Zoya Ghazala Bay North Coast {year} – Chalets",
+      "desc": "Cabanas, serviced apartments and lagoon townhouses for sale in Zoya Ghazala Bay by LMD at km 142, North Coast: {count} units from EGP {min}.",
+      "short": "LMD resort in Ghazala Bay with the Villa Coconut hotel and sea-water lagoons.",
+      "where": "Km 142, Ghazala Bay",
+      "intro": "Zoya Ghazala Bay is [LMD](/en/properties/developers/lmd/)’s resort on the [North Coast](/en/properties/north-coast/), much of it already built and operating. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Zoya",
+          "p": [
+            "LMD places Zoya at km 142 in Ghazala Bay on 134 acres with about 550 m of beach, the Villa Coconut hotel, Rituals restaurant and lounge, an LA7 gym and sea-water lagoons, designed by Alchemy Architecture. Units range from 66 sqm island cabanas to serviced apartments and lagoon-front townhouses, with deliveries from 2027 to 2029."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Zoya?",
+          "a": "At km 142 in Ghazala Bay on the North Coast, per LMD."
+        }
+      ],
+      "aliases": [
+        "Zoya North Coast",
+        "زويا"
+      ]
+    }
+  },
+  "mindset-lmd": {
+    "nameAr": "مايندست LMD",
+    "nameEn": "Mindset by LMD",
+    "developer": "lmd",
+    "match": "mindset|مايندست",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Daily News Egypt – LMD unveils Being in New Zayed, partners with LA7 on Mindset",
+        "https://www.dailynewsegypt.com/?p=831939"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في مايندست LMD – الشيخ زايد الجديدة",
+      "title": "مايندست LMD زايد الجديدة {year} – شقق متشطبة",
+      "desc": "شقق متشطبة للبيع في مايندست من LMD وLA7 قدام مطار سفنكس بالشيخ زايد الجديدة، تقسيط 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "أول مجتمع سكني من LMD وLA7 في الشيخ زايد الجديدة، جوه مشروع Being.",
+      "where": "قدام مطار سفنكس الدولي – الشيخ زايد الجديدة",
+      "intro": "مايندست هو أول طرح سكني من [LMD](/properties/developers/lmd/) وLA7 في [الشيخ زايد](/properties/sheikh-zayed/)، جوه مشروع Being اللي LMD أعلنت إنه على 150 فدان قدام مطار سفنكس. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "الطرح المسبق",
+          "p": [
+            "حسب LMD الوحدات متشطبة بالكامل أو Ultra Finished: غرفة 66 م²، وغرفتين 125 و162 م²، و3 غرف 177 و195 م²، ودوبلكس 330 م²، وفيلا Ultra 400 م². نظام الطرح مقدم 5% وتقسيط 10 سنين بقسط سنوي في آخر كل سنة.",
+            "الشراكة مع LA7 بتضيف للمشروع طابع الويلنس، وجنبه مجمع أعمال Mindset للمكاتب."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مايندست فين؟",
+          "a": "في الشيخ زايد الجديدة قدام مطار سفنكس الدولي، جوه مشروع Being من LMD."
+        },
+        {
+          "q": "شقق مايندست متشطبة؟",
+          "a": "أيوه، حسب المطور كلها Fully Finished أو Ultra Fully Finished."
+        }
+      ],
+      "aliases": [
+        "مايندست زايد",
+        "Being LMD",
+        "Mindset New Zayed"
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in Mindset by LMD, New Zayed",
+      "title": "Mindset by LMD New Zayed {year} – Apartments",
+      "desc": "Finished apartments for sale in Mindset by LMD and LA7 opposite Sphinx Airport, New Zayed, on a 10-year plan: {count} units from EGP {min}.",
+      "short": "LMD and LA7's first residential community in New Zayed, inside Being.",
+      "where": "Opposite Sphinx International Airport, New Zayed",
+      "intro": "Mindset is the first residential release by [LMD](/en/properties/developers/lmd/) and LA7 in [Sheikh Zayed](/en/properties/sheikh-zayed/), within LMD’s Being project opposite Sphinx Airport. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "Pre-launch",
+          "p": [
+            "Units come fully or ultra fully finished, from 66 sqm one-bedrooms to 400 sqm ultra villas, with 5% down and 10 years of installments paid annually, according to LMD."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Mindset?",
+          "a": "In New Zayed opposite Sphinx International Airport."
+        }
+      ],
+      "aliases": [
+        "Being LMD",
+        "مايندست"
+      ]
+    }
+  },
+  "steight-lmd": {
+    "nameAr": "ستيت LMD",
+    "nameEn": "Stei8ht by LMD",
+    "developer": "lmd",
+    "match": "stei8ht|steight|ستيت lmd",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Zawya – LMD awards facility management to Imdaad Misr (Stei8ht, Zoya)",
+        "https://www.zawya.com/en/projects/construction/egyptian-developer-lmd-awards-facility-management-contract-to-imdaad-misr-jmqlcbbg"
+      ]
+    ],
+    "ar": {
+      "h1": "أوفيس فيلا ومعارض وشقق فندقية للبيع في ستيت LMD – القاهرة الجديدة",
+      "title": "ستيت LMD القاهرة الجديدة {year} – أوفيس فيلا",
+      "desc": "أوفيس فيلا ومعارض ومكاتب وشقق فندقية للبيع في ستيت ومنطقة THERE من LMD قدام الرحاب، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع LMD على 550 فدان قدام الرحاب، فيلات عائلية ومنطقة THERE للأعمال.",
+      "where": "طريق السويس القديم ومحور يوسف السباعي – قدام الرحاب",
+      "size": "550 فدان (حسب المطور)",
+      "intro": "ستيت من أكبر مشروعات [LMD](/properties/developers/lmd/) في [التجمع والقاهرة الجديدة](/properties/new-cairo/)، وفيه منطقة THERE اللي بتعرض أوفيس فيلا ومعارض ومكاتب، وMore Residence للشقق الفندقية. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "موقع ستيت",
+          "p": [
+            "حسب LMD المشروع على طريق السويس القديم بدخول مباشر من محور يوسف السباعي، وقدام بوابتي 17 و19 لمدينة الرحاب. موقع مناسب للشركات اللي عايزة مقر واضح على طريق رئيسي في شرق القاهرة."
+          ]
+        },
+        {
+          "h": "THERE وMore Residence",
+          "p": [
+            "THERE فيها أوفيس فيلا من 630 لـ 945 م² تقدر تحط عليها اسم شركتك، ومعارض دبل هايت مبنية، ومكاتب وعيادات من 62 م². وMore Residence شقق فندقية متشطبة بالتكييفات من 77 م².",
+            "المشروع ماستر بلان YBA وتصميم Alchemy ونسبة بناء 15%، والصيانة من Imdaad حسب المطور."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ستيت فين بالظبط؟",
+          "a": "على طريق السويس القديم ومحور يوسف السباعي قدام بوابات الرحاب 17 و19، حسب LMD."
+        },
+        {
+          "q": "إيه هي THERE؟",
+          "a": "المنطقة التجارية والإدارية جوه ستيت: أوفيس فيلا ومعارض ومكاتب وعيادات."
+        }
+      ],
+      "aliases": [
+        "ستيت التجمع",
+        "Stei8ht New Cairo",
+        "THERE LMD",
+        "More Residence"
+      ]
+    },
+    "en": {
+      "h1": "Office Villas, Showrooms and Serviced Apartments in Stei8ht by LMD",
+      "title": "Stei8ht by LMD New Cairo {year} – Office Villas",
+      "desc": "Office villas, showrooms, offices and serviced apartments for sale in Stei8ht and THERE by LMD opposite Rehab: {count} units from EGP {min}.",
+      "short": "550-acre LMD project opposite Rehab with family homes and the THERE business district.",
+      "where": "Old Suez Road and Youssef El Sebai Axis, opposite Rehab",
+      "intro": "Stei8ht is one of [LMD](/en/properties/developers/lmd/)’s largest projects in [New Cairo](/en/properties/new-cairo/), home to the THERE business district and More Residence serviced apartments. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Stei8ht",
+          "p": [
+            "LMD places it on the Old Suez Road with direct access from Youssef El Sebai Axis, opposite Rehab gates 17 and 19. THERE offers 630–945 sqm office villas, built double-height showrooms and offices from 62 sqm; More Residence offers finished serviced apartments from 77 sqm."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is THERE?",
+          "a": "The commercial and office district inside Stei8ht."
+        }
+      ],
+      "aliases": [
+        "Stei8ht New Cairo",
+        "ستيت"
+      ]
+    }
+  },
+  "one-ninety-lmd": {
+    "nameAr": "وان ناينتي LMD",
+    "nameEn": "One Ninety by LMD",
+    "developer": "lmd",
+    "match": "one ninety|وان ناينتي",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Invest-Gate – LMD completes phase one of Business Quarter at One Ninety",
+        "https://invest-gate.me/features_tag/lmd/"
+      ]
+    ],
+    "ar": {
+      "h1": "محلات ومكاتب للبيع في وان ناينتي LMD – التجمع الخامس",
+      "title": "وان ناينتي التجمع {year} – محلات ومكاتب",
+      "desc": "محلات ومكاتب إدارية للبيع في وان ناينتي من LMD على الدائري والتسعين: Business Quarter وCairo Design District، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع LMD المتكامل على تقاطع الدائري والتسعين، فيه فنادق ومكاتب ومحلات.",
+      "where": "تقاطع الدائري وشارع التسعين – التجمع الخامس",
+      "size": "82 فدان (حسب المطور)",
+      "intro": "وان ناينتي هو المشروع الأشهر لـ [LMD](/properties/developers/lmd/) في [التجمع الخامس](/properties/new-cairo/)، ومخصص للمكاتب والمحلات والفنادق. عندنا {count} وحدة تجارية وإدارية تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "ليه وان ناينتي للاستثمار التجاري؟",
+          "p": [
+            "حسب LMD المشروع على 82 فدان مباشرة على الدائري والتسعين، 73% منه لاندسكيب، وفيه 3 فنادق Marriott Bonvoy وجراج تحت الأرض على 3 مستويات وبارك مركزي 8 فدان وماستر بلان SOM، ومقرات بنوك وشركات عالمية.",
+            "المناطق المتاحة: Business Quarter (مكاتب ومحلات قريبة من الاستلام) وCairo Design District (CDD) للمكاتب والمحلات بتقسيط 8 سنين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "وان ناينتي فين؟",
+          "a": "على تقاطع الدائري وشارع التسعين في التجمع الخامس."
+        },
+        {
+          "q": "فيه وحدات قريبة من الاستلام؟",
+          "a": "أيوه، محلات Business Quarter استلامها خلال سنة حسب آخر قايمة من المطور."
+        }
+      ],
+      "aliases": [
+        "وان ناينتي مول",
+        "One Ninety Mall",
+        "190 LMD",
+        "CDD"
+      ]
+    },
+    "en": {
+      "h1": "Shops and Offices for Sale in One Ninety by LMD, New Cairo",
+      "title": "One Ninety New Cairo {year} – Shops and Offices",
+      "desc": "Shops and offices for sale in One Ninety by LMD on the Ring Road and 90th Street: Business Quarter and Cairo Design District, {count} units from EGP {min}.",
+      "short": "LMD's mixed-use destination at the Ring Road and 90th Street junction.",
+      "where": "Ring Road and 90th Street junction, New Cairo",
+      "intro": "One Ninety is [LMD](/en/properties/developers/lmd/)’s flagship in [New Cairo](/en/properties/new-cairo/), focused on offices, retail and hotels. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About One Ninety",
+          "p": [
+            "LMD cites 82 acres with 73% landscape, three Marriott Bonvoy hotels, three levels of underground parking, an 8-acre central park and an SOM masterplan. Stock spans near-delivery Business Quarter offices and shops and Cairo Design District units on 8-year plans."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is One Ninety?",
+          "a": "At the Ring Road and 90th Street junction in New Cairo."
+        }
+      ],
+      "aliases": [
+        "One Ninety Mall",
+        "وان ناينتي"
+      ]
+    }
+  },
+  "marseilia-beach-5": {
+    "nameAr": "مرسيليا بيتش 5",
+    "nameEn": "Marseilia Beach 5",
+    "developer": "marseilia-group",
+    "match": "marseilia|مرسيليا",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Property Finder – Marseilia Beach 5 by Marseilia Group",
+        "https://propertyfinder.eg/en/new-projects/marseilia-group/marseilia-beach-5"
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات وفيلات للبيع في مرسيليا بيتش 5 – رأس الحكمة",
+      "title": "مرسيليا بيتش 5 رأس الحكمة {year} – شاليهات",
+      "desc": "شاليهات وتاون وتوين وفيلات متشطبة للبيع في مرسيليا بيتش 5 عند الكيلو 210 رأس الحكمة، مقدم يبدأ من 250 ألف، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "قرية مرسيليا في قلب رأس الحكمة عند الكيلو 210، كل وحداتها متشطبة.",
+      "where": "الكيلو 210 – رأس الحكمة",
+      "delivery": "ديسمبر 2026 للمرحلة الأولى وديسمبر 2029 للتانية",
+      "intro": "مرسيليا بيتش 5 من أكتر قرى [رأس الحكمة](/properties/north-coast/ras-el-hekma/) اللي الناس بتسأل عليها لأنها بتجمع بين موقع على البحر ومقدم صغير جدًا. المشروع من [مرسيليا جروب](/properties/developers/marseilia-group/)، وعندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "الموقع والخدمات",
+          "p": [
+            "القرية عند الكيلو 210 في قلب رأس الحكمة، وحسب المطور على بعد حوالي 5 كم من مشروع مدن الإماراتي. فيها شاطئ مباشر وحمامات سباحة كتير ولاندسكيب، ومنطقة أطفال وجيم مفتوح وزون يوجا، ومنطقة ترفيه بمطاعم وكافيهات، وكل الوحدات متشطبة بالكامل."
+          ]
+        },
+        {
+          "h": "المرحلتين والأنظمة",
+          "p": [
+            "المرحلة الأولى استلام الشاليهات فيها ديسمبر 2026 والفيلات ديسمبر 2027، بمقدم 10% وتقسيط لحد 10 سنين. المرحلة التانية استلام ديسمبر 2029 بمقدم يبدأ من 250 ألف للشاليه و500 ألف للفيلا ومليون للمستقل، وتقسيط لحد 12 سنة، أو خصم لحد 25% على المدد الأقصر."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مرسيليا بيتش 5 في أنهي كيلو؟",
+          "a": "عند الكيلو 210 في رأس الحكمة."
+        },
+        {
+          "q": "أقل مقدم في مرسيليا بيتش 5 كام؟",
+          "a": "حسب آخر عرض للمطور، 250 ألف جنيه للشاليه + 250 ألف بعد شهرين في المرحلة التانية."
+        },
+        {
+          "q": "الوحدات متشطبة؟",
+          "a": "أيوه، كل الوحدات متشطبة بالكامل حسب مرسيليا."
+        }
+      ],
+      "aliases": [
+        "مرسيليا 5",
+        "مارسيليا بيتش 5",
+        "مرسيليا رأس الحكمة",
+        "Marseilia Beach Five"
+      ]
+    },
+    "en": {
+      "h1": "Chalets and Villas for Sale in Marseilia Beach 5, Ras El Hekma",
+      "title": "Marseilia Beach 5 Ras El Hekma {year} – Chalets",
+      "desc": "Finished chalets, townhouses, twin houses and villas in Marseilia Beach 5 at km 210 Ras El Hekma, from EGP 250K down: {count} units from EGP {min}.",
+      "short": "Marseilia resort at km 210 in the heart of Ras El Hekma, all units finished.",
+      "where": "Km 210, Ras El Hekma",
+      "intro": "Marseilia Beach 5 by [Marseilia Group](/en/properties/developers/marseilia-group/) pairs a [North Coast](/en/properties/north-coast/) beach location in Ras El Hekma with very low down payments. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Marseilia Beach 5",
+          "p": [
+            "At km 210, about 5 km from the Modon project per the developer, the resort offers direct beach access, many pools, a kids area, outdoor gym and yoga zones. Phase 1 chalets deliver in December 2026 and villas in December 2027; Phase 2 delivers in December 2029 with EGP 250K down on chalets and up to 12 years of installments."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Marseilia Beach 5?",
+          "a": "At km 210 in Ras El Hekma."
+        }
+      ],
+      "aliases": [
+        "Marseilia 5",
+        "مرسيليا بيتش 5"
+      ]
+    }
+  },
+  "u-nurai-mercon": {
+    "nameAr": "يو نوراي ميركون",
+    "nameEn": "U-Nurai by Mercon",
+    "developer": "mercon-developments",
+    "match": "nurai|نوراي",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Daily News Egypt – Mercon introduces Nurai with EGP 10bn investment",
+        "https://www.dailynewsegypt.com/?p=813898"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في يو نوراي ميركون – الجولدن سكوير التجمع الخامس",
+      "title": "يو نوراي ميركون التجمع {year} – شقق استلام سنة",
+      "desc": "شقق غرفة و2 و3 غرف للبيع في يو نوراي من ميركون بالجولدن سكوير، استلام سنة أو سنتين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مرحلة سكنية جديدة جوه كمبوند نوراي من ميركون في الجولدن سكوير.",
+      "where": "اللوتس – الجولدن سكوير، التجمع الخامس",
+      "size": "16 فدان لكمبوند نوراي (حسب المطور)",
+      "delivery": "سنة أو سنتين حسب المرحلة",
+      "intro": "يو نوراي مرحلة جديدة جوه نوراي من [ميركون للتطوير العقاري](/properties/developers/mercon-developments/) في الجولدن سكوير، و[التجمع الخامس](/properties/new-cairo/) كله نادر فيه استلام خلال سنة. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "نوراي على 16 فدان في منطقة اللوتس بالجولدن سكوير، المباني أرضي + 4 أدوار، و80% من المساحة لاندسكيب وطرق، وفيه ممرات جري ودراجات، حسب مواد ميركون. وأعلنت الشركة عن المشروع باستثمارات حوالي 10 مليار جنيه حسب Daily News Egypt."
+          ]
+        },
+        {
+          "h": "الأسعار حسب الاستلام",
+          "p": [
+            "استلام سنة: غرفة 87 م² من 6.9 مليون، غرفتين من 7.3 مليون، 3 غرف من 9.2 مليون بمقدم 10% على 7 سنين. استلام سنتين: غرفة من 5.2 مليون، غرفتين من 6.6 مليون، 3 غرف من 8.8 مليون بمقدم 5% + 5% على 8 سنين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "يو نوراي فين؟",
+          "a": "في منطقة اللوتس بالجولدن سكوير في التجمع الخامس."
+        },
+        {
+          "q": "فيه استلام قريب؟",
+          "a": "أيوه، فيه مرحلة استلام خلال سنة حسب قايمة أسعار ميركون."
+        }
+      ],
+      "aliases": [
+        "نوراي التجمع",
+        "كمبوند نوراي",
+        "Nurai New Cairo",
+        "U Nurai"
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in U-Nurai by Mercon, Golden Square",
+      "title": "U-Nurai by Mercon New Cairo {year} – Apartments",
+      "desc": "1, 2 and 3-bedroom apartments in U-Nurai by Mercon, Golden Square, with 1 or 2-year delivery: {count} units from EGP {min}.",
+      "short": "New residential phase inside Mercon’s Nurai compound in Golden Square.",
+      "where": "Lotus, Golden Square, Fifth Settlement",
+      "intro": "U-Nurai is a new phase inside Nurai by [Mercon Developments](/en/properties/developers/mercon-developments/) in Golden Square, [New Cairo](/en/properties/new-cairo/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About U-Nurai",
+          "p": [
+            "Nurai covers 16 acres in the Lotus area with ground-plus-four buildings and 80% landscape and roads. One-year delivery units start at EGP 6.9M on 10% down over 7 years; two-year units start at EGP 5.2M on 5% + 5% over 8 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is U-Nurai?",
+          "a": "In the Lotus area of Golden Square, Fifth Settlement."
+        }
+      ],
+      "aliases": [
+        "Nurai New Cairo",
+        "نوراي"
+      ]
+    }
+  },
+  "sarai-mnhd": {
+    "nameAr": "سراي مدينة مصر",
+    "nameEn": "Sarai by Madinet Masr",
+    "developer": "madinet-masr",
+    "match": "sarai|سراي",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Zawya – Madinet Masr details portfolio expansion",
+        "https://www.zawya.com/en/economy/north-africa/egypt-madinet-masr-details-portfolio-expansion-launch-of-new-subsidiaries-x1ufo8lr"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وفيلات للبيع في سراي مدينة مصر – طريق السويس",
+      "title": "كمبوند سراي مدينة مصر {year} – شقق وفيلات",
+      "desc": "شقق وتاون وفيلات ومكاتب للبيع في سراي من مدينة مصر على طريق السويس: Elm Tree Park وClub Views وEsse وD2N، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع مدينة مصر الكبير على طريق السويس جنب مدينتي، بمراحل سكنية ونادي ومول.",
+      "where": "طريق السويس جنب مدينتي وعلى محور الأمل",
+      "intro": "سراي من أكبر مشروعات [مدينة مصر](/properties/developers/madinet-masr/) في شرق القاهرة، وفيه مراحل كتير بأسعار ومواعيد استلام مختلفة. عندنا {count} وحدة من تقرير المتاح الرسمي بأسعار تبدأ من {min} جنيه، في [مستقبل سيتي](/properties/mostakbal-city/) وطريق السويس.",
+      "sections": [
+        {
+          "h": "مراحل سراي المتاحة",
+          "p": [
+            "Royal Residence للشقق (استلام 4.5 سنة)، وElm Tree Park للشقق والفيلات (4 سنين)، وClub Views (3 سنين)، وEsse Residence (سنتين ونص)، وSheya (سنتين)، ومراحل Rai القريبة من الاستلام. وفيه كمان مول D2N التجاري الإداري الطبي.",
+            "في نوفمبر 2026 مدينة مصر زودت سنة على أنظمة السداد، فبقى التقسيط في أغلب المراحل لحد 13 سنة، وD2N لحد 16 سنة."
+          ]
+        },
+        {
+          "h": "الموقع",
+          "p": [
+            "سراي على طريق القاهرة السويس سور في سور مع مدينتي وعلى محور الأمل، ودقايق من العاصمة الإدارية. وفيه نادي رياضي تابع لمدينة مصر جوه المشروع."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "سراي فين؟",
+          "a": "على طريق القاهرة السويس جنب مدينتي، وقريبة من العاصمة الإدارية."
+        },
+        {
+          "q": "إيه أقرب مرحلة استلام في سراي؟",
+          "a": "مراحل Rai وRai Valleys استلامها خلال سنة لسنة ونص، وEsse وSheya خلال سنتين لسنتين ونص حسب تقرير المتاح."
+        }
+      ],
+      "aliases": [
+        "سراي القاهرة الجديدة",
+        "كمبوند سراي",
+        "Sarai New Cairo",
+        "Sarai Mostakbal City"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Villas for Sale in Sarai by Madinet Masr",
+      "title": "Sarai Madinet Masr {year} – Apartments and Villas",
+      "desc": "Apartments, townhouses, villas and offices in Sarai by Madinet Masr on the Suez Road: Elm Tree Park, Club Views, Esse and D2N, {count} units from EGP {min}.",
+      "short": "Madinet Masr's large Suez Road community next to Madinaty.",
+      "where": "Cairo–Suez Road next to Madinaty, on El Amal Axis",
+      "intro": "Sarai is one of [Madinet Masr](/en/properties/developers/madinet-masr/)’s largest East Cairo communities. We list {count} units from the official availability report, from EGP {min}.",
+      "sections": [
+        {
+          "h": "Phases",
+          "p": [
+            "Royal Residence, Elm Tree Park, Club Views, Esse Residence, Sheya and the near-delivery Rai phases, plus the D2N commercial, office and medical mall. In November 2026 Madinet Masr added a year to its plans: most phases now go up to 13 years and D2N up to 16."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Sarai?",
+          "a": "On the Cairo–Suez Road next to Madinaty, near the New Capital."
+        }
+      ],
+      "aliases": [
+        "Sarai New Cairo",
+        "سراي"
+      ]
+    }
+  },
+  "the-butterfly-mnhd": {
+    "nameAr": "ذا بترفلاي",
+    "nameEn": "The Butterfly by Madinet Masr",
+    "developer": "madinet-masr",
+    "match": "butterfly|بترفلاي",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Madinet Masr – The Butterfly launch",
+        "https://madinetmasr.com/en/news/madinetmasrlaunshesthbutterfly"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وفيلات للبيع في ذا بترفلاي مدينة مصر – مستقبل سيتي",
+      "title": "ذا بترفلاي مستقبل سيتي {year} – شقق وفيلات",
+      "desc": "شقق وتاون هاوس وفيلات للبيع في ذا بترفلاي من مدينة مصر بمستقبل سيتي، مقدم 1.5% وتقسيط 12 سنة، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع Minka من مدينة مصر في مستقبل سيتي، شقق وفيلات بتصميم مستوحى من الطبيعة.",
+      "where": "مستقبل سيتي – على محور الأمل",
+      "intro": "ذا بترفلاي مشروع [مدينة مصر](/properties/developers/madinet-masr/) في [مستقبل سيتي](/properties/mostakbal-city/) من تطوير Minka. عندنا {count} وحدة من تقرير المتاح الرسمي بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "عن المشروع",
+          "p": [
+            "مدينة مصر أطلقت ذا بترفلاي في سبتمبر 2024 كمجتمع من Minka، بتصميمات مستوحاة من الطبيعة وأنظمة موفرة للطاقة والمية. فيه شقق ودوبلكس وإس فيلا وتاون هاوس 248–259 م² وفيلات مستقلة من 175 لـ 240 م²، واستلام الوحدات من 4 لـ 5 سنين حسب النوع.",
+            "آخر عرض سداد معلن: مقدم 1.5% + 1.5% بعد شهر وتقسيط لحد 12 سنة بنظام مؤجل."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ذا بترفلاي تبع مين؟",
+          "a": "تبع مدينة مصر، ومن تطوير Minka التابعة ليها."
+        },
+        {
+          "q": "بترفلاي في أنهي منطقة؟",
+          "a": "في مستقبل سيتي على محور الأمل."
+        }
+      ],
+      "aliases": [
+        "بترفلاي مستقبل سيتي",
+        "The Butterfly Mostakbal City",
+        "كمبوند بترفلاي"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Villas for Sale in The Butterfly, Mostakbal City",
+      "title": "The Butterfly Mostakbal City {year} – Homes",
+      "desc": "Apartments, townhouses and villas in The Butterfly by Madinet Masr, Mostakbal City, 1.5% down and 12 years: {count} units from EGP {min}.",
+      "short": "Minka community by Madinet Masr in Mostakbal City.",
+      "where": "Mostakbal City, on El Amal Axis",
+      "intro": "The Butterfly is a [Madinet Masr](/en/properties/developers/madinet-masr/) community by Minka in [Mostakbal City](/en/properties/mostakbal-city/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About The Butterfly",
+          "p": [
+            "Launched in September 2024, it offers apartments, duplexes, S-villas, 248–259 sqm townhouses and 175–240 sqm standalones with 4 to 5-year delivery; the latest plan is 1.5% + 1.5% down with up to 12 years back-loaded."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who develops The Butterfly?",
+          "a": "Madinet Masr, through its Minka brand."
+        }
+      ],
+      "aliases": [
+        "Butterfly Mostakbal City",
+        "بترفلاي"
+      ]
+    }
+  },
+  "talala-mnhd": {
+    "nameAr": "تلالا",
+    "nameEn": "Talala by Madinet Masr",
+    "developer": "madinet-masr",
+    "match": "talala|تلالا",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Zawya – Madinet Masr portfolio (Talala in New Heliopolis)",
+        "https://www.zawya.com/en/economy/north-africa/egypt-madinet-masr-details-portfolio-expansion-launch-of-new-subsidiaries-x1ufo8lr"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وفيلات للبيع في تلالا مدينة مصر – هليوبوليس الجديدة",
+      "title": "تلالا هليوبوليس الجديدة {year} – تقسيط 15 سنة",
+      "desc": "شقق وفيلات للبيع في تلالا من مدينة مصر بهليوبوليس الجديدة، مقدم 5.2% وتقسيط 15 سنة، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع مدينة مصر في هليوبوليس الجديدة بأطول تقسيط عندهم.",
+      "where": "هليوبوليس الجديدة – قريب من الشروق ومدينتي",
+      "intro": "تلالا مشروع [مدينة مصر](/properties/developers/madinet-masr/) في [هليوبوليس الجديدة](/properties/new-heliopolis/)، وأهم ميزة فيه نظام السداد الطويل. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "الوحدات وأنظمة السداد",
+          "p": [
+            "تلالا فيها شقق من غرفة لـ 4 غرف (عادي وبجاردن)، ودوبلكس، وكواترو، وتاون هاوس، وإس فيلا، وفيلات مستقلة من 208 لـ 288 م². الاستلام خلال 5 سنين، وآخر نظام سداد معلن مقدم 5.2% وتقسيط على 15 سنة.",
+            "المنطقة حواليها مدن قايمة زي مدينتي والشروق وبدر، وده بيخلي الخدمات قريبة حتى قبل ما المشروع يكمل."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "تلالا فين؟",
+          "a": "في هليوبوليس الجديدة، قريبة من الشروق ومدينتي."
+        },
+        {
+          "q": "تقسيط تلالا كام سنة؟",
+          "a": "آخر نظام معلن من مدينة مصر لحد 15 سنة بمقدم 5.2%."
+        }
+      ],
+      "aliases": [
+        "تلالا مدينة مصر",
+        "Talala New Heliopolis",
+        "كمبوند تلالا"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Villas for Sale in Talala, New Heliopolis",
+      "title": "Talala New Heliopolis {year} – 15-Year Plan",
+      "desc": "Apartments and villas in Talala by Madinet Masr, New Heliopolis, 5.2% down over 15 years: {count} units from EGP {min}.",
+      "short": "Madinet Masr community in New Heliopolis with its longest payment plan.",
+      "where": "New Heliopolis, near El Shorouk and Madinaty",
+      "intro": "Talala is a [Madinet Masr](/en/properties/developers/madinet-masr/) community in [New Heliopolis](/en/properties/new-heliopolis/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Talala",
+          "p": [
+            "Apartments, duplexes, Quatro homes, townhouses, S-villas and 208–288 sqm standalones, delivery in 5 years, on 5.2% down over 15 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Talala?",
+          "a": "In New Heliopolis near El Shorouk and Madinaty."
+        }
+      ],
+      "aliases": [
+        "Talala New Heliopolis",
+        "تلالا"
+      ]
+    }
+  },
+  "taj-city-mnhd": {
+    "nameAr": "تاج سيتي",
+    "nameEn": "Taj City",
+    "developer": "madinet-masr",
+    "match": "taj city|تاج سيتي",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Madinet Masr – Taj City",
+        "https://madinetmasr.com/growth"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وفيلات للبيع في تاج سيتي – طريق السويس",
+      "title": "تاج سيتي مدينة مصر {year} – شقق وفيلات",
+      "desc": "شقق وفيلات للبيع في تاج سيتي من مدينة مصر: Origami وÉtaje وفيلات Kinda قريب من المطار، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مدينة متكاملة من مدينة مصر على الدائري وطريق السويس قرب مطار القاهرة.",
+      "where": "الدائري وطريق السويس – قريب من مصر الجديدة ومدينة نصر والمطار",
+      "intro": "تاج سيتي هو المشروع اللي دخلت بيه [مدينة مصر](/properties/developers/madinet-masr/) المجتمعات المتكاملة، وموقعه بين مصر الجديدة و[القاهرة الجديدة](/properties/new-cairo/). عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المراحل المتاحة",
+          "p": [
+            "Origami (استلام سنتين وتقسيط لحد 11 سنة)، وOrigami Golf، وÉtaje (شقق من 37 م² واستلام 4 سنين)، وفيلات Kinda المتشطبة بأسانسير واستلامها خلال سنة. وفيه نادي رياضي تابع لمدينة مصر جوه المشروع."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "تاج سيتي فين؟",
+          "a": "على الدائري وطريق السويس، دقايق من مصر الجديدة ومدينة نصر ومطار القاهرة."
+        },
+        {
+          "q": "فيه فيلات جاهزة في تاج سيتي؟",
+          "a": "فيلات Kinda استلامها خلال سنة ومتشطبة بالكامل حسب تقرير المتاح."
+        }
+      ],
+      "aliases": [
+        "تاج سيتي التجمع",
+        "Taj City New Cairo",
+        "أوريجامي",
+        "إيتاج"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Villas for Sale in Taj City, New Cairo",
+      "title": "Taj City Madinet Masr {year} – Homes for Sale",
+      "desc": "Apartments and villas in Taj City by Madinet Masr: Origami, Étaje and Kinda villas near the airport, {count} units from EGP {min}.",
+      "short": "Madinet Masr integrated city on the Ring Road and Suez Road near Cairo Airport.",
+      "where": "Ring Road and Suez Road, near Heliopolis and the airport",
+      "intro": "Taj City is [Madinet Masr](/en/properties/developers/madinet-masr/)’s integrated city between Heliopolis and [New Cairo](/en/properties/new-cairo/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "Phases",
+          "p": [
+            "Origami (2-year delivery, up to 11 years), Origami Golf, Étaje (from 37 sqm, 4-year delivery) and finished Kinda villas with elevators delivering within a year."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Taj City?",
+          "a": "On the Ring Road and Suez Road, minutes from Heliopolis and Cairo Airport."
+        }
+      ],
+      "aliases": [
+        "Taj City New Cairo",
+        "تاج سيتي"
+      ]
+    }
+  },
+  "gardens-capital-modon": {
+    "nameAr": "جاردنز العاصمة",
+    "nameEn": "Gardens Capital by Modon",
+    "developer": "modon-developments",
+    "match": "gardens capital|جاردنز العاصمة",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Property Finder – Gardens by Modon Developments",
+        "https://www.propertyfinder.eg/en/new-projects/modon-developments/gardens"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وتاون هاوس للبيع في جاردنز العاصمة – R8 العاصمة الإدارية",
+      "title": "جاردنز العاصمة R8 {year} – شقق بمقدم 5%",
+      "desc": "شقق وجي فيلا وتاون هاوس للبيع في جاردنز من مدن للتطوير العقاري في R8 العاصمة الإدارية، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "كمبوند مدن للتطوير العقاري على 23 فدان في R8 بالعاصمة الإدارية.",
+      "where": "R8 – على المحور المركزي والشرقي",
+      "size": "23 فدان (حسب المطور)",
+      "intro": "جاردنز من أرخص مداخل السكن في [العاصمة الإدارية](/properties/new-capital/) حاليًا، من [مدن للتطوير العقاري](/properties/developers/modon-developments/). عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "الموقع والمشروع",
+          "p": [
+            "حسب مدن، جاردنز على أعلى ربوة في R8 على المحور المركزي والشرقي المتصلين بمحور بن زايد، بإطلالة على البرج الأيقوني والنهر الأخضر. المشروع على 23 فدان، كل وحداته بفيو، وفيه كلوب هاوس وبحيرات وملاعب ومول تجاري وفندق بوتيك."
+          ]
+        },
+        {
+          "h": "الأسعار وأنظمة السداد",
+          "p": [
+            "أسعار البداية: غرفة 65 م² من 2.3 مليون، غرفتين 105 م² من 3.1 مليون، 3 غرف 145 م² من 3.9 مليون، جي فيلا دوبلكس 165 م² من 4.8 مليون، وتاون هاوس 220 م² من 10.9 مليون. الأنظمة: 5% + 5% على 8 سنين، أو 10% + 10% بعد 3 سنين على 10 سنين، أو نظام مؤجل، أو خصم 30% للكاش."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "جاردنز العاصمة في أنهي حي؟",
+          "a": "في R8 بالعاصمة الإدارية الجديدة."
+        },
+        {
+          "q": "جاردنز تبع مدن الإماراتية؟",
+          "a": "لا، جاردنز من مدن للتطوير العقاري (Modon Developments) المصرية، وهي شركة غير مدن القابضة اللي بتطور رأس الحكمة."
+        }
+      ],
+      "aliases": [
+        "جاردنز R8",
+        "Gardens New Capital",
+        "جاردنز مدن"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Townhouses for Sale in Gardens Capital, R8 New Capital",
+      "title": "Gardens Capital R8 {year} – 5% Down",
+      "desc": "Apartments, G-Villas and townhouses in Gardens by Modon Developments, R8 New Capital: {count} units from EGP {min}.",
+      "short": "23-acre Modon Developments compound in R8, New Capital.",
+      "where": "R8, on the Central and Eastern axes",
+      "intro": "Gardens is one of the most affordable entries into the [New Capital](/en/properties/new-capital/), by [Modon Developments](/en/properties/developers/modon-developments/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Gardens",
+          "p": [
+            "On the highest ground in R8 overlooking the Iconic Tower and the Green River, the 23-acre compound has a clubhouse, lakes, sports courts, a mall and a boutique hotel. Starting prices run from EGP 2.3M for a 65 sqm one-bedroom to EGP 10.9M for a 220 sqm townhouse."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Gardens by the UAE Modon?",
+          "a": "No. It is by Egypt’s Modon Developments, separate from Modon Holding."
+        }
+      ],
+      "aliases": [
+        "Gardens New Capital",
+        "جاردنز"
+      ]
+    }
+  },
+  "villagio-gray-modon": {
+    "nameAr": "فيلاجيو جراي",
+    "nameEn": "Villagio Gray by Modon",
+    "developer": "modon-developments",
+    "match": "villagio gray|فيلاجيو جراي",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Invest-Gate – Modon Developments and Bin Baz partner with Campbell Gray",
+        "https://invest-gate.me/?p=102298"
+      ]
+    ],
+    "ar": {
+      "h1": "تاون هاوس وشقق للبيع في فيلاجيو جراي – وصلة دهشور 6 أكتوبر",
+      "title": "فيلاجيو جراي أكتوبر {year} – تاون هاوس",
+      "desc": "تاون هاوس وتوين وشقق للبيع في فيلاجيو جراي من مدن للتطوير العقاري على وصلة دهشور بخدمات Campbell Gray، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "كمبوند فيلات من مدن على وصلة دهشور بخدمات فندقية من Campbell Gray.",
+      "where": "وصلة دهشور – 6 أكتوبر",
+      "size": "22 فدان (حسب المطور)",
+      "delivery": "بعد 3 سنين ونص",
+      "intro": "فيلاجيو جراي طرح [مدن للتطوير العقاري](/properties/developers/modon-developments/) في [6 أكتوبر](/properties/6th-of-october/)، والفكرة إن كل المشروع بخدمات فندقية. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "عن المشروع",
+          "p": [
+            "المشروع على 22 فدان، 85% منه فيلات و15% شقق (أرضي + 4)، بالشراكة مع Bin Baz، والخدمات والإدارة من Campbell Gray Hospitality. الإنشاءات بدأت في سبتمبر 2026 حسب المطور.",
+            "الفيلات أرضي + أول + روف كور آند شل: تاون هاوس 215 م² من 13.9 مليون وتوين 255 م² بـ 6 غرف من 17.9 مليون. والشقق نصف تشطيب من 4.9 مليون."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "فيلاجيو جراي فين؟",
+          "a": "مباشرة على وصلة دهشور في 6 أكتوبر."
+        },
+        {
+          "q": "مين بيدير الخدمات؟",
+          "a": "Campbell Gray Hospitality حسب مدن للتطوير العقاري."
+        }
+      ],
+      "aliases": [
+        "فيلاجيو جراي",
+        "Villagio Grey",
+        "فيلاجيو وصلة دهشور"
+      ]
+    },
+    "en": {
+      "h1": "Townhouses and Apartments for Sale in Villagio Gray, 6th of October",
+      "title": "Villagio Gray October {year} – Townhouses",
+      "desc": "Townhouses, twin houses and apartments in Villagio Gray by Modon Developments on Dahshur Link, serviced by Campbell Gray: {count} units from EGP {min}.",
+      "short": "Modon villa compound on Dahshur Link with Campbell Gray services.",
+      "where": "Waslet Dahshur, 6th of October",
+      "intro": "Villagio Gray is [Modon Developments](/en/properties/developers/modon-developments/)’ serviced community in [6th of October](/en/properties/6th-of-october/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Villagio Gray",
+          "p": [
+            "22 acres, 85% villas, developed with Bin Baz and serviced by Campbell Gray Hospitality. Core-and-shell townhouses of 215 sqm start at EGP 13.9M, 255 sqm twin houses at EGP 17.9M, and semi-finished apartments at EGP 4.9M."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Villagio Gray?",
+          "a": "Directly on Waslet Dahshur Road, 6th of October."
+        }
+      ],
+      "aliases": [
+        "Villagio Grey",
+        "فيلاجيو جراي"
+      ]
+    }
+  },
+  "golf-town-modon": {
+    "nameAr": "مدن جولف تاون",
+    "nameEn": "Modon Golf Town",
+    "developer": "modon-developments",
+    "match": "golf town|جولف تاون",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Invest-Gate – Modon launches Golf Town in Sixth Settlement",
+        "https://invest-gate.me/?p=78241"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وتاون هاوس للبيع في مدن جولف تاون – التجمع السادس",
+      "title": "مدن جولف تاون التجمع السادس {year} – شقق",
+      "desc": "استوديو وشقق وتاون هاوس بفيو جولف للبيع في مدن جولف تاون بالتجمع السادس، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "أول مجتمع سكني حوالين ملعب جولف في التجمع السادس من مدن.",
+      "where": "التجمع السادس – القاهرة الجديدة",
+      "size": "43 فدان (حسب المطور)",
+      "intro": "جولف تاون من [مدن للتطوير العقاري](/properties/developers/modon-developments/) هو أول مشروع سكني مبني حوالين ملعب جولف في التجمع السادس، ضمن [القاهرة الجديدة](/properties/new-cairo/). عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب مدن، المشروع على 43 فدان فيهم ملعب جولف 15 فدان، ومبني على 15% بمستويات مختلفة، وتصميم L35 Architecture. كل مبنى بمدخل دبل هايت وخدماته الخاصة من جيم وسبا وكوورك وحمام سباحة، وفيه فندق وكلوب هاوس بإدارة فندقية، وكل الوحدات بتطل على الجولف والمساحات الخضرا.",
+            "الوحدات: استوديو وشقق غرفة و2 و3 غرف ودوبلكس جاكوزي وتاون هاوس وتوين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "جولف تاون فين؟",
+          "a": "في التجمع السادس بالقاهرة الجديدة."
+        },
+        {
+          "q": "كل الوحدات فيو جولف؟",
+          "a": "حسب المطور كل الوحدات بتطل على الجولف والمساحات الخضرا."
+        }
+      ],
+      "aliases": [
+        "جولف تاون",
+        "Golf Town New Cairo",
+        "جولف تاون التجمع السادس"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Townhouses for Sale in Modon Golf Town, Sixth Settlement",
+      "title": "Modon Golf Town New Cairo {year} – Golf View",
+      "desc": "Golf-view studios, apartments and townhouses in Modon Golf Town, Sixth Settlement: {count} units from EGP {min}.",
+      "short": "First residential community around a golf course in the Sixth Settlement.",
+      "where": "Sixth Settlement, New Cairo",
+      "intro": "Golf Town by [Modon Developments](/en/properties/developers/modon-developments/) is built around a golf course in [New Cairo](/en/properties/new-cairo/)’s Sixth Settlement. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Golf Town",
+          "p": [
+            "43 acres including a 15-acre course, a 15% footprint, L35 Architecture design, a hotel and hotel-managed clubhouse, and buildings with their own gym, spa and co-working; every unit faces the golf course or greenery."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Golf Town?",
+          "a": "In the Sixth Settlement, New Cairo."
+        }
+      ],
+      "aliases": [
+        "Golf Town New Cairo",
+        "جولف تاون"
+      ]
+    }
+  },
+  "boutique-village-modon": {
+    "nameAr": "بوتيك فيلدج",
+    "nameEn": "Boutique Village by Modon",
+    "developer": "modon-developments",
+    "match": "boutique village|بوتيك فيلدج",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Zawya – Modon Developments targets 2027 handovers",
+        "https://www.zawya.com/en/projects/egypts-modon-developments-targets-2027-handovers-across-cairo-projects-480169"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق متشطبة ومكاتب للبيع في بوتيك فيلدج مدن – الجولدن سكوير",
+      "title": "بوتيك فيلدج التجمع الخامس {year} – شقق متشطبة",
+      "desc": "شقق متشطبة ومكاتب للبيع في بوتيك فيلدج 2 وبوتيك بيزنس فيلدج من مدن بالجولدن سكوير، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع مدن في قلب الجولدن سكوير، شقق متشطبة وجراج تحت الأرض.",
+      "where": "الجولدن سكوير – التجمع الخامس",
+      "delivery": "3 سنين للمرحلة التانية",
+      "intro": "بوتيك فيلدج من [مدن للتطوير العقاري](/properties/developers/modon-developments/) في الجولدن سكوير بـ[التجمع الخامس](/properties/new-cairo/)، والمرحلة التانية (BV II) بتتسلم متشطبة. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "المباني G+5 من تصميم DMA، وفيه جراج تحت الأرض وكلوب هاوس، والإنشاءات في المراحل الأولى متقدمة حسب المطور. المرحلة التانية شقق متشطبة بالكامل: غرفتين من 70 م² و3 غرف من 112 م²، واستلام بعد 3 سنين.",
+            "جنبه Boutique Business Village للمكاتب الإدارية المتشطبة من 50 م² والمحلات من 58 م²."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "بوتيك فيلدج فين؟",
+          "a": "في قلب الجولدن سكوير بالتجمع الخامس."
+        },
+        {
+          "q": "شقق بوتيك فيلدج 2 متشطبة؟",
+          "a": "أيوه، المرحلة الجديدة بتتسلم متشطبة بالكامل، وفيه عدد محدود نصف تشطيب."
+        }
+      ],
+      "aliases": [
+        "بوتيك فيلدج 2",
+        "BV II",
+        "Boutique Village New Cairo",
+        "بوتيك بيزنس فيلدج"
+      ]
+    },
+    "en": {
+      "h1": "Finished Apartments and Offices in Boutique Village, Golden Square",
+      "title": "Boutique Village New Cairo {year} – Finished Homes",
+      "desc": "Finished apartments and offices in Boutique Village 2 and Boutique Business Village by Modon, Golden Square: {count} units from EGP {min}.",
+      "short": "Modon project in the heart of Golden Square with finished homes and underground parking.",
+      "where": "Golden Square, Fifth Settlement",
+      "intro": "Boutique Village by [Modon Developments](/en/properties/developers/modon-developments/) sits in Golden Square, [New Cairo](/en/properties/new-cairo/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Boutique Village",
+          "p": [
+            "G+5 buildings designed by DMA with underground parking and a clubhouse. Phase II delivers fully finished 2 and 3-bedroom apartments in 3 years, and Boutique Business Village offers finished offices from 50 sqm."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Boutique Village?",
+          "a": "In the heart of Golden Square, Fifth Settlement."
+        }
+      ],
+      "aliases": [
+        "BV II",
+        "بوتيك فيلدج"
+      ]
+    }
+  },
+  "zomra-east": {
+    "nameAr": "زمرة إيست",
+    "nameEn": "Zomra East by Nations of Sky",
+    "developer": "nations-of-sky",
+    "match": "zomra|زمرة",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Zawya – Nations of Sky launches Zomra in the Fifth Settlement",
+        "https://www.zawya.com/en/press-release/companies-news/nations-of-sky-launches-zomra-in-the-fifth-settlement-r0xmg06b"
+      ]
+    ],
+    "ar": {
+      "h1": "فيلات وشقق متشطبة للبيع في زمرة إيست – التجمع الخامس",
+      "title": "زمرة إيست التجمع {year} – فيلات وشقق متشطبة",
+      "desc": "شقق وسكاي فيلا ويارد فيلا وتاون وفيلات متشطبة للبيع في زمرة إيست من نيشنز أوف سكاي على التسعين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "كمبوند فيلات من نيشنز أوف سكاي على 370 فدان في الجولدن سكوير، كل وحداته متشطبة.",
+      "where": "الجولدن سكوير – مباشرة على شارع التسعين",
+      "size": "370 فدان (حسب المطور)",
+      "delivery": "بعد 3 سنين",
+      "intro": "زمرة إيست هو المشروع الأكبر لـ [نيشنز أوف سكاي](/properties/developers/nations-of-sky/) في [التجمع الخامس](/properties/new-cairo/)، وأغلبه فيلات وكلها متشطبة. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع والخدمات",
+          "p": [
+            "حسب المطور، زمرة إيست على أكتر من 370 فدان، 90% منه فيلات والباقي سكاي فيلا ودوبلكس وشقق. فيه 5 بوابات و2 كلوب هاوس و7 مناطق Lifestyle Pods فيها حمامات سباحة وملاعب بادل وأطفال، وجيم ونادي رياضي ومسجد ومنطقة تجارية، والإدارة من EDEN Facility Management.",
+            "الاستشاريين زي SWA وDMA وACE Moharram Bakhoum، والمقاولين زي Redcon وSIAC وConcord."
+          ]
+        },
+        {
+          "h": "نظام السداد",
+          "p": [
+            "آخر عرض: مقدم 2.5% + 5% بعد 6 شهور + 5% عند الاستلام، والباقي على 10 سنين، والاستلام بعد 3 سنين، والصيانة 8%."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "زمرة إيست فين؟",
+          "a": "في الجولدن سكوير بالتجمع الخامس مباشرة على شارع التسعين."
+        },
+        {
+          "q": "وحدات زمرة متشطبة؟",
+          "a": "أيوه، كل الوحدات متشطبة بالكامل حسب نيشنز أوف سكاي."
+        },
+        {
+          "q": "إيه هي اليارد فيلا؟",
+          "a": "فيلا 180 م² على أرض متوسطها 220–290 م² وكل فيلا ليها يارد خاص، 3 غرف وغرفة مربية."
+        }
+      ],
+      "aliases": [
+        "زمرة التجمع",
+        "Zomra East",
+        "زمره ايست",
+        "كمبوند زمرة"
+      ]
+    },
+    "en": {
+      "h1": "Finished Villas and Apartments for Sale in Zomra East, New Cairo",
+      "title": "Zomra East New Cairo {year} – Finished Homes",
+      "desc": "Finished apartments, Sky Villas, Yard Villas, townhouses and villas in Zomra East by Nations of Sky on 90th Street: {count} units from EGP {min}.",
+      "short": "370-acre Nations of Sky villa community in Golden Square, all units finished.",
+      "where": "Golden Square, directly on 90th Street",
+      "intro": "Zomra East is [Nations of Sky](/en/properties/developers/nations-of-sky/)’ largest project in [New Cairo](/en/properties/new-cairo/), mostly villas and all finished. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Zomra East",
+          "p": [
+            "Over 370 acres, about 90% villas, with 5 gates, 2 clubhouses, 7 lifestyle pods, a sports club, mosque and commercial area, managed by EDEN Facility Management. The latest plan is 2.5% down, 5% after 6 months, 5% on delivery and 10 years, with delivery in 3 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are Zomra East units finished?",
+          "a": "Yes, all units are fully finished."
+        }
+      ],
+      "aliases": [
+        "Zomra",
+        "زمرة إيست"
+      ]
+    }
+  },
+  "perla-nations-of-sky": {
+    "nameAr": "بيرلا",
+    "nameEn": "PERLA by Nations of Sky",
+    "developer": "nations-of-sky",
+    "match": "perla|بيرلا",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Zawya – Nations of Sky launches PERLA",
+        "https://www.zawya.com/en/press-release/government-news/nations-of-sky-launches-perla-404055"
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات وفيلات للبيع في بيرلا نيشنز أوف سكاي – الساحل الشمالي",
+      "title": "بيرلا الساحل الشمالي {year} – شاليهات وفيلات",
+      "desc": "شاليهات وفيلات على اللاجون للبيع في بيرلا من نيشنز أوف سكاي عند الكيلو 173، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "منتجع نيشنز أوف سكاي عند الكيلو 173 بالضبعة، كل وحداته فيو بحر أو لاجون.",
+      "where": "الكيلو 173 – الضبعة",
+      "size": "325 فدان (حسب المطور)",
+      "delivery": "بعد 4 سنين",
+      "intro": "بيرلا هو أول مشروع ساحلي لـ [نيشنز أوف سكاي](/properties/developers/nations-of-sky/) على [الساحل الشمالي](/properties/north-coast/)، وفكرته إن كل الوحدات على البحر أو اللاجون. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "الموقع والمشروع",
+          "p": [
+            "حسب المطور، بيرلا عند الكيلو 173 في الضبعة، حوالي 25 دقيقة من العلمين و20 دقيقة من سيدي عبد الرحمن ورأس الحكمة. المشروع على 325 فدان بنسبة بناء 12% وواجهة 830 متر، وفيه لاجونات للعوم و4 كلوب هاوس وفندق بإدارة براند ضيافة عالمي، و80% من الوحدات فيلات.",
+            "الوحدات: جونيور شاليه وشاليه بريميوم 120 م² وبنتهاوس 150 م²، ولاجون هاوس 175 م²، وبيرلا فيلا 210 م²، وفيلات بانوراما وبافيليون وبرايم لحد 575 م²."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "بيرلا في أنهي كيلو؟",
+          "a": "عند الكيلو 173 في الضبعة."
+        },
+        {
+          "q": "بيرلا تبع مين؟",
+          "a": "تبع نيشنز أوف سكاي، الذراع العقاري لجهاز مستقبل مصر للتنمية المستدامة حسب بيان المطور."
+        }
+      ],
+      "aliases": [
+        "بيرلا الساحل",
+        "PERLA North Coast",
+        "بيرلا الضبعة"
+      ]
+    },
+    "en": {
+      "h1": "Chalets and Villas for Sale in PERLA by Nations of Sky, North Coast",
+      "title": "PERLA North Coast {year} – Chalets and Villas",
+      "desc": "Lagoon chalets and villas in PERLA by Nations of Sky at km 173, North Coast: {count} units from EGP {min}.",
+      "short": "Nations of Sky resort at km 173, El Dabaa, with every unit on the sea or a lagoon.",
+      "where": "Km 173, El Dabaa",
+      "intro": "PERLA is [Nations of Sky](/en/properties/developers/nations-of-sky/)’ coastal project on the [North Coast](/en/properties/north-coast/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About PERLA",
+          "p": [
+            "325 acres at km 173 with a 12% footprint, an 830 m beach, swimmable lagoons, 4 clubhouses and an internationally branded hotel. Units range from junior chalets to 575 sqm prime villas, on 5% + 5% down and up to 10 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is PERLA?",
+          "a": "At km 173 in El Dabaa on the North Coast."
+        }
+      ],
+      "aliases": [
+        "PERLA",
+        "بيرلا"
+      ]
+    }
+  },
+  "orb-nations-of-sky": {
+    "nameAr": "أورب",
+    "nameEn": "ORB by Nations of Sky",
+    "developer": "nations-of-sky",
+    "match": "\\borb\\b|أورب",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Arab Finance – Nations of Sky launches ORB in West Cairo",
+        "https://arabfinance.com/en/news/newdetails/48620"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق متشطبة للبيع في أورب نيشنز أوف سكاي – الشيخ زايد",
+      "title": "أورب الشيخ زايد {year} – شقق متشطبة",
+      "desc": "شقق غرفتين و3 غرف متشطبة استلام سنتين في أورب من نيشنز أوف سكاي على محور جمال عبد الناصر، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع متعدد الاستخدامات من نيشنز أوف سكاي جنب مول العرب في الشيخ زايد.",
+      "where": "محور جمال عبد الناصر – جنب مول العرب",
+      "size": "15 فدان (حسب المطور)",
+      "delivery": "خلال سنتين",
+      "intro": "أورب هو أول مشروع لـ [نيشنز أوف سكاي](/properties/developers/nations-of-sky/) في قلب [الشيخ زايد](/properties/sheikh-zayed/)، واتطرح بعد ما الإنشاءات عدّت 50%. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب المطور، أورب على 15 فدان فيها برجين G+25 و7 مباني سكنية (G+7 لـ G+9)، بيجمع سكني وفندقي وإداري وتجاري. الشقق غرفة وغرفتين و3 غرف ولوفت، متشطبة بالكامل واستلام خلال سنتين.",
+            "الموقع على محور جمال عبد الناصر جنب مول العرب وأبراج AION، ودقايق من محور 26 يوليو ومستشفى دار الفؤاد وجامعة MUST."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "أورب فين؟",
+          "a": "على محور جمال عبد الناصر جنب مول العرب في الشيخ زايد."
+        },
+        {
+          "q": "استلام أورب امتى؟",
+          "a": "خلال سنتين حسب المطور، والوحدات متشطبة بالكامل."
+        }
+      ],
+      "aliases": [
+        "أورب زايد",
+        "ORB Sheikh Zayed",
+        "اورب نيشنز"
+      ]
+    },
+    "en": {
+      "h1": "Finished Apartments for Sale in ORB by Nations of Sky, Sheikh Zayed",
+      "title": "ORB Sheikh Zayed {year} – Finished Apartments",
+      "desc": "Finished 2 and 3-bedroom apartments with 2-year delivery in ORB by Nations of Sky on Gamal Abdel Nasser Axis: {count} units from EGP {min}.",
+      "short": "Nations of Sky mixed-use project next to Mall of Arabia, Sheikh Zayed.",
+      "where": "Gamal Abdel Nasser Axis, next to Mall of Arabia",
+      "intro": "ORB is [Nations of Sky](/en/properties/developers/nations-of-sky/)’ mixed-use project in [Sheikh Zayed](/en/properties/sheikh-zayed/), launched after construction passed 50%. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About ORB",
+          "p": [
+            "15 acres with two G+25 towers and seven residential buildings mixing homes, hospitality, offices and retail; finished apartments deliver within 2 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is ORB?",
+          "a": "On Gamal Abdel Nasser Axis next to Mall of Arabia."
+        }
+      ],
+      "aliases": [
+        "ORB",
+        "أورب"
+      ]
+    }
+  },
+  "telal-east": {
+    "nameAr": "تلال إيست",
+    "nameEn": "Telal East by PRE Group",
+    "developer": "pre-group",
+    "match": "telal east|تلال إيست",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – Telal East by PRE Group",
+        "https://www.nawy.com/compound/939-telal-east"
+      ]
+    ],
+    "ar": {
+      "h1": "تاون هاوس وشقق متشطبة وفيلات للبيع في تلال إيست – القاهرة الجديدة",
+      "title": "تلال إيست القاهرة الجديدة {year} – أسعار",
+      "desc": "تاون هاوس وشقق متشطبة بالتكييفات وفيلات للبيع في تلال إيست من PRE Group (رؤية)، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع PRE Group (رؤية) في القاهرة الجديدة بمراحل Privé وSelection.",
+      "where": "بين القاهرة الجديدة والعاصمة – قريب من الدائري الأوسطي والتسعين الشمالي",
+      "intro": "تلال إيست من مشروعات [PRE Group (رؤية)](/properties/developers/pre-group/) في [القاهرة الجديدة](/properties/new-cairo/)، وفيه مرحلة Privé للفيلات ومرحلة Selection للشقق المتشطبة. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "Privé وSelection",
+          "p": [
+            "Privé: تاون هاوس متشطب بالتكييفات (ميدل 234 م² وكورنر 247 م²)، وفيلات مستقلة كور آند شل من Stonecrest 270 م² لحد Grand Signature 521 م². Selection: شقق متشطبة بالتكييفات غرفتين و3 غرف، وطرح جديد استلام 3 سنين.",
+            "أنظمة السداد مقدم 5% وتقسيط 10 سنين، ومتاح لحد 12 سنة."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "تلال إيست تبع مين؟",
+          "a": "تبع PRE Group، المجموعة اللي بتضم رؤية للتطوير العقاري."
+        },
+        {
+          "q": "فيه شقق متشطبة في تلال إيست؟",
+          "a": "أيوه، مرحلة Selection متشطبة بالكامل بالتكييفات."
+        }
+      ],
+      "aliases": [
+        "تلال التجمع",
+        "Telal New Cairo",
+        "تلال بريفيه",
+        "Telal Selection"
+      ]
+    },
+    "en": {
+      "h1": "Townhouses, Finished Apartments and Villas in Telal East, New Cairo",
+      "title": "Telal East New Cairo {year} – Prices",
+      "desc": "Townhouses, finished apartments with ACs and villas in Telal East by PRE Group (Roya): {count} units from EGP {min}.",
+      "short": "PRE Group (Roya) community in New Cairo with Privé and Selection phases.",
+      "where": "Between New Cairo and the New Capital",
+      "intro": "Telal East is a [PRE Group](/en/properties/developers/pre-group/) community in [New Cairo](/en/properties/new-cairo/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Telal East",
+          "p": [
+            "Privé offers finished townhouses and core-and-shell standalones from 270 to 521 sqm; Selection offers finished apartments with ACs. Plans start at 5% down over 10 years, up to 12 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who develops Telal East?",
+          "a": "PRE Group, which includes Roya Developments."
+        }
+      ],
+      "aliases": [
+        "Telal New Cairo",
+        "تلال إيست"
+      ]
+    }
+  },
+  "ivoire-east": {
+    "nameAr": "آيفوري إيست",
+    "nameEn": "Ivoire East by PRE Group",
+    "developer": "pre-group",
+    "match": "ivoire|آيفوري|collage|كولاج",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Zawya (عربي) – PRE Group تطلق Collage داخل Ivoire East",
+        "https://www.zawya.com/ar/بيانا-صحفية/أخبار-الشركات/pre-group-تطلق-مرحلة-جديدة-من-الشقق-الفندقية-collage-داخل-مشروع-ivoire-east-بالقاهرة-الجديدة-1460401"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق فندقية وتاون هاوس ودوبلكس للبيع في آيفوري إيست – التجمع الخامس",
+      "title": "آيفوري إيست التجمع {year} – كولاج وتاون هاوس",
+      "desc": "شقق فندقية في كولاج وتاون هاوس ودوبلكس للبيع في آيفوري إيست من PRE Group على التسعين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع PRE Group على التسعين، وفيه كولاج للشقق الفندقية بإدارة Lemon Spaces.",
+      "where": "مباشرة على شارع التسعين – التجمع الخامس",
+      "intro": "آيفوري إيست من [PRE Group](/properties/developers/pre-group/) في [التجمع الخامس](/properties/new-cairo/)، وأحدث مراحله كولاج للشقق الفندقية. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "كولاج: الشقق الفندقية",
+          "p": [
+            "PRE Group أطلقت كولاج جوه آيفوري إيست بالشراكة مع Lemon Spaces للضيافة والإدارة. المباني G+6 في 8 كلاسترات، الوحدات سمارت هوم متشطبة بالتكييفات، وجراج تحت الأرض (مكان للشقة ومكانين للدوبلكس)، ومسطحات مائية، والاستلام بعد 4 سنين."
+          ]
+        },
+        {
+          "h": "الفيلات والدوبلكس",
+          "p": [
+            "جنب كولاج فيه مراحل استلام سنتين: تاون هاوس كورنر 266 م²، وسينيور فيلا 312 م²، وإكزكيوتيف فيلا 382 م²، وجاردن دوبلكس ولوفت وبنتهاوس من 225 م²، بمقدم 5% وتقسيط 10 سنين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "آيفوري إيست فين؟",
+          "a": "مباشرة على شارع التسعين في التجمع الخامس."
+        },
+        {
+          "q": "مين بيدير كولاج؟",
+          "a": "Lemon Spaces للضيافة والإدارة الفندقية، حسب PRE Group."
+        }
+      ],
+      "aliases": [
+        "ايفوري ايست",
+        "Ivoire East",
+        "كولاج التجمع",
+        "Collage Ivoire"
+      ]
+    },
+    "en": {
+      "h1": "Serviced Apartments, Townhouses and Duplexes in Ivoire East, New Cairo",
+      "title": "Ivoire East New Cairo {year} – Collage and Villas",
+      "desc": "Collage serviced apartments, townhouses and duplexes in Ivoire East by PRE Group on 90th Street: {count} units from EGP {min}.",
+      "short": "PRE Group project on 90th Street with Collage serviced apartments run by Lemon Spaces.",
+      "where": "Directly on 90th Street, Fifth Settlement",
+      "intro": "Ivoire East is a [PRE Group](/en/properties/developers/pre-group/) project in [New Cairo](/en/properties/new-cairo/); its newest phase, Collage, offers serviced apartments. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Ivoire East",
+          "p": [
+            "Collage, run by Lemon Spaces, has G+6 smart-home buildings finished with ACs, underground parking and water features, delivering in 4 years. Alongside it, 2-year delivery townhouses, villas, garden duplexes, lofts and penthouses are on 5% down over 10 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who runs Collage?",
+          "a": "Lemon Spaces, per PRE Group."
+        }
+      ],
+      "aliases": [
+        "Ivoire East",
+        "آيفوري إيست"
+      ]
+    }
   }
 }

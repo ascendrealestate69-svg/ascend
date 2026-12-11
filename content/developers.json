@@ -1187,27 +1187,44 @@
       [
         "Nawy – Jirian by Nations of Sky",
         "https://nawy.com/compound/1771-jirian-nations-of-sky"
+      ],
+      [
+        "Zawya – Nations of Sky launches Zomra in the Fifth Settlement",
+        "https://www.zawya.com/en/press-release/companies-news/nations-of-sky-launches-zomra-in-the-fifth-settlement-r0xmg06b"
+      ],
+      [
+        "Zawya – Nations of Sky launches PERLA",
+        "https://www.zawya.com/en/press-release/government-news/nations-of-sky-launches-perla-404055"
+      ],
+      [
+        "Arab Finance – Nations of Sky launches ORB in West Cairo",
+        "https://arabfinance.com/en/news/newdetails/48620"
       ]
     ],
     "ar": {
-      "h1": "نيشنز أوف سكاي – شريك مدينة جريان في الشيخ زايد الجديدة",
-      "title": "نيشنز أوف سكاي للتطوير العقاري {year} – مشروع جريان",
-      "desc": "مين هي نيشنز أوف سكاي للتطوير العقاري ودورها في مدينة جريان مع ماونتن فيو وبالم هيلز، و{count} وحدة في جريان متاحة عندنا تبدأ من {min} جنيه.",
-      "short": "شركة تطوير مصرية، شريك ماونتن فيو وبالم هيلز في مدينة جريان بالشيخ زايد الجديدة.",
-      "parent": "شركة مصرية خاصة",
+      "h1": "نيشنز أوف سكاي – زمرة إيست وبيرلا وأورب وجريان",
+      "title": "نيشنز أوف سكاي {year} – زمرة إيست وبيرلا وأورب",
+      "desc": "مين هي نيشنز أوف سكاي ومشروعاتها: زمرة إيست في التجمع، بيرلا في الساحل، أورب في زايد، وجريان، و{count} وحدة متاحة تبدأ من {min} جنيه.",
+      "short": "الذراع العقاري لجهاز مستقبل مصر، صاحبة زمرة إيست وبيرلا وأورب وشريك في جريان.",
+      "parent": "جهاز مستقبل مصر للتنمية المستدامة (حسب بيانات المطور)",
       "aliases": [
         "نيشنز اوف سكاي",
         "نيشن اوف سكاي",
         "شركة نيشنز أوف سكاي",
         "Nations of Sky"
       ],
-      "intro": "نيشنز أوف سكاي اسم بقى الناس بتدور عليه من ساعة الإعلان عن مدينة [جريان](/properties/jirian-palm-hills/) في [الشيخ زايد الجديدة](/properties/sheikh-zayed/)، لأنها الشريك التالت مع [ماونتن فيو](/properties/developers/mountain-view/) و[بالم هيلز](/properties/developers/palm-hills/). هنا هتعرف دورها في المشروع، وتحت كل وحدات جريان المتاحة عندنا ({count} وحدة) بأسعار تبدأ من {min} جنيه.",
+      "intro": "نيشنز أوف سكاي بقت من أنشط المطورين في السوق: عندها [زمرة إيست](/properties/zomra-east/) في [التجمع الخامس](/properties/new-cairo/)، و[بيرلا](/properties/perla-nations-of-sky/) على [الساحل الشمالي](/properties/north-coast/)، و[أورب](/properties/orb-nations-of-sky/) في [الشيخ زايد](/properties/sheikh-zayed/)، غير شراكتها في مدينة [جريان](/properties/jirian-palm-hills/). عندنا {count} وحدة متاحة تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "مين هي نيشنز أوف سكاي؟",
           "p": [
-            "نيشنز أوف سكاي شركة تطوير عقاري مصرية خاصة، واسمها اتعرف في السوق من خلال شراكتها في مدينة جريان. في يونيو 2025 وقّعت الشركة مع بالم هيلز وماونتن فيو عقد شراكة وتطوير لمشروع جريان مع الدولة ممثلة في جهاز مستقبل مصر للتنمية المستدامة، حسب بيان مجلس الوزراء اللي نشرته Enterprise.",
-            "يعني نيشنز أوف سكاي مش بتشتغل لوحدها في المشروع ده، لكن جزء من تحالف فيه اتنين من أكبر المطورين في مصر، وده بيدي المشروع ثقل في التنفيذ والتسويق."
+            "حسب بيانات الشركة اللي نشرتها Zawya، نيشنز أوف سكاي هي الذراع العقاري لجهاز مستقبل مصر للتنمية المستدامة، ومحفظتها فيها مشروعات في شرق وغرب القاهرة والساحل الشمالي. والشركة بتقول إنها بتبدأ الإنشاءات قبل الطرح وبتسلم الوحدات متشطبة بالكامل."
+          ]
+        },
+        {
+          "h": "مشروعات نيشنز أوف سكاي",
+          "p": [
+            "[زمرة إيست](/properties/zomra-east/): كمبوند فيلات على أكتر من 370 فدان في الجولدن سكوير على التسعين، كل وحداته متشطبة. [بيرلا](/properties/perla-nations-of-sky/): منتجع على 325 فدان عند الكيلو 173 بالساحل كل وحداته على البحر أو اللاجون. [أورب](/properties/orb-nations-of-sky/): مشروع متعدد الاستخدامات على 15 فدان على محور جمال عبد الناصر في الشيخ زايد."
           ]
         },
         {
@@ -1227,11 +1244,11 @@
       "faq": [
         {
           "q": "نيشنز أوف سكاي تبع مين؟",
-          "a": "نيشنز أوف سكاي شركة تطوير عقاري مصرية خاصة، وشريك ماونتن فيو وبالم هيلز في مدينة جريان."
+          "a": "حسب بيانات المطور، هي الذراع العقاري لجهاز مستقبل مصر للتنمية المستدامة."
         },
         {
           "q": "إيه مشروعات نيشنز أوف سكاي؟",
-          "a": "أشهر مشروعاتها مدينة جريان في الشيخ زايد الجديدة على محور الشيخ زايد، بالشراكة مع ماونتن فيو وبالم هيلز."
+          "a": "زمرة إيست في التجمع الخامس، وبيرلا في الساحل الشمالي، وأورب في الشيخ زايد، وشراكتها في مدينة جريان."
         },
         {
           "q": "جريان فيها كام وحدة؟",
@@ -1240,18 +1257,24 @@
       ]
     },
     "en": {
-      "h1": "Nations of Sky – Partner Developer of Jirian, New Sheikh Zayed",
-      "title": "Nations of Sky Developments {year} – Jirian Project",
-      "desc": "Who Nations of Sky is and its role in the Jirian city with Mountain View and Palm Hills, plus {count} Jirian units for sale from EGP {min}.",
-      "short": "Egyptian developer partnering with Mountain View and Palm Hills on the Jirian city in New Sheikh Zayed.",
-      "parent": "Private Egyptian company",
+      "h1": "Nations of Sky – Zomra East, PERLA, ORB and Jirian",
+      "title": "Nations of Sky {year} – Zomra East, PERLA and ORB",
+      "desc": "Who Nations of Sky is and its projects: Zomra East in New Cairo, PERLA on the North Coast, ORB in Sheikh Zayed and Jirian, with {count} units from EGP {min}.",
+      "short": "Real estate arm of the Future of Egypt agency, behind Zomra East, PERLA and ORB and a partner in Jirian.",
+      "parent": "Future of Egypt Authority for Sustainable Development (per the developer)",
       "aliases": [
         "Nations of Sky Developments",
         "Sky Nations",
         "نيشنز أوف سكاي"
       ],
-      "intro": "Nations of Sky has drawn searches since the launch of [Jirian](/en/properties/jirian-palm-hills/) in [New Sheikh Zayed](/en/properties/sheikh-zayed/), where it is the third partner alongside [Mountain View](/en/properties/developers/mountain-view/) and [Palm Hills](/en/properties/developers/palm-hills/). Below is its role in the project and the {count} Jirian units we list from EGP {min}.",
+      "intro": "Nations of Sky has become one of the market’s most active developers, with [Zomra East](/en/properties/zomra-east/) in New Cairo, [PERLA](/en/properties/perla-nations-of-sky/) on the North Coast, [ORB](/en/properties/orb-nations-of-sky/) in Sheikh Zayed and a partnership in [Jirian](/en/properties/jirian-palm-hills/). We list {count} units from EGP {min}.",
       "sections": [
+        {
+          "h": "Projects",
+          "p": [
+            "Per its press releases on Zawya, Nations of Sky is the real estate arm of the Future of Egypt Authority for Sustainable Development. Zomra East covers over 370 acres in Golden Square, PERLA 325 acres at km 173, and ORB 15 acres on Gamal Abdel Nasser Axis; the company says it builds before launching and delivers finished units."
+          ]
+        },
         {
           "h": "About Nations of Sky and Jirian",
           "p": [
@@ -1262,9 +1285,660 @@
       ],
       "faq": [
         {
+          "q": "What are Nations of Sky’s projects?",
+          "a": "Zomra East, PERLA, ORB and a partnership in Jirian."
+        },
+        {
           "q": "What is Nations of Sky known for?",
           "a": "It is the partner of Mountain View and Palm Hills in the Jirian city in New Sheikh Zayed."
         }
+      ]
+    }
+  },
+  "dorra-developments": {
+    "nameAr": "درة للتطوير العقاري",
+    "nameEn": "Dorra Developments",
+    "foundingDate": "1994",
+    "sources": [
+      [
+        "Forbes Middle East – Dorra Developers (Top 50 Real Estate Developers in MENA)",
+        "https://www.forbesmiddleeast.com/lists/top-real-estate-developers-in-mena/dorra-developers/"
+      ],
+      [
+        "بروشور ذا أدرس إيست من درة",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "درة للتطوير العقاري – مشروعات وشقق وفيلات للبيع",
+      "title": "درة للتطوير العقاري {year} – مشروعات وأسعار",
+      "desc": "نبذة عن درة للتطوير العقاري ومجموعة درة، ومشروعات ذا أدرس إيست في التجمع ورانشيز في زايد الجديدة، و{count} وحدة متاحة تبدأ من {min} جنيه.",
+      "short": "ذراع التطوير في مجموعة درة، من أقدم مجموعات المقاولات والتطوير في مصر.",
+      "parent": "مجموعة درة (Dorra Group)",
+      "founded": "1994 (درة للتطوير العقاري)",
+      "hq": "القاهرة",
+      "intro": "درة اسم قديم في السوق المصري: المجموعة بدأت في المقاولات من أربعينيات القرن اللي فات، وذراعها العقاري درة للتطوير العقاري بيقدم مشروعات في شرق وغرب القاهرة. تحت هتلاقي وحدات درة المتاحة عندنا ({count} وحدة) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن درة",
+          "p": [
+            "حسب مواد الشركة، مجموعة درة شغالة في المقاولات والتطوير والسياحة من سنة 1943، ودرة للتطوير العقاري اتأسست سنة 1994 حسب Forbes Middle East اللي حطتها ضمن أكبر 50 مطور في المنطقة سنة 2021. وخبرة المقاولات دي بتبان في جودة التنفيذ والتشطيب."
+          ]
+        },
+        {
+          "h": "مشروعات درة",
+          "p": [
+            "[ذا أدرس إيست](/properties/address-east-dorra/) في [التجمع الخامس](/properties/new-cairo/): كمبوند بوتيك على 60 فدان شققه متشطبة واستلام فوري. وVillage West في الشيخ زايد على 125 فدان، و[رانشيز](/properties/ranches-dorra/) أحدث طرح في [الشيخ زايد الجديدة](/properties/sheikh-zayed/) بفيلات ونادي فروسية."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "درة للتطوير العقاري تبع مين؟",
+          "a": "تبع مجموعة درة، ودرة للتطوير العقاري هي ذراع التطوير العقاري فيها."
+        },
+        {
+          "q": "إيه أشهر مشروعات درة؟",
+          "a": "ذا أدرس إيست في التجمع الخامس، وVillage West في الشيخ زايد، ورانشيز في الشيخ زايد الجديدة."
+        }
+      ],
+      "aliases": [
+        "درة",
+        "مجموعة درة",
+        "Dorra Group",
+        "درة للتطوير"
+      ]
+    },
+    "en": {
+      "h1": "Dorra Developments – Projects and Homes for Sale",
+      "title": "Dorra Developments {year} – Projects and Prices",
+      "desc": "Profile of Dorra Developments and Dorra Group, with Address East in New Cairo and Ranches in New Zayed: {count} units from EGP {min}.",
+      "short": "Development arm of Dorra Group, one of Egypt’s oldest contracting and development groups.",
+      "parent": "Dorra Group",
+      "founded": "1994 (Dorra Developments)",
+      "hq": "Cairo",
+      "intro": "Dorra Group began in contracting decades ago; its development arm builds communities in East and West Cairo. We list {count} Dorra units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Dorra",
+          "p": [
+            "Dorra Group traces its work to 1943, and Forbes Middle East lists Dorra Developments, founded in 1994, among the top 50 MENA developers in 2021. Its projects include [Address East](/en/properties/address-east-dorra/) in New Cairo, Village West in Sheikh Zayed and [Ranches](/en/properties/ranches-dorra/) in New Zayed."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What are Dorra’s main projects?",
+          "a": "Address East in New Cairo, Village West in Sheikh Zayed and Ranches in New Zayed."
+        }
+      ],
+      "aliases": [
+        "Dorra Group",
+        "درة"
+      ]
+    }
+  },
+  "hassan-allam-properties": {
+    "nameAr": "حسن علام للعقارات",
+    "nameEn": "Hassan Allam Properties",
+    "parentEn": "Hassan Allam Holding",
+    "sources": [
+      [
+        "Nawy – The Valleys by Hassan Allam Properties",
+        "https://nawy.com/new-launches/43-the-valleys-by-hassan-allam-properties"
+      ],
+      [
+        "ملفات المتاح الرسمية من حسن علام للعقارات (فبراير 2026)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "حسن علام للعقارات – مشروعات وفيلات للبيع",
+      "title": "حسن علام للعقارات {year} – مشروعات وأسعار",
+      "desc": "نبذة عن حسن علام للعقارات ومشروعاتها في مستقبل سيتي والتجمع وأكتوبر والجونة، و{count} وحدة متاحة عندنا تبدأ من {min} جنيه.",
+      "short": "ذراع التطوير العقاري لمجموعة حسن علام القابضة، من أكبر شركات المقاولات في مصر.",
+      "parent": "حسن علام القابضة",
+      "hq": "القاهرة",
+      "intro": "حسن علام اسم معروف في المقاولات والبنية التحتية في مصر، وذراعها العقاري حسن علام للعقارات (HAP) بيطوّر مجتمعات سكنية في شرق وغرب القاهرة والجونة. عندنا {count} وحدة متاحة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "مشروعات حسن علام للعقارات",
+          "p": [
+            "حسب ملفات المتاح الرسمية من الشركة، مشروعاتها بتشمل Swan Lake Residences في [التجمع الخامس](/properties/new-cairo/)، وHAPTOWN وPark Central و[ذا فاليز](/properties/the-valleys-hassan-allam/) في [مستقبل سيتي](/properties/mostakbal-city/)، وSwan Lake West في 6 أكتوبر، وEncore وSwan Lake في الجونة.",
+            "في ديسمبر 2026 أعلنت الشركة عرض 0% مقدم بنظام سداد مؤجل على مشروعات مختارة منها ذا فاليز وPark Central وSwan Lake West وPhoenix."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "حسن علام للعقارات تبع مين؟",
+          "a": "تبع مجموعة حسن علام القابضة."
+        },
+        {
+          "q": "إيه أحدث مشروعات حسن علام في مستقبل سيتي؟",
+          "a": "ذا فاليز، مجتمع فيلات متشطبة استلام خلال سنتين."
+        }
+      ],
+      "aliases": [
+        "حسن علام",
+        "HAP",
+        "Hassan Allam"
+      ]
+    },
+    "en": {
+      "h1": "Hassan Allam Properties – Projects and Villas for Sale",
+      "title": "Hassan Allam Properties {year} – Projects",
+      "desc": "Profile of Hassan Allam Properties and its projects in Mostakbal City, New Cairo, 6th of October and El Gouna: {count} units from EGP {min}.",
+      "short": "Real estate arm of Hassan Allam Holding, one of Egypt’s largest contractors.",
+      "parent": "Hassan Allam Holding",
+      "hq": "Cairo",
+      "intro": "Hassan Allam Properties (HAP) is the development arm of the Hassan Allam group. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "Projects",
+          "p": [
+            "Swan Lake Residences in New Cairo; HAPTOWN, Park Central and [The Valleys](/en/properties/the-valleys-hassan-allam/) in Mostakbal City; Swan Lake West in 6th of October; Encore and Swan Lake in El Gouna. A 0% down offer was announced in December 2026 on selected projects."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who owns Hassan Allam Properties?",
+          "a": "Hassan Allam Holding."
+        }
+      ],
+      "aliases": [
+        "HAP",
+        "حسن علام"
+      ]
+    }
+  },
+  "lmd": {
+    "nameAr": "LMD للتطوير العقاري",
+    "nameEn": "LMD",
+    "foundingDate": "2007",
+    "website": "https://lmd.com.eg/",
+    "sources": [
+      [
+        "Zawya – LMD completes handover of Marina Living (established 2007)",
+        "https://www.zawya.com/en/press-release/lmd-completes-handover-of-marina-living-delivering-205-contemporary-homes-in-dubai-marina-423210"
+      ],
+      [
+        "Daily News Egypt – LMD unveils Being in New Zayed",
+        "https://www.dailynewsegypt.com/?p=831939"
+      ],
+      [
+        "Zawya – LMD launches Zoya Ghazala Bay",
+        "https://www.zawya.com/en/press-release/companies-news/lmd-launches-zoya-ghazala-bay-in-the-most-exclusive-location-of-ghazala-bay-north-coast-jyn2hqmd"
+      ]
+    ],
+    "ar": {
+      "h1": "LMD للتطوير العقاري – مشروعات ووحدات للبيع",
+      "title": "LMD للتطوير العقاري {year} – مشروعات وأسعار",
+      "desc": "نبذة عن LMD ومشروعاتها: وان ناينتي وستيت في التجمع، زويا في الساحل، ومايندست في زايد الجديدة، و{count} وحدة تبدأ من {min} جنيه.",
+      "short": "مطور اتأسس 2007 وعنده مشروعات في مصر والإمارات وإسبانيا واليونان.",
+      "founded": "2007",
+      "hq": "وان ناينتي – التسعين الجنوبي، التجمع الخامس",
+      "intro": "LMD من المطورين اللي بيجمعوا بين السكني والتجاري والساحلي، ومشروعاتها في [التجمع](/properties/new-cairo/) و[الساحل الشمالي](/properties/north-coast/) و[الشيخ زايد](/properties/sheikh-zayed/). عندنا {count} وحدة متاحة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن LMD",
+          "p": [
+            "حسب بيانات الشركة اللي نشرتها Zawya، LMD اتأسست سنة 2007 وبتطور مشروعات سكنية وتجارية ومتعددة الاستخدامات وفندقية في مصر والإمارات وإسبانيا واليونان. ومؤسسها ورئيسها التنفيذي عمرو سلطان حسب Daily News Egypt."
+          ]
+        },
+        {
+          "h": "مشروعات LMD في مصر",
+          "p": [
+            "[وان ناينتي](/properties/one-ninety-lmd/) على الدائري والتسعين، و[ستيت](/properties/steight-lmd/) قدام الرحاب بمنطقة THERE، و3Sixty في الجولدن سكوير، و[زويا غزالة باي](/properties/zoya-ghazala-bay/) في الساحل، ومشروع Being في الشيخ زايد الجديدة اللي جواه [مايندست](/properties/mindset-lmd/) بالشراكة مع LA7."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "LMD يعني إيه؟",
+          "a": "LMD شركة تطوير عقاري اتأسست 2007، ومشروعاتها في مصر والإمارات وإسبانيا واليونان."
+        },
+        {
+          "q": "إيه مشروعات LMD في الساحل؟",
+          "a": "زويا غزالة باي في خليج غزالة عند الكيلو 142."
+        }
+      ],
+      "aliases": [
+        "ال ام دي",
+        "لاندمارك صبور",
+        "Landmark Sabbour",
+        "LMD Egypt"
+      ]
+    },
+    "en": {
+      "h1": "LMD – Projects and Units for Sale in Egypt",
+      "title": "LMD Developments {year} – Projects and Prices",
+      "desc": "Profile of LMD and its projects: One Ninety and Stei8ht in New Cairo, Zoya on the North Coast and Mindset in New Zayed, {count} units from EGP {min}.",
+      "short": "Developer founded in 2007 with projects in Egypt, the UAE, Spain and Greece.",
+      "founded": "2007",
+      "hq": "One Ninety, South 90th Street, New Cairo",
+      "intro": "LMD builds residential, commercial and coastal projects across [New Cairo](/en/properties/new-cairo/), the [North Coast](/en/properties/north-coast/) and [Sheikh Zayed](/en/properties/sheikh-zayed/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About LMD",
+          "p": [
+            "Founded in 2007 and led by founder and CEO Amr Sultan, LMD develops in Egypt, the UAE, Spain and Greece. Its Egyptian projects include One Ninety, Stei8ht with the THERE district, 3Sixty, Zoya Ghazala Bay and Being in New Zayed, home to Mindset with LA7."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "When was LMD founded?",
+          "a": "In 2007."
+        }
+      ],
+      "aliases": [
+        "Landmark Sabbour",
+        "LMD Egypt"
+      ]
+    }
+  },
+  "marseilia-group": {
+    "nameAr": "مرسيليا جروب",
+    "nameEn": "Marseilia Group",
+    "sources": [
+      [
+        "Property Finder – Marseilia Beach 5 by Marseilia Group",
+        "https://propertyfinder.eg/en/new-projects/marseilia-group/marseilia-beach-5"
+      ],
+      [
+        "رسائل فريق مبيعات مرسيليا (2026)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "مرسيليا جروب – قرى الساحل الشمالي ووحدات للبيع",
+      "title": "مرسيليا جروب {year} – مرسيليا بيتش 5 وأسعار",
+      "desc": "نبذة عن مرسيليا جروب وقرى مرسيليا بيتش على الساحل، ومرسيليا بيتش 5 في رأس الحكمة، و{count} وحدة تبدأ من {min} جنيه.",
+      "short": "مطور معروف بقرى مرسيليا بيتش على الساحل الشمالي، وأحدثها مرسيليا بيتش 5 في رأس الحكمة.",
+      "hq": "القاهرة",
+      "intro": "مرسيليا اسم مرتبط عند ناس كتير بالساحل الشمالي من خلال سلسلة قرى مرسيليا بيتش. في 2026 احتفلت الشركة بمرور 25 سنة على المجموعة بعروض خاصة. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "مشروعات مرسيليا",
+          "p": [
+            "أشهر مشروعاتها قرى مرسيليا بيتش على [الساحل الشمالي](/properties/north-coast/)، وأحدثها [مرسيليا بيتش 5](/properties/marseilia-beach-5/) عند الكيلو 210 في رأس الحكمة، وكمان مرسيليا لاند في العلمين وGolden Yard في العاصمة الإدارية.",
+            "مرسيليا بتشتهر بمقدمات صغيرة جدًا وتقسيط طويل، وفي مرسيليا بيتش 5 المقدم بيبدأ من 250 ألف للشاليه وتقسيط لحد 12 سنة."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "إيه أحدث مشروع لمرسيليا؟",
+          "a": "مرسيليا بيتش 5 في رأس الحكمة عند الكيلو 210."
+        },
+        {
+          "q": "وحدات مرسيليا متشطبة؟",
+          "a": "في مرسيليا بيتش 5 كل الوحدات متشطبة بالكامل حسب المطور."
+        }
+      ],
+      "aliases": [
+        "مرسيليا",
+        "مارسيليا",
+        "Marseilia"
+      ]
+    },
+    "en": {
+      "h1": "Marseilia Group – North Coast Resorts and Units for Sale",
+      "title": "Marseilia Group {year} – Marseilia Beach 5",
+      "desc": "Profile of Marseilia Group and its Marseilia Beach resorts, including Marseilia Beach 5 in Ras El Hekma: {count} units from EGP {min}.",
+      "short": "Developer behind the Marseilia Beach resorts on the North Coast.",
+      "hq": "Cairo",
+      "intro": "Marseilia is known for its Marseilia Beach resorts on the [North Coast](/en/properties/north-coast/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "Projects",
+          "p": [
+            "The Marseilia Beach series, the newest being [Marseilia Beach 5](/en/properties/marseilia-beach-5/) at km 210 in Ras El Hekma, plus Marseilia Land in El Alamein and Golden Yard in the New Capital. Marseilia Beach 5 takes from EGP 250K down with up to 12 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is Marseilia’s newest project?",
+          "a": "Marseilia Beach 5 in Ras El Hekma."
+        }
+      ],
+      "aliases": [
+        "Marseilia",
+        "مرسيليا"
+      ]
+    }
+  },
+  "mercon-developments": {
+    "nameAr": "ميركون للتطوير العقاري",
+    "nameEn": "Mercon Developments",
+    "sources": [
+      [
+        "Daily News Egypt – Mercon introduces Nurai with EGP 10bn investment",
+        "https://www.dailynewsegypt.com/?p=813898"
+      ],
+      [
+        "Zawya – Mercon unveils Nurai on 16 acres",
+        "https://www.zawya.com/en/press-release/companies-news/mercon-developments-unveils-newest-project-nurai-in-new-cairo-with-investments-of-approximately-egp-10bln-on-16-acres-feitssg6"
+      ],
+      [
+        "بروشور نوراي من ميركون",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "ميركون للتطوير العقاري – نوراي وشقق للبيع في الجولدن سكوير",
+      "title": "ميركون للتطوير العقاري {year} – نوراي وأسعار",
+      "desc": "نبذة عن ميركون للتطوير العقاري ومشروع نوراي في الجولدن سكوير بالتجمع الخامس، و{count} وحدة تبدأ من {min} جنيه.",
+      "short": "مطور مصري مشروعه الأشهر نوراي على 16 فدان في الجولدن سكوير.",
+      "hq": "القاهرة الجديدة",
+      "intro": "ميركون من المطورين اللي دخلوا [التجمع الخامس](/properties/new-cairo/) بمشروع واحد كبير في الجولدن سكوير هو نوراي. عندنا {count} وحدة في [يو نوراي](/properties/u-nurai-mercon/) تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن ميركون",
+          "p": [
+            "حسب بروشور الشركة، ميركون عندها خبرة أكتر من 15 سنة في الإنشاء والتطوير وأكتر من 70 مشروع في القاهرة و840 وحدة متسلمة. وأعلنت عن نوراي على 16 فدان في منطقة اللوتس بالجولدن سكوير باستثمارات حوالي 10 مليار جنيه حسب Daily News Egypt وZawya، بالتعاون مع Inversion لإدارة المشروعات."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ميركون مشروعها فين؟",
+          "a": "مشروعها الأشهر نوراي في الجولدن سكوير بالتجمع الخامس."
+        },
+        {
+          "q": "يو نوراي يعني إيه؟",
+          "a": "مرحلة سكنية جديدة جوه كمبوند نوراي، فيها استلام سنة وسنتين."
+        }
+      ],
+      "aliases": [
+        "ميركون",
+        "Mercon",
+        "ميركون نوراي"
+      ]
+    },
+    "en": {
+      "h1": "Mercon Developments – Nurai and Apartments in Golden Square",
+      "title": "Mercon Developments {year} – Nurai Prices",
+      "desc": "Profile of Mercon Developments and its Nurai compound in Golden Square, New Cairo: {count} units from EGP {min}.",
+      "short": "Egyptian developer best known for the 16-acre Nurai compound in Golden Square.",
+      "hq": "New Cairo",
+      "intro": "Mercon entered [New Cairo](/en/properties/new-cairo/) with Nurai in Golden Square. We list {count} units in [U-Nurai](/en/properties/u-nurai-mercon/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Mercon",
+          "p": [
+            "Mercon cites more than 15 years in construction and development and 840 delivered units. It launched Nurai on 16 acres in the Lotus area of Golden Square with around EGP 10 billion of investment, per Daily News Egypt and Zawya."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is Mercon’s main project?",
+          "a": "Nurai in Golden Square, New Cairo."
+        }
+      ],
+      "aliases": [
+        "Mercon",
+        "ميركون"
+      ]
+    }
+  },
+  "madinet-masr": {
+    "nameAr": "مدينة مصر",
+    "nameEn": "Madinet Masr",
+    "foundingDate": "1959",
+    "website": "https://madinetmasr.com/",
+    "sources": [
+      [
+        "Zawya – Madinet Masr details portfolio expansion",
+        "https://www.zawya.com/en/economy/north-africa/egypt-madinet-masr-details-portfolio-expansion-launch-of-new-subsidiaries-x1ufo8lr"
+      ],
+      [
+        "Madinet Masr – The Butterfly launch",
+        "https://madinetmasr.com/en/news/madinetmasrlaunshesthbutterfly"
+      ],
+      [
+        "Madinet Masr – الموقع الرسمي",
+        "https://madinetmasr.com/"
+      ]
+    ],
+    "ar": {
+      "h1": "مدينة مصر – سراي وتاج سيتي وبترفلاي وتلالا",
+      "title": "مدينة مصر للإسكان والتعمير {year} – مشروعات وأسعار",
+      "desc": "نبذة عن مدينة مصر (MNHD) ومشروعاتها سراي وتاج سيتي وذا بترفلاي وتلالا، و{count} وحدة من تقرير المتاح الرسمي تبدأ من {min} جنيه.",
+      "short": "مطور مصري مقيد في البورصة اتأسس 1959، صاحب مشروعات سراي وتاج سيتي.",
+      "founded": "1959",
+      "parent": "شركة مساهمة مصرية مقيدة في البورصة (MASR.CA)",
+      "hq": "القاهرة",
+      "intro": "مدينة مصر (مدينة نصر للإسكان والتعمير سابقًا) من أقدم المطورين في مصر، وهي اللي شاركت في بناء مدينة نصر. النهارده مشروعاتها الكبيرة في شرق القاهرة. عندنا {count} وحدة من تقرير المتاح الرسمي بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن الشركة",
+          "p": [
+            "الشركة اتأسست سنة 1959 حسب هويتها الرسمية، ومقيدة في البورصة المصرية بكود MASR.CA. حسب Zawya محفظتها فيها 28 مشروع سكني و3 مشروعات تجارية ومتعددة الاستخدامات، ونادين رياضيين في تاج سيتي وسراي."
+          ]
+        },
+        {
+          "h": "المشروعات",
+          "p": [
+            "[سراي](/properties/sarai-mnhd/) على طريق السويس، و[تاج سيتي](/properties/taj-city-mnhd/) قريب من المطار، و[ذا بترفلاي](/properties/the-butterfly-mnhd/) في [مستقبل سيتي](/properties/mostakbal-city/) من Minka، و[تلالا](/properties/talala-mnhd/) في [هليوبوليس الجديدة](/properties/new-heliopolis/)، وزهو في أسيوط.",
+            "في نوفمبر 2026 الشركة زودت سنة على أنظمة السداد في سراي وتاج سيتي، فبقى التقسيط لحد 13 سنة في أغلب المراحل."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مدينة مصر هي مدينة نصر للإسكان؟",
+          "a": "أيوه، مدينة مصر هو الاسم الحالي للشركة اللي كانت معروفة باسم مدينة نصر للإسكان والتعمير (MNHD)."
+        },
+        {
+          "q": "إيه مشروعات مدينة مصر؟",
+          "a": "سراي وتاج سيتي وذا بترفلاي وتلالا في القاهرة، وزهو في أسيوط."
+        }
+      ],
+      "aliases": [
+        "مدينة نصر للإسكان والتعمير",
+        "MNHD",
+        "Madinet Nasr",
+        "مدينه مصر"
+      ]
+    },
+    "en": {
+      "h1": "Madinet Masr – Sarai, Taj City, The Butterfly and Talala",
+      "title": "Madinet Masr {year} – Projects and Prices",
+      "desc": "Profile of Madinet Masr (MNHD) and its projects Sarai, Taj City, The Butterfly and Talala: {count} units from the official availability report, from EGP {min}.",
+      "short": "Listed Egyptian developer founded in 1959, behind Sarai and Taj City.",
+      "founded": "1959",
+      "parent": "Listed on the EGX (MASR.CA)",
+      "hq": "Cairo",
+      "intro": "Madinet Masr, formerly Madinet Nasr for Housing and Development, helped build Nasr City and now develops large East Cairo communities. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "Projects",
+          "p": [
+            "[Sarai](/en/properties/sarai-mnhd/), [Taj City](/en/properties/taj-city-mnhd/), [The Butterfly](/en/properties/the-butterfly-mnhd/) in Mostakbal City, [Talala](/en/properties/talala-mnhd/) in New Heliopolis and Zahw in Assiut; Zawya reports 28 residential and 3 commercial or mixed-use projects."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Madinet Masr the former MNHD?",
+          "a": "Yes, it was formerly Madinet Nasr for Housing and Development."
+        }
+      ],
+      "aliases": [
+        "MNHD",
+        "مدينة مصر"
+      ]
+    }
+  },
+  "modon-developments": {
+    "nameAr": "مدن للتطوير العقاري",
+    "nameEn": "Modon Developments",
+    "foundingDate": "2020",
+    "sources": [
+      [
+        "Zawya – Modon Developments targets 2027 handovers",
+        "https://www.zawya.com/en/projects/egypts-modon-developments-targets-2027-handovers-across-cairo-projects-480169"
+      ],
+      [
+        "Invest-Gate – Modon and Bin Baz partner with Campbell Gray",
+        "https://invest-gate.me/?p=102298"
+      ],
+      [
+        "Invest-Gate – Modon launches Golf Town",
+        "https://invest-gate.me/?p=78241"
+      ]
+    ],
+    "ar": {
+      "h1": "مدن للتطوير العقاري – جولف تاون وبوتيك فيلدج وجاردنز وفيلاجيو",
+      "title": "مدن للتطوير العقاري {year} – مشروعات وأسعار",
+      "desc": "نبذة عن مدن للتطوير العقاري المصرية ومشروعاتها جولف تاون وبوتيك فيلدج وجاردنز العاصمة وفيلاجيو جراي، و{count} وحدة تبدأ من {min} جنيه.",
+      "short": "مطور مصري اتأسس 2020 بمشروعات في التجمع والعاصمة وأكتوبر.",
+      "founded": "2020",
+      "hq": "القاهرة",
+      "intro": "مدن للتطوير العقاري (Modon Developments) شركة مصرية، ومختلفة تمامًا عن [مدن القابضة](/properties/developers/modon/) الإماراتية اللي بتطور رأس الحكمة. مشروعاتها في [التجمع](/properties/new-cairo/) و[العاصمة الإدارية](/properties/new-capital/) و[6 أكتوبر](/properties/6th-of-october/). عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن الشركة",
+          "p": [
+            "الشركة اتأسست سنة 2020، ورئيس مجلس إدارتها المهندس حسام السرجاني ورئيسها التنفيذي أحمد أسامة حسب Invest-Gate. وحسب Zawya بتشتغل على محفظة من 11 مشروع، ومستهدفة تسليمات في بوتيك فيلدج وفيلاجيو أكتوبر."
+          ]
+        },
+        {
+          "h": "المشروعات",
+          "p": [
+            "[جولف تاون](/properties/golf-town-modon/) في التجمع السادس حوالين ملعب جولف، و[بوتيك فيلدج](/properties/boutique-village-modon/) وبوتيك بيزنس فيلدج في الجولدن سكوير، و[جاردنز العاصمة](/properties/gardens-capital-modon/) في R8، وLagoons في العاصمة والعلمين، وفيلاجيو و[فيلاجيو جراي](/properties/villagio-gray-modon/) في 6 أكتوبر بخدمات Campbell Gray."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مدن للتطوير العقاري هي نفس مدن الإماراتية؟",
+          "a": "لا، مدن للتطوير العقاري شركة مصرية اتأسست 2020، ومدن القابضة شركة إماراتية تبع IHC وبتطور رأس الحكمة."
+        },
+        {
+          "q": "إيه مشروعات مدن للتطوير العقاري؟",
+          "a": "جولف تاون وبوتيك فيلدج في القاهرة الجديدة، وجاردنز ولاجونز في العاصمة، وفيلاجيو وفيلاجيو جراي في أكتوبر."
+        }
+      ],
+      "aliases": [
+        "مدن مصر",
+        "Modon Egypt",
+        "مدن للتطوير",
+        "Modon Development"
+      ]
+    },
+    "en": {
+      "h1": "Modon Developments – Golf Town, Boutique Village, Gardens and Villagio",
+      "title": "Modon Developments Egypt {year} – Projects",
+      "desc": "Profile of Egypt’s Modon Developments and its projects Golf Town, Boutique Village, Gardens Capital and Villagio Gray: {count} units from EGP {min}.",
+      "short": "Egyptian developer founded in 2020 with projects in New Cairo, the New Capital and October.",
+      "founded": "2020",
+      "hq": "Cairo",
+      "intro": "Modon Developments is an Egyptian company, distinct from the UAE’s [Modon Holding](/en/properties/developers/modon/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Modon Developments",
+          "p": [
+            "Founded in 2020, chaired by Hossam El-Sergany with Ahmed Osama as CEO, it runs an 11-project portfolio including Golf Town, Boutique Village, Gardens Capital, Lagoons, Villagio and Villagio Gray, the latter serviced by Campbell Gray Hospitality."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is it the same as Modon Holding?",
+          "a": "No. Modon Developments is Egyptian; Modon Holding is the Abu Dhabi developer of Ras El Hekma."
+        }
+      ],
+      "aliases": [
+        "Modon Egypt",
+        "مدن للتطوير العقاري"
+      ]
+    }
+  },
+  "pre-group": {
+    "nameAr": "PRE Group (رؤية للتطوير العقاري)",
+    "nameEn": "PRE Group",
+    "sources": [
+      [
+        "Zawya – PRE Group announces full delivery of Hadaba",
+        "https://www.zawya.com/en/press-release/companies-news/pre-group-announces-full-delivery-of-hadaba-in-6th-of-october-city-mdg2g8tz"
+      ],
+      [
+        "Zawya – PRE Group launches ZAG at Ivoire East",
+        "https://www.zawya.com/en/economy/north-africa/egypt-pre-group-launches-zag-at-ivoire-east-project-ax6yy4vb"
+      ],
+      [
+        "Nawy – Roya Developments",
+        "https://www.nawy.com/developer/25-roya-developments"
+      ]
+    ],
+    "ar": {
+      "h1": "PRE Group ورؤية للتطوير العقاري – مشروعات ووحدات للبيع",
+      "title": "PRE Group رؤية للتطوير العقاري {year} – مشروعات",
+      "desc": "نبذة عن PRE Group اللي بتضم رؤية للتطوير العقاري: تلال إيست وآيفوري إيست وستون بارك وتلال السخنة، و{count} وحدة تبدأ من {min} جنيه.",
+      "short": "مجموعة تطوير مصرية بتضم رؤية للتطوير العقاري، بمشروعات في القاهرة والساحل والسخنة.",
+      "hq": "القاهرة",
+      "intro": "PRE Group هي المظلة اللي بيشتغل تحتها فريق رؤية للتطوير العقاري، ومشروعاتها في [القاهرة الجديدة](/properties/new-cairo/) وغرب القاهرة والساحل والسخنة. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن المجموعة",
+          "p": [
+            "حسب Zawya محفظة PRE Group فيها 16 مشروع سكني وتجاري وساحلي، منها ستون بارك وستون ريزيدنس و[آيفوري إيست](/properties/ivoire-east/) وPoint 90 في شرق القاهرة، وآيفوري ويست وهضبة في غرب القاهرة، وتلال السخنة وتلال نورث على الساحل. ورؤية للتطوير العقاري اتأسست سنة 2007 كذراع عقاري لمجموعة رؤية حسب Nawy."
+          ]
+        },
+        {
+          "h": "المشروعات المعروضة عندنا",
+          "p": [
+            "[تلال إيست](/properties/telal-east/) بمراحل Privé للفيلات وSelection للشقق المتشطبة، و[آيفوري إيست](/properties/ivoire-east/) على التسعين وفيه كولاج للشقق الفندقية بإدارة Lemon Spaces."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "PRE Group ورؤية نفس الشركة؟",
+          "a": "رؤية للتطوير العقاري جزء من PRE Group، والفريق بيعرض مشروعات الاتنين مع بعض."
+        },
+        {
+          "q": "إيه أشهر مشروعات PRE Group؟",
+          "a": "ستون بارك وتلال إيست وآيفوري إيست في القاهرة الجديدة، وتلال السخنة على البحر الأحمر."
+        }
+      ],
+      "aliases": [
+        "رؤية",
+        "رؤية للتطوير العقاري",
+        "Roya Developments",
+        "بري جروب"
+      ]
+    },
+    "en": {
+      "h1": "PRE Group and Roya Developments – Projects for Sale",
+      "title": "PRE Group Roya Developments {year} – Projects",
+      "desc": "Profile of PRE Group, which includes Roya Developments: Telal East, Ivoire East, Stone Park and Telal Sokhna, with {count} units from EGP {min}.",
+      "short": "Egyptian development group including Roya Developments, with projects in Cairo, the coast and Sokhna.",
+      "hq": "Cairo",
+      "intro": "PRE Group is the umbrella under which Roya Developments operates, with projects across [New Cairo](/en/properties/new-cairo/), West Cairo and the coasts. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About PRE Group",
+          "p": [
+            "Zawya reports 16 residential, commercial and coastal developments, including Stone Park, Stone Residence, Ivoire East, Point 90, Ivoire West, Hadaba, Telal Sokhna and Telal North. We list units in [Telal East](/en/properties/telal-east/) and [Ivoire East](/en/properties/ivoire-east/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are PRE Group and Roya the same?",
+          "a": "Roya Developments is part of PRE Group."
+        }
+      ],
+      "aliases": [
+        "Roya Developments",
+        "PRE Group"
       ]
     }
   }

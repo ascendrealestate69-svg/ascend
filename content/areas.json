@@ -988,5 +988,82 @@
         "الإسكندرية"
       ]
     }
+  },
+  "new-heliopolis": {
+    "nameAr": "هليوبوليس الجديدة",
+    "nameEn": "New Heliopolis",
+    "sources": [
+      [
+        "Zawya – Madinet Masr portfolio (Talala in New Heliopolis)",
+        "https://www.zawya.com/en/economy/north-africa/egypt-madinet-masr-details-portfolio-expansion-launch-of-new-subsidiaries-x1ufo8lr"
+      ],
+      [
+        "Madinet Masr – Talala",
+        "https://madinetmasr.com/growth"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وفيلات للبيع في هليوبوليس الجديدة بالتقسيط",
+      "title": "شقق للبيع في هليوبوليس الجديدة {year} – تلالا",
+      "desc": "شقق وفيلات للبيع في هليوبوليس الجديدة بالتقسيط لحد 15 سنة، {count} وحدة في تلالا من مدينة مصر تبدأ من {min} جنيه.",
+      "short": "مدينة جديدة شرق القاهرة قريبة من الشروق ومدينتي وبدر.",
+      "governorate": "القاهرة",
+      "intro": "هليوبوليس الجديدة بقت اسم بيدور عليه اللي عايز سعر أقل من [التجمع الخامس](/properties/new-cairo/) وتقسيط طويل، وقريب من مدن قايمة زي [مدينتي](/properties/madinaty/) والشروق. عندنا {count} وحدة في [تلالا](/properties/talala-mnhd/) تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "موقع هليوبوليس الجديدة",
+          "p": [
+            "المنطقة شرق القاهرة، وحسب مدينة مصر مشروع تلالا فيها محاط بمدن زي مدينتي والشروق ومدينة بدر، وده معناه إن المدارس والمولات والمستشفيات في المدن دي قريبة من أول يوم."
+          ]
+        },
+        {
+          "h": "ليه تشتري في هليوبوليس الجديدة؟",
+          "p": [
+            "الميزة الأساسية هي السعر ونظام السداد: في تلالا مدينة مصر بتقدم تقسيط لحد 15 سنة. العيب إن المنطقة لسه بتتعمر والاستلام في المشروعات الجديدة بعيد (حوالي 5 سنين)، فهي مناسبة أكتر للي بيخطط على المدى الطويل."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "هليوبوليس الجديدة فين؟",
+          "a": "شرق القاهرة، قريبة من الشروق ومدينتي ومدينة بدر."
+        },
+        {
+          "q": "إيه المشروعات المتاحة عندكم فيها؟",
+          "a": "تلالا من مدينة مصر، بشقق وفيلات وتقسيط لحد 15 سنة."
+        }
+      ],
+      "aliases": [
+        "مصر الجديدة الجديدة",
+        "New Heliopolis",
+        "هليوبليس الجديدة"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Villas for Sale in New Heliopolis",
+      "title": "Apartments for Sale in New Heliopolis {year} – Talala",
+      "desc": "Apartments and villas for sale in New Heliopolis with installments up to 15 years: {count} units in Talala by Madinet Masr from EGP {min}.",
+      "short": "New city east of Cairo near El Shorouk, Madinaty and Badr.",
+      "governorate": "Cairo",
+      "intro": "New Heliopolis appeals to buyers seeking lower prices than [New Cairo](/en/properties/new-cairo/) and long payment plans. We list {count} units in [Talala](/en/properties/talala-mnhd/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About New Heliopolis",
+          "p": [
+            "East of Cairo and surrounded by established cities such as Madinaty, El Shorouk and Badr, per Madinet Masr. Talala offers up to 15 years of installments with delivery in about 5 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is New Heliopolis?",
+          "a": "East of Cairo near El Shorouk, Madinaty and Badr."
+        }
+      ],
+      "aliases": [
+        "New Heliopolis",
+        "هليوبوليس الجديدة"
+      ]
+    }
   }
 }
