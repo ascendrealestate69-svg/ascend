@@ -71,6 +71,27 @@ const MIN_INDEX = 3;
 // English pages are indexed only for areas with foreign / Gulf investment demand; the rest stay reachable as noindex,follow.
 const EN_INDEX_AREAS = new Set(['north-coast', 'new-cairo', 'sheikh-zayed', 'new-capital', '6th-of-october', 'mostakbal-city']);
 
+// ---------- Ascend watermark on every WebP photo the site serves (originals in images/ stay untouched) ----------
+// assets/watermark.png = logo with white wordmark and a soft shadow. Changing the file (or the numbers in WM_SPEC) re-renders all WebP copies on the next build.
+const WM_FILE = 'assets/watermark.png', WM_STAMP = 'images/w/.wm', WM_SPEC = 'v1:landscape0.22:portrait0.32:margin0.03';
+const WM = fs.existsSync(WM_FILE) ? (() => { const buf = fs.readFileSync(WM_FILE); return { buf, sig: crypto.createHash('sha1').update(buf).update(WM_SPEC).digest('hex') }; })() : null;
+const WM_STALE = (fs.existsSync(WM_STAMP) ? fs.readFileSync(WM_STAMP, 'utf8').trim() : '') !== (WM ? WM.sig : '');
+let wmFailed = 0;
+const toWebp = async (sharpLib, input, out) => {
+  const base = await sharpLib(input).rotate().resize({ width: 1280, withoutEnlargement: true }).toBuffer({ resolveWithObject: true });
+  let pipe = sharpLib(base.data);
+  if (WM) {
+    try {
+      const W = base.info.width, H = base.info.height;
+      const w = Math.max(90, Math.round(W * (W >= H ? 0.22 : 0.32)));
+      const mark = await sharpLib(WM.buf).resize({ width: Math.min(w, W) }).toBuffer({ resolveWithObject: true });
+      const m = Math.round(W * 0.03);
+      pipe = sharpLib(base.data).composite([{ input: mark.data, left: Math.max(0, W - mark.info.width - m), top: Math.max(0, H - mark.info.height - m) }]);
+    } catch (e) { wmFailed++; pipe = sharpLib(base.data); console.warn('watermark failed', out, e.message); }
+  }
+  await pipe.webp({ quality: 78 }).toFile(out);
+};
+
 // ---------- local copies of developer-hosted photos (fetched once in CI, compressed to WebP) ----------
 const EXT_IMG = new Map();
 {
@@ -83,6 +104,7 @@ const EXT_IMG = new Map();
     const h = crypto.createHash('sha1').update(u).digest('hex').slice(0, 16);
     const webp = `images/w/ext-${h}.webp`;
     const raw = fs.readdirSync('images/ext').find((f) => f.startsWith(h + '.'));
+    if (sharpLib && WM_STALE && raw) { try { await toWebp(sharpLib, `images/ext/${raw}`, webp); } catch (e) { console.warn('webp failed', raw, e.message); } }
     if (!fs.existsSync(webp) && !raw && typeof fetch === 'function') {
       try {
         const r = await fetch(u, { signal: AbortSignal.timeout(20000), headers: { 'User-Agent': 'Mozilla/5.0 (compatible; AscendSiteBuilder/1.0)' } });
@@ -91,7 +113,7 @@ const EXT_IMG = new Map();
           const buf = Buffer.from(await r.arrayBuffer());
           const e = (type.split('/')[1] || 'jpg').replace('jpeg', 'jpg').replace(/[^a-z0-9]/g, '').slice(0, 4) || 'jpg';
           fs.writeFileSync(`images/ext/${h}.${e}`, buf);
-          if (sharpLib) await sharpLib(buf).rotate().resize({ width: 1280, withoutEnlargement: true }).webp({ quality: 78 }).toFile(webp);
+          if (sharpLib) await toWebp(sharpLib, buf, webp);
           fetched++;
         }
       } catch (e) { console.warn('external image not fetched', u, e.message); }
@@ -113,10 +135,11 @@ const EXT_IMG = new Map();
     let made = 0;
     for (const name of names) {
       const src = 'images/' + name, out = 'images/w/' + name.replace(/\.(jpe?g|png)$/i, '.webp');
-      if (fs.existsSync(out) || !fs.existsSync(src)) continue;
-      try { await sharp(src).rotate().resize({ width: 1280, withoutEnlargement: true }).webp({ quality: 78 }).toFile(out); made++; } catch (e) { console.warn('webp failed', name, e.message); }
+      if ((fs.existsSync(out) && !WM_STALE) || !fs.existsSync(src)) continue;
+      try { await toWebp(sharp, src, out); made++; } catch (e) { console.warn('webp failed', name, e.message); }
     }
-    console.log(`WebP: ${made} new images.`);
+    if (WM_STALE && !wmFailed) fs.writeFileSync(WM_STAMP, (WM ? WM.sig : '') + '\n');
+    console.log(`WebP: ${made} images rendered${WM ? ' with watermark' : ''}${WM_STALE ? ' (full re-render)' : ''}${wmFailed ? `, ${wmFailed} watermark failures` : ''}.`);
   }
 }
 

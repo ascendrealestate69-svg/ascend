@@ -72,11 +72,29 @@
             })[character]);
         }
 
+        // Watermarked WebP copy built by scripts/build-pages.mjs; falls back to the original if the copy is not built yet.
+        const RAW_IMG_BASE = 'https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/';
+        const WM_FALLBACK = new Map();
+        function siteImage(url) {
+            if (typeof url !== 'string' || !url.startsWith(RAW_IMG_BASE)) return url;
+            const name = url.slice(RAW_IMG_BASE.length);
+            if (!/^[\w.-]+\.(jpe?g|png)$/i.test(name)) return url;
+            const webp = '/images/w/' + name.replace(/\.(jpe?g|png)$/i, '.webp');
+            WM_FALLBACK.set(webp, url);
+            return webp;
+        }
+        document.addEventListener('error', (event) => {
+            const el = event.target;
+            if (!el || el.tagName !== 'IMG') return;
+            const path = new URL(el.src, location.href).pathname;
+            if (WM_FALLBACK.has(path)) { el.src = WM_FALLBACK.get(path); WM_FALLBACK.delete(path); }
+        }, true);
+
         function propertyImages(property) {
             const images = Array.isArray(property.images) && property.images.length
                 ? property.images
                 : [property.img || property.imageUrl];
-            return images.filter(image => typeof image === 'string' && image);
+            return images.filter(image => typeof image === 'string' && image).map(siteImage);
         }
 
         async function loadLogo() {
