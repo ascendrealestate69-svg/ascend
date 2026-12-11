@@ -11,6 +11,11 @@ on:
     workflows: ['Build SEO pages']
     types: [completed]
   workflow_dispatch:
+    inputs:
+      recheck_today:
+        description: 'Re-check pages not indexed yet, even if they were checked today'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -44,6 +49,7 @@ jobs:
         timeout-minutes: 55
         env:
           GSC_ACCESS_TOKEN: ${{ steps.google.outputs.access_token }}
+          GSC_RECHECK_TODAY: ${{ inputs.recheck_today || false }}
         run: node scripts/gsc.mjs
       - name: Save results
         if: always()

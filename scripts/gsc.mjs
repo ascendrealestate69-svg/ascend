@@ -69,7 +69,7 @@ for (const u of Object.keys(status)) if (!urls.includes(u)) delete status[u]; //
 const isIndexed = (s) => s && s.verdict === 'PASS';
 const queue = urls
   .filter((u) => !isIndexed(status[u]) || daysSince(status[u].checked) >= RECHECK_INDEXED_DAYS)
-  .filter((u) => daysSince(status[u]?.checked) >= 1)
+  .filter((u) => process.env.GSC_RECHECK_TODAY === 'true' ? !isIndexed(status[u]) : daysSince(status[u]?.checked) >= 1)
   .sort((a, b) => (status[a] ? 1 : 0) - (status[b] ? 1 : 0) || (isIndexed(status[a]) ? 1 : 0) - (isIndexed(status[b]) ? 1 : 0) || String(status[a]?.checked || '').localeCompare(String(status[b]?.checked || '')))
   .slice(0, MAX_CHECKS);
 let done = 0, quotaHit = false, timeUp = false;
