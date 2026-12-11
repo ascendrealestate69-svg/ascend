@@ -6827,5 +6827,1875 @@
         "مارزيدنس"
       ]
     }
+  },
+  "park-sight-il-cazar": {
+    "nameAr": "بارك سايت",
+    "nameEn": "Park Sight",
+    "developer": "il-cazar",
+    "match": "park sight|بارك سايت",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – Park Sight New Capital",
+        "https://www.nawy.com/compound/2341-park-sight"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وتاون هاوس وفيلات للبيع في بارك سايت الكازار – R4 العاصمة",
+      "title": "بارك سايت العاصمة {year} – مقدم 2.5% وتقسيط 10 سنين",
+      "desc": "شقق وتاون هاوس وفيلات للبيع في بارك سايت من الكازار بحي R4 في العاصمة الإدارية، مقدم 2.5% وتقسيط 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "أحدث مشروعات الكازار في R4 بالعاصمة، على 140 فدان وبارك مركزي 40 فدان.",
+      "where": "حي R4 – العاصمة الإدارية",
+      "size": "140 فدان (حسب المطور)",
+      "intro": "بارك سايت مشروع جديد بمقدم صغير جدًا في واحدة من أكتر مناطق العاصمة اللي بدأ فيها السكن. عندنا {count} وحدة من [الكازار](/properties/developers/il-cazar/) في [العاصمة الإدارية](/properties/new-capital/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "الموقع",
+          "p": [
+            "حسب Nawy المشروع في حي R4 مباشرة على محور محمد بن زايد الجنوبي قدام النهر الأخضر، والمطور بيقول إنه جنب مشروعات بالم هيلز ولافيستا وسيتي إيدج."
+          ]
+        },
+        {
+          "h": "المشروع والسداد",
+          "p": [
+            "المطور بيقول إن المشروع على 140 فدان فيه بارك مركزي 40 فدان ونسبة بناء 13%، وكل الوحدات بفيو على الحدائق. الطرح التاني (ديسمبر 2026) بمقدم 2.5% أربع مرات وتقسيط 10 سنين، أو خصم لو السداد على 8 أو 6 سنين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "بارك سايت فين؟",
+          "a": "في حي R4 بالعاصمة الإدارية على محور بن زايد الجنوبي."
+        },
+        {
+          "q": "أقل مقدم في بارك سايت؟",
+          "a": "2.5% وبعدها 2.5% ثلاث مرات (إجمالي 10%) وتقسيط 10 سنين."
+        }
+      ],
+      "aliases": [
+        "بارك سايت",
+        "Park Sight New Capital",
+        "بارك سايت الكازار",
+        "Park Site"
+      ]
+    },
+    "en": {
+      "h1": "Apartments, Townhouses and Villas for Sale in Park Sight, R4 New Capital",
+      "title": "Park Sight New Capital {year} – 2.5% Down, 10 Years",
+      "desc": "Apartments, townhouses and villas for sale in Park Sight by IL Cazar, R4 New Capital, 2.5% down over 10 years: {count} units from EGP {min}.",
+      "short": "IL Cazar's newest R4 project on 140 acres with a 40-acre central park.",
+      "where": "R4, New Capital",
+      "size": "140 acres (developer figure)",
+      "intro": "Park Sight offers a very small down payment in a New Capital district that is already being lived in. We list {count} units by [IL Cazar](/en/properties/developers/il-cazar/) in [the New Capital](/en/properties/new-capital/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Park Sight",
+          "p": [
+            "Nawy places it in R4 on South Bin Zayed Axis opposite the Green River. The developer cites 140 acres, a 40-acre central park and a 13% footprint. The December 2026 second release is 2.5% four times then 10 years, with discounts on 8- or 6-year plans."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Park Sight?",
+          "a": "R4, New Capital, on South Bin Zayed Axis."
+        }
+      ],
+      "aliases": [
+        "Park Sight",
+        "بارك سايت"
+      ]
+    }
+  },
+  "glen-il-cazar": {
+    "nameAr": "جلين",
+    "nameEn": "Glen",
+    "developer": "il-cazar",
+    "match": "\\bglen\\b|جلين",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Aqarmap – Glen by Il Cazar",
+        "https://aqarmap.com.eg/en/listing/7324991-projects-glen/"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في جلين الكازار – التجمع السادس",
+      "title": "جلين التجمع السادس {year} – شقق أقساط مؤجلة",
+      "desc": "شقق للبيع في جلين من الكازار بالتجمع السادس، تقسيط 10 سنين بأقساط مؤجلة واستلام 3 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع الكازار في التجمع السادس على 200 فدان.",
+      "where": "التجمع السادس",
+      "intro": "جلين اختيار للي عايز يدخل التجمع السادس بقسط شهري صغير في الأول. عندنا {count} وحدة من [الكازار](/properties/developers/il-cazar/) في [القاهرة الجديدة](/properties/new-cairo/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب Aqarmap جلين أحدث مشروعات الكازار في التجمع السادس. والمطور بيقول إنه على 200 فدان، فيه شقق Twin أرضي + 3 أدوار وبنتهاوس بروف، والتسليم خلال 3 سنين، والتشطيب الكامل اختياري بسعر 10 آلاف جنيه للمتر (عرض نوفمبر 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "جلين متشطب؟",
+          "a": "التشطيب الكامل اختياري بسعر إضافي 10,000 جنيه للمتر حسب عرض المطور."
+        }
+      ],
+      "aliases": [
+        "جلين",
+        "Glen New Cairo",
+        "جلين التجمع السادس"
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in Glen by IL Cazar, Sixth Settlement",
+      "title": "Glen Sixth Settlement {year} – Back-Loaded Plans",
+      "desc": "Apartments for sale in Glen by IL Cazar, Sixth Settlement, back-loaded 10-year plans and 3-year delivery: {count} units from EGP {min}.",
+      "short": "IL Cazar project in the Sixth Settlement on 200 acres.",
+      "where": "Sixth Settlement",
+      "intro": "Glen suits buyers entering the Sixth Settlement with low early installments. We list {count} units by [IL Cazar](/en/properties/developers/il-cazar/) in [New Cairo](/en/properties/new-cairo/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Glen",
+          "p": [
+            "Aqarmap lists Glen as IL Cazar’s newest Sixth Settlement project. The developer cites 200 acres of G+3 twin-style buildings with roof penthouses, 3-year delivery and optional full finishing at EGP 10,000 per sqm (November 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Glen finished?",
+          "a": "Full finishing is an optional extra."
+        }
+      ],
+      "aliases": [
+        "Glen",
+        "جلين"
+      ]
+    }
+  },
+  "the-islands-egygab": {
+    "nameAr": "ذا آيلاندز",
+    "nameEn": "The Islands",
+    "developer": "egygab",
+    "match": "the islands|ذا آيلاندز",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – The Islands New Capital",
+        "https://nawy.com/compound/1302-the-islands"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق ودوبلكس وتاون هاوس للبيع في ذا آيلاندز – R8 العاصمة",
+      "title": "ذا آيلاندز العاصمة {year} – شقق تبدأ من 3.5 مليون",
+      "desc": "شقق ودوبلكس وتاون هاوس للبيع في ذا آيلاندز من إيجي جاب بحي R8، مقدم 5% وتقسيط لحد 12 سنة، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "كمبوند إيجي جاب في R8 بالعاصمة على 36 فدان.",
+      "where": "حي R8 – العاصمة الإدارية",
+      "size": "36 فدان (حسب Nawy)",
+      "intro": "ذا آيلاندز من أرخص مداخل العاصمة لشقة في كمبوند بتقسيط طويل. عندنا {count} وحدة من [إيجي جاب](/properties/developers/egygab/) في [العاصمة الإدارية](/properties/new-capital/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب Nawy المشروع على 36 فدان في حي R8 بالعاصمة الإدارية. والمطور بيقول إن المرحلة التالتة متاحة دلوقتي بعد بيع المرحلتين الأولى والتانية، والتصميم من SGA."
+          ]
+        },
+        {
+          "h": "السداد",
+          "p": [
+            "مقدم 5% و5% بعد 3 شهور والباقي على 10 أو 12 سنة، والصيانة 10% والجراج والكلوب هاوس ضمن السعر."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ذا آيلاندز فين؟",
+          "a": "في حي R8 بالعاصمة الإدارية."
+        },
+        {
+          "q": "أطول تقسيط كام؟",
+          "a": "12 سنة حسب المطور."
+        }
+      ],
+      "aliases": [
+        "ذا ايلاندز",
+        "The Islands New Capital",
+        "ذا آيلاند"
+      ]
+    },
+    "en": {
+      "h1": "Apartments, Duplexes and Townhouses for Sale in The Islands, R8 New Capital",
+      "title": "The Islands New Capital {year} – From EGP 3.5M",
+      "desc": "Apartments, duplexes and townhouses for sale in The Islands by EGYGAB, R8 New Capital, 5% down and up to 12 years: {count} units from EGP {min}.",
+      "short": "EGYGAB compound in R8, New Capital, on 36 acres.",
+      "where": "R8, New Capital",
+      "size": "36 acres (per Nawy)",
+      "intro": "The Islands is one of the most affordable ways into a New Capital compound with long installments. We list {count} units by [EGYGAB](/en/properties/developers/egygab/) in [the New Capital](/en/properties/new-capital/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About The Islands",
+          "p": [
+            "Nawy cites 36 acres in R8. The developer says phase 3 is on sale after phases 1 and 2 sold out, designed by SGA; 5% down, 5% after 3 months and 10 or 12 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is The Islands?",
+          "a": "R8, New Capital."
+        }
+      ],
+      "aliases": [
+        "The Islands",
+        "ذا آيلاندز"
+      ]
+    }
+  },
+  "masaya-egygab": {
+    "nameAr": "ماسايا",
+    "nameEn": "Masaya",
+    "developer": "egygab",
+    "match": "masaya|ماسايا",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "وحدات استلام فوري للبيع في ماسايا – سيدي عبد الرحمن",
+      "title": "ماسايا سيدي عبد الرحمن {year} – استلام فوري",
+      "desc": "شاليهات وشقق فندقية استلام فوري للبيع في ماسايا من إيجي جاب بسيدي عبد الرحمن، مقدم 10% وتقسيط 8 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "قرية إيجي جاب في سيدي عبد الرحمن، مبنية بالكامل وجاهزة.",
+      "where": "سيدي عبد الرحمن – الكيلو 133",
+      "size": "30 فدان (حسب المطور)",
+      "delivery": "استلام فوري",
+      "intro": "ماسايا قرية جاهزة تستلم فيها وتصيف على طول. عندنا {count} وحدة من [إيجي جاب](/properties/developers/egygab/) في [الساحل الشمالي](/properties/north-coast/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "القرية",
+          "p": [
+            "حسب المطور ماسايا على 30 فدان عند الكيلو 133 في سيدي عبد الرحمن، مبنية بالكامل وجاهزة للاستلام، وفيها شاطئ خاص 200 متر ولاجونات وبيتش كلوب وفندق بوتيك. السداد مقدم 10% وتقسيط لحد 8 سنين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ماسايا جاهزة؟",
+          "a": "أيوه، حسب المطور القرية مبنية بالكامل وجاهزة للاستلام."
+        }
+      ],
+      "aliases": [
+        "ماسايا الساحل",
+        "Masaya North Coast",
+        "ماسايا ايجي جاب"
+      ]
+    },
+    "en": {
+      "h1": "Ready Units for Sale in Masaya, Sidi Abdel Rahman",
+      "title": "Masaya Sidi Abdel Rahman {year} – Ready to Move",
+      "desc": "Ready chalets and serviced apartments for sale in Masaya by EGYGAB, Sidi Abdel Rahman, 10% down over 8 years: {count} units from EGP {min}.",
+      "short": "EGYGAB resort in Sidi Abdel Rahman, fully built and ready.",
+      "where": "Sidi Abdel Rahman, km 133",
+      "size": "30 acres (developer figure)",
+      "delivery": "Ready to move",
+      "intro": "Masaya is a ready resort for an immediate summer home. We list {count} units by [EGYGAB](/en/properties/developers/egygab/) in [the North Coast](/en/properties/north-coast/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Masaya",
+          "p": [
+            "Per the developer, 30 acres at km 133, fully built and ready, with a 200 m private beach, lagoons, a beach club and a boutique hotel; 10% down and up to 8 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Masaya ready?",
+          "a": "Yes, per the developer."
+        }
+      ],
+      "aliases": [
+        "Masaya",
+        "ماسايا"
+      ]
+    }
+  },
+  "o-west-orascom": {
+    "nameAr": "أو ويست",
+    "nameEn": "O West",
+    "developer": "orascom-development",
+    "match": "\\bo west\\b|أو ويست",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Aqarmap – O West by Orascom",
+        "https://aqarmap.com.eg/en/listing/7445936-projects-o-west/"
+      ],
+      [
+        "Zawya – O West by Orascom Development",
+        "https://www.zawya.com/en/projects/projects-o-west-by-orascom-development-set-to-deliver-phase-1-in-q3-2023-awvkrc8j"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وفيلات للبيع في أو ويست أوراسكوم – 6 أكتوبر",
+      "title": "أو ويست أكتوبر {year} – مقدم 5% وتقسيط 9 سنين",
+      "desc": "شقق وبنتهاوس وتاون هاوس وفيلات للبيع في أو ويست من أوراسكوم بطريق الواحات، مقدم 5% وتقسيط 9 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مدينة أوراسكوم المتكاملة على 1000 فدان في 6 أكتوبر.",
+      "where": "طريق الواحات – 6 أكتوبر",
+      "size": "1000 فدان (حسب Zawya)",
+      "intro": "أو ويست من أكبر المجتمعات المتكاملة في غرب القاهرة، وفيها مراحل كتير بأسعار وتشطيبات مختلفة. عندنا {count} وحدة من [أوراسكوم للتنمية](/properties/developers/orascom-development/) في [6 أكتوبر](/properties/6th-of-october/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب Zawya المشروع على 1000 فدان، وحسب Aqarmap موقعه على طريق الواحات خلف مدينة الإنتاج الإعلامي وفيه نادي رياضي ومدارس ومستشفى ومنطقة أعمال."
+          ]
+        },
+        {
+          "h": "المراحل المتاحة",
+          "p": [
+            "من قايمة أكتوبر 2026: Mid Park (شقق متشطبة، طرح جديد)، وParkside (نص تشطيب للشقق وكور آند شل للفيلات)، وGreen Valley (فيلات وميزونيت ومجموعة The Quad)، وO Views، وClub Yard (متشطبة). السداد مقدم 5% وتقسيط متساوي على 9 سنين، وعضوية النادي 485 ألف والصيانة 6% حسب المطور."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "أو ويست فين؟",
+          "a": "على طريق الواحات في 6 أكتوبر خلف مدينة الإنتاج الإعلامي."
+        },
+        {
+          "q": "فيه شقق متشطبة؟",
+          "a": "أيوه، في Mid Park وClub Yard."
+        }
+      ],
+      "aliases": [
+        "او ويست",
+        "O West October",
+        "أو ويست أوراسكوم",
+        "O West Orascom"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Villas for Sale in O West by Orascom, 6th of October",
+      "title": "O West October {year} – 5% Down, 9 Years",
+      "desc": "Apartments, penthouses, townhouses and villas for sale in O West by Orascom on Wahat Road, 5% down over 9 years: {count} units from EGP {min}.",
+      "short": "Orascom's 1,000-acre integrated township in 6th of October.",
+      "where": "Wahat Road, 6th of October",
+      "size": "1,000 acres (per Zawya)",
+      "intro": "O West is one of the largest integrated communities in West Cairo, with phases at different prices and finishes. We list {count} units by [Orascom Development](/en/properties/developers/orascom-development/) in [6th of October](/en/properties/6th-of-october/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About O West",
+          "p": [
+            "Zawya cites 1,000 acres; Aqarmap places it on Wahat Road behind Media Production City with a sports club, schools, a hospital and a business district. October 2026 phases: Mid Park, Parkside, Green Valley, O Views and Club Yard; 5% down over 9 years, with a EGP 485K club membership and 6% maintenance per the developer."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is O West?",
+          "a": "Wahat Road, 6th of October."
+        }
+      ],
+      "aliases": [
+        "O West",
+        "أو ويست"
+      ]
+    }
+  },
+  "90-avenue-tbk": {
+    "nameAr": "90 أفينيو",
+    "nameEn": "90 Avenue",
+    "developer": "tbk-developments",
+    "match": "90 avenue|90 أفينيو",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – 90 Avenue",
+        "https://www.nawy.com/compound/754-ninety-avenue/Duplex"
+      ],
+      [
+        "Nawy – TBK Developments",
+        "https://www.nawy.com/developer/221-tbk-developments"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق فندقية للبيع في 90 أفينيو – N Residence قدام الجامعة الأمريكية",
+      "title": "90 أفينيو التجمع {year} – شقق فندقية N Residence",
+      "desc": "شقق فندقية متشطبة بالتكييفات للبيع في N Residence بكمبوند 90 أفينيو من TBK قدام الجامعة الأمريكية، مقدم 15% وتقسيط 7 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "كمبوند TBK قدام الجامعة الأمريكية، ومرحلة N Residence للشقق الفندقية.",
+      "where": "التجمع الخامس – قدام الجامعة الأمريكية",
+      "delivery": "خلال سنة ونص (حسب المطور)",
+      "intro": "90 أفينيو موقعه قدام الجامعة الأمريكية مباشرة، ودي ميزة للسكن وللإيجار. عندنا {count} وحدة من [TBK](/properties/developers/tbk-developments/) في [التجمع الخامس](/properties/new-cairo/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب Nawy الكمبوند مطل على الجامعة الأمريكية وجامعة المستقبل، وفيه 3 حمامات سباحة، ومرحلة N Residence على حوالي 42 ألف م². والمطور بيقول إن المبنى قايم والاستلام خلال سنة ونص، والوحدات متشطبة بالتكييفات والجراج ضمن السعر."
+          ]
+        },
+        {
+          "h": "عرض ديسمبر 2026",
+          "p": [
+            "تقسيط على 7 سنين بدل 5 من غير زيادة في السعر، بمقدم 15%."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "90 أفينيو فين؟",
+          "a": "في التجمع الخامس قدام الجامعة الأمريكية."
+        },
+        {
+          "q": "الشقق متشطبة؟",
+          "a": "أيوه، متشطبة بالتكييفات حسب المطور."
+        }
+      ],
+      "aliases": [
+        "ناينتي أفينيو",
+        "90 Avenue New Cairo",
+        "N Residence",
+        "ان ريزيدنس"
+      ]
+    },
+    "en": {
+      "h1": "Serviced Apartments for Sale in 90 Avenue – N Residence, Opposite AUC",
+      "title": "90 Avenue New Cairo {year} – N Residence Serviced Units",
+      "desc": "Finished serviced apartments with ACs for sale in N Residence, 90 Avenue by TBK opposite AUC, 15% down over 7 years: {count} units from EGP {min}.",
+      "short": "TBK compound opposite AUC with the N Residence serviced-apartment phase.",
+      "where": "New Cairo, opposite AUC",
+      "delivery": "About 18 months (developer)",
+      "intro": "90 Avenue sits directly opposite AUC, good for living and renting. We list {count} units by [TBK Developments](/en/properties/developers/tbk-developments/) in [New Cairo](/en/properties/new-cairo/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About 90 Avenue",
+          "p": [
+            "Nawy says it overlooks AUC and Future University with 3 pools; N Residence covers about 42,000 sqm. The developer says the building is up, delivery is in 18 months, units are finished with ACs and parking is included. December 2026: 7 years instead of 5 at the same price, 15% down."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is 90 Avenue?",
+          "a": "New Cairo, opposite AUC."
+        }
+      ],
+      "aliases": [
+        "90 Avenue",
+        "90 أفينيو"
+      ]
+    }
+  },
+  "key-of-greens-tbk": {
+    "nameAr": "كي أوف جرينز",
+    "nameEn": "Key of Greens",
+    "developer": "tbk-developments",
+    "match": "key of greens|كي أوف جرينز",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – Key of Greens",
+        "https://www.nawy.com/compound/1570-key-of-greens"
+      ]
+    ],
+    "ar": {
+      "h1": "تاون هاوس متشطب للبيع في كي أوف جرينز – زايد الجديدة",
+      "title": "كي أوف جرينز زايد الجديدة {year} – فيلات متشطبة",
+      "desc": "تاون هاوس متشطب للبيع في مرحلة Gardens بكي أوف جرينز من TBK قدام مطار سفنكس، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مجتمع فيلات من TBK على 50 فدان قدام مطار سفنكس.",
+      "where": "الشيخ زايد الجديدة – قدام مطار سفنكس",
+      "size": "50 فدان (حسب Nawy)",
+      "intro": "كي أوف جرينز من الأماكن القليلة اللي فيها تاون هاوس متشطب بالكامل في زايد الجديدة بسعر في المتناول. عندنا {count} وحدة من [TBK](/properties/developers/tbk-developments/) في [الشيخ زايد](/properties/sheikh-zayed/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب Nawy المشروع على 50 فدان عند الكيلو 47 قدام مطار سفنكس، وفيه تاون هاوس وتوين وفيلات مستقلة. ومرحلة Gardens فيلات بس ومتشطبة بالكامل، وفيها نادي KOG وكلوب هاوس وبحيرة طولها كيلو حسب المطور."
+          ]
+        },
+        {
+          "h": "أنظمة السداد",
+          "p": [
+            "حسب عرض نوفمبر 2026: 5 سنين بمقدم 7% وأقساط شهرية متدرجة، أو 6 سنين بمقدم 6%، أو 8 سنين بمقدم 8% بأسعار أعلى."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "كي أوف جرينز فين؟",
+          "a": "في الشيخ زايد الجديدة قدام مطار سفنكس."
+        },
+        {
+          "q": "الفيلات متشطبة؟",
+          "a": "أيوه، مرحلة Gardens متشطبة بالكامل."
+        }
+      ],
+      "aliases": [
+        "كي اوف جرينز",
+        "Key of Greens New Zayed",
+        "كمبوند كي أوف جرينز"
+      ]
+    },
+    "en": {
+      "h1": "Finished Townhouses for Sale in Key of Greens, New Zayed",
+      "title": "Key of Greens New Zayed {year} – Finished Villas",
+      "desc": "Finished townhouses for sale in the Gardens phase of Key of Greens by TBK, opposite Sphinx Airport: {count} units from EGP {min}.",
+      "short": "TBK 50-acre villa community opposite Sphinx Airport.",
+      "where": "New Zayed, opposite Sphinx Airport",
+      "size": "50 acres (per Nawy)",
+      "intro": "Key of Greens offers fully finished townhouses in New Zayed at accessible prices. We list {count} units by [TBK Developments](/en/properties/developers/tbk-developments/) in [Sheikh Zayed](/en/properties/sheikh-zayed/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Key of Greens",
+          "p": [
+            "Nawy cites 50 acres at km 47 opposite Sphinx Airport. Gardens is villas only and fully finished, with the KOG club, a clubhouse and a 1 km lake per the developer; 5-year (7% down), 6-year (6%) or 8-year (8%) plans."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Key of Greens?",
+          "a": "New Zayed, opposite Sphinx Airport."
+        }
+      ],
+      "aliases": [
+        "Key of Greens",
+        "كي أوف جرينز"
+      ]
+    }
+  },
+  "porto-grande-amer": {
+    "nameAr": "بورتو جراندي",
+    "nameEn": "Porto Grande",
+    "developer": "amer-group",
+    "match": "porto grande|بورتو جراندي",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Property Finder – Porto Grande",
+        "https://www.propertyfinder.eg/en/new-projects/amer-group-company/porto-grande"
+      ],
+      [
+        "Aqarmap – Porto Grande New Alamein",
+        "https://aqarmap.com.eg/7077276"
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات فندقية للبيع في بورتو جراندي – العلمين الجديدة",
+      "title": "بورتو جراندي العلمين {year} – شاليهات بدون مقدم",
+      "desc": "شاليهات واستوديوهات فندقية للبيع في بورتو جراندي من عامر جروب بالعلمين الجديدة، بدون مقدم وتقسيط 8 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مدينة عامر جروب على 388 فدان في قلب العلمين الجديدة، ومرحلة Aqua Wonders بأكوا بارك.",
+      "where": "العلمين الجديدة – الكيلو 108",
+      "size": "388 فدان (حسب Aqarmap)",
+      "intro": "بورتو جراندي من أرخص الأسعار في الساحل، والوحدات بإدارة فندقية وعائد إيجاري. عندنا {count} وحدة من [عامر جروب](/properties/developers/amer-group/) في [الساحل الشمالي](/properties/north-coast/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "الموقع",
+          "p": [
+            "حسب Property Finder المشروع عند الكيلو 108 في العلمين الجديدة، وحسب Aqarmap مساحته 388 فدان. والمطور بيقول إنه قدام الأكاديمية العربية وجنب الأبراج."
+          ]
+        },
+        {
+          "h": "مرحلة Aqua Wonders",
+          "p": [
+            "وحدات 34 و55 و84 م² متشطبة بالكامل، بإدارة فندقية من M Hotels، بدون مقدم وتقسيط 8 سنين واستلام خلال 3 سنين حسب المطور (نوفمبر 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "بورتو جراندي فين؟",
+          "a": "في العلمين الجديدة عند الكيلو 108."
+        },
+        {
+          "q": "فيه عائد إيجاري؟",
+          "a": "حسب المطور فيه عائد إيجاري بعد الاستلام تحت إدارة M Hotels."
+        }
+      ],
+      "aliases": [
+        "بورتو جراند",
+        "Porto Grande Alamein",
+        "بورتو جراندي العلمين"
+      ]
+    },
+    "en": {
+      "h1": "Hotel Chalets for Sale in Porto Grande, New Alamein",
+      "title": "Porto Grande New Alamein {year} – No Down Payment",
+      "desc": "Serviced chalets and studios for sale in Porto Grande by Amer Group, New Alamein, no down payment over 8 years: {count} units from EGP {min}.",
+      "short": "Amer Group 388-acre city in central New Alamein with the Aqua Wonders phase.",
+      "where": "New Alamein, km 108",
+      "size": "388 acres (per Aqarmap)",
+      "intro": "Porto Grande has some of the lowest prices on the North Coast, with hotel management and rental returns. We list {count} units by [Amer Group](/en/properties/developers/amer-group/) in [the North Coast](/en/properties/north-coast/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Porto Grande",
+          "p": [
+            "Property Finder places it at km 108 in New Alamein; Aqarmap cites 388 acres. Aqua Wonders units of 34, 55 and 84 sqm are fully finished, managed by M Hotels, with no down payment over 8 years and 3-year delivery per the developer."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Porto Grande?",
+          "a": "New Alamein, km 108."
+        }
+      ],
+      "aliases": [
+        "Porto Grande",
+        "بورتو جراندي"
+      ]
+    }
+  },
+  "porto-golf-marina": {
+    "nameAr": "بورتو جولف مارينا",
+    "nameEn": "Porto Golf Marina",
+    "developer": "amer-group",
+    "match": "porto golf|بورتو جولف",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات للبيع في بورتو جولف مارينا – العلمين الجديدة",
+      "title": "بورتو جولف مارينا {year} – شاليهات فيو جولف",
+      "desc": "شاليهات للبيع في بورتو جولف مارينا من عامر جروب بالعلمين الجديدة، منها استلام فوري، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "قرية عامر على ملاعب الجولف والبحيرات في العلمين الجديدة.",
+      "where": "العلمين الجديدة",
+      "intro": "بورتو جولف مارينا قرية معروفة ومسكونة، وفيها وحدات جاهزة. عندنا {count} وحدة من [عامر جروب](/properties/developers/amer-group/) في [الساحل الشمالي](/properties/north-coast/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "القرية",
+          "p": [
+            "حسب المطور القرية على ملاعب الجولف والبحيرات الصناعية، والمتاح شاليهات غرفتين 60 م² في منطقة VIP جاهزة للاستلام، وفي Villa Zone استلام 2028."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "فيه استلام فوري؟",
+          "a": "أيوه، في منطقة VIP حسب عرض يوليو 2026."
+        }
+      ],
+      "aliases": [
+        "بورتو جولف",
+        "Porto Golf Marina Alamein"
+      ]
+    },
+    "en": {
+      "h1": "Chalets for Sale in Porto Golf Marina, New Alamein",
+      "title": "Porto Golf Marina {year} – Golf View Chalets",
+      "desc": "Chalets for sale in Porto Golf Marina by Amer Group, New Alamein, including ready units: {count} units from EGP {min}.",
+      "short": "Amer's golf and lakes resort in New Alamein.",
+      "where": "New Alamein",
+      "intro": "Porto Golf Marina is an established resort with ready units. We list {count} units by [Amer Group](/en/properties/developers/amer-group/) in [the North Coast](/en/properties/north-coast/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Porto Golf Marina",
+          "p": [
+            "Per the developer, the resort sits on golf courses and artificial lakes; available are 60 sqm 2-bedroom chalets, ready in the VIP zone and delivering 2028 in the Villa Zone."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are there ready units?",
+          "a": "Yes, in the VIP zone (July 2026)."
+        }
+      ],
+      "aliases": [
+        "Porto Golf Marina",
+        "بورتو جولف مارينا"
+      ]
+    }
+  },
+  "porto-sokhna-amer": {
+    "nameAr": "بورتو السخنة",
+    "nameEn": "Porto Sokhna",
+    "developer": "amer-group",
+    "match": "porto sokhna|بورتو السخنة",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات للبيع في بورتو السخنة – ساوث بيتش",
+      "title": "بورتو السخنة {year} – شاليهات فيو بحر",
+      "desc": "شاليهات بفيو بحر للبيع في مرحلة ساوث بيتش ببورتو السخنة من عامر جروب، مقدم 10%، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "من أشهر قرى العين السخنة، ومرحلة South Beach بفيو بحر.",
+      "where": "العين السخنة",
+      "intro": "بورتو السخنة اسم معروف في السخنة، ومرحلة South Beach كل وحداتها على البحر. عندنا {count} وحدة من [عامر جروب](/properties/developers/amer-group/) في [العين السخنة](/properties/ain-sokhna/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المرحلة",
+          "p": [
+            "حسب المطور كل وحدات South Beach بفيو بحر، والمتاح شاليه 70 م² بمقدم 10% وأقساط ربع سنوية (ديسمبر 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "بورتو السخنة فيه فيو بحر؟",
+          "a": "أيوه، مرحلة South Beach كلها فيو بحر حسب المطور."
+        }
+      ],
+      "aliases": [
+        "بورتو سخنة",
+        "Porto El Sokhna",
+        "ساوث بيتش السخنة"
+      ]
+    },
+    "en": {
+      "h1": "Chalets for Sale in Porto Sokhna – South Beach",
+      "title": "Porto Sokhna {year} – Sea View Chalets",
+      "desc": "Sea-view chalets for sale in the South Beach phase of Porto Sokhna by Amer Group, 10% down: {count} units from EGP {min}.",
+      "short": "One of Ain Sokhna’s best-known resorts; South Beach has sea views.",
+      "where": "Ain Sokhna",
+      "intro": "Porto Sokhna is a well-known Sokhna name, and every South Beach unit faces the sea. We list {count} units by [Amer Group](/en/properties/developers/amer-group/) in [Ain Sokhna](/en/properties/ain-sokhna/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About South Beach",
+          "p": [
+            "Per the developer every South Beach unit has a sea view; available is a 70 sqm chalet with 10% down and quarterly installments (December 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do units have sea views?",
+          "a": "Yes, per the developer."
+        }
+      ],
+      "aliases": [
+        "Porto Sokhna",
+        "بورتو السخنة"
+      ]
+    }
+  },
+  "azha-ras-el-hekma": {
+    "nameAr": "أزها رأس الحكمة",
+    "nameEn": "Azha Ras El Hekma",
+    "developer": "madaar",
+    "match": "azha|أزها",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Zawya – Madaar and Crystal Lagoons at Azha North",
+        "https://www.zawya.com/en/press-release/companies-news/madaar-partners-with-global-innovator-crystal-lagoons-to-develop-azha-north-lagoon-nu17hxvv"
+      ],
+      [
+        "Zawya – Madaar launches Azha North",
+        "https://www.zawya.com/en/projects/construction/egypts-madaar-launches-847mln-azha-north-resort-on-the-north-coast-j1jtsrm3"
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات وفيلات للبيع في أزها رأس الحكمة – على الكريستال لاجون",
+      "title": "أزها رأس الحكمة {year} – شاليهات بدون مقدم",
+      "desc": "شاليهات وبنتهاوس وتوين هاوس للبيع في أزها رأس الحكمة من مدار على كريستال لاجون 45 فدان، بدون مقدم وتقسيط 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "منتجع مدار على 250 فدان في خليج رأس الحكمة بكريستال لاجون 45 فدان.",
+      "where": "خليج رأس الحكمة",
+      "size": "250 فدان (حسب Zawya)",
+      "intro": "أزها (اللي اسمه كمان Azha North) من أقوى مشروعات اللاجون في رأس الحكمة. عندنا {count} وحدة من [مدار](/properties/developers/madaar/) في [الساحل الشمالي](/properties/north-coast/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب Zawya المشروع على 250 فدان في خليج رأس الحكمة عند الكيلو 212 تقريبًا، ومدار اتفقت مع Crystal Lagoons على لاجون مساحته 45 فدان، وده تاني مشروع ليهم مع بعض بعد أزها السخنة."
+          ]
+        },
+        {
+          "h": "المراحل والسداد",
+          "p": [
+            "Ophelia وOGMA شاليهات على اللاجون مباشرة، وLunas توين وفيلات. الشاليهات معروضة بدون مقدم وأقساط متساوية على 10 سنين، والفيلات بمقدم 5% على 9 سنين (عروض أغسطس وأكتوبر 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "أزها رأس الحكمة فيها كريستال لاجون؟",
+          "a": "أيوه، حسب Zawya لاجون مساحته 45 فدان بتقنية Crystal Lagoons."
+        },
+        {
+          "q": "فيه شاليهات بدون مقدم؟",
+          "a": "أيوه، حسب عرض المطور."
+        }
+      ],
+      "aliases": [
+        "أزها الساحل",
+        "Azha North",
+        "أزها نورث",
+        "ازها راس الحكمة"
+      ]
+    },
+    "en": {
+      "h1": "Chalets and Villas for Sale in Azha Ras El Hekma on the Crystal Lagoon",
+      "title": "Azha Ras El Hekma {year} – No Down Payment Chalets",
+      "desc": "Chalets, penthouses and twin houses for sale in Azha Ras El Hekma by Madaar on a 45-acre crystal lagoon, no down payment over 10 years: {count} units from EGP {min}.",
+      "short": "Madaar's 250-acre Ras El Hekma Bay resort with a 45-acre crystal lagoon.",
+      "where": "Ras El Hekma Bay",
+      "size": "250 acres (per Zawya)",
+      "intro": "Azha (Azha North) is one of the strongest lagoon projects in Ras El Hekma. We list {count} units by [Madaar](/en/properties/developers/madaar/) in [the North Coast](/en/properties/north-coast/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Azha",
+          "p": [
+            "Zawya cites 250 acres in Ras El Hekma Bay around km 212 and a 45-acre Crystal Lagoons lagoon, Madaar’s second with the company. Ophelia and OGMA chalets face the lagoon; Lunas has twin houses and villas. Chalets: no down payment over 10 years; villas: 5% over 9 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does Azha have a crystal lagoon?",
+          "a": "Yes, 45 acres per Zawya."
+        }
+      ],
+      "aliases": [
+        "Azha Ras El Hekma",
+        "أزها رأس الحكمة"
+      ]
+    }
+  },
+  "district-5-marakez": {
+    "nameAr": "ديستريكت 5",
+    "nameEn": "District 5",
+    "developer": "marakez",
+    "match": "district 5|ديستريكت 5",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – Marakez",
+        "https://www.nawy.com/developer/65-marakez"
+      ],
+      [
+        "Property Finder – Marakez projects",
+        "https://www.propertyfinder.eg/en/new-projects/dev/marakez"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق ومكاتب للبيع في ديستريكت 5 مراكز – القطامية",
+      "title": "ديستريكت 5 القطامية {year} – شقق جاهزة",
+      "desc": "شقق ودوبلكس ومكاتب للبيع في ديستريكت 5 من مراكز على طريق القطامية العين السخنة، جاهزة أو قريبة الاستلام، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع مراكز المتعدد الاستخدامات على 268 فدان جنوب القاهرة الجديدة.",
+      "where": "طريق القطامية العين السخنة",
+      "size": "حوالي 268 فدان (حسب Nawy)",
+      "intro": "ديستريكت 5 مشروع متكامل فيه سكن ومكاتب ومول، والوحدات المعروضة جاهزة أو قريبة. عندنا {count} وحدة من [مراكز](/properties/developers/marakez/) في [القاهرة الجديدة](/properties/new-cairo/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب Nawy المشروع على طريق القاهرة العين السخنة في منطقة القطامية الجديدة على حوالي 268 فدان، وحسب Property Finder فيه مناطق District 5 Parks وPlateau. وفيه مكاتب Mindhaus وCampus+ ومول D5M."
+          ]
+        },
+        {
+          "h": "السداد",
+          "p": [
+            "الشقق: مقدم 10% وتقسيط على 7 سنين. المكاتب: مقدم 10% و10% بعد 3 شهور والباقي على 5 سنين (عروض 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ديستريكت 5 فين؟",
+          "a": "على طريق القطامية العين السخنة جنوب القاهرة الجديدة."
+        },
+        {
+          "q": "فيه وحدات جاهزة؟",
+          "a": "أيوه، حسب عروض المطور."
+        }
+      ],
+      "aliases": [
+        "ديستركت 5",
+        "District 5 New Cairo",
+        "D5 مراكز"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Offices for Sale in District 5 by Marakez, Katameya",
+      "title": "District 5 Katameya {year} – Ready Homes",
+      "desc": "Apartments, duplexes and offices for sale in District 5 by Marakez on the Katameya–Sokhna road, ready or near delivery: {count} units from EGP {min}.",
+      "short": "Marakez's 268-acre mixed-use project in south New Cairo.",
+      "where": "Katameya–Ain Sokhna road",
+      "size": "About 268 acres (per Nawy)",
+      "intro": "District 5 combines homes, offices and a mall, with ready or near-ready units. We list {count} units by [Marakez](/en/properties/developers/marakez/) in [New Cairo](/en/properties/new-cairo/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About District 5",
+          "p": [
+            "Nawy places it on the Cairo–Ain Sokhna road in New Katameya on about 268 acres, with Mindhaus and Campus+ offices and D5M mall. Apartments: 10% down over 7 years; offices: 10% + 10% after 3 months, then 5 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is District 5?",
+          "a": "Katameya–Ain Sokhna road, south New Cairo."
+        }
+      ],
+      "aliases": [
+        "District 5",
+        "ديستريكت 5"
+      ]
+    }
+  },
+  "crescent-walk-marakez": {
+    "nameAr": "كريسنت ووك",
+    "nameEn": "Crescent Walk",
+    "developer": "marakez",
+    "match": "crescent walk|كريسنت ووك",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Invest-Gate – Marakez launches Crescent Walk",
+        "https://invest-gate.me/news/marakez-launches-crescent-walk-a-118-feddans-urban-oasis-in-new-cairo/"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وفيلات للبيع في كريسنت ووك مراكز – التجمع السادس",
+      "title": "كريسنت ووك التجمع السادس {year} – شقق متشطبة",
+      "desc": "شقق متشطبة وتاون هاوس وفيلات للبيع في كريسنت ووك من مراكز بالتجمع السادس، مقدم 5% وتقسيط 8 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع مراكز على 118 فدان في التجمع السادس.",
+      "where": "التجمع السادس",
+      "size": "118 فدان (حسب Invest-Gate)",
+      "intro": "كريسنت ووك مشروع كبير بشقق متشطبة وفيلات في منطقة لسه بتكبر. عندنا {count} وحدة من [مراكز](/properties/developers/marakez/) في [القاهرة الجديدة](/properties/new-cairo/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب Invest-Gate مراكز أطلقت كريسنت ووك على 118 فدان في التجمع السادس باستثمارات أكتر من 12 مليار جنيه. الشقق بتتسلم متشطبة والفيلات نص تشطيب، والسداد مقدم 5% و5% بعد 3 شهور والباقي على 8 سنين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "كريسنت ووك فين؟",
+          "a": "في التجمع السادس بالقاهرة الجديدة."
+        }
+      ],
+      "aliases": [
+        "كريسنت ووك",
+        "Crescent Walk New Cairo",
+        "كريسنت واك"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Villas for Sale in Crescent Walk by Marakez",
+      "title": "Crescent Walk Sixth Settlement {year} – Finished Homes",
+      "desc": "Finished apartments, townhouses and villas for sale in Crescent Walk by Marakez, Sixth Settlement, 5% down over 8 years: {count} units from EGP {min}.",
+      "short": "Marakez 118-acre project in the Sixth Settlement.",
+      "where": "Sixth Settlement",
+      "size": "118 acres (per Invest-Gate)",
+      "intro": "Crescent Walk offers finished apartments and villas in a growing district. We list {count} units by [Marakez](/en/properties/developers/marakez/) in [New Cairo](/en/properties/new-cairo/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Crescent Walk",
+          "p": [
+            "Invest-Gate reports a 118-acre launch in the Sixth Settlement with over EGP 12bn of investment. Apartments come finished, villas semi-finished; 5% + 5% after 3 months, then 8 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Crescent Walk?",
+          "a": "Sixth Settlement, New Cairo."
+        }
+      ],
+      "aliases": [
+        "Crescent Walk",
+        "كريسنت ووك"
+      ]
+    }
+  },
+  "ramla-marakez": {
+    "nameAr": "رملة",
+    "nameEn": "Ramla",
+    "developer": "marakez",
+    "match": "ramla|رملة مراكز",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Property Finder – Marakez projects",
+        "https://www.propertyfinder.eg/en/new-projects/dev/marakez"
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات وفيلات للبيع في رملة مراكز – رأس الحكمة",
+      "title": "رملة رأس الحكمة {year} – شاليهات وفيلات متشطبة",
+      "desc": "شاليهات وتاون هوم وفيلات متشطبة بالتكييفات للبيع في رملة من مراكز برأس الحكمة، مقدم 5% وتقسيط لحد 8 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "منتجع مراكز في رأس الحكمة.",
+      "where": "رأس الحكمة",
+      "intro": "رملة منتجع مراكز على الساحل، والوحدات متشطبة بالتكييفات. عندنا {count} وحدة من [مراكز](/properties/developers/marakez/) في [الساحل الشمالي](/properties/north-coast/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المنتجع",
+          "p": [
+            "حسب Property Finder رملة في رأس الحكمة. والمطور بيقول إن الوحدات متشطبة بالتكييفات والسداد مقدم 5% وتقسيط لحد 8 سنين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "رملة فين؟",
+          "a": "في رأس الحكمة على الساحل الشمالي."
+        }
+      ],
+      "aliases": [
+        "رملة الساحل",
+        "Ramla North Coast",
+        "رملة مراكز"
+      ]
+    },
+    "en": {
+      "h1": "Chalets and Villas for Sale in Ramla by Marakez, Ras El Hekma",
+      "title": "Ramla Ras El Hekma {year} – Finished Homes",
+      "desc": "Finished chalets, townhomes and villas with ACs for sale in Ramla by Marakez, Ras El Hekma, 5% down up to 8 years: {count} units from EGP {min}.",
+      "short": "Marakez resort in Ras El Hekma.",
+      "where": "Ras El Hekma",
+      "intro": "Ramla is Marakez’s coastal resort with units finished with ACs. We list {count} units by [Marakez](/en/properties/developers/marakez/) in [the North Coast](/en/properties/north-coast/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Ramla",
+          "p": [
+            "Property Finder places Ramla in Ras El Hekma; the developer says units are finished with ACs, 5% down and up to 8 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Ramla?",
+          "a": "Ras El Hekma, North Coast."
+        }
+      ],
+      "aliases": [
+        "Ramla",
+        "رملة"
+      ]
+    }
+  },
+  "sky-city-galala": {
+    "nameAr": "سكاي سيتي الجلالة",
+    "nameEn": "Sky City Galala",
+    "developer": "pyramids-developments",
+    "match": "sky city|سكاي سيتي",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Aqarmap – Sky City Galala",
+        "https://aqarmap.com.eg/en/listing/2743972-projects-sky-city"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في سكاي سيتي الجلالة – استلام 6 شهور",
+      "title": "سكاي سيتي الجلالة {year} – شقق متشطبة",
+      "desc": "شقق متشطبة للبيع في سكاي سيتي من بيراميدز بمدينة الجلالة، استلام خلال 6 شهور وتقسيط لحد 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع بيراميدز على جبل الجلالة بفيو على البحر الأحمر.",
+      "where": "مدينة الجلالة",
+      "delivery": "خلال 6 شهور (حسب المطور)",
+      "intro": "سكاي سيتي من أرخص الوحدات المتشطبة بفيو جبل وبحر قريب من القاهرة. عندنا {count} وحدة من [بيراميدز](/properties/developers/pyramids-developments/) في [الجلالة](/properties/galala/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب Aqarmap المشروع في مدينة الجلالة بين العين السخنة والزعفرانة، قريب من وسط المدينة ومحطة التلفريك. والمطور بيقول إن الوحدات متشطبة بالكامل واستلامها خلال 6 شهور، بأنظمة من 5% مقدم على 6 سنين لحد 25% على 10 سنين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "سكاي سيتي فين؟",
+          "a": "في مدينة الجلالة بين العين السخنة والزعفرانة."
+        },
+        {
+          "q": "الاستلام إمتى؟",
+          "a": "خلال 6 شهور حسب المطور."
+        }
+      ],
+      "aliases": [
+        "سكاي سيتي",
+        "Sky City Galala",
+        "بيراميدز الجلالة",
+        "AWL الجلالة"
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in Sky City Galala – 6-Month Delivery",
+      "title": "Sky City Galala {year} – Finished Apartments",
+      "desc": "Finished apartments for sale in Sky City by Pyramids Developments, Galala City, delivery within 6 months and up to 10 years: {count} units from EGP {min}.",
+      "short": "Pyramids project on the Galala mountain overlooking the Red Sea.",
+      "where": "Galala City",
+      "delivery": "Within 6 months (developer)",
+      "intro": "Sky City offers some of the most affordable finished units with mountain and sea views near Cairo. We list {count} units by [Pyramids Developments](/en/properties/developers/pyramids-developments/) in [Galala](/en/properties/galala/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Sky City",
+          "p": [
+            "Aqarmap places it in Galala City between Ain Sokhna and Zaafarana near downtown and the cable car. The developer says units are fully finished and delivered within 6 months, with plans from 5% over 6 years to 25% over 10."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "When is delivery?",
+          "a": "Within 6 months per the developer."
+        }
+      ],
+      "aliases": [
+        "Sky City Galala",
+        "سكاي سيتي الجلالة"
+      ]
+    }
+  },
+  "la-capitale-pyramids": {
+    "nameAr": "لا كابيتال",
+    "nameEn": "La Capitale",
+    "developer": "pyramids-developments",
+    "match": "la capitale suite|لا كابيتال سويت",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – Pyramids Developments",
+        "https://www.nawy.com/developer/113-pyramids-developments"
+      ]
+    ],
+    "ar": {
+      "h1": "وحدات استلام فوري للبيع في لا كابيتال – العاصمة الإدارية",
+      "title": "لا كابيتال العاصمة {year} – استلام فوري",
+      "desc": "استوديوهات وشقق استلام فوري للبيع في لا كابيتال سويت لاجونز من بيراميدز في العاصمة الإدارية، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "كمبوند بيراميدز السكني في العاصمة الإدارية.",
+      "where": "العاصمة الإدارية الجديدة",
+      "delivery": "استلام فوري",
+      "intro": "لا كابيتال من أرخص الوحدات الجاهزة في العاصمة. عندنا {count} وحدة من [بيراميدز](/properties/developers/pyramids-developments/) في [العاصمة الإدارية](/properties/new-capital/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "لا كابيتال أول مشروع سكني لبيراميدز في العاصمة، والمتاح استوديو 63 م² متشطب بمطبخ وشقة غرفة 75 م² جاهزة، بأنظمة تقسيط لحد 7 أو 10 سنين حسب الوحدة."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "لا كابيتال استلام فوري؟",
+          "a": "أيوه، الوحدات المعروضة جاهزة."
+        }
+      ],
+      "aliases": [
+        "لا كابيتال",
+        "La Capitale New Capital",
+        "لاكابيتال سويت لاجونز"
+      ]
+    },
+    "en": {
+      "h1": "Ready Units for Sale in La Capitale, New Capital",
+      "title": "La Capitale New Capital {year} – Ready to Move",
+      "desc": "Ready studios and apartments for sale in La Capitale Suite Lagoons by Pyramids Developments, New Capital: {count} units from EGP {min}.",
+      "short": "Pyramids residential compound in the New Capital.",
+      "where": "New Capital",
+      "delivery": "Ready to move",
+      "intro": "La Capitale has some of the most affordable ready units in the New Capital. We list {count} units by [Pyramids Developments](/en/properties/developers/pyramids-developments/) in [the New Capital](/en/properties/new-capital/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About La Capitale",
+          "p": [
+            "Pyramids’ first residential project in the capital; available are a finished 63 sqm studio with kitchen and a ready 75 sqm 1-bedroom, with up to 7 or 10 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is La Capitale ready?",
+          "a": "Yes, the units listed are ready."
+        }
+      ],
+      "aliases": [
+        "La Capitale",
+        "لا كابيتال"
+      ]
+    }
+  },
+  "pyramids-city-capital": {
+    "nameAr": "بيراميدز سيتي",
+    "nameEn": "Pyramids City",
+    "developer": "pyramids-developments",
+    "match": "pyramids city(?! 5| october)|بيراميدز سيتي العاصمة",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Daily News Egypt – Pyramids Developments launches Pyramids City",
+        "https://www.dailynewsegypt.com/?p=770793"
+      ]
+    ],
+    "ar": {
+      "h1": "محلات ومكاتب للبيع في بيراميدز سيتي – بوابة العاصمة",
+      "title": "بيراميدز سيتي العاصمة {year} – محلات ومكاتب بعائد",
+      "desc": "محلات تجارية ومكاتب إدارية للبيع في بيراميدز سيتي على بوابة العاصمة الإدارية، أنظمة عائد وتقسيط لحد 8 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مدينة تجارية وإدارية وترفيهية من بيراميدز على بوابة العاصمة.",
+      "where": "بوابة العاصمة الإدارية",
+      "size": "152 فدان (حسب المطور)",
+      "intro": "بيراميدز سيتي موجه للمستثمر اللي عايز محل أو مكتب بمساحة صغيرة وعائد. عندنا {count} وحدة من [بيراميدز](/properties/developers/pyramids-developments/) في [العاصمة الإدارية](/properties/new-capital/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب Daily News Egypt بيراميدز أطلقت المشروع باستثمارات 25 مليار جنيه. والمطور بيقول إنه على 152 فدان فيه 43 مبنى، على بوابة العاصمة قدام مسجد الفتاح العليم ومحور بن زايد الجنوبي، والمبنى الجديد أرضي + 9 أدوار ومنفذ لحد الخامس."
+          ]
+        },
+        {
+          "h": "الأسعار والأنظمة",
+          "p": [
+            "المتر التجاري من 340 لـ 480 ألف والإداري من 200 لـ 250 ألف جنيه، مع خصم إطلاق 10% وأنظمة تقسيط أو عائد على المقدم قبل الاستلام وتفويض إيجار بعده (حسب شروط المطور)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "بيراميدز سيتي فين؟",
+          "a": "على بوابة العاصمة الإدارية قدام مسجد الفتاح العليم."
+        },
+        {
+          "q": "فيه عائد على المقدم؟",
+          "a": "أيوه، في أنظمة الاستثمار حسب شروط المطور."
+        }
+      ],
+      "aliases": [
+        "بيراميدز سيتي",
+        "Pyramids City New Capital",
+        "بيراميدز كابيتال"
+      ]
+    },
+    "en": {
+      "h1": "Shops and Offices for Sale in Pyramids City, Capital Gate",
+      "title": "Pyramids City New Capital {year} – Shops and Offices",
+      "desc": "Shops and offices for sale in Pyramids City at the New Capital gate, return plans and up to 8 years: {count} units from EGP {min}.",
+      "short": "Pyramids commercial, office and leisure city at the capital gate.",
+      "where": "New Capital gate",
+      "size": "152 acres (developer figure)",
+      "intro": "Pyramids City targets investors wanting small shops or offices with returns. We list {count} units by [Pyramids Developments](/en/properties/developers/pyramids-developments/) in [the New Capital](/en/properties/new-capital/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Pyramids City",
+          "p": [
+            "Daily News Egypt reports an EGP 25bn launch. Per the developer: 152 acres, 43 buildings, opposite Al-Fattah Al-Aleem Mosque on South Bin Zayed Axis; the new G+9 building is built to the fifth floor. Retail EGP 340–480K/sqm, offices EGP 200–250K/sqm, 10% launch discount, installment or return plans."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Pyramids City?",
+          "a": "At the New Capital gate opposite Al-Fattah Al-Aleem Mosque."
+        }
+      ],
+      "aliases": [
+        "Pyramids City",
+        "بيراميدز سيتي"
+      ]
+    }
+  },
+  "paris-mall-pyramids": {
+    "nameAr": "باريس مول",
+    "nameEn": "Paris Mall",
+    "developer": "pyramids-developments",
+    "match": "paris mall|باريس مول",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – Pyramids Developments",
+        "https://www.nawy.com/developer/113-pyramids-developments"
+      ]
+    ],
+    "ar": {
+      "h1": "مكاتب إدارية للبيع في باريس مول – MU23 العاصمة",
+      "title": "باريس مول العاصمة {year} – مكاتب من 10 متر",
+      "desc": "مكاتب إدارية متشطبة بالتكييفات للبيع في باريس مول من بيراميدز على محور الأمل بالعاصمة، من 10 م² وتفويض إيجار، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مول بيراميدز في منطقة MU23 على محور الأمل.",
+      "where": "MU23 – محور الأمل",
+      "intro": "باريس مول مدخل صغير للاستثمار الإداري في العاصمة بمكتب من 10 متر. عندنا {count} وحدة من [بيراميدز](/properties/developers/pyramids-developments/) في [العاصمة الإدارية](/properties/new-capital/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب المطور المول أرضي + 11 دور على حوالي 24 ألف م²، تجاري من الأرضي للتالت وإداري من الرابع، وفيه سينمات وفود كورت ومنطقة أطفال. المكاتب متشطبة بالتكييفات واستلامها خلال سنة، وفيه تفويض إيجار 5 سنين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "أصغر مساحة كام؟",
+          "a": "المكاتب تبدأ من 10 م² حسب المطور."
+        }
+      ],
+      "aliases": [
+        "باريس مول",
+        "Paris Mall New Capital"
+      ]
+    },
+    "en": {
+      "h1": "Offices for Sale in Paris Mall, MU23 New Capital",
+      "title": "Paris Mall New Capital {year} – Offices from 10 sqm",
+      "desc": "Finished offices with ACs for sale in Paris Mall by Pyramids on El Amal Axis, New Capital, from 10 sqm with a rental mandate: {count} units from EGP {min}.",
+      "short": "Pyramids mall in MU23 on El Amal Axis.",
+      "where": "MU23, El Amal Axis",
+      "intro": "Paris Mall is a small-ticket entry to office investment in the New Capital. We list {count} units by [Pyramids Developments](/en/properties/developers/pyramids-developments/) in [the New Capital](/en/properties/new-capital/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Paris Mall",
+          "p": [
+            "Per the developer, a G+11 mall of about 24,000 sqm with retail on the lower floors and offices above, cinemas, a food court and a kids area. Offices are finished with ACs, delivered in a year, with a 5-year rental mandate."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the smallest office?",
+          "a": "10 sqm, per the developer."
+        }
+      ],
+      "aliases": [
+        "Paris Mall",
+        "باريس مول"
+      ]
+    }
+  },
+  "pyramids-city-october": {
+    "nameAr": "بيراميدز سيتي أكتوبر",
+    "nameEn": "Pyramids City October",
+    "developer": "pyramids-developments",
+    "match": "pyramids city october|بيراميدز سيتي أكتوبر",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق متشطبة للبيع في بيراميدز سيتي 5 – 6 أكتوبر",
+      "title": "بيراميدز سيتي أكتوبر {year} – شقق متشطبة",
+      "desc": "شقق متشطبة للبيع في بيراميدز سيتي 5 بأكتوبر من بيراميدز، تقسيط لحد 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع بيراميدز السكني في 6 أكتوبر.",
+      "where": "6 أكتوبر",
+      "intro": "بيراميدز سيتي 5 شقق متشطبة بالكامل في أكتوبر. عندنا {count} وحدة من [بيراميدز](/properties/developers/pyramids-developments/) في [6 أكتوبر](/properties/6th-of-october/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب المطور الوحدات بمساحات من 111 م² متشطبة بالكامل، والاستلام خلال 3 سنين، بأنظمة 5% على 5 سنين أو 7% على 9 أو 10% على 10 سنين، والصيانة 10% عند الاستلام."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "الشقق متشطبة؟",
+          "a": "أيوه، حسب المطور."
+        }
+      ],
+      "aliases": [
+        "بيراميدز سيتي 5",
+        "Pyramids City 5 October"
+      ]
+    },
+    "en": {
+      "h1": "Finished Apartments for Sale in Pyramids City 5, October",
+      "title": "Pyramids City October {year} – Finished Apartments",
+      "desc": "Finished apartments for sale in Pyramids City 5, 6th of October, up to 10 years: {count} units from EGP {min}.",
+      "short": "Pyramids residential project in 6th of October.",
+      "where": "6th of October",
+      "intro": "Pyramids City 5 offers fully finished apartments in October. We list {count} units by [Pyramids Developments](/en/properties/developers/pyramids-developments/) in [6th of October](/en/properties/6th-of-october/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Pyramids City 5",
+          "p": [
+            "Per the developer, units from 111 sqm, fully finished, delivering within 3 years; 5% over 5 years, 7% over 9 or 10% over 10."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are units finished?",
+          "a": "Yes, per the developer."
+        }
+      ],
+      "aliases": [
+        "Pyramids City October",
+        "بيراميدز سيتي أكتوبر"
+      ]
+    }
+  },
+  "eastvale-sodic": {
+    "nameAr": "إيست فيل",
+    "nameEn": "EastVale",
+    "developer": "sodic",
+    "match": "eastvale|إيست فيل",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – EastVale by SODIC",
+        "https://www.nawy.com/compound/1846-sodic-mostakbal-city/Loft"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وتاون هاوس للبيع في إيست فيل سوديك – مدى سيتي",
+      "title": "إيست فيل سوديك {year} – مقدم 2.5% وتقسيط 10 سنين",
+      "desc": "شقق ودوبلكس ولوفت وتاون هاوس متشطبة بالتكييفات للبيع في إيست فيل من سوديك بمدى سيتي، مقدم 2.5% وتقسيط 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "أول مشروع لسوديك في مدى سيتي شرق القاهرة.",
+      "where": "مدى سيتي – شرق القاهرة",
+      "delivery": "2030 (حسب المطور)",
+      "intro": "إيست فيل مشروع سوديك الجديد شرق القاهرة، والوحدات متشطبة بالتكييفات. عندنا {count} وحدة من [سوديك](/properties/developers/sodic/) في [مستقبل سيتي](/properties/mostakbal-city/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "الموقع",
+          "p": [
+            "حسب Nawy المشروع في مدى سيتي شرق القاهرة، على بعد حوالي 5 دقايق من العاصمة الإدارية وقريب من مستقبل سيتي."
+          ]
+        },
+        {
+          "h": "الوحدات والسداد",
+          "p": [
+            "شقق من غرفة لـ 3 غرف + مربية، ودوبلكس ولوفت بروف خاص، وتاون هاوس وفيلات دور واحد، كلها متشطبة بالتكييفات والتسليم 2030. السداد مقدم 2.5% وتقسيط 10 سنين (ديسمبر 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "إيست فيل فين؟",
+          "a": "في مدى سيتي شرق القاهرة قريب من العاصمة ومستقبل سيتي."
+        },
+        {
+          "q": "الوحدات متشطبة؟",
+          "a": "أيوه، متشطبة بالتكييفات حسب المطور."
+        }
+      ],
+      "aliases": [
+        "ايست فيل",
+        "EastVale SODIC",
+        "سوديك مدى سيتي",
+        "East Vale"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Townhouses for Sale in EastVale by SODIC, Mada City",
+      "title": "EastVale SODIC {year} – 2.5% Down, 10 Years",
+      "desc": "Finished apartments, duplexes, lofts and townhouses with ACs for sale in EastVale by SODIC, Mada City, 2.5% down over 10 years: {count} units from EGP {min}.",
+      "short": "SODIC's first project in Mada City, East Cairo.",
+      "where": "Mada City, East Cairo",
+      "delivery": "2030 (developer)",
+      "intro": "EastVale is SODIC’s new East Cairo project with units finished with ACs. We list {count} units by [SODIC](/en/properties/developers/sodic/) in [Mostakbal City](/en/properties/mostakbal-city/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About EastVale",
+          "p": [
+            "Nawy places it in Mada City, East Cairo, about 5 minutes from the New Capital and near Mostakbal City. Apartments, roof duplexes, lofts, townhouses and one-storey villas, all finished with ACs, delivering 2030; 2.5% down over 10 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is EastVale?",
+          "a": "Mada City, East Cairo."
+        }
+      ],
+      "aliases": [
+        "EastVale",
+        "إيست فيل"
+      ]
+    }
+  },
+  "the-lakes-sodic": {
+    "nameAr": "ذا ليكس",
+    "nameEn": "The Lakes",
+    "developer": "sodic",
+    "match": "the lakes|ذا ليكس",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Nawy – The Lakes SODIC East",
+        "https://www.nawy.com/compound/2726-the-lakes-sodic"
+      ],
+      [
+        "Property Finder – The Lakes by SODIC",
+        "https://www.propertyfinder.eg/en/new-projects/sodic/the-lakes"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق ودوبلكس وفيلات للبيع في ذا ليكس سوديك إيست",
+      "title": "ذا ليكس سوديك إيست {year} – مقدم 1.5%",
+      "desc": "شقق ودوبلكس ولوفت وفيلات للبيع في ذا ليكس أحدث مراحل سوديك إيست بهليوبوليس الجديدة، مقدم 1.5% وتقسيط 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "أحدث مراحل سوديك إيست على 65 فدان.",
+      "where": "سوديك إيست – هليوبوليس الجديدة",
+      "size": "65 فدان (حسب Nawy)",
+      "intro": "ذا ليكس أقل مقدم ممكن تدخل بيه مشروع لسوديك (1.5%). عندنا {count} وحدة من [سوديك](/properties/developers/sodic/) في [هليوبوليس الجديدة](/properties/new-heliopolis/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المرحلة",
+          "p": [
+            "حسب Property Finder ذا ليكس مرحلة سكنية جوه ماستر بلان سوديك إيست في هليوبوليس الجديدة، وحسب Nawy مساحتها 65 فدان. الوحدات بتشطيب Flexi، والسداد مقدم 1.5% وتقسيط 10 سنين (ديسمبر 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ذا ليكس فين؟",
+          "a": "جوه سوديك إيست في هليوبوليس الجديدة."
+        },
+        {
+          "q": "المقدم كام؟",
+          "a": "1.5% حسب عرض ديسمبر 2026."
+        }
+      ],
+      "aliases": [
+        "ذا ليكس",
+        "The Lakes SODIC East",
+        "ذا ليكس سوديك"
+      ]
+    },
+    "en": {
+      "h1": "Apartments, Duplexes and Villas for Sale in The Lakes, SODIC East",
+      "title": "The Lakes SODIC East {year} – 1.5% Down",
+      "desc": "Apartments, duplexes, lofts and villas for sale in The Lakes, the newest SODIC East phase in New Heliopolis, 1.5% down over 10 years: {count} units from EGP {min}.",
+      "short": "Newest SODIC East phase on 65 acres.",
+      "where": "SODIC East, New Heliopolis",
+      "size": "65 acres (per Nawy)",
+      "intro": "The Lakes is the lowest down payment into a SODIC project (1.5%). We list {count} units by [SODIC](/en/properties/developers/sodic/) in [New Heliopolis](/en/properties/new-heliopolis/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About The Lakes",
+          "p": [
+            "Property Finder describes it as a residential phase within the SODIC East masterplan; Nawy cites 65 acres. Flexi finishing, 1.5% down over 10 years (December 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is The Lakes?",
+          "a": "Inside SODIC East, New Heliopolis."
+        }
+      ],
+      "aliases": [
+        "The Lakes",
+        "ذا ليكس"
+      ]
+    }
+  },
+  "sodic-east": {
+    "nameAr": "سوديك إيست",
+    "nameEn": "SODIC East",
+    "developer": "sodic",
+    "match": "sodic east|سوديك إيست",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "Aqarmap – SODIC East",
+        "https://aqarmap.com.eg/en/listing/2741738-projects-sodic-east/"
+      ]
+    ],
+    "ar": {
+      "h1": "فيلات وتاون هاوس متشطبة للبيع في سوديك إيست",
+      "title": "سوديك إيست {year} – فيلات متشطبة بمقدم 1.5%",
+      "desc": "فيلات وتاون هاوس متشطبة للبيع في سوديك إيست بهليوبوليس الجديدة، مقدم 1.5% وتقسيط 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مجتمع سوديك في هليوبوليس الجديدة جنب الشروق.",
+      "where": "هليوبوليس الجديدة",
+      "intro": "سوديك إيست فيه فيلات متشطبة بمقدم صغير جدًا. عندنا {count} وحدة من [سوديك](/properties/developers/sodic/) في [هليوبوليس الجديدة](/properties/new-heliopolis/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "الموقع",
+          "p": [
+            "حسب Aqarmap المشروع بين طريق القاهرة السويس وطريق الإسماعيلية جنب مدينة الشروق وقريب من العاصمة."
+          ]
+        },
+        {
+          "h": "المتاح",
+          "p": [
+            "فيلا مستقلة 3 غرف 208 م² على أرض 366 م² تسليم ديسمبر 2029، وتاون هاوس Hazel 5 غرف 219 م² استلام سنتين، متشطبين بالكامل، بمقدم 1.5% وتقسيط 10 سنين (نوفمبر 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "سوديك إيست فين؟",
+          "a": "في هليوبوليس الجديدة بين طريق السويس وطريق الإسماعيلية."
+        }
+      ],
+      "aliases": [
+        "سوديك ايست",
+        "SODIC East New Heliopolis",
+        "سوديك الشروق"
+      ]
+    },
+    "en": {
+      "h1": "Finished Villas and Townhouses for Sale in SODIC East",
+      "title": "SODIC East {year} – Finished Villas, 1.5% Down",
+      "desc": "Finished villas and townhouses for sale in SODIC East, New Heliopolis, 1.5% down over 10 years: {count} units from EGP {min}.",
+      "short": "SODIC community in New Heliopolis next to El Shorouk.",
+      "where": "New Heliopolis",
+      "intro": "SODIC East offers finished villas with a very small down payment. We list {count} units by [SODIC](/en/properties/developers/sodic/) in [New Heliopolis](/en/properties/new-heliopolis/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About SODIC East",
+          "p": [
+            "Aqarmap places it between Cairo–Suez and Cairo–Ismailia roads next to El Shorouk. Available: a 208 sqm 3-bedroom standalone on 366 sqm (December 2029) and a 219 sqm 5-bedroom Hazel townhouse (2 years), both finished, 1.5% down over 10 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is SODIC East?",
+          "a": "New Heliopolis."
+        }
+      ],
+      "aliases": [
+        "SODIC East",
+        "سوديك إيست"
+      ]
+    }
+  },
+  "the-estates-sodic": {
+    "nameAr": "ذا إستيتس ريزيدنسز",
+    "nameEn": "The Estates Residences",
+    "developer": "sodic",
+    "match": "the estates|ذا إستيتس",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وبنتهاوس للبيع في ذا إستيتس ريزيدنسز سوديك – الشيخ زايد",
+      "title": "ذا إستيتس ريزيدنسز زايد {year} – بنتهاوس",
+      "desc": "شقق ودوبلكس وبنتهاوس للبيع في ذا إستيتس ريزيدنسز من سوديك بالشيخ زايد، مقدم 5% وتقسيط 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مرحلة شقق من سوديك في الشيخ زايد.",
+      "where": "سوديك ويست – الشيخ زايد",
+      "intro": "ذا إستيتس ريزيدنسز مرحلة شقق من سوديك في زايد. عندنا {count} وحدة من [سوديك](/properties/developers/sodic/) في [الشيخ زايد](/properties/sheikh-zayed/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المرحلة",
+          "p": [
+            "حسب المطور المرحلة الجديدة فيها شقق من غرفة لـ 3 غرف + مربية ودوبلكس وبنتهاوس، والتسليم 2030، والسداد مقدم 5% و5% بعد 3 شهور والباقي على 10 سنين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "التسليم إمتى؟",
+          "a": "2030 حسب المطور."
+        }
+      ],
+      "aliases": [
+        "ذا استيتس",
+        "The Estates Residences SODIC"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Penthouses for Sale in The Estates Residences, Sheikh Zayed",
+      "title": "The Estates Residences Zayed {year} – Penthouse",
+      "desc": "Apartments, duplexes and penthouses for sale in The Estates Residences by SODIC, Sheikh Zayed, 5% down over 10 years: {count} units from EGP {min}.",
+      "short": "SODIC apartment phase in Sheikh Zayed.",
+      "where": "SODIC West, Sheikh Zayed",
+      "intro": "The Estates Residences is a SODIC apartment phase in Zayed. We list {count} units by [SODIC](/en/properties/developers/sodic/) in [Sheikh Zayed](/en/properties/sheikh-zayed/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About the phase",
+          "p": [
+            "Per the developer: apartments from 1 to 3 bedrooms + nanny, duplexes and penthouses, delivering 2030; 5% + 5% after 3 months, then 10 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "When is delivery?",
+          "a": "2030 per the developer."
+        }
+      ],
+      "aliases": [
+        "The Estates Residences",
+        "ذا إستيتس ريزيدنسز"
+      ]
+    }
+  },
+  "polygon-sodic-west": {
+    "nameAr": "بوليجون",
+    "nameEn": "The Polygon",
+    "developer": "sodic",
+    "match": "polygon|بوليجون",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "مكاتب استلام فوري للبيع في بوليجون سوديك ويست – الشيخ زايد",
+      "title": "بوليجون سوديك ويست {year} – مكاتب جاهزة",
+      "desc": "مكاتب إدارية جاهزة للبيع في بوليجون بمنطقة أعمال سوديك ويست في الشيخ زايد، مقدم 10% وتقسيط 8 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "منطقة أعمال سوديك ويست في الشيخ زايد.",
+      "where": "منطقة أعمال سوديك ويست",
+      "delivery": "استلام فوري",
+      "intro": "بوليجون مكاتب جاهزة في منطقة أعمال قايمة. عندنا {count} وحدة من [سوديك](/properties/developers/sodic/) في [الشيخ زايد](/properties/sheikh-zayed/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب المطور المكاتب جاهزة بتكييف مركزي وأسانسيرات سريعة وجراج دورين تحت الأرض وأمن 24 ساعة، والسداد مقدم 10% وتقسيط 8 سنين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "المكاتب جاهزة؟",
+          "a": "أيوه، حسب المطور."
+        }
+      ],
+      "aliases": [
+        "بوليجون",
+        "The Polygon SODIC"
+      ]
+    },
+    "en": {
+      "h1": "Ready Offices for Sale in The Polygon, SODIC West",
+      "title": "The Polygon SODIC West {year} – Ready Offices",
+      "desc": "Ready offices for sale in The Polygon, SODIC West Business District, Sheikh Zayed, 10% down over 8 years: {count} units from EGP {min}.",
+      "short": "SODIC West Business District in Sheikh Zayed.",
+      "where": "SODIC West Business District",
+      "delivery": "Ready to move",
+      "intro": "The Polygon offers ready offices in an established business district. We list {count} units by [SODIC](/en/properties/developers/sodic/) in [Sheikh Zayed](/en/properties/sheikh-zayed/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About The Polygon",
+          "p": [
+            "Per the developer, ready offices with central AC, fast elevators, two underground parking levels and 24/7 security; 10% down over 8 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are the offices ready?",
+          "a": "Yes, per the developer."
+        }
+      ],
+      "aliases": [
+        "The Polygon",
+        "بوليجون"
+      ]
+    }
+  },
+  "vye-sodic": {
+    "nameAr": "ڤاي",
+    "nameEn": "VYE",
+    "developer": "sodic",
+    "match": "\\bvye\\b|ڤاي",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "تاون هاوس للبيع في ڤاي سوديك – زايد الجديدة",
+      "title": "ڤاي سوديك زايد الجديدة {year} – تاون هاوس",
+      "desc": "تاون هاوس للبيع في ڤاي من سوديك بالشيخ زايد الجديدة، قريب الاستلام، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع سوديك في الشيخ زايد الجديدة.",
+      "where": "الشيخ زايد الجديدة",
+      "intro": "ڤاي مشروع سوديك في زايد الجديدة وفيه وحدات قريبة الاستلام. عندنا {count} وحدة من [سوديك](/properties/developers/sodic/) في [الشيخ زايد](/properties/sheikh-zayed/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المتاح",
+          "p": [
+            "تاون هاوس 196 م² على أرض 220 م² كور آند شل، تسليم ديسمبر 2026، وفيه خصم 29% للكاش (أكتوبر 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "فيه خصم كاش؟",
+          "a": "أيوه، 29% حسب عرض أكتوبر 2026."
+        }
+      ],
+      "aliases": [
+        "ڤاي سوديك",
+        "VYE SODIC",
+        "فاي سوديك"
+      ]
+    },
+    "en": {
+      "h1": "Townhouses for Sale in VYE by SODIC, New Zayed",
+      "title": "VYE SODIC New Zayed {year} – Townhouses",
+      "desc": "Townhouses for sale in VYE by SODIC, New Zayed, near delivery: {count} units from EGP {min}.",
+      "short": "SODIC project in New Zayed.",
+      "where": "New Zayed",
+      "intro": "VYE is SODIC’s New Zayed project with near-delivery units. We list {count} units by [SODIC](/en/properties/developers/sodic/) in [Sheikh Zayed](/en/properties/sheikh-zayed/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "Available",
+          "p": [
+            "A 196 sqm core-and-shell townhouse on a 220 sqm plot, delivery December 2026, with 29% off for cash (October 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is there a cash discount?",
+          "a": "Yes, 29% (October 2026)."
+        }
+      ],
+      "aliases": [
+        "VYE",
+        "ڤاي"
+      ]
+    }
   }
 }

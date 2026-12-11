@@ -2565,5 +2565,674 @@
         "المراسم"
       ]
     }
+  },
+  "il-cazar": {
+    "nameAr": "الكازار للتطوير العقاري",
+    "nameEn": "IL Cazar Developments",
+    "foundingDate": "2019",
+    "sources": [
+      [
+        "Nawy – IL Cazar Developments",
+        "https://www.nawy.com/en/developer/213-il-cazar-developments"
+      ],
+      [
+        "Aqarmap – Park Sight by Il Cazar",
+        "https://aqarmap.com.eg/en/listing/7047279-projects-park-sight"
+      ]
+    ],
+    "ar": {
+      "h1": "الكازار للتطوير العقاري – بارك سايت وجلين وكريك تاون",
+      "title": "الكازار للتطوير العقاري {year} – مشروعات وأسعار",
+      "desc": "نبذة عن الكازار ومشروعاتها: بارك سايت في العاصمة، جلين في التجمع السادس، كريك تاون وستودا، و{count} وحدة تبدأ من {min} جنيه.",
+      "short": "مطور اتأسس 2019، صاحب كريك تاون وGo Heliopolis وبارك سايت.",
+      "founded": "2019 (حسب Nawy)",
+      "hq": "القاهرة",
+      "intro": "الكازار من المطورين اللي كبروا بسرعة بعد Go Heliopolis وكريك تاون، ومشروعاتها في القاهرة الجديدة والعاصمة والساحل وأكتوبر. عندنا {count} وحدة في [بارك سايت](/properties/park-sight-il-cazar/) و[جلين](/properties/glen-il-cazar/) تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن الكازار",
+          "p": [
+            "حسب Nawy الشركة اتأسست سنة 2019 تحت اسم Go Khozam ومشروعها الأساسي كان Go Heliopolis، ورئيسها التنفيذي نادر خزام. وحسب Aqarmap من مشروعاتها كريك تاون وذا كريست وجلين وVEA وستودا وصافية وذا سي وويست دايز وبارك سايت."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "الكازار اتأسست إمتى؟",
+          "a": "سنة 2019 حسب Nawy."
+        },
+        {
+          "q": "إيه أحدث مشروعاتها؟",
+          "a": "بارك سايت في R4 بالعاصمة وجلين في التجمع السادس."
+        }
+      ],
+      "aliases": [
+        "الكازار",
+        "IL Cazar",
+        "ال كازار",
+        "Il Cazar Developments"
+      ]
+    },
+    "en": {
+      "h1": "IL Cazar Developments – Park Sight, Glen and Creek Town",
+      "title": "IL Cazar Developments {year} – Projects and Prices",
+      "desc": "Profile of IL Cazar and its projects Park Sight, Glen, Creek Town and Stoda: {count} units from EGP {min}.",
+      "short": "Developer founded in 2019, behind Creek Town, Go Heliopolis and Park Sight.",
+      "founded": "2019 (per Nawy)",
+      "hq": "Cairo",
+      "intro": "IL Cazar grew quickly after Go Heliopolis and Creek Town, with projects in New Cairo, the New Capital, the coast and October. We list {count} units in [Park Sight](/en/properties/park-sight-il-cazar/) and [Glen](/en/properties/glen-il-cazar/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About IL Cazar",
+          "p": [
+            "Per Nawy it was founded in 2019 as Go Khozam with Go Heliopolis as its main project, led by CEO Nader Khozam. Aqarmap lists Creek Town, The Crest, Glen, VEA, Stoda, Safia, The C, West Days and Park Sight."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "When was IL Cazar founded?",
+          "a": "2019, per Nawy."
+        }
+      ],
+      "aliases": [
+        "IL Cazar Developments",
+        "الكازار للتطوير العقاري"
+      ]
+    }
+  },
+  "egygab": {
+    "nameAr": "إيجي جاب للتطوير العقاري",
+    "nameEn": "EGYGAB Developments",
+    "foundingDate": "1977",
+    "sources": [
+      [
+        "Nawy – EGYGAB Developments",
+        "https://www.nawy.com/en/developer/216-egygab"
+      ],
+      [
+        "Nawy – The Islands New Capital",
+        "https://nawy.com/compound/1302-the-islands"
+      ],
+      [
+        "ملف شركة إيجي جاب (يوليو 2026)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "إيجي جاب للتطوير العقاري – ذا آيلاندز وماسايا",
+      "title": "إيجي جاب {year} – ذا آيلاندز وماسايا",
+      "desc": "نبذة عن إيجي جاب (EGYGAB) ومشروعاتها: ذا آيلاندز في العاصمة وماسايا في الساحل، و{count} وحدة تبدأ من {min} جنيه.",
+      "short": "مطور مصري بدأ سنة 1977، صاحب ذا آيلاندز وماسايا.",
+      "founded": "1977 (حسب Nawy)",
+      "hq": "القاهرة",
+      "intro": "إيجي جاب اسم قديم في المقاولات والتطوير، ومشروعاتها في القاهرة الجديدة والشروق والعاصمة والساحل. عندنا {count} وحدة في [ذا آيلاندز](/properties/the-islands-egygab/) و[ماسايا](/properties/masaya-egygab/) تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن إيجي جاب",
+          "p": [
+            "حسب Nawy الشركة بدأت سنة 1977 ومؤسسها المهندس سمير جاب الله. وحسب ملف الشركة اشتغلت في المقاولات والتعليم والزراعة والصناعة، ومن مشروعاتها العقارية Family City وGranda في الشروق وThe Median في القاهرة الجديدة وماسايا وذا آيلاندز."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "إيجي جاب اتأسست إمتى؟",
+          "a": "سنة 1977 حسب Nawy."
+        },
+        {
+          "q": "إيه مشروعاتها المتاحة؟",
+          "a": "ذا آيلاندز في العاصمة وماسايا في الساحل وThe Median في القاهرة الجديدة."
+        }
+      ],
+      "aliases": [
+        "ايجي جاب",
+        "EGYGAB",
+        "EgyGap",
+        "إيجي جاب"
+      ]
+    },
+    "en": {
+      "h1": "EGYGAB Developments – The Islands and Masaya",
+      "title": "EGYGAB {year} – The Islands and Masaya",
+      "desc": "Profile of EGYGAB and its projects The Islands in the New Capital and Masaya on the coast: {count} units from EGP {min}.",
+      "short": "Egyptian developer since 1977, behind The Islands and Masaya.",
+      "founded": "1977 (per Nawy)",
+      "hq": "Cairo",
+      "intro": "EGYGAB has decades in contracting and development across New Cairo, El Shorouk, the New Capital and the coast. We list {count} units in [The Islands](/en/properties/the-islands-egygab/) and [Masaya](/en/properties/masaya-egygab/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About EGYGAB",
+          "p": [
+            "Nawy says it began in 1977, founded by Eng. Samir Gaballah. Its projects include Family City and Granda in El Shorouk, The Median in New Cairo, Masaya and The Islands."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "When was EGYGAB founded?",
+          "a": "1977, per Nawy."
+        }
+      ],
+      "aliases": [
+        "EGYGAB Developments",
+        "إيجي جاب للتطوير العقاري"
+      ]
+    }
+  },
+  "orascom-development": {
+    "nameAr": "أوراسكوم للتنمية مصر",
+    "nameEn": "Orascom Development Egypt",
+    "sources": [
+      [
+        "Zawya – O West by Orascom Development",
+        "https://www.zawya.com/en/projects/projects-o-west-by-orascom-development-set-to-deliver-phase-1-in-q3-2023-awvkrc8j"
+      ],
+      [
+        "Aqarmap – O West by Orascom",
+        "https://aqarmap.com.eg/en/listing/7445936-projects-o-west/"
+      ],
+      [
+        "قايمة متاح أو ويست (أكتوبر 2026)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "أوراسكوم للتنمية – أو ويست 6 أكتوبر",
+      "title": "أوراسكوم للتنمية {year} – أو ويست وأسعار",
+      "desc": "نبذة عن أوراسكوم للتنمية صاحبة الجونة، ومشروع أو ويست في 6 أكتوبر، و{count} وحدة تبدأ من {min} جنيه.",
+      "short": "صاحبة الجونة وطابا هايتس، ومطورة أو ويست في أكتوبر.",
+      "hq": "القاهرة",
+      "intro": "أوراسكوم للتنمية صاحبة الجونة وطابا هايتس ومكادي، ودخلت غرب القاهرة بـ[أو ويست](/properties/o-west-orascom/) في 6 أكتوبر. عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن أوراسكوم",
+          "p": [
+            "حسب Aqarmap محفظة أوراسكوم في مصر فيها الجونة ومكادي هايتس وطابا هايتس وبيوم في الفيوم، وأو ويست أول مشروع ليها في 6 أكتوبر. وحسب Zawya أو ويست على 1000 فدان."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "إيه مشروع أوراسكوم في القاهرة؟",
+          "a": "أو ويست في 6 أكتوبر."
+        }
+      ],
+      "aliases": [
+        "أوراسكوم",
+        "Orascom Development",
+        "اوراسكوم للتنمية",
+        "ODE"
+      ]
+    },
+    "en": {
+      "h1": "Orascom Development Egypt – O West",
+      "title": "Orascom Development {year} – O West Prices",
+      "desc": "Profile of Orascom Development, developer of El Gouna, and O West in 6th of October: {count} units from EGP {min}.",
+      "short": "Developer of El Gouna and Taba Heights, and of O West in October.",
+      "hq": "Cairo",
+      "intro": "Orascom Development, behind El Gouna, Taba Heights and Makadi, entered West Cairo with [O West](/en/properties/o-west-orascom/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Orascom",
+          "p": [
+            "Aqarmap lists El Gouna, Makadi Heights, Taba Heights and Byoum in Egypt, with O West as its first 6th of October project; Zawya cites 1,000 acres."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is Orascom's Cairo project?",
+          "a": "O West in 6th of October."
+        }
+      ],
+      "aliases": [
+        "Orascom Development Egypt",
+        "أوراسكوم للتنمية مصر"
+      ]
+    }
+  },
+  "tbk-developments": {
+    "nameAr": "TBK للتطوير العقاري (تبارك)",
+    "nameEn": "TBK Developments",
+    "sources": [
+      [
+        "Nawy – TBK Developments",
+        "https://www.nawy.com/developer/221-tbk-developments"
+      ],
+      [
+        "Nawy – Key of Greens",
+        "https://www.nawy.com/compound/1570-key-of-greens"
+      ]
+    ],
+    "ar": {
+      "h1": "TBK للتطوير العقاري (تبارك) – 90 أفينيو وكي أوف جرينز",
+      "title": "TBK للتطوير العقاري {year} – مشروعات وأسعار",
+      "desc": "نبذة عن TBK (تبارك) ومشروعاتها: 90 أفينيو في التجمع وكي أوف جرينز في زايد الجديدة، و{count} وحدة تبدأ من {min} جنيه.",
+      "short": "تبارك سابقًا، صاحبة 90 أفينيو وكي أوف جرينز.",
+      "hq": "القاهرة",
+      "intro": "TBK (تبارك سابقًا) عندها مشروعات في القاهرة الجديدة وزايد الجديدة ومدينة نصر. عندنا {count} وحدة في [90 أفينيو](/properties/90-avenue-tbk/) و[كي أوف جرينز](/properties/key-of-greens-tbk/) تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن TBK",
+          "p": [
+            "حسب Nawy مشروعات تبارك القابضة بتشمل 90 أفينيو في القاهرة الجديدة وكي أوف جرينز في زايد الجديدة وتبارك سيتي في المعادي وكابيتال إيست في مدينة نصر، ودخلت السوق العقاري سنة 2019."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "TBK هي تبارك؟",
+          "a": "أيوه، TBK هي العلامة الجديدة لتبارك."
+        },
+        {
+          "q": "إيه مشروعاتها؟",
+          "a": "90 أفينيو وكي أوف جرينز وكابيتال إيست."
+        }
+      ],
+      "aliases": [
+        "تبارك",
+        "Tabarak",
+        "TBK",
+        "تبارك للتطوير"
+      ]
+    },
+    "en": {
+      "h1": "TBK Developments – 90 Avenue and Key of Greens",
+      "title": "TBK Developments {year} – Projects and Prices",
+      "desc": "Profile of TBK (Tabarak) and its projects 90 Avenue in New Cairo and Key of Greens in New Zayed: {count} units from EGP {min}.",
+      "short": "Formerly Tabarak, behind 90 Avenue and Key of Greens.",
+      "hq": "Cairo",
+      "intro": "TBK (formerly Tabarak) has projects in New Cairo, New Zayed and Nasr City. We list {count} units in [90 Avenue](/en/properties/90-avenue-tbk/) and [Key of Greens](/en/properties/key-of-greens-tbk/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About TBK",
+          "p": [
+            "Per Nawy, Tabarak Holding projects include 90 Avenue, Key of Greens, Tabarak City in Maadi and Capital East in Nasr City; it entered real estate development in 2019."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is TBK Tabarak?",
+          "a": "Yes, TBK is Tabarak’s new brand."
+        }
+      ],
+      "aliases": [
+        "TBK Developments",
+        "TBK للتطوير العقاري (تبارك)"
+      ]
+    }
+  },
+  "amer-group": {
+    "nameAr": "عامر جروب",
+    "nameEn": "Amer Group",
+    "foundingDate": "1985",
+    "sources": [
+      [
+        "Property Finder – Porto Grande",
+        "https://www.propertyfinder.eg/en/new-projects/amer-group-company/porto-grande"
+      ],
+      [
+        "Aqarmap – Porto Grande New Alamein",
+        "https://aqarmap.com.eg/7077276"
+      ],
+      [
+        "رسائل فريق مبيعات عامر جروب (2026)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "عامر جروب – بورتو جراندي وبورتو جولف وبورتو السخنة",
+      "title": "عامر جروب {year} – قرى بورتو وأسعار",
+      "desc": "نبذة عن عامر جروب صاحبة قرى بورتو: بورتو جراندي في العلمين وبورتو جولف مارينا وبورتو السخنة، و{count} وحدة تبدأ من {min} جنيه.",
+      "short": "صاحبة قرى بورتو، من أقدم مطوري المصايف في مصر.",
+      "founded": "1985 (حسب Aqarmap)",
+      "hq": "القاهرة",
+      "intro": "عامر جروب صاحبة سلسلة قرى بورتو، من بورتو مارينا لبورتو السخنة وبورتو جراندي. عندنا {count} وحدة في [بورتو جراندي](/properties/porto-grande-amer/) و[بورتو جولف مارينا](/properties/porto-golf-marina/) و[بورتو السخنة](/properties/porto-sokhna-amer/) تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن عامر جروب",
+          "p": [
+            "حسب Aqarmap عامر جروب اتأسست سنة 1985، ومن مشروعاتها بورتو السخنة وبورتو مارينا وبورتو سعيد وCelebration رأس الحكمة. وأحدث مشروعاتها بورتو جراندي في العلمين الجديدة بالشراكة مع هيئة المجتمعات العمرانية."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "عامر جروب اتأسست إمتى؟",
+          "a": "سنة 1985 حسب Aqarmap."
+        },
+        {
+          "q": "إيه أحدث مشروعاتها؟",
+          "a": "بورتو جراندي في العلمين الجديدة."
+        }
+      ],
+      "aliases": [
+        "عامر",
+        "Amer Group",
+        "بورتو جروب عامر"
+      ]
+    },
+    "en": {
+      "h1": "Amer Group – Porto Grande, Porto Golf and Porto Sokhna",
+      "title": "Amer Group {year} – Porto Resorts and Prices",
+      "desc": "Profile of Amer Group and its Porto resorts: Porto Grande, Porto Golf Marina and Porto Sokhna, {count} units from EGP {min}.",
+      "short": "Developer of the Porto resorts, one of Egypt’s oldest resort developers.",
+      "founded": "1985 (per Aqarmap)",
+      "hq": "Cairo",
+      "intro": "Amer Group is behind the Porto resorts, from Porto Marina to Porto Sokhna and Porto Grande. We list {count} units in [Porto Grande](/en/properties/porto-grande-amer/), [Porto Golf Marina](/en/properties/porto-golf-marina/) and [Porto Sokhna](/en/properties/porto-sokhna-amer/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Amer Group",
+          "p": [
+            "Aqarmap says it was founded in 1985; projects include Porto Sokhna, Porto Marina, Porto Said and Celebration Ras El Hekma, with Porto Grande in New Alamein in partnership with NUCA."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "When was Amer Group founded?",
+          "a": "1985, per Aqarmap."
+        }
+      ],
+      "aliases": [
+        "Amer Group",
+        "عامر جروب"
+      ]
+    }
+  },
+  "madaar": {
+    "nameAr": "مدار للتطوير العقاري",
+    "nameEn": "Madaar Development",
+    "sources": [
+      [
+        "Zawya – Madaar and Crystal Lagoons at Azha North",
+        "https://www.zawya.com/en/press-release/companies-news/madaar-partners-with-global-innovator-crystal-lagoons-to-develop-azha-north-lagoon-nu17hxvv"
+      ],
+      [
+        "Zawya – Madaar launches Azha North",
+        "https://www.zawya.com/en/projects/construction/egypts-madaar-launches-847mln-azha-north-resort-on-the-north-coast-j1jtsrm3"
+      ]
+    ],
+    "ar": {
+      "h1": "مدار للتطوير العقاري – أزها رأس الحكمة والسخنة",
+      "title": "مدار للتطوير العقاري {year} – أزها وأسعار",
+      "desc": "نبذة عن مدار ومشروعات أزها في رأس الحكمة والعين السخنة، و{count} وحدة تبدأ من {min} جنيه.",
+      "short": "صاحبة منتجعات أزها بكريستال لاجون.",
+      "hq": "القاهرة",
+      "intro": "مدار صاحبة منتجعات أزها في العين السخنة ورأس الحكمة. عندنا {count} وحدة في [أزها رأس الحكمة](/properties/azha-ras-el-hekma/) تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن مدار",
+          "p": [
+            "حسب Zawya مدار بدأت بمشروع أزها العين السخنة، وبعده أطلقت أزها نورث في رأس الحكمة على 250 فدان، وعندها شراكة مع Crystal Lagoons في المشروعين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "إيه مشروعات مدار؟",
+          "a": "أزها العين السخنة وأزها رأس الحكمة (أزها نورث)."
+        }
+      ],
+      "aliases": [
+        "مدار",
+        "Madaar",
+        "مدار للتطوير"
+      ]
+    },
+    "en": {
+      "h1": "Madaar Development – Azha Ras El Hekma and Sokhna",
+      "title": "Madaar Development {year} – Azha Prices",
+      "desc": "Profile of Madaar and the Azha resorts in Ras El Hekma and Ain Sokhna: {count} units from EGP {min}.",
+      "short": "Developer of the Azha crystal-lagoon resorts.",
+      "hq": "Cairo",
+      "intro": "Madaar is behind the Azha resorts in Ain Sokhna and Ras El Hekma. We list {count} units in [Azha Ras El Hekma](/en/properties/azha-ras-el-hekma/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Madaar",
+          "p": [
+            "Zawya reports Madaar began with Azha Ain Sokhna, then launched the 250-acre Azha North in Ras El Hekma, partnering with Crystal Lagoons on both."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What are Madaar's projects?",
+          "a": "Azha Ain Sokhna and Azha Ras El Hekma."
+        }
+      ],
+      "aliases": [
+        "Madaar Development",
+        "مدار للتطوير العقاري"
+      ]
+    }
+  },
+  "marakez": {
+    "nameAr": "مراكز للتطوير",
+    "nameEn": "Marakez",
+    "foundingDate": "2015",
+    "sources": [
+      [
+        "Nawy – Marakez",
+        "https://www.nawy.com/developer/65-marakez"
+      ],
+      [
+        "Invest-Gate – Marakez launches Crescent Walk",
+        "https://invest-gate.me/news/marakez-launches-crescent-walk-a-118-feddans-urban-oasis-in-new-cairo/"
+      ],
+      [
+        "Property Finder – Marakez projects",
+        "https://www.propertyfinder.eg/en/new-projects/dev/marakez"
+      ]
+    ],
+    "ar": {
+      "h1": "مراكز للتطوير – ديستريكت 5 وكريسنت ووك ورملة",
+      "title": "مراكز للتطوير {year} – مشروعات وأسعار",
+      "desc": "نبذة عن مراكز ومشروعاتها: ديستريكت 5 وكريسنت ووك في القاهرة الجديدة ورملة في الساحل، و{count} وحدة تبدأ من {min} جنيه.",
+      "short": "جزء من مجموعة فواز الحكير، صاحبة ديستريكت 5 ومول العرب.",
+      "founded": "2015 (حسب Nawy)",
+      "parent": "مجموعة فواز الحكير",
+      "hq": "القاهرة",
+      "intro": "مراكز من أكبر مطوري المشروعات متعددة الاستخدامات في مصر. عندنا {count} وحدة في [ديستريكت 5](/properties/district-5-marakez/) و[كريسنت ووك](/properties/crescent-walk-marakez/) و[رملة](/properties/ramla-marakez/) تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن مراكز",
+          "p": [
+            "حسب Nawy مراكز اتأسست سنة 2015 كجزء من مجموعة فواز الحكير، ومشروعاتها بتشمل ديستريكت 5 وأيون تاورز ورملة وشمس سوما وكريسنت ووك ومول العرب ومولات المنصورة وطنطا."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مراكز تبع مين؟",
+          "a": "تبع مجموعة فواز الحكير حسب Nawy."
+        },
+        {
+          "q": "إيه مشروعات مراكز السكنية؟",
+          "a": "ديستريكت 5 وكريسنت ووك ورملة وشمس سوما."
+        }
+      ],
+      "aliases": [
+        "مراكز",
+        "Marakez",
+        "ماركيز"
+      ]
+    },
+    "en": {
+      "h1": "Marakez – District 5, Crescent Walk and Ramla",
+      "title": "Marakez {year} – Projects and Prices",
+      "desc": "Profile of Marakez and its projects District 5 and Crescent Walk in New Cairo and Ramla on the coast: {count} units from EGP {min}.",
+      "short": "Part of the Fawaz Alhokair Group, behind District 5 and Mall of Arabia.",
+      "founded": "2015 (per Nawy)",
+      "parent": "Fawaz Alhokair Group",
+      "hq": "Cairo",
+      "intro": "Marakez is one of Egypt’s largest mixed-use developers. We list {count} units in [District 5](/en/properties/district-5-marakez/), [Crescent Walk](/en/properties/crescent-walk-marakez/) and [Ramla](/en/properties/ramla-marakez/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Marakez",
+          "p": [
+            "Per Nawy it was founded in 2015 as part of the Fawaz Alhokair Group; projects include District 5, Aeon Towers, Ramla, Shams Soma, Crescent Walk, Mall of Arabia and malls in Mansoura and Tanta."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who owns Marakez?",
+          "a": "The Fawaz Alhokair Group, per Nawy."
+        }
+      ],
+      "aliases": [
+        "Marakez",
+        "مراكز للتطوير"
+      ]
+    }
+  },
+  "pyramids-developments": {
+    "nameAr": "بيراميدز للتطوير العقاري",
+    "nameEn": "Pyramids Developments",
+    "sources": [
+      [
+        "Nawy – Pyramids Developments",
+        "https://www.nawy.com/developer/113-pyramids-developments"
+      ],
+      [
+        "Aqarmap – Sky City Galala",
+        "https://aqarmap.com.eg/en/listing/2743972-projects-sky-city"
+      ],
+      [
+        "Daily News Egypt – Pyramids Developments launches Pyramids City",
+        "https://www.dailynewsegypt.com/?p=770793"
+      ]
+    ],
+    "ar": {
+      "h1": "بيراميدز للتطوير العقاري – بيراميدز سيتي وباريس مول وسكاي سيتي",
+      "title": "بيراميدز للتطوير العقاري {year} – مشروعات وأسعار",
+      "desc": "نبذة عن بيراميدز ومشروعاتها: بيراميدز سيتي وباريس مول ولا كابيتال في العاصمة وسكاي سيتي في الجلالة، و{count} وحدة تبدأ من {min} جنيه.",
+      "short": "مطور تجاري وسكني في العاصمة الإدارية والجلالة.",
+      "hq": "القاهرة",
+      "intro": "بيراميدز من أنشط المطورين التجاريين في العاصمة الإدارية، وعندها مشروع سكني في الجلالة وأكتوبر. عندنا {count} وحدة في [بيراميدز سيتي](/properties/pyramids-city-capital/) و[باريس مول](/properties/paris-mall-pyramids/) و[لا كابيتال](/properties/la-capitale-pyramids/) و[سكاي سيتي الجلالة](/properties/sky-city-galala/) تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن بيراميدز",
+          "p": [
+            "حسب Nawy الشركة دخلت العاصمة الإدارية سنة 2019، ومن مشروعاتها باريس مول وجراند سكوير مول ولا كابيتال وبيراميدز مول وبيراميدز بيزنس تاور، غير سكاي سيتي في الجلالة. وحسب Daily News Egypt أطلقت بيراميدز سيتي باستثمارات 25 مليار جنيه."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "إيه أشهر مشروعات بيراميدز؟",
+          "a": "بيراميدز سيتي وباريس مول ولا كابيتال في العاصمة، وسكاي سيتي في الجلالة."
+        }
+      ],
+      "aliases": [
+        "بيراميدز",
+        "Pyramids Developments",
+        "بيراميدز العقارية"
+      ]
+    },
+    "en": {
+      "h1": "Pyramids Developments – Pyramids City, Paris Mall and Sky City",
+      "title": "Pyramids Developments {year} – Projects",
+      "desc": "Profile of Pyramids Developments: Pyramids City, Paris Mall and La Capitale in the New Capital and Sky City in Galala, {count} units from EGP {min}.",
+      "short": "Commercial and residential developer in the New Capital and Galala.",
+      "hq": "Cairo",
+      "intro": "Pyramids is one of the most active commercial developers in the New Capital, with residential projects in Galala and October. We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Pyramids",
+          "p": [
+            "Per Nawy it entered the New Capital in 2019; projects include Paris Mall, Grand Square Mall, La Capitale, Pyramids Mall and Pyramids Business Tower, plus Sky City in Galala. Daily News Egypt reports an EGP 25bn Pyramids City launch."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What are Pyramids' main projects?",
+          "a": "Pyramids City, Paris Mall, La Capitale and Sky City Galala."
+        }
+      ],
+      "aliases": [
+        "Pyramids Developments",
+        "بيراميدز للتطوير العقاري"
+      ]
+    }
+  },
+  "sodic": {
+    "nameAr": "سوديك",
+    "nameEn": "SODIC",
+    "sources": [
+      [
+        "Nawy – EastVale by SODIC",
+        "https://www.nawy.com/compound/1846-sodic-mostakbal-city/Loft"
+      ],
+      [
+        "Property Finder – The Lakes by SODIC",
+        "https://www.propertyfinder.eg/en/new-projects/sodic/the-lakes"
+      ],
+      [
+        "Aqarmap – SODIC East",
+        "https://aqarmap.com.eg/en/listing/2741738-projects-sodic-east/"
+      ]
+    ],
+    "ar": {
+      "h1": "سوديك – إيست فيل وذا ليكس وسوديك إيست وذا إستيتس",
+      "title": "سوديك {year} – مشروعات وأسعار",
+      "desc": "نبذة عن سوديك ومشروعاتها: إيست فيل وذا ليكس وسوديك إيست شرق القاهرة، وذا إستيتس وبوليجون وڤاي غربها، و{count} وحدة تبدأ من {min} جنيه.",
+      "short": "من أكبر المطورين في مصر، صاحبة سوديك ويست وسوديك إيست.",
+      "hq": "القاهرة",
+      "intro": "سوديك من أكبر المطورين في مصر، ومشروعاتها في غرب وشرق القاهرة والساحل. عندنا {count} وحدة في [إيست فيل](/properties/eastvale-sodic/) و[ذا ليكس](/properties/the-lakes-sodic/) و[سوديك إيست](/properties/sodic-east/) و[ذا إستيتس](/properties/the-estates-sodic/) وغيرهم، بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن سوديك",
+          "p": [
+            "سوديك (السادس من أكتوبر للتنمية والاستثمار) بدأت في غرب القاهرة بمشروعات زي سوديك ويست وذا إستيتس وڤاي، وفي الشرق عندها سوديك إيست في هليوبوليس الجديدة وإيست فيل في مدى سيتي. وحسب Nawy إيست فيل بالشراكة مع شركة تطوير في مدى سيتي."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "إيه أحدث مشروعات سوديك؟",
+          "a": "إيست فيل في مدى سيتي وذا ليكس في سوديك إيست."
+        },
+        {
+          "q": "سوديك يعني إيه؟",
+          "a": "السادس من أكتوبر للتنمية والاستثمار."
+        }
+      ],
+      "aliases": [
+        "سوديك",
+        "SODIC",
+        "سوديك للتطوير"
+      ]
+    },
+    "en": {
+      "h1": "SODIC – EastVale, The Lakes, SODIC East and The Estates",
+      "title": "SODIC {year} – Projects and Prices",
+      "desc": "Profile of SODIC: EastVale, The Lakes and SODIC East in East Cairo and The Estates, Polygon and VYE in West Cairo, {count} units from EGP {min}.",
+      "short": "One of Egypt’s largest developers, behind SODIC West and SODIC East.",
+      "hq": "Cairo",
+      "intro": "SODIC is one of Egypt’s largest developers with projects in West and East Cairo and on the coast. We list {count} units in [EastVale](/en/properties/eastvale-sodic/), [The Lakes](/en/properties/the-lakes-sodic/), [SODIC East](/en/properties/sodic-east/), [The Estates](/en/properties/the-estates-sodic/) and more from EGP {min}.",
+      "sections": [
+        {
+          "h": "About SODIC",
+          "p": [
+            "SODIC (Sixth of October Development and Investment Company) began in West Cairo with SODIC West, The Estates and VYE; in the east it has SODIC East in New Heliopolis and EastVale in Mada City, developed with a partner per Nawy."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What are SODIC's newest projects?",
+          "a": "EastVale and The Lakes."
+        }
+      ],
+      "aliases": [
+        "SODIC",
+        "سوديك"
+      ]
+    }
   }
 }

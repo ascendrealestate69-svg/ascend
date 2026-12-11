@@ -1004,6 +1004,10 @@
       [
         "Daily News Egypt – Rock Developments unveils Rock Green",
         "https://www.dailynewsegypt.com/2025/07/06/rock-developments-unveils-rock-green-project-in-new-heliopolis-with-egp-7bn-investment/"
+      ],
+      [
+        "Nawy – The Lakes SODIC East",
+        "https://www.nawy.com/compound/2726-the-lakes-sodic"
       ]
     ],
     "ar": {
@@ -1012,7 +1016,7 @@
       "desc": "شقق وفيلات للبيع في هليوبوليس الجديدة بالتقسيط لحد 15 سنة، {count} وحدة في تلالا من مدينة مصر تبدأ من {min} جنيه.",
       "short": "مدينة جديدة شرق القاهرة قريبة من الشروق ومدينتي وبدر.",
       "governorate": "القاهرة",
-      "intro": "هليوبوليس الجديدة بقت اسم بيدور عليه اللي عايز سعر أقل من [التجمع الخامس](/properties/new-cairo/) وتقسيط طويل، وقريب من مدن قايمة زي [مدينتي](/properties/madinaty/) و[الشروق](/properties/el-shorouk/). عندنا {count} وحدة في [تلالا](/properties/talala-mnhd/) و[روك وايت](/properties/rock-white/) و[روك جرين](/properties/rock-green/) تبدأ من {min} جنيه.",
+      "intro": "هليوبوليس الجديدة بقت اسم بيدور عليه اللي عايز سعر أقل من [التجمع الخامس](/properties/new-cairo/) وتقسيط طويل، وقريب من مدن قايمة زي [مدينتي](/properties/madinaty/) و[الشروق](/properties/el-shorouk/). عندنا {count} وحدة في [تلالا](/properties/talala-mnhd/) و[روك وايت](/properties/rock-white/) و[روك جرين](/properties/rock-green/)، وفي [سوديك إيست](/properties/sodic-east/) ومرحلة [ذا ليكس](/properties/the-lakes-sodic/)، بأسعار تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "موقع هليوبوليس الجديدة",
@@ -1049,7 +1053,7 @@
       "desc": "Apartments and villas for sale in New Heliopolis with installments up to 15 years: {count} units in Talala by Madinet Masr from EGP {min}.",
       "short": "New city east of Cairo near El Shorouk, Madinaty and Badr.",
       "governorate": "Cairo",
-      "intro": "New Heliopolis appeals to buyers seeking lower prices than [New Cairo](/en/properties/new-cairo/) and long payment plans. We list {count} units in [Talala](/en/properties/talala-mnhd/), [Rock White](/en/properties/rock-white/) and [Rock Green](/en/properties/rock-green/) from EGP {min}.",
+      "intro": "New Heliopolis appeals to buyers seeking lower prices than [New Cairo](/en/properties/new-cairo/) and long payment plans. We list {count} units in [Talala](/en/properties/talala-mnhd/), [Rock White](/en/properties/rock-white/) and [Rock Green](/en/properties/rock-green/), plus [SODIC East](/en/properties/sodic-east/) and [The Lakes](/en/properties/the-lakes-sodic/), from EGP {min}.",
       "sections": [
         {
           "h": "About New Heliopolis",
@@ -1089,7 +1093,7 @@
       "desc": "شاليهات وتوين هاوس للبيع في العين السخنة بالتقسيط واستلام فوري، {count} وحدة في قرى لافيستا تبدأ من {min} جنيه.",
       "short": "أقرب ساحل للقاهرة على البحر الأحمر، ومصيف ينفع طول السنة.",
       "governorate": "السويس",
-      "intro": "العين السخنة اختيار اللي عايز بحر قريب من القاهرة ويقدر يروحه ويرجع في نفس اليوم. عندنا {count} وحدة في [لافيستا 6](/properties/la-vista-6-sokhna/) و[لافيستا توباز](/properties/la-vista-topaz/) تبدأ من {min} جنيه.",
+      "intro": "العين السخنة اختيار اللي عايز بحر قريب من القاهرة ويقدر يروحه ويرجع في نفس اليوم. عندنا {count} وحدة في [لافيستا 6](/properties/la-vista-6-sokhna/) و[لافيستا توباز](/properties/la-vista-topaz/) و[بورتو السخنة](/properties/porto-sokhna-amer/) تبدأ من {min} جنيه، وقريب منها مدينة [الجلالة](/properties/galala/).",
       "sections": [
         {
           "h": "ليه العين السخنة؟",
@@ -1126,7 +1130,7 @@
       "desc": "Chalets and twin houses for sale in Ain Sokhna with installments and ready units: {count} units in La Vista resorts from EGP {min}.",
       "short": "The closest Red Sea coast to Cairo, usable year-round.",
       "governorate": "Suez",
-      "intro": "Ain Sokhna suits buyers wanting the sea close to Cairo. We list {count} units in [La Vista 6](/en/properties/la-vista-6-sokhna/) and [La Vista Topaz](/en/properties/la-vista-topaz/) from EGP {min}.",
+      "intro": "Ain Sokhna suits buyers wanting the sea close to Cairo. We list {count} units in [La Vista 6](/en/properties/la-vista-6-sokhna/), [La Vista Topaz](/en/properties/la-vista-topaz/) and [Porto Sokhna](/en/properties/porto-sokhna-amer/) from EGP {min}, with [Galala](/en/properties/galala/) nearby.",
       "sections": [
         {
           "h": "About Ain Sokhna",
@@ -1275,6 +1279,73 @@
       "aliases": [
         "Heliopolis",
         "مصر الجديدة"
+      ]
+    }
+  },
+  "galala": {
+    "nameAr": "الجلالة",
+    "nameEn": "Galala",
+    "sources": [
+      [
+        "Aqarmap – Sky City Galala",
+        "https://aqarmap.com.eg/en/listing/2743972-projects-sky-city"
+      ],
+      [
+        "Nawy – Pyramids Developments (Sky City in Galala)",
+        "https://www.nawy.com/blog/12656-pyramids-new-capital-everything-you-need-to-know/amp"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق للبيع في مدينة الجلالة بالتقسيط",
+      "title": "شقق للبيع في الجلالة {year} – سكاي سيتي",
+      "desc": "شقق متشطبة للبيع في مدينة الجلالة بفيو جبل وبحر، {count} وحدة في سكاي سيتي تبدأ من {min} جنيه.",
+      "short": "مدينة جديدة على هضبة الجلالة بين العين السخنة والزعفرانة.",
+      "governorate": "السويس",
+      "intro": "الجلالة مدينة جديدة فوق الجبل بفيو على البحر الأحمر، وقريبة من [العين السخنة](/properties/ain-sokhna/). عندنا {count} وحدة في [سكاي سيتي](/properties/sky-city-galala/) تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "موقع الجلالة",
+          "p": [
+            "حسب Aqarmap مشروع سكاي سيتي في مدينة الجلالة بين العين السخنة والزعفرانة، قريب من وسط المدينة ومحطة التلفريك."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "الجلالة فين؟",
+          "a": "على هضبة الجلالة بين العين السخنة والزعفرانة."
+        }
+      ],
+      "aliases": [
+        "مدينة الجلالة",
+        "Galala City",
+        "الجلاله"
+      ]
+    },
+    "en": {
+      "h1": "Apartments for Sale in Galala City",
+      "title": "Apartments for Sale in Galala {year} – Sky City",
+      "desc": "Finished apartments for sale in Galala City with mountain and sea views: {count} units in Sky City from EGP {min}.",
+      "short": "New city on the Galala plateau between Ain Sokhna and Zaafarana.",
+      "governorate": "Suez",
+      "intro": "Galala is a new mountain city overlooking the Red Sea near [Ain Sokhna](/en/properties/ain-sokhna/). We list {count} units in [Sky City](/en/properties/sky-city-galala/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Galala",
+          "p": [
+            "Aqarmap places Sky City in Galala City between Ain Sokhna and Zaafarana, near downtown and the cable car station."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Galala?",
+          "a": "On the Galala plateau between Ain Sokhna and Zaafarana."
+        }
+      ],
+      "aliases": [
+        "Galala City",
+        "الجلالة"
       ]
     }
   }
