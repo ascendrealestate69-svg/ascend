@@ -44,7 +44,10 @@ if (!tok) {
   try { tok = await token(JSON.parse(raw)); } catch (e) { console.log(`::error title=Google sign-in failed::${e.message}`); process.exit(1); }
 }
 const api = async (method, url, body) => {
-  const r = await fetch(url, { method, headers: { Authorization: `Bearer ${tok}`, 'Content-Type': 'application/json' }, body: body ? JSON.stringify(body) : undefined });
+  try { return await apiOnce(method, url, body); } catch (e) { return { status: 0, json: { error: String(e.message || e) } }; }
+};
+const apiOnce = async (method, url, body) => {
+  const r = await fetch(url, { signal: AbortSignal.timeout(30000), method, headers: { Authorization: `Bearer ${tok}`, 'Content-Type': 'application/json' }, body: body ? JSON.stringify(body) : undefined });
   const text = await r.text();
   return { status: r.status, json: (() => { try { return JSON.parse(text); } catch { return { raw: text.slice(0, 300) }; } })() };
 };
@@ -69,17 +72,24 @@ const queue = urls
   .filter((u) => daysSince(status[u]?.checked) >= 1)
   .sort((a, b) => (status[a] ? 1 : 0) - (status[b] ? 1 : 0) || (isIndexed(status[a]) ? 1 : 0) - (isIndexed(status[b]) ? 1 : 0) || String(status[a]?.checked || '').localeCompare(String(status[b]?.checked || '')))
   .slice(0, MAX_CHECKS);
-let done = 0, quotaHit = false;
+let done = 0, quotaHit = false, timeUp = false;
+const started = Date.now();
+const TIME_BUDGET_MS = Number(process.env.GSC_TIME_BUDGET_MIN || 45) * 60e3; // the sign-in lasts 60 minutes
+const save = () => fs.writeFileSync(STATUS_FILE, JSON.stringify(Object.fromEntries(Object.entries(status).sort()), null, 1) + '\n');
+console.log(`Checking ${queue.length} of ${urls.length} URLs`);
 for (const u of queue) {
+  if (Date.now() - started > TIME_BUDGET_MS) { timeUp = true; break; }
   const r = await api('POST', 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', { inspectionUrl: u, siteUrl: PROPERTY, languageCode: 'ar' });
   if (r.status === 429) { quotaHit = true; break; }
+  if (r.status === 401) { timeUp = true; console.log('Sign-in expired, stopping this run.'); break; }
   if (r.status !== 200) { console.log(`inspect ${u}: ${r.status} ${JSON.stringify(r.json).slice(0, 200)}`); continue; }
   const s = r.json.inspectionResult?.indexStatusResult || {};
   status[u] = { verdict: s.verdict || '', coverage: s.coverageState || '', lastCrawl: s.lastCrawlTime ? s.lastCrawlTime.slice(0, 10) : '', googleCanonical: s.googleCanonical && s.googleCanonical !== u ? s.googleCanonical : undefined, checked: today };
   done++;
+  if (done % 50 === 0) { save(); console.log(`Checked ${done}/${queue.length}`); }
   await new Promise((res) => setTimeout(res, 150)); // stay well under 600 per minute
 }
-fs.writeFileSync(STATUS_FILE, JSON.stringify(Object.fromEntries(Object.entries(status).sort()), null, 1) + '\n');
+save();
 
 // ---------- summary ----------
 const all = urls.map((u) => status[u]).filter(Boolean);
@@ -87,7 +97,7 @@ const indexed = all.filter(isIndexed).length;
 const groups = {};
 for (const u of urls) { const s = status[u]; if (s && !isIndexed(s)) (groups[s.coverage || 'Unknown'] ||= []).push(u); }
 const notChecked = urls.filter((u) => !status[u]).length;
-let md = `## Google indexing – ${today}\n\n- URLs in sitemaps: **${urls.length}**\n- Indexed: **${indexed}**\n- Not indexed: **${all.length - indexed}**\n- Not checked yet: **${notChecked}**\n- Checked this run: ${done}${quotaHit ? ' (stopped at the daily quota)' : ''}\n`;
+let md = `## Google indexing – ${today}\n\n- URLs in sitemaps: **${urls.length}**\n- Indexed: **${indexed}**\n- Not indexed: **${all.length - indexed}**\n- Not checked yet: **${notChecked}**\n- Checked this run: ${done}${quotaHit ? ' (stopped at the daily quota)' : ''}${timeUp ? ' (stopped at the time limit; the next run continues)' : ''}\n`;
 for (const [k, list] of Object.entries(groups).sort((a, b) => b[1].length - a[1].length)) md += `\n### ${k} (${list.length})\n${list.slice(0, 50).map((u) => `- ${u}`).join('\n')}\n`;
 if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, md);
 console.log(md);
