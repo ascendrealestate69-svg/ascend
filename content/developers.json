@@ -2578,6 +2578,10 @@
       [
         "Aqarmap – Park Sight by Il Cazar",
         "https://aqarmap.com.eg/en/listing/7047279-projects-park-sight"
+      ],
+      [
+        "IL Cazar – Stoda (official site)",
+        "https://ilcazar.com/stoda/"
       ]
     ],
     "ar": {
@@ -2587,7 +2591,7 @@
       "short": "مطور اتأسس 2019، صاحب كريك تاون وGo Heliopolis وبارك سايت.",
       "founded": "2019 (حسب Nawy)",
       "hq": "القاهرة",
-      "intro": "الكازار من المطورين اللي كبروا بسرعة بعد Go Heliopolis وكريك تاون، ومشروعاتها في القاهرة الجديدة والعاصمة والساحل وأكتوبر. عندنا {count} وحدة في [بارك سايت](/properties/park-sight-il-cazar/) و[جلين](/properties/glen-il-cazar/) تبدأ من {min} جنيه.",
+      "intro": "الكازار من المطورين اللي كبروا بسرعة بعد Go Heliopolis وكريك تاون، ومشروعاتها في القاهرة الجديدة والعاصمة والساحل وأكتوبر. عندنا {count} وحدة في [بارك سايت](/properties/park-sight-il-cazar/) و[جلين](/properties/glen-il-cazar/) و[ستودا](/properties/stoda-il-cazar/) تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "نبذة عن الكازار",
@@ -2657,6 +2661,10 @@
       [
         "ملف شركة إيجي جاب (يوليو 2026)",
         ""
+      ],
+      [
+        "EGYGAB – The Median Residences (official site)",
+        "https://egygab.com/project/the-median-residences/"
       ]
     ],
     "ar": {
@@ -2666,7 +2674,7 @@
       "short": "مطور مصري بدأ سنة 1977، صاحب ذا آيلاندز وماسايا.",
       "founded": "1977 (حسب Nawy)",
       "hq": "القاهرة",
-      "intro": "إيجي جاب اسم قديم في المقاولات والتطوير، ومشروعاتها في القاهرة الجديدة والشروق والعاصمة والساحل. عندنا {count} وحدة في [ذا آيلاندز](/properties/the-islands-egygab/) و[ماسايا](/properties/masaya-egygab/) تبدأ من {min} جنيه.",
+      "intro": "إيجي جاب اسم قديم في المقاولات والتطوير، ومشروعاتها في القاهرة الجديدة والشروق والعاصمة والساحل. عندنا {count} وحدة في [ذا آيلاندز](/properties/the-islands-egygab/) و[ماسايا](/properties/masaya-egygab/) و[ذا ميديان](/properties/the-median-egygab/) تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "نبذة عن إيجي جاب",

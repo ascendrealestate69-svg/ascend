@@ -1233,7 +1233,7 @@
       "desc": "شقق جديدة للبيع في شيراتون مصر الجديدة بالتقسيط، {count} وحدة في روك يارد تبدأ من {min} جنيه.",
       "short": "من أقدم أحياء القاهرة وأكثرها طلبًا، وشيراتون جنب المطار.",
       "governorate": "القاهرة",
-      "intro": "شقة جديدة بالتقسيط في [مصر الجديدة](/properties/heliopolis/) حاجة نادرة، لأن الحي قديم ومليان. عندنا {count} وحدة في [روك يارد](/properties/rock-yard/) بشيراتون تبدأ من {min} جنيه.",
+      "intro": "شقة جديدة بالتقسيط في [مصر الجديدة](/properties/heliopolis/) حاجة نادرة، لأن الحي قديم ومليان. عندنا {count} وحدة في [روك يارد](/properties/rock-yard/) و[ستودا](/properties/stoda-il-cazar/) بشيراتون تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "ليه شيراتون مصر الجديدة؟",
@@ -1261,7 +1261,7 @@
       "desc": "New apartments for sale in Sheraton Heliopolis with installments: {count} units in Rock Yard from EGP {min}.",
       "short": "One of Cairo’s oldest, most sought-after districts; Sheraton sits next to the airport.",
       "governorate": "Cairo",
-      "intro": "New apartments on installments are rare in [Heliopolis](/en/properties/heliopolis/). We list {count} units in [Rock Yard](/en/properties/rock-yard/) in Sheraton from EGP {min}.",
+      "intro": "New apartments on installments are rare in [Heliopolis](/en/properties/heliopolis/). We list {count} units in [Rock Yard](/en/properties/rock-yard/) and [Stoda](/en/properties/stoda-il-cazar/) in Sheraton from EGP {min}.",
       "sections": [
         {
           "h": "About Sheraton Heliopolis",

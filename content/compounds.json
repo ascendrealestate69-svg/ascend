@@ -8697,5 +8697,159 @@
         "ڤاي"
       ]
     }
+  },
+  "the-median-egygab": {
+    "nameAr": "ذا ميديان ريزيدنسز",
+    "nameEn": "The Median Residences",
+    "developer": "egygab",
+    "match": "the median|ذا ميديان",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "EGYGAB – The Median Residences (official site)",
+        "https://egygab.com/project/the-median-residences/"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق وإيدن فيلا للبيع في ذا ميديان ريزيدنسز – قرب مطار القاهرة",
+      "title": "ذا ميديان ريزيدنسز {year} – شقق تقسيط 10 سنين",
+      "desc": "شقق ودوبلكس إيدن فيلا للبيع في ذا ميديان من إيجي جاب على محور شينزو آبي، مقدم 10% وتقسيط 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع إيجي جاب على 22 فدان على محور شينزو آبي.",
+      "where": "محور شينزو آبي – قرب مطار القاهرة",
+      "size": "22 فدان (حسب المطور)",
+      "intro": "ذا ميديان موقعه قريب جدًا من مطار القاهرة والدائري، ومناسب للي شغله في مصر الجديدة ومدينة نصر. عندنا {count} وحدة من [إيجي جاب](/properties/developers/egygab/) في [التجمع الخامس](/properties/new-cairo/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب موقع إيجي جاب المشروع فيه مول ونادي اجتماعي وحضانة ومسجد ومسارات للدراجات ومناطق أطفال وبيوت ذكية. والمطور بيقول إنه على 22 فدان على محور شينزو آبي، ونسبة الإنشاءات وصلت 60%، والاستلام خلال 2–3 سنين بمقدم 10% وتقسيط 10 سنين (أكتوبر–نوفمبر 2026)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ذا ميديان فين؟",
+          "a": "على محور شينزو آبي قريب من الدائري ومطار القاهرة حسب المطور."
+        },
+        {
+          "q": "الاستلام إمتى؟",
+          "a": "خلال 2–3 سنين حسب المطور."
+        }
+      ],
+      "aliases": [
+        "ذا ميديان",
+        "The Median New Cairo",
+        "ميديان ريزيدنس"
+      ]
+    },
+    "en": {
+      "h1": "Apartments and Eden Villas for Sale in The Median Residences, Near Cairo Airport",
+      "title": "The Median Residences {year} – 10-Year Plans",
+      "desc": "Apartments and Eden Villa duplexes for sale in The Median by EGYGAB on Shinzo Abe Axis, 10% down over 10 years: {count} units from EGP {min}.",
+      "short": "EGYGAB 22-acre project on Shinzo Abe Axis.",
+      "where": "Shinzo Abe Axis, near Cairo Airport",
+      "size": "22 acres (developer figure)",
+      "intro": "The Median sits close to Cairo Airport and the Ring Road, handy for Heliopolis and Nasr City. We list {count} units by [EGYGAB](/en/properties/developers/egygab/) in [New Cairo](/en/properties/new-cairo/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About The Median",
+          "p": [
+            "Per the EGYGAB website it includes a mall, social club, nursery, mosque, bike tracks, kids areas and smart homes. The developer cites 22 acres on Shinzo Abe Axis, 60% construction, delivery in 2–3 years, 10% down over 10 years."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is The Median?",
+          "a": "On Shinzo Abe Axis near Cairo Airport."
+        }
+      ],
+      "aliases": [
+        "The Median Residences",
+        "ذا ميديان ريزيدنسز"
+      ]
+    }
+  },
+  "stoda-il-cazar": {
+    "nameAr": "ستودا",
+    "nameEn": "Stoda",
+    "developer": "il-cazar",
+    "match": "stoda|ستودا",
+    "sources": [
+      [
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
+      ],
+      [
+        "IL Cazar – Stoda (official site)",
+        "https://ilcazar.com/stoda/"
+      ]
+    ],
+    "ar": {
+      "h1": "شقق ودوبلكس استلام فوري للبيع في ستودا الكازار – شيراتون",
+      "title": "ستودا شيراتون {year} – شقق متشطبة استلام فوري",
+      "desc": "شقق ودوبلكس متشطبة استلام فوري للبيع في ستودا من الكازار في شيراتون، مقدم 10% وتقسيط 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
+      "short": "كمبوند الكازار في شيراتون، استلام فوري ومتشطب بالكامل.",
+      "where": "شيراتون – مصر الجديدة",
+      "size": "119 فدان (حسب المطور)",
+      "delivery": "استلام فوري",
+      "intro": "ستودا من الكمبوندات القليلة الجاهزة والمتشطبة في شيراتون. عندنا {count} وحدة من [الكازار](/properties/developers/il-cazar/) في [مصر الجديدة](/properties/heliopolis/) بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "حسب موقع الكازار ستودا على 119 فدان عند تقاطع وصلة شيراتون مع طريق السويس والأوتوستراد، وهو كمبوند استلام فوري بوحدات متشطبة بالكامل فيه شقق وفاميلي هاوس ووحدات تجارية."
+          ]
+        },
+        {
+          "h": "الأسعار",
+          "p": [
+            "آخر أسعار أعلنها المطور كانت في مارس 2026 (حوالي 75 ألف جنيه للمتر)، فلازم نأكد السعر والمتاح الحالي قبل الحجز."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ستودا استلام فوري؟",
+          "a": "أيوه، حسب موقع الكازار الوحدات جاهزة ومتشطبة بالكامل."
+        }
+      ],
+      "aliases": [
+        "ستودا",
+        "Stoda Sheraton",
+        "كمبوند ستودا"
+      ]
+    },
+    "en": {
+      "h1": "Ready Apartments and Duplexes for Sale in Stoda by IL Cazar, Sheraton",
+      "title": "Stoda Sheraton {year} – Finished, Ready to Move",
+      "desc": "Finished, ready-to-move apartments and duplexes for sale in Stoda by IL Cazar in Sheraton, 10% down over 10 years: {count} units from EGP {min}.",
+      "short": "IL Cazar compound in Sheraton, ready and fully finished.",
+      "where": "Sheraton, Heliopolis",
+      "size": "119 acres (developer figure)",
+      "delivery": "Ready to move",
+      "intro": "Stoda is one of the few ready, finished compounds in Sheraton. We list {count} units by [IL Cazar](/en/properties/developers/il-cazar/) in [Heliopolis](/en/properties/heliopolis/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Stoda",
+          "p": [
+            "Per the IL Cazar website, Stoda covers 119 acres where the Sheraton link meets Suez Road and the Autostrad, a ready compound of fully finished apartments, family houses and retail. The latest developer prices date from March 2026, so confirm before booking."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Stoda ready?",
+          "a": "Yes, per the IL Cazar website."
+        }
+      ],
+      "aliases": [
+        "Stoda",
+        "ستودا"
+      ]
+    }
   }
 }
