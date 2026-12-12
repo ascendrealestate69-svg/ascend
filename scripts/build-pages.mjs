@@ -299,7 +299,7 @@ const planCache = new Map();
 const planOf = (p) => {
   if (planCache.has(p)) return planCache.get(p);
   const price = Number(p.price) || 0;
-  const L = [p.title, p.titleEn, ...String(p.description || '').split('\n').filter((l) => !PLAN_SKIP.test(l))].filter(Boolean), t = L.join('\n'), pay = L.filter((l) => l.includes('💳')).join('\n');
+  const L = [p.title, p.titleEn, ...String(p.description || '').split('\n').filter((l) => !PLAN_SKIP.test(l))].filter(Boolean), t = L.join('\n'), PAYLINE = (l) => l.includes('💳') || /أنظمة السداد|نظام السداد|خطة السداد|نظام الدفع/.test(l), pay = L.filter(PAYLINE).join('\n');
   const dOf = (m) => { if (m[1]) return '0%'; if (m[2] || m[3]) return (m[2] || m[3]) + '%'; const amt = Number(m[4] || 1) * (/مليون/.test(m[5]) ? 1e6 : 1e3); downAmt = amt; return price ? `${m[4] ? m[4] + ' ' : ''}${m[5]} جنيه (حوالي ${Math.round(amt / price * 1000) / 10}%)` : ''; };
   const yMax = (s) => { const ys = (s.match(/\d+(?:\.5)?/g) || []).map(Number).filter((n) => n > 0 && n <= 15); return ys.length ? Math.max(...ys) : 0; };
   const allY = (s) => { const ys = [...s.matchAll(PLAN_YR)].map((m) => yMax(m[1])).filter(Boolean); return ys.length ? Math.max(...ys) : 0; };
@@ -310,7 +310,8 @@ const planOf = (p) => {
     if (!y) y = allY(pay);
   }
   if (!d) { const m = t.match(PLAN_DN); if (m) d = dOf(m); }
-  if (!y) y = allY(t);
+  // Delivery lines ("الاستلام: حوالي 4 سنين") are not installment terms.
+  if (!y) y = allY(L.filter((l) => !/استلام|تسليم|delivery/i.test(l) || PAYLINE(l) || /تقسيط|أقساط|اقساط|قسط|installment/i.test(l)).join('\n'));
   const b = t.match(/(?:السعر|الأسعار|أسعار)[^\n]{0,60}?ببنظام\s*(\d{1,2}(?:\.5)?)\s*(?:سنين|سنوات|سنة)/);
   if (b && +b[1] > 0 && +b[1] <= 15) y = +b[1];
   const r = { d, y, downAmt: downAmt && price ? downAmt : 0 }; planCache.set(p, r); return r;
