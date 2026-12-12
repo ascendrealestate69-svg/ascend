@@ -482,6 +482,14 @@ for (const a of areas.values()) {
   addFilter({ dir: `${a.en}/ready-to-move`, list: a.list.filter(isRTM), parentSize: a.list.length + 1, kw: `عقارات استلام فوري في ${a.ar}`, area: a, pay: 'rtm', parent: { name: `عقارات للبيع في ${a.ar}`, href: pHref } });
   addFilter({ dir: `${a.en}/installments`, list: a.list.filter(isInst), parentSize: a.list.length + 1, kw: `${kindsPhrase(a.list)} للبيع في ${a.ar} بالتقسيط`, area: a, pay: 'inst', parent: { name: `عقارات للبيع في ${a.ar}`, href: pHref } });
 }
+// Unit type inside one compound ("شقق للبيع في هايد بارك", "شاليهات للبيع في ماونتن فيو رأس الحكمة"):
+// the query pattern Nawy, Aqarmap and Bayut rank with. Only when the compound mixes types, so the page is never a copy of the compound page.
+for (const c of compounds.values()) {
+  for (const fam of FAMILIES) {
+    const list = c.list.filter((p) => familyOf(p) === fam);
+    addFilter({ dir: `${c.en}/${fam.en}`, list, parentSize: c.list.length, kw: `${fam.pl} للبيع في ${c.ar}`, chip: fam.pl, compound: c, fam, parent: { name: c.ar, href: `/${OUT_DIR}/${c.en}/` } });
+  }
+}
 for (const fam of FAMILIES) {
   addFilter({ dir: fam.en, list: props.filter((p) => familyOf(p) === fam), parentSize: props.length, kw: `${fam.pl} للبيع في مصر`, fam, parent: { name: 'عقارات للبيع', href: `/${OUT_DIR}/` } });
 }
@@ -613,7 +621,8 @@ for (const p of props) {
     dn || yrs ? { q: 'المقدم والتقسيط كام؟', a: [dn ? `المقدم ${dn}` : '', yrs ? `والتقسيط لحد ${yrsTxt(yrs)}` : ''].filter(Boolean).join(' ') + '، وخطة السداد بالتفصيل مكتوبة في وصف الإعلان.' } : null,
     c ? { q: `فين ${c.ar}؟`, a: `${c.ar} في ${a.ar}${d0 ? ` ومن تطوير ${d0.ar}` : ''}.` } : null,
   ].filter(Boolean);
-  const wa = `https://wa.me/${PHONE}?text=${encodeURIComponent('مهتم بالعقار: ' + seo + ' ' + canonical)}`;
+  // A message that ends with a question gets sent (and answered) far more often than a bare link.
+  const wa = `https://wa.me/${PHONE}?text=${encodeURIComponent(`مرحبًا Ascend، مهتم بـ ${seo} (كود ${p.id}) – السعر يبدأ من ${money(p.price)} جنيه.\nممكن آخر سعر وخطة السداد المتاحة دلوقتي؟\n${canonical}`)}`;
   const listing = {
     '@context': 'https://schema.org', '@type': 'RealEstateListing',
     name: seo, alternateName: plain(p.titleEn) || undefined, description: plain(p.description),
@@ -635,7 +644,13 @@ ${nav}
 ${crumbs(trail)}
 <h1 class="text-2xl md:text-3xl font-bold mb-2">${esc(seo)}</h1>
 <p class="text-white/70 mb-4">${esc(p.title)}</p>
-<p class="text-2xl font-bold g mb-6">يبدأ من ${money(p.price)} جنيه</p>
+<p class="text-2xl font-bold g mb-1">يبدأ من ${money(p.price)} جنيه</p>
+${(() => { const pl = payPlanOf(p, dn, yrs); return pl ? `<p class="text-white/80 mb-4">مقدم ${pl.pct}% (${money(pl.down)} جنيه) وقسط شهري حوالي ${money(pl.monthly)} جنيه على ${esc(yrsTxt(pl.y))}</p>` : '<div class="mb-4"></div>'; })()}
+<div class="flex flex-wrap gap-3 mb-6">
+<a href="${wa}" data-asc="listing-top" class="bg-g text-black font-bold px-6 py-3 rounded-xl">اعرف آخر سعر على واتساب</a>
+<a href="tel:+${PHONE}" data-asc="listing-top" class="border border-white/20 font-bold px-6 py-3 rounded-xl">اتصل الآن 01004104887</a>
+<button type="button" data-asc-plan="خطة السداد" class="border border-[#22e584] g font-bold px-6 py-3 rounded-xl">اطلب خطة السداد</button>
+</div>
 <div class="grid gap-3 ${images.length > 1 ? 'md:grid-cols-2' : ''} mb-6">
 ${images.map((src, i) => `<img src="${esc(src)}" alt="${esc(seo)} - صورة ${i + 1}" width="800" height="533" class="w-full rounded-xl object-cover max-h-[420px]" loading="${i ? 'lazy' : 'eager'}">`).join('\n')}
 </div>
@@ -644,7 +659,6 @@ ${Number(p.beds) > 0 ? `<li>${esc(bedsTxt(p.beds))}</li>` : ''}${p.baths ? `<li>
 </ul>
 <div class="flex flex-wrap gap-3 mb-8">
 <a href="${wa}" data-asc="listing" class="bg-g text-black font-bold px-6 py-3 rounded-xl">استفسر على واتساب</a>
-<button type="button" data-asc-plan="خطة السداد" class="border border-[#22e584] g font-bold px-6 py-3 rounded-xl">اطلب خطة السداد</button>
 <button type="button" data-asc-plan="أحجز معاينة" class="border border-white/20 px-6 py-3 rounded-xl">احجز معاينة</button>
 <a href="/property.html?id=${encodeURIComponent(p.id)}" rel="nofollow" class="border border-white/20 px-6 py-3 rounded-xl">كل التفاصيل والصور</a>
 <p class="w-full text-xs text-white/60">Ascend وسيط عقاري مسجل في مصر · سجل تجاري ${BIZ.cr}</p>
@@ -671,6 +685,11 @@ ${p.titleEn || p.descriptionEn ? `<section lang="en" dir="ltr" class="leading-7 
 <h2 class="text-xl font-bold mb-4">أسئلة عن الوحدة</h2>
 ${lfaq.map((f) => `<details class="border border-white/10 rounded-xl p-4 mb-3"><summary class="font-bold cursor-pointer">${esc(f.q)}</summary><p class="mt-3 text-white/80 leading-8">${esc(f.a)}</p></details>`).join('\n')}
 </section>
+<section class="border border-[#22e584]/40 bg-white/5 rounded-2xl p-6 mb-10">
+<h2 class="text-xl font-bold mb-2">مهتم بال${esc(kindOf(p).ar)} دي؟</h2>
+<p class="text-white/80 leading-8 mb-4">ابعت رسالة واتساب وإحنا نأكدلك المتاح والسعر النهائي وخطة السداد${c ? ` في ${esc(c.ar)}` : ''}، ونرتب معاك معاينة لو حابب.</p>
+<div class="flex flex-wrap gap-3"><a href="${wa}" data-asc="listing-bottom" class="bg-g text-black font-bold px-6 py-3 rounded-xl">كلمنا على واتساب</a><a href="tel:+${PHONE}" data-asc="listing-bottom" class="border border-white/20 font-bold px-6 py-3 rounded-xl">اتصال</a><button type="button" data-asc-plan="أحجز معاينة" class="border border-white/20 px-6 py-3 rounded-xl">احجز معاينة</button></div>
+</section>
 ${(() => {
   const short = (kind, slug) => C[kind][slug]?.ar?.short ? ' – ' + esc(textOnly(C[kind][slug].ar.short)) : '';
   const items = [
@@ -691,6 +710,7 @@ ${related.map(card).join('\n')}
 ${(() => {
   const fam = familyOf(p), d = devOf(p);
   const ls = [];
+  const cf = c && filterByDir.get(`${c.en}/${fam.en}`); if (cf) ls.push(chip(`/${OUT_DIR}/${cf.dir}/`, cf.kw));
   const ff = filterByDir.get(`${a.en}/${fam.en}`); if (ff) ls.push(chip(`/${OUT_DIR}/${ff.dir}/`, ff.kw));
   if (isRTM(p) && filterByDir.get(`${a.en}/ready-to-move`)) ls.push(chip(`/${OUT_DIR}/${a.en}/ready-to-move/`, `استلام فوري في ${a.ar}`));
   if (d) ls.push(chip(`/${OUT_DIR}/developers/${d.en}/`, `مشروعات ${d.ar}`));
@@ -782,6 +802,11 @@ ${gridTitle ? `<h2 class="text-xl font-bold mb-4 mt-10">${esc(gridTitle)}</h2>` 
 <div class="grid gap-4 md:grid-cols-3">
 ${list.map(card).join('\n')}
 </div>
+<section class="border border-[#22e584]/40 bg-white/5 rounded-2xl p-6 mt-8">
+<h2 class="text-lg font-bold mb-2">مش لاقي الوحدة المناسبة؟</h2>
+<p class="text-white/80 leading-8 mb-4">قولنا ميزانيتك والمساحة اللي محتاجها، ونبعتلك على واتساب المتاح في ${esc(trail[trail.length - 1]?.name || h1)} بالأسعار وخطط السداد.</p>
+<div class="flex flex-wrap gap-3"><a href="https://wa.me/${PHONE}?text=${encodeURIComponent(`مرحبًا Ascend، بدوّر على ${h1}.\nميزانيتي حوالي: \nالمساحة اللي محتاجها: \nممكن تبعتلي المتاح وخطط السداد؟\n${canonical}`)}" data-asc="hub" class="bg-g text-black font-bold px-6 py-3 rounded-xl">ابعت طلبك على واتساب</a><a href="tel:+${PHONE}" data-asc="hub" class="border border-white/20 font-bold px-6 py-3 rounded-xl">اتصال 01004104887</a></div>
+</section>
 ${extra}
 ${note ? `<p class="text-sm text-white/60 border border-white/10 rounded-xl p-4 mt-8">${esc(note)}</p>` : ''}
 ${faq.length ? `<section class="border-t border-white/10 pt-8 mt-10">
@@ -951,6 +976,7 @@ for (const c of compounds.values()) {
   hubUrls.push(hub({
     extra: cc.extra + compoundExtra(c) + (K ? sourcesHtml(K.sources) : ''), faq: mergeFaq(faqOf(A, ctx), cc.faq, compoundFaq(c)),
     top, bottom, note: PRICE_NOTE_AR, noindex: !arIndex, gridTitle: A ? `الوحدات المتاحة للبيع في ${c.ar} (${c.list.length})` : '',
+    links: filters.filter((f) => f.compound && f.compound.en === c.en).map((f) => chip(`/${OUT_DIR}/${f.dir}/`, `${f.kw} (${f.list.length})`)).join(''),
     dir: c.en,
     h1: A?.h1 ? fill(A.h1, ctx) : `${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`,
     en: enI.index && arIndex ? enEntityUrl('compounds', c) : '',
@@ -970,20 +996,22 @@ const filterContent = (f) => {
   const min = Math.min(...f.list.map((p) => Number(p.price) || Infinity));
   const cheapest = f.list.find((p) => Number(p.price) === min);
   const cs = [...new Set(f.list.map((p) => compoundOf(p)?.ar).filter(Boolean))];
-  const where = f.area ? f.area.ar : 'مصر';
+  const where = f.compound ? f.compound.ar : f.area ? f.area.ar : 'مصر';
   const faq = [
     { q: `كام أسعار ${f.kw} ${YEAR}؟`, a: rowsK.map(([k, r]) => `${k} ${sizeTxt(r) !== '—' ? sizeTxt(r) + ' ' : ''}يبدأ من ${money(r.min)} جنيه`).join('، ') + '. الأسعار بتتأكد وقت الحجز حسب المتاح.' },
     cheapest ? { q: `إيه أرخص ${f.fam ? f.fam.pl.split(' ')[0] : 'وحدة'} متاحة في ${where} دلوقتي؟`, a: `${seoTitleOf(cheapest)} بسعر يبدأ من ${money(min)} جنيه.` } : null,
-    cs.length ? { q: `في أنهي كمبوندات فيه ${f.kw.replace(/ في .*$/, '')}${f.area ? ' في ' + f.area.ar : ''}؟`, a: cs.join('، ') + '.' } : null,
+    cs.length && !f.compound ? { q: `في أنهي كمبوندات فيه ${f.kw.replace(/ في .*$/, '')}${f.area ? ' في ' + f.area.ar : ''}؟`, a: cs.join('، ') + '.' } : null,
     f.pay === 'rtm' ? { q: 'يعني إيه استلام فوري؟', a: 'الوحدة مبنية وجاهزة للتسليم بعد التعاقد، من غير فترة انتظار إنشاء. الحالة والتشطيب مكتوبين في تفاصيل كل عرض.' } : null,
     f.pay === 'inst' ? { q: 'أنظمة التقسيط بتكون إزاي؟', a: 'كل مطور له خطة سداد مختلفة: نسبة مقدم وعدد سنين أقساط. خطة كل وحدة مكتوبة في صفحتها بالأرقام من عرض المطور الرسمي.' } : null,
   ].filter(Boolean);
   const kws = [f.kw, `${f.kw} ${YEAR}`, `أسعار ${f.kw.replace(/ للبيع/, '')}`, ...(f.area ? [`${f.kw.replace(/ في .*$/, '')} في ${f.area.ar} بالتقسيط`, `${f.kw.replace(/ في .*$/, '')} في ${f.area.ar} استلام فوري`] : []), ...cs.slice(0, 6).map((c) => `${f.fam ? f.fam.pl : 'وحدات'} ${c}`)];
-  const sib = filters.filter((g) => g !== f && ((f.area && g.area && g.area.en === f.area.en) || (!f.area && !g.area)));
+  const sib = filters.filter((g) => g !== f && (f.compound ? g.compound && g.compound.en === f.compound.en : (f.area && g.area && g.area.en === f.area.en) || (!f.area && !g.area && !g.compound)));
   const extra = `<section class="border-t border-white/10 pt-8 mt-10 leading-8">
-<h2 class="text-xl font-bold mb-3">أسعار ${esc(f.kw.replace(/ للبيع/, ''))} ${YEAR} حسب ${f.area ? 'الكمبوند' : 'المكان'}</h2>
+${f.compound ? `<h2 class="text-xl font-bold mb-3">أسعار ${esc(f.kw.replace(/ للبيع/, ''))} ${YEAR} حسب نوع الوحدة وعدد الغرف</h2>
+${table('الوحدة', priceRows(f.list, unitLabel))}
+<p class="mt-4"><a class="g hover:underline" href="/${OUT_DIR}/${f.compound.en}/">كل الوحدات وأسعار ${esc(f.compound.ar)} وخطط السداد</a> · <a class="g hover:underline" href="/${OUT_DIR}/${f.compound.area.en}/">عقارات للبيع في ${esc(f.compound.area.ar)}</a></p>` : `<h2 class="text-xl font-bold mb-3">أسعار ${esc(f.kw.replace(/ للبيع/, ''))} ${YEAR} حسب ${f.area ? 'الكمبوند' : 'المكان'}</h2>
 ${table(f.area ? 'الكمبوند' : 'الكمبوند / المنطقة', rowsC)}
-${rowsK.length > 1 ? `<h2 class="text-xl font-bold mt-8 mb-3">حسب نوع الوحدة</h2>${table('نوع الوحدة', rowsK)}` : ''}
+${rowsK.length > 1 ? `<h2 class="text-xl font-bold mt-8 mb-3">حسب نوع الوحدة</h2>${table('نوع الوحدة', rowsK)}` : ''}`}
 ${sib.length ? `<h2 class="text-lg font-bold mt-8 mb-3">تصفح كمان</h2><div class="flex flex-wrap gap-2">${sib.map((g) => chip(`/${OUT_DIR}/${g.dir}/`, g.kw)).join('')}</div>` : ''}
 </section>`;
   return { extra, faq, min, cs };
@@ -991,7 +1019,8 @@ ${sib.length ? `<h2 class="text-lg font-bold mt-8 mb-3">تصفح كمان</h2><d
 for (const f of filters) {
   const fc = filterContent(f);
   const trail = [{ name: 'الرئيسية', href: '/' }, { name: 'عقارات للبيع', href: `/${OUT_DIR}/` }];
-  if (f.area) trail.push(f.parent);
+  if (f.compound) trail.push({ name: `عقارات للبيع في ${f.compound.area.ar}`, href: `/${OUT_DIR}/${f.compound.area.en}/` }, f.parent);
+  else if (f.area) trail.push(f.parent);
   trail.push({ name: f.kw, href: `/${OUT_DIR}/${f.dir}/` });
   const payTxt = f.pay === 'rtm' ? 'جاهزة للاستلام' : f.pay === 'inst' ? 'بمقدم وأقساط من المطور' : '';
   const fu = (hub({
@@ -999,8 +1028,11 @@ for (const f of filters) {
     extra: (f.guide ? guideHtml(f.guide) : '') + fc.extra, faq: fc.faq, dir: f.dir, list: f.list, trail,
     h1: `${f.kw}${(f.fam || f.sub) && !f.pay ? ' بالتقسيط' : ''}`,
     title: [`${f.kw} ${YEAR} – تبدأ من ${money(fc.min)} جنيه`, `${f.kw} ${YEAR} | الأسعار والتقسيط`, `${f.kw} ${YEAR}`, cut(f.kw, 64)].find((t) => t.length <= 64) + ` | ${BRAND}`,
-    desc: cut(`${f.list.length} عرض ${f.kw}${payTxt ? ' ' + payTxt : ''}${fc.cs.length ? ' في ' + fc.cs.slice(0, 4).join(' و') : ''}، تبدأ من ${money(fc.min)} جنيه. أسعار ومساحات وخطط سداد رسمية من المطورين.`, 158),
-    intro: `${f.list.length} عرض ${esc(f.kw)}${payTxt ? ' ' + payTxt : ''}، الأسعار تبدأ من ${money(fc.min)} جنيه. كل عرض فيه المساحة والسعر وخطة السداد وصور الوحدة الرسمية. <a class="g hover:underline" href="${f.parent.href}">${esc(f.parent.name)}</a>`,
+    desc: cut(`${f.list.length} عرض ${f.kw}${f.compound ? ' ' + f.compound.area.ar : ''}${payTxt ? ' ' + payTxt : ''}${fc.cs.length && !f.compound ? ' في ' + fc.cs.slice(0, 4).join(' و') : ''}، تبدأ من ${money(fc.min)} جنيه. أسعار ومساحات وخطط سداد رسمية من المطورين.`, 158),
+    intro: f.compound ? (() => {
+      const c = f.compound, d = devOf(c.list[0]), ar = f.list.map((p) => Number(p.area) || 0).filter(Boolean), mx = Math.max(...f.list.map((p) => Number(p.price) || 0)), sh = C.compounds[c.en]?.ar?.short;
+      return `${f.list.length} عرض ${esc(f.kw)} في ${esc(c.area.ar)}${d ? ` من تطوير <a class="g hover:underline" href="/${OUT_DIR}/developers/${d.en}/">${esc(d.ar)}</a>` : ''}${ar.length ? `، بمساحات من ${Math.min(...ar)} لـ ${Math.max(...ar)} م²` : ''}، والأسعار من ${money(fc.min)}${mx > fc.min ? ` لحد ${money(mx)}` : ''} جنيه بخطط سداد رسمية من المطور.${sh ? ' ' + esc(textOnly(sh, ctxOf(c.list))) : ''} <a class="g hover:underline" href="${f.parent.href}">كل وحدات ${esc(c.ar)}</a>`;
+    })() : `${f.list.length} عرض ${esc(f.kw)}${payTxt ? ' ' + payTxt : ''}، الأسعار تبدأ من ${money(fc.min)} جنيه. كل عرض فيه المساحة والسعر وخطة السداد وصور الوحدة الرسمية. <a class="g hover:underline" href="${f.parent.href}">${esc(f.parent.name)}</a>`,
   }));
   if (!f.noindex) hubUrls.push(fu);
 }
@@ -1086,7 +1118,7 @@ ${nav}
 ${crumbs([{ name: 'الرئيسية', href: '/' }, { name: 'عقارات للبيع', href: `/${OUT_DIR}/` }])}
 <h1 class="text-2xl md:text-3xl font-bold mb-4">شقق وفيلات ومحلات للبيع بالتقسيط في مصر</h1>
 <div class="flex flex-wrap gap-2 mb-4">${areaChips}</div>
-<div class="flex flex-wrap gap-2 mb-4">${filters.filter((f) => !f.area).map((f) => chip(`/${OUT_DIR}/${f.dir}/`, f.kw)).join('')}</div>
+<div class="flex flex-wrap gap-2 mb-4">${filters.filter((f) => !f.area && !f.compound).map((f) => chip(`/${OUT_DIR}/${f.dir}/`, f.kw)).join('')}</div>
 <div class="flex flex-wrap gap-2 mb-8">${chip(`/${OUT_DIR}/developers/`, 'المطورين')}${devGroups.map((d) => chip(`/${OUT_DIR}/developers/${d.en}/`, `مشروعات ${d.ar}`)).join('')}</div>
 ${sections}
 </main>
