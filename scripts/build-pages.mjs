@@ -289,10 +289,36 @@ const monthEn = (d) => d ? `${MONTH_EN[d.m]} ${d.y}` : '';
 const dayAr = (d) => d ? `${d.d} ${MONTH_AR[d.m]} ${d.y}` : '';
 const finishingOf = (p) => { const t = unitText(p); if (/نصف تشطيب|نص تشطيب|semi[- ]?finished/i.test(t)) return 'نصف تشطيب'; if (/متشطب|كاملة? التشطيب|تشطيب كامل|fully[- ]?finished/i.test(t)) return 'متشطبة بالكامل'; return ''; };
 const deliveryOf = (p) => { const t = unitText(p); if (/استلام فوري|ready[- ]to[- ]move|\bRTM\b/i.test(t)) return 'استلام فوري'; const m = t.match(/استلام\s+(?:خلال|بعد|في|من|سنة|عام)\s+[^\n–،.!(]{1,40}/); return m ? plain(m[0]).replace(/\s+(حسب|و)$/, '') : ''; };
-const downOf = (p) => { const t = unitText(p); if (/بدون مقدم|\b0% down|مقدم\s*0\s*%/i.test(t)) return '0%'; const m = t.match(/مقدم\s*(\d+(?:\.\d+)?)\s*%/) || t.match(/(\d+(?:\.\d+)?)\s*%\s*(?:مقدم|down)/i); return m ? m[1] + '%' : ''; };
-const yearsOf = (p) => { const ys = [...unitText(p).matchAll(/(?:على|حتى|لمدة)\s*(\d{1,2})\s*(?:سنين|سنوات|سنة)/g)].map((m) => +m[1]).filter((n) => n > 0 && n <= 15); return ys.length ? Math.max(...ys) : 0; };
+// Down payment and installment years, read as a pair from the payment line (💳) so that
+// "بدون مقدم على 7 سنين أو 15% مقدم على 10 سنين" gives 0% / 7 years, not 0% / 10.
+// Keyword lines (🔎) are ignored; "السعر ... بنظام N سنين" fixes the years the shown price is based on.
+const PLAN_SKIP = /^\s*(🏡|📍|📞|⚠️|🔎)/;
+const PLAN_DN = /(بدون مقدم|\b0% down|مقدم\s*0\s*%)|(?:مقدم|حجز)\s*(?:يبدأ من\s*|من\s*)?(\d+(?:\.\d+)?)\s*%|(\d+(?:\.\d+)?)\s*%\s*(?:مقدم|down)|مقدم\s*(?:يبدأ من\s*)?(\d+(?:\.\d+)?)?\s*(ألف|الف|مليون)/i;
+const PLAN_YR = /(?:على|حتى|لمدة|لحد|يوصل\s*لـ?|تقسيط|أقساط|اقساط|حوالي)\s*(\d{1,2}(?:\.5)?(?:\s*(?:أو|و|،|-)\s*\d{1,2}(?:\.5)?)*)\s*(?:سنين|سنوات|سنة|سنه)/g;
+const planCache = new Map();
+const planOf = (p) => {
+  if (planCache.has(p)) return planCache.get(p);
+  const price = Number(p.price) || 0;
+  const L = [p.title, p.titleEn, ...String(p.description || '').split('\n').filter((l) => !PLAN_SKIP.test(l))].filter(Boolean), t = L.join('\n'), pay = L.filter((l) => l.includes('💳')).join('\n');
+  const dOf = (m) => { if (m[1]) return '0%'; if (m[2] || m[3]) return (m[2] || m[3]) + '%'; const amt = Number(m[4] || 1) * (/مليون/.test(m[5]) ? 1e6 : 1e3); downAmt = amt; return price ? `${m[4] ? m[4] + ' ' : ''}${m[5]} جنيه (حوالي ${Math.round(amt / price * 1000) / 10}%)` : ''; };
+  const yMax = (s) => { const ys = (s.match(/\d+(?:\.5)?/g) || []).map(Number).filter((n) => n > 0 && n <= 15); return ys.length ? Math.max(...ys) : 0; };
+  const allY = (s) => { const ys = [...s.matchAll(PLAN_YR)].map((m) => yMax(m[1])).filter(Boolean); return ys.length ? Math.max(...ys) : 0; };
+  let d = '', y = 0, downAmt = 0;
+  if (pay) {
+    const m = pay.match(PLAN_DN);
+    if (m) { d = dOf(m); const rest = pay.slice(m.index + m[0].length); const ym = [...rest.matchAll(PLAN_YR)][0]; if (ym) y = yMax(ym[1]); }
+    if (!y) y = allY(pay);
+  }
+  if (!d) { const m = t.match(PLAN_DN); if (m) d = dOf(m); }
+  if (!y) y = allY(t);
+  const b = t.match(/(?:السعر|الأسعار|أسعار)[^\n]{0,60}?ببنظام\s*(\d{1,2}(?:\.5)?)\s*(?:سنين|سنوات|سنة)/);
+  if (b && +b[1] > 0 && +b[1] <= 15) y = +b[1];
+  const r = { d, y, downAmt: downAmt && price ? downAmt : 0 }; planCache.set(p, r); return r;
+};
+const downOf = (p) => planOf(p).d;
+const yearsOf = (p) => planOf(p).y;
 const isResale = (p) => /ريسيل|resale|re-sale|إعادة بيع/i.test(unitText(p));
-const yrsTxt = (n) => (n > 10 ? `${n} سنة` : `${n} سنين`);
+const yrsTxt = (n) => (n > 10 || n % 1 ? `${n} سنة` : `${n} سنين`);
 const bedsTxt = (n) => { n = Number(n) || 0; return n === 1 ? 'غرفة' : n === 2 ? 'غرفتين' : n > 2 ? `${n} غرف` : ''; };
 const NO_ROOMS = ['shop', 'clinic', 'office', 'studio'];
 const ppmOf = (p) => (Number(p.area) > 0 && Number(p.price) > 0) ? Math.round(Number(p.price) / Number(p.area)) : 0;
@@ -560,7 +586,7 @@ const peersOf = (c, a) => (c ? compounds.get(c.en).list : areas.get(a.en).list);
 const payPlanOf = (p, dn, yrs) => {
   const price = Number(p.price) || 0, pct = pctOf(dn), y = Number(yrs) || 0;
   if (!price || pct === null || !y) return null;
-  const down = Math.round(price * pct / 100), rest = price - down;
+  const fixed = planOf(p).downAmt, down = fixed && dn === planOf(p).d ? fixed : Math.round(price * pct / 100), rest = price - down;
   return { pct, down, rest, y, monthly: Math.round(rest / (y * 12)), quarterly: Math.round(rest / (y * 4)) };
 };
 const unitStats = (p, c, a) => {
