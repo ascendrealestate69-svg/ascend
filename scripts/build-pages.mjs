@@ -1051,8 +1051,9 @@ for (const f of filters) {
   else if (f.area) trail.push(f.parent);
   trail.push({ name: f.kw, href: `/${OUT_DIR}/${f.dir}/` });
   const payTxt = f.pay === 'rtm' ? 'جاهزة للاستلام' : f.pay === 'inst' ? 'بمقدم وأقساط من المطور' : '';
+  const enTwin = f.compound && !f.noindex && EN_ENTITY.compounds(f.compound).index && (C.compounds[f.compound.en]?.en ? f.list : f.list.filter(hasEn)).length >= MIN_INDEX ? `${SITE}/${EN_DIR}/${f.dir}/` : '';
   const fu = (hub({
-    noindex: f.noindex,
+    noindex: f.noindex, en: enTwin,
     extra: (f.guide ? guideHtml(f.guide) : '') + fc.extra, faq: fc.faq, dir: f.dir, list: f.list, trail,
     h1: `${f.kw}${(f.fam || f.sub) && !f.pay ? ' بالتقسيط' : ''}`,
     title: [`${f.kw} ${YEAR} – تبدأ من ${money(fc.min)} جنيه`, `${f.kw} ${YEAR} | الأسعار والتقسيط`, `${f.kw} ${YEAR}`, cut(f.kw, 64)].find((t) => t.length <= 64) + ` | ${BRAND}`,
@@ -1392,8 +1393,10 @@ ${footer()}
 <p><a href="https://g.page/r/CWK9CUqVOxRBEBM/review" target="_blank" rel="noopener" class="g hover:underline">⭐ Review Ascend on Google</a> · <a href="https://g.page/r/CWK9CUqVOxRBEBQ" target="_blank" rel="noopener" class="hover:underline">Our client reviews on Google Maps</a> · <a href="https://www.facebook.com/ascendrealestate369" target="_blank" rel="noopener" class="hover:underline">Facebook</a> · <a href="https://www.youtube.com/channel/UCu-PrpJesu5clMSxsSlV12A" target="_blank" rel="noopener" class="hover:underline">YouTube</a> · <a href="https://www.instagram.com/ascendrealestates/" target="_blank" rel="noopener" class="hover:underline">Instagram</a></p>
 </div></footer>`;
   const cardEn = (p) => `<a href="/${EN_DIR}/${slugOf(p)}.html" class="block rounded-xl border border-white/10 overflow-hidden hover:border-white/30">
-<img src="${esc(img(p.img || (p.images || [])[0] || ''))}" alt="${esc(ET.get(p.id))}" class="w-full h-48 object-cover" loading="lazy">
-<div class="p-4"><h3 class="font-bold mb-1">${esc(ET.get(p.id))}</h3><p class="text-sm text-white/60">${esc(p.locationEn || '')}</p><p class="g font-bold mt-2">From EGP ${money(p.price)}</p></div></a>`;
+<img src="${esc(img(p.img || (p.images || [])[0] || ''))}" alt="${esc(ET.get(p.id))}" width="400" height="192" class="w-full h-48 object-cover" loading="lazy" decoding="async">
+<div class="p-4"><h3 class="font-bold mb-1">${esc(ET.get(p.id))}</h3><p class="text-sm text-white/60">${esc(p.locationEn || '')}</p><p class="g font-bold mt-2">From EGP ${money(p.price)}</p>${planLineEn(p)}</div></a>`;
+  const yrsEn = (n) => `${n} years`;
+  const planLineEn = (p) => { const pl = payPlanOf(p, downOf(p), yearsOf(p)); return pl ? `<p class="text-sm text-white/80 mt-1">${pl.pct}% down · approx. EGP ${money(pl.monthly)}/month</p>` : ''; };
   const tableEn = (head1, rows) => `<div class="overflow-x-auto"><table class="w-full text-sm border border-white/10">
 <thead><tr class="bg-white/5"><th class="p-3 text-left">${esc(head1)}</th><th class="p-3 text-left">Sizes</th><th class="p-3 text-left">Listings</th><th class="p-3 text-left">Starting from</th></tr></thead>
 <tbody>${rows.map(([k, r]) => `<tr class="border-t border-white/10"><td class="p-3">${k}</td><td class="p-3">${r.amax ? (r.amin === r.amax ? `${r.amin} m²` : `${r.amin}–${r.amax} m²`) : '—'}</td><td class="p-3">${r.n}</td><td class="p-3 g font-bold">EGP ${money(r.min)}</td></tr>`).join('')}</tbody></table></div>`;
@@ -1421,7 +1424,8 @@ ${[].concat(ldObj || []).filter(Boolean).map(ld).join('\n')}
     const images = (Array.isArray(p.images) && p.images.length ? p.images : [p.img]).filter(Boolean).map(img);
     const fin = FIN_EN[finishingOf(p)] || '', rtm = isRTM(p), sd = srcDateOf(p);
     const rows = [['Property type', kEn(p)[0]], ['District', areaEn(a)], ['Compound', c ? compEn(c) : ''], ['Developer', d0 ? d0.enName : ''], ['Bedrooms', Number(p.beds) > 0 ? String(p.beds) : ''], ['Bathrooms', Number(p.baths) > 0 ? String(p.baths) : ''], ['Built-up area', Number(p.area) > 0 ? `${p.area} m²` : ''], ['Finishing', fin], ['Delivery', rtm ? 'Ready to move' : ''], ['Price', `Starting from EGP ${money(p.price)}`], ['Price list date', sd ? `${sd.d} ${MONTH_EN[sd.m]} ${sd.y}` : '']].filter((r) => r[1]);
-    const wa = `https://wa.me/${PHONE}?text=${encodeURIComponent('I am interested in: ' + t + ' ' + canonical)}`;
+    const wa = `https://wa.me/${PHONE}?text=${encodeURIComponent(`Hello Ascend, I am interested in ${t} (code ${p.id}), starting from EGP ${money(p.price)}.\nCould you send me the latest price and the available payment plan?\n${canonical}`)}`;
+    const plE = payPlanOf(p, downOf(p), yearsOf(p));
     const related = (c ? compounds.get(c.en).list : areas.get(a.en).list).filter((x) => x.id !== p.id && hasEn(x)).slice(0, 6);
     const trail = [T0, T1, enAreaSet.has(a.en) ? { name: `Properties for sale in ${areaEn(a)}`, href: `/${EN_DIR}/${a.en}/` } : null, c && enCompSet.has(c.en) ? { name: compEn(c), href: `/${EN_DIR}/${c.en}/` } : null, { name: t, href: `/${EN_DIR}/${slugOf(p)}.html` }].filter(Boolean);
     enUrls.push(page({
@@ -1429,15 +1433,19 @@ ${[].concat(ldObj || []).filter(Boolean).map(ld).join('\n')}
       title: `${t} | Ascend`, desc: cut(`${t}. Starting from EGP ${money(p.price)}. ${p.descriptionEn}`, 158),
       body: `<h1 class="text-2xl md:text-3xl font-bold mb-2">${esc(t)}</h1>
 ${p.titleEn ? `<p class="text-white/70 mb-4">${esc(p.titleEn)}</p>` : ''}
-<p class="text-2xl font-bold g mb-6">Starting from EGP ${money(p.price)}</p>
+<p class="text-2xl font-bold g mb-1">Starting from EGP ${money(p.price)}</p>
+${plE ? `<p class="text-white/80 mb-4">${plE.pct}% down (EGP ${money(plE.down)}) and about EGP ${money(plE.monthly)} a month over ${yrsEn(plE.y)}</p>` : '<div class="mb-4"></div>'}
+<div class="flex flex-wrap gap-3 mb-6"><a href="${wa}" data-asc="listing-top" class="bg-g text-black font-bold px-6 py-3 rounded-xl">Get the latest price on WhatsApp</a><a href="tel:+${PHONE}" data-asc="listing-top" class="border border-white/20 font-bold px-6 py-3 rounded-xl">Call now +20 100 410 4887</a><button type="button" data-asc-plan="The payment plan" class="border border-[#22e584] g font-bold px-6 py-3 rounded-xl">Get payment plan</button></div>
 <div class="grid gap-3 ${images.length > 1 ? 'md:grid-cols-2' : ''} mb-6">
 ${images.map((src, i) => `<img src="${esc(src)}" alt="${esc(t)} – photo ${i + 1}" width="800" height="533" class="w-full rounded-xl object-cover max-h-[420px]" loading="${i ? 'lazy' : 'eager'}"${i ? ' decoding="async"' : ' fetchpriority="high"'}>`).join('\n')}
 </div>
-<div class="flex flex-wrap gap-3 mb-8"><a href="${wa}" data-asc="listing" class="bg-g text-black font-bold px-6 py-3 rounded-xl">Enquire on WhatsApp</a><button type="button" data-asc-plan="The payment plan" class="border border-[#22e584] g font-bold px-6 py-3 rounded-xl">Get payment plan</button><button type="button" data-asc-plan="A site visit" class="border border-white/20 px-6 py-3 rounded-xl">Book a site visit</button><a href="${urlOf(p)}" lang="ar" class="border border-white/20 px-6 py-3 rounded-xl">الإعلان بالعربي</a></div>
+<div class="flex flex-wrap gap-3 mb-8"><a href="${wa}" data-asc="listing" class="bg-g text-black font-bold px-6 py-3 rounded-xl">Enquire on WhatsApp</a><button type="button" data-asc-plan="A site visit" class="border border-white/20 px-6 py-3 rounded-xl">Book a site visit</button><a href="${urlOf(p)}" lang="ar" class="border border-white/20 px-6 py-3 rounded-xl">الإعلان بالعربي</a></div>
 <section class="mb-10"><h2 class="text-xl font-bold mb-3">Unit details</h2><table class="w-full text-sm border border-white/10"><tbody>
 ${rows.map(([k, v]) => `<tr class="border-b border-white/10"><th class="text-left p-3 w-48 bg-white/5">${esc(k)}</th><td class="p-3">${esc(v)}</td></tr>`).join('\n')}
 </tbody></table></section>
+${plE ? `<section class="mb-10"><h2 class="text-xl font-bold mb-3">Example payment plan for this unit</h2><table class="w-full text-sm border border-white/10"><tbody>${[['Unit price', `EGP ${money(p.price)}`], [`Down payment (${plE.pct}%)`, `EGP ${money(plE.down)}`], [`Balance over ${yrsEn(plE.y)}`, `EGP ${money(plE.rest)}`], ['Approx. monthly installment', `EGP ${money(plE.monthly)}`], ['Approx. quarterly installment', `EGP ${money(plE.quarterly)}`]].map(([k, v]) => `<tr class="border-b border-white/10"><th class="text-left p-3 w-48 bg-white/5">${esc(k)}</th><td class="p-3">${esc(v)}</td></tr>`).join('')}</tbody></table><p class="text-xs text-white/50 mt-2">An estimate with equal installments, excluding interest and the maintenance deposit; the developer confirms the actual plan at booking.</p></section>` : ''}
 <section class="leading-8 mb-10"><h2 class="text-xl font-bold mb-3">About this ${esc(kEn(p)[0].toLowerCase())}</h2><p>${esc(p.descriptionEn).replace(/\n/g, '<br>')}</p></section>
+<section class="border border-[#22e584]/40 bg-white/5 rounded-2xl p-6 mb-10"><h2 class="text-xl font-bold mb-2">Interested in this ${esc(kEn(p)[0].toLowerCase())}?</h2><p class="text-white/80 leading-8 mb-4">Message us on WhatsApp and we will confirm availability, the final price and the payment plan${c ? ` in ${esc(compEn(c))}` : ''}, and arrange a site visit if you like.</p><div class="flex flex-wrap gap-3"><a href="${wa}" data-asc="listing-bottom" class="bg-g text-black font-bold px-6 py-3 rounded-xl">Chat on WhatsApp</a><a href="tel:+${PHONE}" data-asc="listing-bottom" class="border border-white/20 font-bold px-6 py-3 rounded-xl">Call</a><button type="button" data-asc-plan="A site visit" class="border border-white/20 px-6 py-3 rounded-xl">Book a site visit</button></div></section>
 ${(() => {
   const L = (kind, x, label) => { const e = EN_ENTITY[kind](x).exists, href = e ? enEntityUrl(kind, x).replace(SITE, '') : `/${OUT_DIR}/${kind === 'developers' ? 'developers/' : ''}${x.en}/`, sh = C[kind][x.en]?.en?.short; return `<li><a class="g hover:underline font-bold" href="${href}"${e ? '' : ' lang="ar"'}>${esc(label)}</a>${sh ? ' – ' + esc(textOnly(sh)) : ''}</li>`; };
   return `<section class="border-t border-white/10 pt-8 mb-10"><h2 class="text-xl font-bold mb-3">About the compound, developer and area</h2><ul class="list-disc pl-6 leading-8 text-white/85">${[c ? L('compounds', compounds.get(c.en), compEn(c)) : '', d0 ? L('developers', d0, d0.enName) : '', L('areas', a, areaEn(a))].join('')}</ul></section>`;
@@ -1449,11 +1457,10 @@ ${related.length ? `<section class="border-t border-white/10 pt-8"><h2 class="te
   // hub pages: area / compound / developer, with editorial content when content/*.json has an "en" block
   const chipEn = (href, text) => `<a href="${href}" class="border border-white/20 rounded-full px-4 py-1 text-sm hover:border-white/50">${esc(text)}</a>`;
   const cardAnyEn = (p) => hasEn(p) ? cardEn(p) : `<a href="${urlOf(p).replace(SITE, '')}" lang="ar" class="block rounded-xl border border-white/10 overflow-hidden hover:border-white/30">
-<img src="${esc(img(p.img || (p.images || [])[0] || ''))}" alt="${esc(plain(p.titleEn) || seoTitleOf(p))}" class="w-full h-48 object-cover" loading="lazy">
-<div class="p-4"><h3 class="font-bold mb-1" lang="en">${esc(plain(p.titleEn) || seoTitleOf(p))}</h3><p class="text-sm text-white/60">${esc(p.locationEn || p.location || '')} · Arabic listing</p><p class="g font-bold mt-2">From EGP ${money(p.price)}</p></div></a>`;
+<img src="${esc(img(p.img || (p.images || [])[0] || ''))}" alt="${esc(plain(p.titleEn) || seoTitleOf(p))}" width="400" height="192" class="w-full h-48 object-cover" loading="lazy" decoding="async">
+<div class="p-4"><h3 class="font-bold mb-1" lang="en">${esc(plain(p.titleEn) || seoTitleOf(p))}</h3><p class="text-sm text-white/60">${esc(p.locationEn || p.location || '')} · Arabic listing</p><p class="g font-bold mt-2">From EGP ${money(p.price)}</p>${planLineEn(p)}</div></a>`;
   const hrefEn = (kind, x) => (EN_ENTITY[kind](x).exists ? enEntityUrl(kind, x) : `${SITE}/${OUT_DIR}/${kind === 'developers' ? 'developers/' : ''}${x.en}/`).replace(SITE, '');
   const linkListEn = (items) => items.map(([href, t]) => `<a class="g hover:underline" href="${href}">${esc(t)}</a>`).join(', ');
-  const yrsEn = (n) => `${n} years`;
   const rangeEn = (a, b, pre = '', u = '') => (a && b ? (a === b ? `${pre}${money(a)}${u}` : `${pre}${money(a)} – ${pre}${money(b)}${u}`) : '');
   const statRowsEn = (list) => { const s = lstats(list); return [
     ['Unit types we list', esc(priceRows(list, (p) => kEn(p)[0]).map(([k, r]) => `${k} (${r.n})`).join(', '))], ['Size range', esc(rangeEn(s.minA, s.maxA, '', ' m²'))], ['Price range', esc(rangeEn(s.minP, s.maxP, 'EGP '))],
@@ -1470,6 +1477,7 @@ ${links ? `<div class="flex flex-wrap gap-2 mb-6">${links}</div>` : ''}
 ${top}
 ${gridTitle ? `<h2 class="text-xl font-bold mb-4 mt-10">${esc(gridTitle)}</h2>` : ''}
 <div class="grid gap-4 md:grid-cols-3">${list.map(cardAnyEn).join('\n')}</div>
+<section class="border border-[#22e584]/40 bg-white/5 rounded-2xl p-6 mt-8"><h2 class="text-lg font-bold mb-2">Can't find the right unit?</h2><p class="text-white/80 leading-8 mb-4">Tell us your budget and the size you need, and we will send you what is available in ${esc(trail[trail.length - 1]?.name || h1)} with prices and payment plans on WhatsApp.</p><div class="flex flex-wrap gap-3"><a href="https://wa.me/${PHONE}?text=${encodeURIComponent(`Hello Ascend, I am looking for: ${h1}.\nMy budget is about: \nThe size I need: \nCould you send me what is available and the payment plans?\n${SITE}/${EN_DIR}/${dir}/`)}" data-asc="hub" class="bg-g text-black font-bold px-6 py-3 rounded-xl">Send your request on WhatsApp</a><a href="tel:+${PHONE}" data-asc="hub" class="border border-white/20 font-bold px-6 py-3 rounded-xl">Call +20 100 410 4887</a></div></section>
 ${extra}
 <p class="text-sm text-white/60 border border-white/10 rounded-xl p-4 mt-8">${esc(PRICE_NOTE_EN)}</p>
 ${faqHtmlEn(faq)}
@@ -1500,6 +1508,9 @@ ${bottom}`,
       ldExtra: E ? [{ '@context': 'https://schema.org', '@type': 'Place', name: areaEn(a), alternateName: altNames(K, a.ar), url: `${SITE}/${EN_DIR}/${a.en}/`, geo: geoLd(AREA_GEO[a.en]), address: { '@type': 'PostalAddress', addressLocality: areaEn(a), addressCountry: 'EG' }, containedInPlace: { '@type': 'Country', name: 'Egypt' } }] : [],
     }));
   }
+  // Unit type inside a compound, English twin of the Arabic filter page (only where the compound has an English page).
+  const FAM_EN = { apartments: 'Apartments', villas: 'Villas', chalets: 'Chalets', offices: 'Offices', shops: 'Shops & Clinics' };
+  const famPagesEn = (c) => filters.filter((f) => f.compound && f.compound.en === c.en).map((f) => ({ f, list: C.compounds[c.en]?.en ? f.list : f.list.filter(hasEn) })).filter((x) => x.list.length >= MIN_FILTER);
   for (const c of compounds.values()) {
     const e = EN_ENTITY.compounds(c); if (!e.exists) continue;
     const K = C.compounds[c.en], E = K?.en;
@@ -1512,6 +1523,7 @@ ${bottom}`,
     ]) : [];
     enUrls.push(hubEn({
       dir: c.en, arDir: c.en, list, noindex: !e.index, faq,
+      links: famPagesEn(c).map(({ f, list: l }) => chipEn(`/${EN_DIR}/${c.en}/${f.fam.en}/`, `${FAM_EN[f.fam.en]} for sale in ${compEn(c)} (${l.length})`)).join(''),
       gridTitle: E ? `Units for sale in ${compEn(c)} (${list.length})` : '',
       top: E ? factsHtml([['Developer', d0 ? `<a class="g hover:underline" href="${hrefEn('developers', d0)}">${esc(d0.enName)}</a>` : ''], ['District', `<a class="g hover:underline" href="${hrefEn('areas', c.area)}">${esc(areaEn(c.area))}</a>`], ['Development partners', linkListEn(partnersOf(c.en).map((s2) => [hrefEn('developers', devMeta(s2)), devMeta(s2).enName]))], ['Location', esc(E.where || '')], ['Project size', esc(E.size || '')], ['Delivery', esc(E.delivery || '')], aliasRow(K, 'en'), ...statRowsEn(list)], 'ltr') + sectionsHtml(E.sections, ctx, 'ltr') : '',
       bottom: E ? `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-lg font-bold mb-3">Related pages</h2><div class="flex flex-wrap gap-2">${[d0 ? chipEn(hrefEn('developers', d0), `All ${d0.enName} projects`) : '', chipEn(hrefEn('areas', c.area), `Property for sale in ${areaEn(c.area)}`), ...sameDev.map((o) => chipEn(hrefEn('compounds', o), compEn(o)))].join('')}</div></section>` : '',
@@ -1523,6 +1535,23 @@ ${bottom}`,
       extra: `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-3">${esc(compEn(c))} prices by unit type</h2>${tableEn('Unit type', priceRows(list, (p) => kEn(p)[0] + (Number(p.beds) > 0 && !NO_ROOMS.includes(kindOf(p).en) ? ` – ${p.beds} bed` : '')))}</section>${K && E ? sourcesHtml(K.sources, 'Sources') : ''}`,
       ldExtra: E ? [{ '@context': 'https://schema.org', '@type': 'Place', name: compEn(c), alternateName: altNames(K, c.ar), url: `${SITE}/${EN_DIR}/${c.en}/`, geo: geoLd(GEO[c.en] || AREA_GEO[c.area.en]), address: { '@type': 'PostalAddress', addressLocality: areaEn(c.area), addressCountry: 'EG' }, containedInPlace: { '@type': 'Place', name: areaEn(c.area) } }] : [],
     }));
+  }
+  for (const c of compounds.values()) {
+    const e = EN_ENTITY.compounds(c); if (!e.exists) continue;
+    const d0 = devOf(c.list[0]);
+    for (const { f, list } of famPagesEn(c)) {
+      const fam = FAM_EN[f.fam.en], kw = `${fam} for Sale in ${compEn(c)}`, prices = list.map((p) => Number(p.price) || 0).filter(Boolean), min = Math.min(...prices), max = Math.max(...prices);
+      const sizes = list.map((p) => Number(p.area) || 0).filter(Boolean), sib = famPagesEn(c).filter((x) => x.f !== f);
+      enUrls.push(hubEn({
+        dir: `${c.en}/${f.fam.en}`, arDir: f.dir, list, noindex: !e.index || list.length < MIN_INDEX,
+        h1: `${kw} – Installments`,
+        title: [`${kw} ${YEAR} – from EGP ${money(min)}`, `${kw} ${YEAR} – Prices & Installments`, `${kw} ${YEAR}`, kw].find((t) => t.length <= 64) + ' | Ascend',
+        desc: cut(`${list.length} ${fam.toLowerCase()} for sale in ${compEn(c)}, ${areaEn(c.area)}${d0 ? ` by ${d0.enName}` : ''}, from EGP ${money(min)}. Sizes, developer payment plans and official photos.`, 158),
+        intro: `${list.length} ${esc(fam.toLowerCase())} for sale in ${esc(compEn(c))}, ${esc(areaEn(c.area))}${d0 ? ` by <a class="g hover:underline" href="${hrefEn('developers', d0)}">${esc(d0.enName)}</a>` : ''}${sizes.length ? `, from ${Math.min(...sizes)} to ${Math.max(...sizes)} m²` : ''}, priced from EGP ${money(min)}${max > min ? ` to EGP ${money(max)}` : ''} with the developer's payment plans. <a class="g hover:underline" href="/${EN_DIR}/${c.en}/">All units in ${esc(compEn(c))}</a>`,
+        trail: [T0, T1, EN_ENTITY.areas(c.area).exists ? { name: `Properties for sale in ${areaEn(c.area)}`, href: `/${EN_DIR}/${c.area.en}/` } : null, { name: compEn(c), href: `/${EN_DIR}/${c.en}/` }, { name: kw, href: `/${EN_DIR}/${c.en}/${f.fam.en}/` }].filter(Boolean),
+        extra: `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-3">${esc(fam)} prices in ${esc(compEn(c))} ${YEAR} by unit</h2>${tableEn('Unit', priceRows(list, (p) => kEn(p)[0] + (Number(p.beds) > 0 && !NO_ROOMS.includes(kindOf(p).en) ? ` – ${p.beds} bed` : '')))}${sib.length ? `<div class="flex flex-wrap gap-2 mt-6">${sib.map(({ f: g, list: l }) => chipEn(`/${EN_DIR}/${c.en}/${g.fam.en}/`, `${FAM_EN[g.fam.en]} for sale in ${compEn(c)} (${l.length})`)).join('')}</div>` : ''}</section>`,
+      }));
+    }
   }
   const enDevs = devGroups.filter((d) => EN_ENTITY.developers(d).exists);
   for (const d of enDevs) {
