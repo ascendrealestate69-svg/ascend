@@ -375,6 +375,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}">` : ''}
 <meta name="twitter:card" content="summary_large_image">
 ${extra}
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
 <style>body{font-family:'Cairo',sans-serif;background:#0b0f0d;color:#e8ece9}.g{color:#22e584}.bg-g{background:#22e584}</style>
 <script src="/ascend-lead.js" defer></script>
@@ -403,8 +404,8 @@ const crumbs = (items) => `<nav class="text-sm text-white/60 mb-4" aria-label="b
 ${ld({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, item: SITE + it.href })) })}`;
 
 const card = (p) => `<a href="/${OUT_DIR}/${slugOf(p)}.html" class="block rounded-xl border border-white/10 overflow-hidden hover:border-white/30">
-<img src="${esc(img(p.img || (p.images || [])[0] || ''))}" alt="${esc(seoTitleOf(p))}" class="w-full h-48 object-cover" loading="lazy">
-<div class="p-4"><h3 class="font-bold mb-1">${esc(seoTitleOf(p))}</h3><p class="text-sm text-white/60">${esc(p.location)}</p><p class="g font-bold mt-2">يبدأ من ${money(p.price)} جنيه</p></div></a>`;
+<img src="${esc(img(p.img || (p.images || [])[0] || ''))}" alt="${esc(seoTitleOf(p))}" width="400" height="192" class="w-full h-48 object-cover" loading="lazy" decoding="async">
+<div class="p-4"><h3 class="font-bold mb-1">${esc(seoTitleOf(p))}</h3><p class="text-sm text-white/60">${esc(p.location)}</p><p class="g font-bold mt-2">يبدأ من ${money(p.price)} جنيه</p>${(() => { const pl = payPlanOf(p, downOf(p), yearsOf(p)); return pl ? `<p class="text-sm text-white/80 mt-1">مقدم ${pl.pct}% · قسط حوالي ${money(pl.monthly)} جنيه/شهر</p>` : ''; })()}</div></a>`;
 
 const chip = (href, text) => `<a href="${href}" class="border border-white/20 rounded-full px-4 py-1 text-sm hover:border-white/50">${esc(text)}</a>`;
 const kindsPhrase = (list) => {
@@ -652,7 +653,7 @@ ${(() => { const pl = payPlanOf(p, dn, yrs); return pl ? `<p class="text-white/8
 <button type="button" data-asc-plan="خطة السداد" class="border border-[#22e584] g font-bold px-6 py-3 rounded-xl">اطلب خطة السداد</button>
 </div>
 <div class="grid gap-3 ${images.length > 1 ? 'md:grid-cols-2' : ''} mb-6">
-${images.map((src, i) => `<img src="${esc(src)}" alt="${esc(seo)} - صورة ${i + 1}" width="800" height="533" class="w-full rounded-xl object-cover max-h-[420px]" loading="${i ? 'lazy' : 'eager'}">`).join('\n')}
+${images.map((src, i) => `<img src="${esc(src)}" alt="${esc(seo)} - صورة ${i + 1}" width="800" height="533" class="w-full rounded-xl object-cover max-h-[420px]" loading="${i ? 'lazy' : 'eager'}"${i ? ' decoding="async"' : ' fetchpriority="high"'}>`).join('\n')}
 </div>
 <ul class="flex flex-wrap gap-4 mb-6 text-white/80">
 ${Number(p.beds) > 0 ? `<li>${esc(bedsTxt(p.beds))}</li>` : ''}${p.baths ? `<li>${esc(p.baths)} حمام</li>` : ''}${p.area ? `<li>${esc(p.area)} م²</li>` : ''}
@@ -1403,7 +1404,7 @@ ${[].concat(ldObj || []).filter(Boolean).map(ld).join('\n')}
 ${p.titleEn ? `<p class="text-white/70 mb-4">${esc(p.titleEn)}</p>` : ''}
 <p class="text-2xl font-bold g mb-6">Starting from EGP ${money(p.price)}</p>
 <div class="grid gap-3 ${images.length > 1 ? 'md:grid-cols-2' : ''} mb-6">
-${images.map((src, i) => `<img src="${esc(src)}" alt="${esc(t)} – photo ${i + 1}" width="800" height="533" class="w-full rounded-xl object-cover max-h-[420px]" loading="${i ? 'lazy' : 'eager'}">`).join('\n')}
+${images.map((src, i) => `<img src="${esc(src)}" alt="${esc(t)} – photo ${i + 1}" width="800" height="533" class="w-full rounded-xl object-cover max-h-[420px]" loading="${i ? 'lazy' : 'eager'}"${i ? ' decoding="async"' : ' fetchpriority="high"'}>`).join('\n')}
 </div>
 <div class="flex flex-wrap gap-3 mb-8"><a href="${wa}" data-asc="listing" class="bg-g text-black font-bold px-6 py-3 rounded-xl">Enquire on WhatsApp</a><button type="button" data-asc-plan="The payment plan" class="border border-[#22e584] g font-bold px-6 py-3 rounded-xl">Get payment plan</button><button type="button" data-asc-plan="A site visit" class="border border-white/20 px-6 py-3 rounded-xl">Book a site visit</button><a href="${urlOf(p)}" lang="ar" class="border border-white/20 px-6 py-3 rounded-xl">الإعلان بالعربي</a></div>
 <section class="mb-10"><h2 class="text-xl font-bold mb-3">Unit details</h2><table class="w-full text-sm border border-white/10"><tbody>
