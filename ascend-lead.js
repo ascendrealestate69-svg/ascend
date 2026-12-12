@@ -64,7 +64,7 @@
 
   /* ---------- Texts ---------- */
   var T = EN ? {
-    wa: 'WhatsApp', call: 'Call', plan: 'Get payment plan',
+    wa: 'WhatsApp us', waUnit: 'Ask for the price', call: 'Call', plan: 'Payment plan', planLong: 'Get payment plan',
     hello: 'Hello Ascend, I am interested in: ',
     formTitle: 'Get the payment plan & latest price',
     formSub: 'Fill in 3 quick fields and we will reply on WhatsApp.',
@@ -76,7 +76,7 @@
     trust: 'Registered real estate broker in Egypt · CR 35257',
     msgNeed: 'Request', msgName: 'Name', msgBudget: 'Budget', msgTime: 'Best time', msgPage: 'Page'
   } : {
-    wa: 'واتساب', call: 'اتصال', plan: 'اطلب خطة السداد',
+    wa: 'كلمنا واتساب', waUnit: 'اسأل على السعر', call: 'اتصال', plan: 'خطة السداد', planLong: 'اطلب خطة السداد',
     hello: 'مرحبًا Ascend، مهتم بـ: ',
     formTitle: 'اطلب خطة السداد وأحدث سعر',
     formSub: 'املأ 3 خانات بسرعة ونرد عليك على واتساب.',
@@ -94,12 +94,19 @@
 
   /* ---------- Styles ---------- */
   var css = '' +
-    '.asc-bar{position:fixed;left:0;right:0;bottom:0;z-index:9990;display:flex;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(11,15,13,.96);border-top:1px solid rgba(255,255,255,.12);backdrop-filter:blur(6px);font-family:Cairo,system-ui,sans-serif}' +
-    '.asc-bar a,.asc-bar button{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}' +
-    '.asc-wa{background:#25d366;color:#06240f}.asc-call{background:#1f2a24;color:#e8ece9;border:1px solid rgba(255,255,255,.18)!important}.asc-plan{background:#22e584;color:#06240f}' +
+    '.asc-bar{position:fixed;left:0;right:0;bottom:0;z-index:9990;display:flex;align-items:stretch;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(11,15,13,.97);border-top:1px solid rgba(255,255,255,.12);backdrop-filter:blur(6px);font-family:Cairo,system-ui,sans-serif}' +
+    '.asc-bar a,.asc-bar button{display:flex;align-items:center;justify-content:center;gap:7px;min-height:50px;border-radius:14px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;white-space:nowrap}' +
+    '.asc-wa{flex:1.7;background:#25d366;color:#04210d;font-size:17px!important;box-shadow:0 4px 16px rgba(37,211,102,.45);position:relative}' +
+    '.asc-wa svg{width:24px!important;height:24px!important}' +
+    '.asc-plan{flex:1;background:#0b0f0d;color:#22e584;border:1.5px solid #22e584!important}' +
+    '.asc-call{flex:none;width:52px;background:#1f2a24;color:#e8ece9;border:1px solid rgba(255,255,255,.18)!important}.asc-call span{display:none}' +
     '.asc-bar svg{width:20px;height:20px;flex:none}' +
-    'body.asc-pad{padding-bottom:76px}' +
-    '@media(min-width:1280px){.asc-bar{left:auto;right:auto;' + (EN ? 'right:20px' : 'left:20px') + ';bottom:20px;width:auto;flex-direction:column;background:none;border:0;padding:0;backdrop-filter:none}.asc-bar a,.asc-bar button{min-width:210px;box-shadow:0 6px 20px rgba(0,0,0,.35)}body.asc-pad{padding-bottom:0}}' +
+    '@keyframes ascPulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{box-shadow:0 0 0 12px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}' +
+    '.asc-wa.asc-nudge{animation:ascPulse 1.6s ease-out 3}' +
+    '@media(prefers-reduced-motion:reduce){.asc-wa.asc-nudge{animation:none}}' +
+    'body.asc-pad{padding-bottom:80px}' +
+    '.asc-hide-float{display:none!important}' +
+    '@media(min-width:1280px){.asc-bar{left:auto;right:auto;' + (EN ? 'right:20px' : 'left:20px') + ';bottom:20px;width:auto;flex-direction:column;background:none;border:0;padding:0;backdrop-filter:none}.asc-bar a,.asc-bar button{flex:none;width:auto;min-width:220px;box-shadow:0 6px 20px rgba(0,0,0,.35)}.asc-call span{display:inline}body.asc-pad{padding-bottom:0}}' +
     '.asc-ov{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.6);display:none;align-items:flex-end;justify-content:center;font-family:Cairo,system-ui,sans-serif}' +
     '.asc-ov.open{display:flex}@media(min-width:640px){.asc-ov{align-items:center}}' +
     '.asc-box{background:#111814;color:#e8ece9;width:100%;max-width:440px;border-radius:18px 18px 0 0;padding:20px;box-shadow:0 -10px 40px rgba(0,0,0,.5);max-height:92vh;overflow:auto}' +
@@ -136,17 +143,27 @@
 
     /* Sticky bar */
     var bar = el('div', { class: 'asc-bar', role: 'region', 'aria-label': EN ? 'Contact Ascend' : 'تواصل مع Ascend' });
-    var wa = el('a', { class: 'asc-wa', href: waLink(quickText()), target: '_blank', rel: 'noopener', 'data-asc': 'sticky' }, ICON_WA + '<span>' + T.wa + '</span>');
-    var call = el('a', { class: 'asc-call', href: 'tel:' + TEL, 'data-asc': 'sticky' }, ICON_CALL + '<span>' + T.call + '</span>');
-    var plan = el('button', { class: 'asc-plan', type: 'button', 'aria-haspopup': 'dialog' }, '<span>' + T.plan + '</span>');
+    var waLabel = pageInfo().id ? T.waUnit : T.wa;
+    var wa = el('a', { class: 'asc-wa', href: waLink(quickText()), target: '_blank', rel: 'noopener', 'data-asc': 'sticky' }, ICON_WA + '<span>' + waLabel + '</span>');
+    var call = el('a', { class: 'asc-call', href: 'tel:' + TEL, 'data-asc': 'sticky', 'aria-label': T.call }, ICON_CALL + '<span>' + T.call + '</span>');
+    var plan = el('button', { class: 'asc-plan', type: 'button', 'aria-haspopup': 'dialog', title: T.planLong }, '<span>' + T.plan + '</span>');
     wa.addEventListener('mouseenter', function () { wa.href = waLink(quickText()); });
     wa.addEventListener('touchstart', function () { wa.href = waLink(quickText()); }, { passive: true });
-    /* If the page already has its own floating WhatsApp button, don't add a second one */
-    var hasFloatWa = [].some.call(document.querySelectorAll('a[href*="wa.me"],a[href*="whatsapp"]'), function (x) {
-      for (var n = x; n && n !== document.body; n = n.parentElement) { if (getComputedStyle(n).position === 'fixed') return true; }
-      return false;
+    /* The bar's WhatsApp button replaces any older floating WhatsApp button, which sat behind the bar on phones */
+    [].forEach.call(document.querySelectorAll('a[href*="wa.me"],a[href*="whatsapp"]'), function (x) {
+      for (var n = x; n && n !== document.body; n = n.parentElement) { if (getComputedStyle(n).position === 'fixed') { if (n === x || n.children.length === 1) n.classList.add('asc-hide-float'); return; } }
     });
-    bar.appendChild(plan); if (!hasFloatWa) bar.appendChild(wa); bar.appendChild(call);
+    /* WhatsApp first: on the right in Arabic, on the left in English */
+    bar.appendChild(wa); bar.appendChild(plan); bar.appendChild(call);
+    /* A short pulse once the visitor has read part of the page, to draw the eye to WhatsApp */
+    var nudged = false;
+    function nudge() {
+      if (nudged) return;
+      var h = document.documentElement.scrollHeight - innerHeight;
+      if (h > 0 && scrollY / h < 0.35) return;
+      nudged = true; wa.classList.add('asc-nudge'); removeEventListener('scroll', nudge);
+    }
+    addEventListener('scroll', nudge, { passive: true });
     document.body.appendChild(bar);
     document.body.classList.add('asc-pad');
 
