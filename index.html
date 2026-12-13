@@ -280,8 +280,8 @@
 <img src="https://ascendrealestates.com/images/w/ext-779c186bdedcc3ee.webp" alt="شقة غرفتين 120 متر للبيع في التجمع الخامس – ذا ميديان ريزيدنسز" class="w-full h-48 object-cover" loading="lazy" width="400" height="192">
 <div class="p-4 text-right"><h3 class="font-bold text-white text-sm leading-6">شقة غرفتين 120 متر للبيع في التجمع الخامس – ذا ميديان ريزيدنسز</h3><p class="text-ascend-muted text-xs mt-1">التجمع الخامس - تاج سيتي - ذا ميديان</p><p class="text-ascend-green font-bold mt-2">يبدأ من 8,755,000 جنيه</p></div></a>
 <a href="/properties/townhouse-for-sale-sheikh-zayed-vye-sodic-196m-1797300000087.html" class="block rounded-2xl overflow-hidden border border-ascend-cardBorder bg-ascend-card">
-<img src="https://ascendrealestates.com/images/w/img_6e9f0308-dcb8-4c1d-841f-ad1e1942751f.webp" alt="تاون هاوس 196 متر للبيع في الشيخ زايد – ڤاي بالتقسيط" class="w-full h-48 object-cover" loading="lazy" width="400" height="192">
-<div class="p-4 text-right"><h3 class="font-bold text-white text-sm leading-6">تاون هاوس 196 متر للبيع في الشيخ زايد – ڤاي بالتقسيط</h3><p class="text-ascend-muted text-xs mt-1">الشيخ زايد الجديدة - ڤاي</p><p class="text-ascend-green font-bold mt-2">يبدأ من 25,945,000 جنيه</p></div></a>
+<img src="https://ascendrealestates.com/images/w/img_6e9f0308-dcb8-4c1d-841f-ad1e1942751f.webp" alt="تاون هاوس 3 غرف 196 متر للبيع في الشيخ زايد – ڤاي بالتقسيط" class="w-full h-48 object-cover" loading="lazy" width="400" height="192">
+<div class="p-4 text-right"><h3 class="font-bold text-white text-sm leading-6">تاون هاوس 3 غرف 196 متر للبيع في الشيخ زايد – ڤاي بالتقسيط</h3><p class="text-ascend-muted text-xs mt-1">الشيخ زايد الجديدة - ڤاي</p><p class="text-ascend-green font-bold mt-2">يبدأ من 25,945,000 جنيه</p></div></a>
 <a href="/properties/office-for-sale-sheikh-zayed-polygon-sodic-west-140m-1797300000086.html" class="block rounded-2xl overflow-hidden border border-ascend-cardBorder bg-ascend-card">
 <img src="https://ascendrealestates.com/images/w/img_0f179bd2-5ecd-4ba5-aadc-c935cfbd5530.webp" alt="مكتب إداري للبيع في الشيخ زايد – بوليجون استلام فوري" class="w-full h-48 object-cover" loading="lazy" width="400" height="192">
 <div class="p-4 text-right"><h3 class="font-bold text-white text-sm leading-6">مكتب إداري للبيع في الشيخ زايد – بوليجون استلام فوري</h3><p class="text-ascend-muted text-xs mt-1">الشيخ زايد - سوديك ويست - بوليجون</p><p class="text-ascend-green font-bold mt-2">يبدأ من 40,031,000 جنيه</p></div></a>
@@ -819,6 +819,7 @@
                 price: Number(item.price),
                 action: item.action === 'rent' ? 'rent' : 'buy',
                 beds: Number(item.beds) || 0,
+                bedsEst: Number(item.bedsEst) || 0,
                 baths: Number(item.baths) || 0,
                 area: Number(item.area) || 0,
                 studio: /استوديو|studio/i.test((item.title || '') + ' ' + (item.titleEn || '')),
@@ -949,6 +950,7 @@
                                     /* Only show what we know: a missing count is left out instead of showing 0 */
                                     const specs = [];
                                     if (p.beds > 0 && !p.office) specs.push(`<div class="flex items-center gap-1.5"><i class="fas fa-bed text-ascend-green"></i> ${p.beds} ${siteText('غرف')}</div>`);
+                                    else if (p.bedsEst > 0 && !p.office) specs.push(`<div class="flex items-center gap-1.5" title="${siteText('تقريبًا')}"><i class="fas fa-bed text-ascend-green"></i> ~${p.bedsEst} ${siteText('غرف')}</div>`);
                                     else if (p.studio) specs.push(`<div class="flex items-center gap-1.5"><i class="fas fa-bed text-ascend-green"></i> ${siteText('استوديو')}</div>`);
                                     if (p.baths > 0) specs.push(`<div class="flex items-center gap-1.5"><i class="fas fa-bath text-ascend-green"></i> ${p.baths} ${siteText('حمام')}</div>`);
                                     if (p.area > 0) specs.push(`<div class="flex items-center gap-1.5"><i class="fas fa-vector-square text-ascend-green"></i> ${p.area} ${siteText('م²')}</div>`);

@@ -126,7 +126,7 @@
                 : siteText('لم تتم إضافة وصف لهذا العقار بعد.');
             const details = [
                 ['fa-location-dot', siteText('الموقع'), location],
-                ['fa-bed', siteText('غرف النوم'), Number(property.beds) > 0 && property.type !== 'office' ? property.beds : (/استوديو|studio/i.test((property.title || '') + (property.titleEn || '')) ? siteText('استوديو') : '')],
+                ['fa-bed', siteText('غرف النوم'), Number(property.beds) > 0 && property.type !== 'office' ? property.beds : Number(property.bedsEst) > 0 && property.type !== 'office' ? `${property.bedsEst} ${siteText('تقريبًا')}` : (/استوديو|studio/i.test((property.title || '') + (property.titleEn || '')) ? siteText('استوديو') : '')],
                 ['fa-bath', siteText('الحمامات'), Number(property.baths) > 0 ? property.baths : ''],
                 ['fa-vector-square', siteText('المساحة'), Number(property.area) > 0 ? `${property.area} ${siteText('م²')}` : '']
             ].filter((row) => row[2] !== '' && row[2] != null);

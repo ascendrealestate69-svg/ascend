@@ -666,7 +666,7 @@ for (const p of props) {
   const canonical = urlOf(p);
   const factRows = [
     ['نوع الوحدة', kindOf(p).ar], ['المنطقة', a.ar], ['الكمبوند / المشروع', c ? c.ar : ''], ['المطور', d0 ? d0.ar : ''],
-    ['عدد الغرف', Number(p.beds) > 0 ? String(p.beds) : ''], ['الحمامات', Number(p.baths) > 0 ? String(p.baths) : ''], ['المساحة', Number(p.area) > 0 ? `${p.area} م²` : ''],
+    ['عدد الغرف', Number(p.beds) > 0 ? String(p.beds) : Number(p.bedsEst) > 0 ? `${p.bedsEst} تقريبًا (حسب النموذج المعتاد – أكّد معانا)` : ''], ['الحمامات', Number(p.baths) > 0 ? String(p.baths) : ''], ['المساحة', Number(p.area) > 0 ? `${p.area} م²` : ''],
     ['التشطيب', fin], ['الاستلام', dlv], ['المقدم', dn], ['مدة التقسيط', yrs ? `حتى ${yrsTxt(yrs)}` : ''], ['حالة البيع', isResale(p) ? 'ريسيل (إعادة بيع)' : ''],
     ['السعر', `يبدأ من ${money(p.price)} جنيه`], ['مصدر السعر', src],
   ].filter((r) => r[1]);
@@ -711,7 +711,7 @@ ${(() => { const pl = payPlanOf(p, dn, yrs); return pl ? `<p class="text-white/8
 ${images.map((src, i) => `<img src="${esc(src)}" alt="${esc(seo)} - صورة ${i + 1}" width="800" height="533" class="w-full rounded-xl object-cover max-h-[420px]" loading="${i ? 'lazy' : 'eager'}"${i ? ' decoding="async"' : ' fetchpriority="high"'}>`).join('\n')}
 </div>
 <ul class="flex flex-wrap gap-4 mb-6 text-white/80">
-${Number(p.beds) > 0 ? `<li>${esc(bedsTxt(p.beds))}</li>` : ''}${p.baths ? `<li>${esc(p.baths)} حمام</li>` : ''}${p.area ? `<li>${esc(p.area)} م²</li>` : ''}
+${Number(p.beds) > 0 ? `<li>${esc(bedsTxt(p.beds))}</li>` : Number(p.bedsEst) > 0 ? `<li>${esc(bedsTxt(p.bedsEst))} تقريبًا</li>` : ''}${p.baths ? `<li>${esc(p.baths)} حمام</li>` : ''}${p.area ? `<li>${esc(p.area)} م²</li>` : ''}
 </ul>
 <div class="flex flex-wrap gap-3 mb-8">
 <a href="${wa}" data-asc="listing" class="bg-g text-black font-bold px-6 py-3 rounded-xl">استفسر على واتساب</a>
@@ -1472,7 +1472,7 @@ ${[].concat(ldObj || []).filter(Boolean).map(ld).join('\n')}
     const a = areaOf(p), c = compoundOf(p), d0 = devOf(p), t = ET.get(p.id), canonical = enUrlOf(p);
     const images = (Array.isArray(p.images) && p.images.length ? p.images : [p.img]).filter(Boolean).map(img);
     const fin = FIN_EN[finishingOf(p)] || '', rtm = isRTM(p), sd = srcDateOf(p);
-    const rows = [['Property type', kEn(p)[0]], ['District', areaEn(a)], ['Compound', c ? compEn(c) : ''], ['Developer', d0 ? d0.enName : ''], ['Bedrooms', Number(p.beds) > 0 ? String(p.beds) : ''], ['Bathrooms', Number(p.baths) > 0 ? String(p.baths) : ''], ['Built-up area', Number(p.area) > 0 ? `${p.area} m²` : ''], ['Finishing', fin], ['Delivery', rtm ? 'Ready to move' : ''], ['Price', `Starting from EGP ${money(p.price)}`], ['Price list date', sd ? `${sd.d} ${MONTH_EN[sd.m]} ${sd.y}` : '']].filter((r) => r[1]);
+    const rows = [['Property type', kEn(p)[0]], ['District', areaEn(a)], ['Compound', c ? compEn(c) : ''], ['Developer', d0 ? d0.enName : ''], ['Bedrooms', Number(p.beds) > 0 ? String(p.beds) : Number(p.bedsEst) > 0 ? `about ${p.bedsEst} (typical for this model – please confirm with us)` : ''], ['Bathrooms', Number(p.baths) > 0 ? String(p.baths) : ''], ['Built-up area', Number(p.area) > 0 ? `${p.area} m²` : ''], ['Finishing', fin], ['Delivery', rtm ? 'Ready to move' : ''], ['Price', `Starting from EGP ${money(p.price)}`], ['Price list date', sd ? `${sd.d} ${MONTH_EN[sd.m]} ${sd.y}` : '']].filter((r) => r[1]);
     const wa = `https://wa.me/${PHONE}?text=${encodeURIComponent(`Hello Ascend, I am interested in ${t} (code ${p.id}), starting from EGP ${money(p.price)}.\nCould you send me the latest price and the available payment plan?\n${canonical}`)}`;
     const plE = payPlanOf(p, downOf(p), yearsOf(p));
     const related = (c ? compounds.get(c.en).list : areas.get(a.en).list).filter((x) => x.id !== p.id && hasEn(x)).slice(0, 6);

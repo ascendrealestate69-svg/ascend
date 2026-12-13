@@ -1810,7 +1810,8 @@
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_f7e52734-57dc-49b9-bb86-a1f19941a061.jpg",
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_28a4880c-37c2-44aa-b130-729a1b259596.jpg"
     ],
-    "category": "فيلا مستقلة"
+    "category": "فيلا مستقلة",
+    "bedsEst": 4
   },
   {
     "id": 1796600000007,
@@ -2017,8 +2018,8 @@
     "locationEn": "North Coast - Ras El Hekma - Wadi Yemm (Modon)",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 4,
+    "baths": 3,
     "area": 255,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_27763caf-234d-473f-95a1-2dff7168c032.jpg",
     "images": [
@@ -2600,7 +2601,7 @@
     "locationEn": "New Zayed - Ranches by Dorra",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
+    "beds": 3,
     "baths": 0,
     "area": 250,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_1d0b0a9d-3335-4b7d-ada9-ad03eeec7902.jpg",
@@ -2621,8 +2622,8 @@
     "locationEn": "Mostakbal City - The Valleys by Hassan Allam",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 4,
+    "baths": 4,
     "area": 195,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_cba0e886-1631-435f-a834-1d6eda7faf4d.jpg",
     "images": [
@@ -2642,8 +2643,8 @@
     "locationEn": "Mostakbal City - The Valleys by Hassan Allam",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 4,
+    "baths": 5,
     "area": 200,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_cba0e886-1631-435f-a834-1d6eda7faf4d.jpg",
     "images": [
@@ -2671,7 +2672,8 @@
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_cba0e886-1631-435f-a834-1d6eda7faf4d.jpg",
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_a3ec744d-a41a-4473-a89d-25f1c46b426e.jpg"
     ],
-    "category": "توين هاوس"
+    "category": "توين هاوس",
+    "bedsEst": 4
   },
   {
     "id": 1797100000008,
@@ -2692,7 +2694,8 @@
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_cba0e886-1631-435f-a834-1d6eda7faf4d.jpg",
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_a3ec744d-a41a-4473-a89d-25f1c46b426e.jpg"
     ],
-    "category": "فيلا مستقلة"
+    "category": "فيلا مستقلة",
+    "bedsEst": 4
   },
   {
     "id": 1797100000009,
@@ -2705,8 +2708,8 @@
     "locationEn": "Mostakbal City - The Valleys by Hassan Allam",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 5,
+    "baths": 5,
     "area": 300,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_cba0e886-1631-435f-a834-1d6eda7faf4d.jpg",
     "images": [
@@ -2803,7 +2806,8 @@
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_7626d137-c0f1-47f8-ba70-a65d91091d76.jpg",
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_02cad18e-9325-4131-b7b0-b92d770d28a5.jpg"
     ],
-    "category": "شاليه"
+    "category": "شاليه",
+    "bedsEst": 1
   },
   {
     "id": 1797100000014,
@@ -3155,7 +3159,7 @@
     "locationEn": "North Coast - Ras El Hekma - Marseilia Beach 5",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
+    "beds": 6,
     "baths": 0,
     "area": 450,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_e7312c0f-3244-4cfc-a217-235b01a2fd42.jpg",
@@ -3654,8 +3658,8 @@
     "locationEn": "New Capital - R8 - Gardens",
     "type": "duplex",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 3,
     "area": 165,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_d9713234-5a3c-42f4-a4ba-a721ffcc7660.jpg",
     "images": [
@@ -3675,8 +3679,8 @@
     "locationEn": "New Capital - R8 - Gardens",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 3,
     "area": 220,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_7a2ff22e-d63d-4610-980b-513db53a6ad7.jpg",
     "images": [
@@ -3845,8 +3849,8 @@
     "locationEn": "New Cairo - Sixth Settlement - Golf Town",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 5,
+    "baths": 4,
     "area": 277,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_e651eb3b-6f86-4521-88ba-d25de11deb45.jpg",
     "images": [
@@ -3979,8 +3983,8 @@
     "locationEn": "New Cairo - Golden Square - Zomra East",
     "type": "duplex",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 3,
     "area": 200,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_d9875038-0329-4325-a146-c2210783fe70.jpg",
     "images": [
@@ -4032,7 +4036,8 @@
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_cc54ec14-247d-4c16-96e9-27a6a9832d67.jpg",
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_91a7efd8-90ef-4a92-a81c-daab05057527.jpg"
     ],
-    "category": "تاون هاوس"
+    "category": "تاون هاوس",
+    "bedsEst": 3
   },
   {
     "id": 1797100000071,
@@ -4045,8 +4050,8 @@
     "locationEn": "New Cairo - Golden Square - Zomra East",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 4,
+    "baths": 3,
     "area": 230,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_cc54ec14-247d-4c16-96e9-27a6a9832d67.jpg",
     "images": [
@@ -4269,8 +4274,8 @@
     "locationEn": "New Cairo - 90th Street - Ivoire East",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 3,
     "area": 266,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_453df49d-a953-4c04-967c-64f2e65b0cdd.jpg",
     "images": [
@@ -4292,8 +4297,8 @@
     "locationEn": "New Cairo - 90th Street - Ivoire East",
     "type": "duplex",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 4,
+    "baths": 3,
     "area": 235,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_453df49d-a953-4c04-967c-64f2e65b0cdd.jpg",
     "images": [
@@ -4314,8 +4319,8 @@
     "locationEn": "New Cairo - Fifth Settlement - Telal East",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 4,
+    "baths": 3,
     "area": 221,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_e4c0c635-a1c4-46fb-ab55-a53e3abe3e9f.jpg",
     "images": [
@@ -4425,8 +4430,8 @@
     "locationEn": "6th of October - October Gardens - Sun Capital",
     "type": "duplex",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 3,
     "area": 185,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_6981bdcd-8b30-47e8-b32d-acbb694ebfa3.jpg",
     "images": [
@@ -4448,8 +4453,8 @@
     "locationEn": "6th of October - October Gardens - Sun Capital",
     "type": "penthouse",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 4,
+    "baths": 3,
     "area": 178,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_d7abed65-8f21-4857-a5e3-48756d9fe2c2.jpg",
     "images": [
@@ -4471,8 +4476,8 @@
     "locationEn": "6th of October - October Gardens - Sun Capital",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 3,
     "area": 210,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_d18f2b0c-dd4f-41cb-ab91-e66adf5875ef.jpg",
     "images": [
@@ -4495,8 +4500,8 @@
     "locationEn": "6th of October - October Gardens - Sun Capital",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 4,
+    "baths": 3,
     "area": 240,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_4a47c497-3108-42b0-98e9-b64aa15f416b.jpg",
     "images": [
@@ -4519,7 +4524,7 @@
     "locationEn": "6th of October - October Gardens - Sun Capital",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
+    "beds": 4,
     "baths": 0,
     "area": 267,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_d51495c8-0dda-4167-8444-bf953cbe1002.jpg",
@@ -4543,7 +4548,7 @@
     "locationEn": "New Zayed - Elora",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
+    "beds": 3,
     "baths": 0,
     "area": 174,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_2031cea0-d242-471b-88d2-5ebeb228c85a.jpg",
@@ -4567,7 +4572,7 @@
     "locationEn": "New Zayed - Elora",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
+    "beds": 3,
     "baths": 0,
     "area": 214,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_26d44095-2d41-4c66-8d5e-6eba4d028672.jpg",
@@ -4591,8 +4596,8 @@
     "locationEn": "New Zayed - Elora",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 4,
     "area": 234,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_19b272b9-55f9-4809-9aaa-cfe91c012d3d.jpg",
     "images": [
@@ -4615,7 +4620,7 @@
     "locationEn": "New Zayed - Elora",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
+    "beds": 3,
     "baths": 0,
     "area": 260,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_d8522f58-5dd9-464a-bc5c-02af238b7ce6.jpg",
@@ -4661,8 +4666,8 @@
     "locationEn": "New Cairo - Golden Square - Galleria Moon Valley",
     "type": "apartment",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 2,
     "area": 152,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_6c5f7593-c769-48dc-92b6-d7e8d38517d4.jpg",
     "images": [
@@ -4682,8 +4687,8 @@
     "locationEn": "New Cairo - Golden Square - Galleria Moon Valley",
     "type": "apartment",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 2,
     "area": 168,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_0fffa998-0e4a-441c-9177-bfa26b9c3972.jpg",
     "images": [
@@ -4703,8 +4708,8 @@
     "locationEn": "New Cairo - Golden Square - Galleria Moon Valley",
     "type": "apartment",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 2,
     "area": 133,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_b053702c-2091-4a8a-ab16-5c99039a4c59.jpg",
     "images": [
@@ -4732,7 +4737,8 @@
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_6c5f7593-c769-48dc-92b6-d7e8d38517d4.jpg",
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_0fffa998-0e4a-441c-9177-bfa26b9c3972.jpg",
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_b053702c-2091-4a8a-ab16-5c99039a4c59.jpg"
-    ]
+    ],
+    "bedsEst": 3
   },
   {
     "id": 1797200000017,
@@ -4883,8 +4889,8 @@
     "locationEn": "Mostakbal City - Scenes",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 4,
     "area": 165,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_678c3bb9-304f-49ab-8d1c-48c4685573b6.jpg",
     "images": [
@@ -4996,7 +5002,7 @@
     "locationEn": "Ain Sokhna - La Vista 6",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
+    "beds": 3,
     "baths": 0,
     "area": 180,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_8476742c-51f9-4d5f-822a-04263f4800ce.jpg",
@@ -5133,7 +5139,7 @@
     "locationEn": "North Coast - Ras El Hekma - Solare",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
+    "beds": 3,
     "baths": 0,
     "area": 174,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_9ecf1074-5136-4b1b-8642-fffa96b7e8ae.jpg",
@@ -5225,8 +5231,8 @@
     "locationEn": "New Capital - IL Bosco",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 4,
+    "baths": 3,
     "area": 316,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_92d79e5a-ba4a-42cb-869b-4a0c854525d0.jpg",
     "images": [
@@ -5271,7 +5277,7 @@
     "locationEn": "New Capital - Vinci",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
+    "beds": 3,
     "baths": 0,
     "area": 253,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_77a039a3-1b65-4209-ba2e-475509d6c326.jpg",
@@ -5426,7 +5432,7 @@
     "locationEn": "New Capital - R4 - La Vista City",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
+    "beds": 3,
     "baths": 0,
     "area": 228,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_094ace84-2f85-4679-a805-814c942a0d83.jpg",
@@ -5450,8 +5456,8 @@
     "locationEn": "New Capital - R4 - La Vista City",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 4,
     "area": 235,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_95b9478e-969f-4da0-a32c-1f5d80480a5d.jpg",
     "images": [
@@ -5474,8 +5480,8 @@
     "locationEn": "New Capital - R4 - La Vista City",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 4,
+    "baths": 3,
     "area": 275,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_9dbfe467-b47e-4499-aaed-688caaee2222.jpg",
     "images": [
@@ -5521,8 +5527,8 @@
     "locationEn": "New Heliopolis - Rock White",
     "type": "penthouse",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 3,
     "area": 206,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_7e59554e-b631-4676-af82-f7cae9b80750.jpg",
     "images": [
@@ -5564,8 +5570,8 @@
     "locationEn": "New Heliopolis - Rock Green",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 4,
+    "baths": 5,
     "area": 318,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_f15282e7-01ea-4ac8-a643-636216ee5e25.jpg",
     "images": [
@@ -5585,8 +5591,8 @@
     "locationEn": "New Cairo - Rock Vera",
     "type": "apartment",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 3,
     "area": 153,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_2fd6af75-f426-46fc-a375-6d248f2b279c.jpg",
     "images": [
@@ -5608,8 +5614,8 @@
     "locationEn": "New Cairo - Rock Vera",
     "type": "apartment",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 3,
     "area": 234,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_ba8b54f1-c9ed-48d7-9003-39f9b8854f67.jpg",
     "images": [
@@ -5654,8 +5660,8 @@
     "locationEn": "6th of October - October Gardens - Rock Eden",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 5,
+    "baths": 4,
     "area": 564,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_fc3280ff-0d2c-4ddc-a7f7-daab41e5bc3f.jpg",
     "images": [
@@ -5678,8 +5684,8 @@
     "locationEn": "Heliopolis - Sheraton - Rock Yard",
     "type": "apartment",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 2,
+    "baths": 2,
     "area": 100,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_d7f12a30-8e6f-47cd-9c34-9eb20e65ba60.jpg",
     "images": [
@@ -5764,8 +5770,8 @@
     "locationEn": "Mostakbal City - Nyoum Mostakbal",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 3,
     "area": 120,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_d29cb774-baee-47c9-8625-3802157449cd.jpg",
     "images": [
@@ -5787,8 +5793,8 @@
     "locationEn": "Mostakbal City - Nyoum Mostakbal",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 3,
     "area": 185,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_3ce8f19f-dac3-4b47-813c-fdd4274a00a4.jpg",
     "images": [
@@ -5810,8 +5816,8 @@
     "locationEn": "Mostakbal City - Nyoum Mostakbal",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 3,
     "area": 186,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_0a6adfc3-ed22-4e43-9283-2f04604d15bd.jpg",
     "images": [
@@ -5833,8 +5839,8 @@
     "locationEn": "Mostakbal City - Nyoum Mostakbal",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 5,
+    "baths": 5,
     "area": 413,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_d29cb774-baee-47c9-8625-3802157449cd.jpg",
     "images": [
@@ -5898,8 +5904,8 @@
     "locationEn": "6th of October - Northern Expansions - Nyoum October",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 3,
     "area": 185,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_3f377496-4502-466d-943a-9781d895c815.jpg",
     "images": [
@@ -5920,7 +5926,7 @@
     "locationEn": "6th of October - Northern Expansions - Nyoum October",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
+    "beds": 3,
     "baths": 0,
     "area": 196,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_2f92b119-56ab-4f9a-8d18-efaf889147e8.jpg",
@@ -6143,8 +6149,8 @@
     "locationEn": "North Coast - Ras El Hekma - MarBay",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 3,
     "area": 155,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_6f9078d2-6235-4398-9183-5b682a3f5d31.jpg",
     "images": [
@@ -6178,7 +6184,8 @@
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_b9031b0e-1ae3-468a-927e-10f60ec11285.jpg",
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_114d1668-9297-4396-8954-f2e6d3b374e6.jpg"
     ],
-    "category": "فيلا مستقلة"
+    "category": "فيلا مستقلة",
+    "bedsEst": 5
   },
   {
     "id": 1797200000081,
@@ -6380,8 +6387,8 @@
     "locationEn": "New Capital - R4 - Park Sight",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 4,
+    "baths": 4,
     "area": 170,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_d834c664-e6e0-4aa1-bcbd-4d41a61d4cb2.jpg",
     "images": [
@@ -6411,7 +6418,8 @@
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_f4f002f6-9222-45c8-bca3-e5588d9b872c.jpg",
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_d834c664-e6e0-4aa1-bcbd-4d41a61d4cb2.jpg"
     ],
-    "category": "فيلا مستقلة"
+    "category": "فيلا مستقلة",
+    "bedsEst": 4
   },
   {
     "id": 1797300000005,
@@ -6537,7 +6545,8 @@
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_9b7fe19e-3c5b-4c6c-9f53-f2c13289e806.jpg",
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_08d8541a-e47a-4163-bdc7-089cac8de347.jpg",
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_0d17733a-3382-4bfd-a424-5f7aa689f76c.jpg"
-    ]
+    ],
+    "bedsEst": 3
   },
   {
     "id": 1797300000011,
@@ -6550,8 +6559,8 @@
     "locationEn": "New Capital - R8 - The Islands",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 4,
+    "baths": 4,
     "area": 244,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_9b7fe19e-3c5b-4c6c-9f53-f2c13289e806.jpg",
     "images": [
@@ -6779,8 +6788,8 @@
     "locationEn": "6th of October - Wahat Road - O West",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 4,
     "area": 216,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_67e35ee8-70b5-4f81-a14d-1bccc6d79a55.jpg",
     "images": [
@@ -6860,7 +6869,8 @@
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_0735fb80-c70f-4907-907f-b27ec1db50f3.jpg",
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_ed02514b-3efa-4cd6-adfd-45590bc03aa7.jpg"
     ],
-    "category": "تاون هاوس"
+    "category": "تاون هاوس",
+    "bedsEst": 3
   },
   {
     "id": 1797300000025,
@@ -6873,8 +6883,8 @@
     "locationEn": "6th of October - Wahat Road - O West",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 4,
+    "baths": 4,
     "area": 263,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_bf2fc333-492f-448e-a0fe-cfda4bec0dc4.jpg",
     "images": [
@@ -7012,8 +7022,8 @@
     "locationEn": "New Zayed - Key of Greens",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 4,
     "area": 184,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_474b43ba-10c9-428e-a263-e7853648773f.jpg",
     "images": [
@@ -7045,7 +7055,8 @@
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_a4535207-7423-4581-9ba5-3949dd0f3c52.jpg",
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_474b43ba-10c9-428e-a263-e7853648773f.jpg"
     ],
-    "category": "تاون هاوس"
+    "category": "تاون هاوس",
+    "bedsEst": 3
   },
   {
     "id": 1797300000033,
@@ -7058,8 +7069,8 @@
     "locationEn": "New Zayed - Key of Greens",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 4,
     "area": 220,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_4e0b1073-2b6c-414b-b1d7-93337da4c573.jpg",
     "images": [
@@ -7204,7 +7215,8 @@
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_004bb8f3-4582-4c66-b43e-a890969af8cd.jpg",
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_0e4913d7-a8fc-4b8c-9e05-f345420b9295.jpg"
     ],
-    "category": "شاليه"
+    "category": "شاليه",
+    "bedsEst": 1
   },
   {
     "id": 1797300000040,
@@ -7861,8 +7873,8 @@
     "locationEn": "6th of October - Pyramids City 5",
     "type": "apartment",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 2,
+    "baths": 2,
     "area": 111,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_b93f7d0d-a813-44d0-9d3c-e0052b921818.jpg",
     "images": [
@@ -8265,8 +8277,8 @@
     "locationEn": "New Zayed - VYE",
     "type": "villa",
     "action": "buy",
-    "beds": 0,
-    "baths": 0,
+    "beds": 3,
+    "baths": 3,
     "area": 196,
     "img": "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_6e9f0308-dcb8-4c1d-841f-ad1e1942751f.jpg",
     "images": [
@@ -8342,7 +8354,8 @@
       "https://egygab.com/wp-content/uploads/2022/12/EGYGAB-Projects-The-Median-Residences-Exterior-Gallery-7.jpg",
       "https://egygab.com/wp-content/uploads/2022/12/EGYGAB-Projects-The-Median-Residences-Exterior-Gallery-8.jpg",
       "https://egygab.com/wp-content/uploads/2022/12/EGYGAB-Projects-The-Median-Residences-Exterior-Gallery-1.jpg"
-    ]
+    ],
+    "bedsEst": 3
   },
   {
     "id": 1797400000004,
@@ -8411,7 +8424,8 @@
       "https://ilcazar.com/wp-content/uploads/2024/10/Stoda-website5.jpg",
       "https://ilcazar.com/wp-content/uploads/2024/10/Stoda-website1.jpg",
       "https://ilcazar.com/wp-content/uploads/2024/10/Stoda-website2.jpg"
-    ]
+    ],
+    "bedsEst": 4
   },
   {
     "id": 1797400000007,
@@ -8455,6 +8469,7 @@
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_c786abf4-2477-44ca-a5d2-2ee877200e9a.jpg",
       "https://raw.githubusercontent.com/ascendrealestate69-svg/ascend/main/images/img_be135b3d-92d0-4ac2-8466-ff319d220af9.jpg"
     ],
-    "category": "شاليه"
+    "category": "شاليه",
+    "bedsEst": 2
   }
 ]
