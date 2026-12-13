@@ -818,9 +818,11 @@
                 type: item.type === 'villa' || item.type === 'فيلا' ? 'فيلا' : (item.type === 'office' || item.type === 'مكتب' ? 'مكتب' : 'شقة'),
                 price: Number(item.price),
                 action: item.action === 'rent' ? 'rent' : 'buy',
-                beds: item.beds ?? 3,
-                baths: item.baths ?? 3,
-                area: item.area ?? 200,
+                beds: Number(item.beds) || 0,
+                baths: Number(item.baths) || 0,
+                area: Number(item.area) || 0,
+                studio: /استوديو|studio/i.test((item.title || '') + ' ' + (item.titleEn || '')),
+                office: item.type === 'office' || item.type === 'مكتب',
                 img: imgs[0],
                 images: imgs
             };
@@ -943,11 +945,15 @@
                                 <h3 class="font-bold text-lg text-white mb-2 line-clamp-2 leading-[1.4]"><a href="property.html?id=${encodeURIComponent(p.id)}" class="text-white hover:text-ascend-green transition">${escapeHtml(getSiteLanguage() === 'en' && p.titleEn ? p.titleEn : p.title)}</a></h3>
                                 <div class="text-xl font-black text-ascend-green mb-4 font-sans">${priceText}</div>
 
-                                <div class="grid grid-cols-3 gap-2 py-3 border-y border-ascend-cardBorder text-xs text-ascend-muted mb-4">
-                                    <div class="flex items-center gap-1.5"><i class="fas fa-bed text-ascend-green"></i> ${p.beds} ${siteText('غرف')}</div>
-                                    <div class="flex items-center gap-1.5"><i class="fas fa-bath text-ascend-green"></i> ${p.baths} ${siteText('حمام')}</div>
-                                    <div class="flex items-center gap-1.5"><i class="fas fa-vector-square text-ascend-green"></i> ${p.area} ${siteText('م²')}</div>
-                                </div>
+                                ${(() => {
+                                    /* Only show what we know: a missing count is left out instead of showing 0 */
+                                    const specs = [];
+                                    if (p.beds > 0 && !p.office) specs.push(`<div class="flex items-center gap-1.5"><i class="fas fa-bed text-ascend-green"></i> ${p.beds} ${siteText('غرف')}</div>`);
+                                    else if (p.studio) specs.push(`<div class="flex items-center gap-1.5"><i class="fas fa-bed text-ascend-green"></i> ${siteText('استوديو')}</div>`);
+                                    if (p.baths > 0) specs.push(`<div class="flex items-center gap-1.5"><i class="fas fa-bath text-ascend-green"></i> ${p.baths} ${siteText('حمام')}</div>`);
+                                    if (p.area > 0) specs.push(`<div class="flex items-center gap-1.5"><i class="fas fa-vector-square text-ascend-green"></i> ${p.area} ${siteText('م²')}</div>`);
+                                    return specs.length ? `<div class="flex flex-wrap gap-x-6 gap-y-2 py-3 border-y border-ascend-cardBorder text-xs text-ascend-muted mb-4">${specs.join('')}</div>` : '';
+                                })()}
                             </div>
                         </div>
 

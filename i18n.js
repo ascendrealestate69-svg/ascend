@@ -108,6 +108,7 @@
         'الموقع': 'Location',
         'المساحة': 'Area',
         'غرف النوم': 'Bedrooms',
+        'استوديو': 'Studio',
         'الحمامات': 'Bathrooms',
         'وصف العقار': 'Property description',
         'استفسر عن العقار': 'Enquire about this property',

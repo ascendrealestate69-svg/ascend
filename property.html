@@ -126,10 +126,10 @@
                 : siteText('لم تتم إضافة وصف لهذا العقار بعد.');
             const details = [
                 ['fa-location-dot', siteText('الموقع'), location],
-                ['fa-bed', siteText('غرف النوم'), property.beds ?? 0],
-                ['fa-bath', siteText('الحمامات'), property.baths ?? 0],
-                ['fa-vector-square', siteText('المساحة'), `${property.area ?? 0} ${siteText('م²')}`]
-            ];
+                ['fa-bed', siteText('غرف النوم'), Number(property.beds) > 0 && property.type !== 'office' ? property.beds : (/استوديو|studio/i.test((property.title || '') + (property.titleEn || '')) ? siteText('استوديو') : '')],
+                ['fa-bath', siteText('الحمامات'), Number(property.baths) > 0 ? property.baths : ''],
+                ['fa-vector-square', siteText('المساحة'), Number(property.area) > 0 ? `${property.area} ${siteText('م²')}` : '']
+            ].filter((row) => row[2] !== '' && row[2] != null);
 
             document.title = `${title} | Ascend Real Estate`;
             document.querySelector('meta[name="description"]').content = description.slice(0, 160);
