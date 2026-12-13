@@ -51,7 +51,7 @@
   "verdict": "NEUTRAL",
   "coverage": "تم استثناء الصفحة من الفهرسة بواسطة علامة \"noindex\"",
   "lastCrawl": "2026-12-10",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/aliva-mountain-view/": {
   "verdict": "PASS",
@@ -60,10 +60,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/aliva-mountain-view/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/apartment-for-sale-6th-of-october-badya-palm-hills-125m-1796870000011.html": {
   "verdict": "PASS",
@@ -207,7 +207,7 @@
   "verdict": "NEUTRAL",
   "coverage": "تم استثناء الصفحة من الفهرسة بواسطة علامة \"noindex\"",
   "lastCrawl": "2026-12-10",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/apartment-for-sale-mostakbal-city-aliva-mountain-view-130m-1796560000021.html": {
   "verdict": "PASS",
@@ -894,10 +894,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/en/properties/azha-ras-el-hekma/chalets/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/badya-palm-hills/": {
   "verdict": "PASS",
@@ -906,16 +906,16 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/badya-palm-hills/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/badya-palm-hills/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/bloomfields-tatweer/": {
   "verdict": "PASS",
@@ -939,7 +939,7 @@
   "verdict": "NEUTRAL",
   "coverage": "تم استثناء الصفحة من الفهرسة بواسطة علامة \"noindex\"",
   "lastCrawl": "2026-12-09",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/chalet-for-sale-north-coast-azha-ras-el-hekma-120m-1797300000042.html": {
   "verdict": "PASS",
@@ -1170,10 +1170,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/en/properties/crescent-walk-marakez/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/crysta-mountain-view/": {
   "verdict": "PASS",
@@ -1398,10 +1398,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/en/properties/district-5-marakez/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/duplex-for-sale-6th-of-october-o-west-orascom-177m-1797400000007.html": {
   "verdict": "PASS",
@@ -1476,10 +1476,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/en/properties/eastvale-sodic/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/el-patio-town/": {
   "verdict": "PASS",
@@ -1506,10 +1506,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/en/properties/galala/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/galleria-moon-valley/": {
   "verdict": "PASS",
@@ -1524,10 +1524,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/gardens-capital-modon/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/glen-il-cazar/": {
   "verdict": "PASS",
@@ -1542,10 +1542,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/golf-town-modon/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/grand-valleys-mountain-view/": {
   "verdict": "PASS",
@@ -1572,10 +1572,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/heliopolis/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/hotel-indigo-mountain-view/": {
   "verdict": "PASS",
@@ -1596,10 +1596,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/hyde-park-one/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/il-bosco-new-capital/": {
   "verdict": "PASS",
@@ -1617,13 +1617,13 @@
   "verdict": "NEUTRAL",
   "coverage": "تم استثناء الصفحة من الفهرسة بواسطة علامة \"noindex\"",
   "lastCrawl": "2026-12-09",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/ivilla-for-sale-mostakbal-city-aliva-mountain-view-220m-1796560000022.html": {
   "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/ivilla-for-sale-mostakbal-city-nyoum-mostakbal-185m-1797200000063.html": {
   "verdict": "PASS",
@@ -1671,7 +1671,7 @@
   "verdict": "NEUTRAL",
   "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/ivoire-east/": {
   "verdict": "PASS",
@@ -1680,10 +1680,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/ivoire-east/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/jirian-mountain-view/": {
   "verdict": "PASS",
@@ -1764,16 +1764,16 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/marseilia-beach-5/chalets/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/marseilia-beach-5/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/marville-new-zayed/": {
   "verdict": "PASS",
@@ -1818,10 +1818,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/mostakbal-city/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم استثناء الصفحة من الفهرسة بواسطة علامة \"noindex\"",
-  "lastCrawl": "2026-12-09",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/mountain-view-1-1/": {
   "verdict": "PASS",
@@ -1830,10 +1830,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/mountain-view-1-1/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/mountain-view-4/": {
   "verdict": "PASS",
@@ -1848,16 +1848,16 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/mountain-view-creek-view/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/mountain-view-creek-view/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/mountain-view-icity-october/": {
   "verdict": "PASS",
@@ -1866,10 +1866,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/mountain-view-icity-october/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/mountain-view-icity/": {
   "verdict": "PASS",
@@ -1908,16 +1908,16 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/nyoum-mostakbal/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/nyoum-mostakbal/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/nyoum-october/": {
   "verdict": "PASS",
@@ -1932,16 +1932,16 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/en/properties/o-west-orascom/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/o-west-orascom/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/office-for-sale-mostakbal-city-sarai-mnhd-47m-1797100000040.html": {
   "verdict": "PASS",
@@ -2166,10 +2166,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/px-palm-hills/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/pyramids-city-capital/": {
   "verdict": "PASS",
@@ -2244,10 +2244,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/sarai-mnhd/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/scenes-tatweer/": {
   "verdict": "PASS",
@@ -2289,7 +2289,7 @@
   "verdict": "NEUTRAL",
   "coverage": "تم الزحف إلى الصفحة - لم تتم فهرستها حاليًا",
   "lastCrawl": "2026-12-11",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/sky-city-galala/": {
   "verdict": "PASS",
@@ -2310,10 +2310,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/en/properties/solare-ras-el-hekma/chalets/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/steight-lmd/": {
   "verdict": "PASS",
@@ -2364,16 +2364,16 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/en/properties/sun-capital-arabia/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/sun-capital-arabia/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/taj-city-mnhd/": {
   "verdict": "PASS",
@@ -2412,10 +2412,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/en/properties/the-islands-egygab/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/the-lakes-sodic/": {
   "verdict": "PASS",
@@ -2425,9 +2425,9 @@
  },
  "https://ascendrealestates.com/en/properties/the-lakes-sodic/apartments/": {
   "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/the-median-egygab/": {
   "verdict": "PASS",
@@ -2448,16 +2448,16 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/the-one-mall-mokattam/offices/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/the-one-mall-mokattam/shops/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/the-valleys-hassan-allam/": {
   "verdict": "PASS",
@@ -2472,10 +2472,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/townhouse-for-sale-6th-of-october-badya-palm-hills-194m-1796870000012.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/townhouse-for-sale-6th-of-october-chillout-park-mountain-view-185m-1796870000007.html": {
   "verdict": "PASS",
@@ -2799,7 +2799,7 @@
   "verdict": "NEUTRAL",
   "coverage": "تم الزحف إلى الصفحة - لم تتم فهرستها حاليًا",
   "lastCrawl": "2026-12-11",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/u-nurai-mercon/": {
   "verdict": "PASS",
@@ -2835,7 +2835,7 @@
   "verdict": "NEUTRAL",
   "coverage": "تم استثناء الصفحة من الفهرسة بواسطة علامة \"noindex\"",
   "lastCrawl": "2026-12-08",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/villa-for-sale-6th-of-october-mountain-view-icity-october-385m-1796560000016.html": {
   "verdict": "PASS",
@@ -2955,7 +2955,7 @@
   "verdict": "NEUTRAL",
   "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/villa-for-sale-new-cairo-mountain-view-1-1-355m-1792618701699.html": {
   "verdict": "PASS",
@@ -3099,7 +3099,7 @@
   "verdict": "NEUTRAL",
   "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/village-de-la-capitale/": {
   "verdict": "PASS",
@@ -3132,16 +3132,16 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/wadi-yemm-modon-ras-el-hekma/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/wadi-yemm-modon-ras-el-hekma/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/zomra-east/": {
   "verdict": "PASS",
@@ -3150,16 +3150,16 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/zomra-east/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/zomra-east/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/zoya-ghazala-bay/": {
   "verdict": "PASS",
@@ -3228,10 +3228,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/6th-of-october/finished/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/6th-of-october/installments/": {
   "verdict": "PASS",
@@ -3282,10 +3282,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/ain-sokhna/installments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/alexandria/": {
   "verdict": "PASS",
@@ -3300,10 +3300,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/aliva-mountain-view/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/apartment-for-sale-6th-of-october-badya-palm-hills-125m-1796870000011.html": {
   "verdict": "PASS",
@@ -3378,10 +3378,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/apartment-for-sale-6th-of-october-o-west-orascom-141m-1797300000014.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/apartment-for-sale-6th-of-october-o-west-orascom-145m-1797300000022.html": {
   "verdict": "PASS",
@@ -3990,10 +3990,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/apartment-for-sale-new-cairo-u-nurai-mercon-161m-1797100000033.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/apartment-for-sale-new-cairo-u-nurai-mercon-86m-1797100000031.html": {
   "verdict": "PASS",
@@ -4044,10 +4044,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/apartment-for-sale-new-capital-la-capitale-pyramids-75m-1797300000064.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/apartment-for-sale-new-capital-park-sight-il-cazar-102m-1797300000001.html": {
   "verdict": "PASS",
@@ -4146,10 +4146,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/apartment-for-sale-new-heliopolis-the-lakes-sodic-120m-1797300000077.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/apartment-for-sale-new-heliopolis-the-lakes-sodic-147m-1797300000078.html": {
   "verdict": "PASS",
@@ -4206,10 +4206,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/apartment-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-194m-1796600000014.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم الزحف إلى الصفحة - لم تتم فهرستها حاليًا",
-  "lastCrawl": "2026-12-07",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/apartment-for-sale-north-coast-wadi-yemm-modon-ras-el-hekma-205m-1796600000004.html": {
   "verdict": "PASS",
@@ -4344,16 +4344,16 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/badya-palm-hills/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/badya-palm-hills/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/bloomfields-tatweer/": {
   "verdict": "PASS",
@@ -4470,10 +4470,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-marbay-ras-el-hekma-140m-1797200000077.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم الزحف إلى الصفحة - لم تتم فهرستها حاليًا",
-  "lastCrawl": "2026-12-11",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-marseilia-beach-5-90m-1797100000026.html": {
   "verdict": "PASS",
@@ -4614,10 +4614,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/clinic-for-sale-mokattam-the-one-mall-mokattam-26m-1796524178548.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم الزحف إلى الصفحة - لم تتم فهرستها حاليًا",
-  "lastCrawl": "2026-12-06",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/clinic-for-sale-new-cairo-hyde-park-new-cairo-40m-1796880000011.html": {
   "verdict": "PASS",
@@ -4638,10 +4638,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/crescent-walk-marakez/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/crysta-mountain-view/": {
   "verdict": "PASS",
@@ -4842,10 +4842,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/developers/talaat-moustafa/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم استثناء الصفحة من الفهرسة بواسطة علامة \"noindex\"",
-  "lastCrawl": "2026-12-10",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/developers/tatweer-misr/": {
   "verdict": "PASS",
@@ -4866,10 +4866,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/district-5-marakez/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/duplex-for-sale-6th-of-october-o-west-orascom-177m-1797400000007.html": {
   "verdict": "PASS",
@@ -4914,10 +4914,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/duplex-for-sale-new-cairo-district-5-marakez-218m-1797300000049.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/duplex-for-sale-new-cairo-ivoire-east-235m-1797100000082.html": {
   "verdict": "PASS",
@@ -4968,10 +4968,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/eastvale-sodic/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/el-patio-town/": {
   "verdict": "PASS",
@@ -4986,10 +4986,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/el-shorouk/finished/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/el-shorouk/installments/": {
   "verdict": "PASS",
@@ -5022,10 +5022,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/galala/installments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/galleria-moon-valley/": {
   "verdict": "PASS",
@@ -5040,10 +5040,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/gardens-capital-modon/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/glen-il-cazar/": {
   "verdict": "PASS",
@@ -5058,10 +5058,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/golf-town-modon/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/grand-valleys-mountain-view/": {
   "verdict": "PASS",
@@ -5094,10 +5094,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/heliopolis/apartments/3-bedroom/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/heliopolis/finished/": {
   "verdict": "PASS",
@@ -5106,10 +5106,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/heliopolis/installments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/heliopolis/ready-to-move/": {
   "verdict": "PASS",
@@ -5136,10 +5136,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/hyde-park-one/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/il-bosco-new-capital/": {
   "verdict": "PASS",
@@ -5226,10 +5226,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/ivoire-east/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/jirian-mountain-view/": {
   "verdict": "PASS",
@@ -5310,16 +5310,16 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/marseilia-beach-5/chalets/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/marseilia-beach-5/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/marville-new-zayed/": {
   "verdict": "PASS",
@@ -5439,7 +5439,7 @@
   "verdict": "NEUTRAL",
   "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
   "lastCrawl": "",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/mountain-view-1-1/": {
   "verdict": "PASS",
@@ -5448,10 +5448,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/mountain-view-1-1/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/mountain-view-4/": {
   "verdict": "PASS",
@@ -5466,16 +5466,16 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/mountain-view-creek-view/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/mountain-view-creek-view/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/mountain-view-icity-october/": {
   "verdict": "PASS",
@@ -5484,10 +5484,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/mountain-view-icity-october/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/mountain-view-icity/": {
   "verdict": "PASS",
@@ -5535,7 +5535,7 @@
   "verdict": "NEUTRAL",
   "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
   "lastCrawl": "",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/new-cairo/installments/": {
   "verdict": "PASS",
@@ -5547,7 +5547,7 @@
   "verdict": "NEUTRAL",
   "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
   "lastCrawl": "",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/new-cairo/ready-to-move/": {
   "verdict": "PASS",
@@ -5559,7 +5559,7 @@
   "verdict": "NEUTRAL",
   "coverage": "تم استثناء الصفحة من الفهرسة بواسطة علامة \"noindex\"",
   "lastCrawl": "2026-12-10",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/new-cairo/villas/": {
   "verdict": "PASS",
@@ -5586,10 +5586,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/new-capital/apartments/2-bedroom/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/new-capital/apartments/3-bedroom/": {
   "verdict": "PASS",
@@ -5607,13 +5607,13 @@
   "verdict": "NEUTRAL",
   "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
   "lastCrawl": "",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/new-capital/offices/": {
   "verdict": "NEUTRAL",
   "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/new-capital/ready-to-move/": {
   "verdict": "PASS",
@@ -5625,7 +5625,7 @@
   "verdict": "NEUTRAL",
   "coverage": "تم استثناء الصفحة من الفهرسة بواسطة علامة \"noindex\"",
   "lastCrawl": "2026-12-09",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/new-heliopolis/": {
   "verdict": "PASS",
@@ -5637,7 +5637,7 @@
   "verdict": "NEUTRAL",
   "coverage": "تم استثناء الصفحة من الفهرسة بواسطة علامة \"noindex\"",
   "lastCrawl": "2026-12-11",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/new-heliopolis/apartments/3-bedroom/": {
   "verdict": "PASS",
@@ -5646,10 +5646,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/new-heliopolis/finished/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/new-heliopolis/installments/": {
   "verdict": "PASS",
@@ -5679,7 +5679,7 @@
   "verdict": "NEUTRAL",
   "coverage": "تم استثناء الصفحة من الفهرسة بواسطة علامة \"noindex\"",
   "lastCrawl": "2026-12-09",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/north-coast/apartments/2-bedroom/": {
   "verdict": "PASS",
@@ -5721,7 +5721,7 @@
   "verdict": "NEUTRAL",
   "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/north-coast/villas/": {
   "verdict": "PASS",
@@ -5736,10 +5736,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/nyoum-mostakbal/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/nyoum-october/": {
   "verdict": "PASS",
@@ -5754,16 +5754,16 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/o-west-orascom/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/o-west-orascom/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/office-for-sale-mokattam-the-one-mall-mokattam-149m-1796880000002.html": {
   "verdict": "PASS",
@@ -5910,10 +5910,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/park-sight-il-cazar/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/penthouse-for-sale-6th-of-october-mountain-view-icity-october-260m-1796560000017.html": {
   "verdict": "PASS",
@@ -6018,16 +6018,16 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/px-palm-hills/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/pyramids-city-capital/": {
   "verdict": "NEUTRAL",
   "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/pyramids-city-october/": {
   "verdict": "PASS",
@@ -6042,10 +6042,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/ramla-marakez/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/ranches-dorra/": {
   "verdict": "PASS",
@@ -6102,10 +6102,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/sarai-mnhd/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/scenes-tatweer/": {
   "verdict": "PASS",
@@ -6138,10 +6138,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/sheikh-zayed/apartments/3-bedroom/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/sheikh-zayed/finished/": {
   "verdict": "PASS",
@@ -6156,10 +6156,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/sheikh-zayed/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/shop-for-sale-mokattam-the-one-mall-mokattam-15m-1796524178546.html": {
   "verdict": "PASS",
@@ -6246,10 +6246,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/sodic-east/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/solare-ras-el-hekma/": {
   "verdict": "PASS",
@@ -6258,10 +6258,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/solare-ras-el-hekma/chalets/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/steight-lmd/": {
   "verdict": "PASS",
@@ -6318,16 +6318,16 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/sun-capital-arabia/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/sun-capital-arabia/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/taj-city-mnhd/": {
   "verdict": "PASS",
@@ -6366,10 +6366,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/the-islands-egygab/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/the-lakes-sodic/": {
   "verdict": "PASS",
@@ -6402,16 +6402,16 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/the-one-mall-mokattam/offices/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/the-one-mall-mokattam/shops/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/the-valleys-hassan-allam/": {
   "verdict": "PASS",
@@ -6588,10 +6588,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/townhouse-for-sale-new-capital-the-islands-egygab-244m-1797300000011.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم الزحف إلى الصفحة - لم تتم فهرستها حاليًا",
-  "lastCrawl": "2026-12-11",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-13",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/townhouse-for-sale-new-capital-vinci-new-capital-253m-1797200000040.html": {
   "verdict": "PASS",
@@ -7122,10 +7122,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/properties/vye-sodic/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/wadi-yemm-modon-ras-el-hekma/": {
   "verdict": "PASS",
@@ -7134,16 +7134,16 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/wadi-yemm-modon-ras-el-hekma/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/wadi-yemm-modon-ras-el-hekma/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/zomra-east/": {
   "verdict": "PASS",
@@ -7152,16 +7152,16 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/zomra-east/apartments/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/zomra-east/villas/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-12"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-12",
+  "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/properties/zoya-ghazala-bay/": {
   "verdict": "PASS",
