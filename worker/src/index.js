@@ -184,14 +184,33 @@ async function readSiteFile(env, filePath, origin) {
     }
 
     const file = await response.json();
-    if (file.encoding !== 'base64' || typeof file.content !== 'string') {
+    let text;
+    if (file.encoding === 'base64' && typeof file.content === 'string' && file.content) {
+        text = new TextDecoder().decode(base64ToBytes(file.content.replace(/\s/g, '')));
+    } else if (file.encoding === 'none' || (file.size > 0 && !file.content)) {
+        // GitHub sends no inline content for files over 1 MB; the raw media type serves files up to 100 MB.
+        const raw = await fetch(apiUrl, {
+            headers: {
+                'Accept': 'application/vnd.github.raw+json',
+                'Authorization': 'Bearer ' + env.GITHUB_TOKEN,
+                'X-GitHub-Api-Version': '2022-11-28',
+                'User-Agent': 'Ascend-Admin-Worker'
+            }
+        });
+        if (!raw.ok) {
+            const error = new Error(`GitHub could not read ${filePath} (${raw.status}).`);
+            error.status = 502;
+            throw error;
+        }
+        text = await raw.text();
+    } else {
         const error = new Error(`GitHub returned an unsupported format for ${filePath}.`);
         error.status = 502;
         throw error;
     }
     let content;
     try {
-        content = JSON.parse(new TextDecoder().decode(base64ToBytes(file.content.replace(/\s/g, ''))));
+        content = JSON.parse(text);
     } catch {
         const error = new Error(`GitHub returned invalid JSON for ${filePath}.`);
         error.status = 502;
