@@ -13,20 +13,20 @@
  },
  "https://ascendrealestates.com/en/guides/": {
   "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/en/guides/buying-property-in-egypt/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/en/guides/real-estate-investment-egypt/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/en/properties/": {
@@ -2970,9 +2970,9 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/villa-for-sale-new-cairo-mountain-view-1-1-285m-1796870000003.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/en/properties/villa-for-sale-new-cairo-mountain-view-1-1-355m-1792618701699.html": {
@@ -3192,15 +3192,15 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/guides/best-compounds-6th-of-october/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/guides/best-compounds-ain-sokhna/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/guides/best-compounds-mostakbal-city/": {
@@ -3210,33 +3210,33 @@
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/guides/best-compounds-new-cairo/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/guides/best-compounds-new-capital/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/guides/best-compounds-new-heliopolis/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/guides/best-compounds-north-coast/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/guides/best-compounds-sheikh-zayed/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/guides/buying-property-in-egypt-from-abroad/": {
@@ -3258,14 +3258,14 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/guides/real-estate-investment-egypt/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/guides/sarai-vs-taj-city/": {
   "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
   "checked": "2026-12-14"
  },
@@ -4404,27 +4404,27 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/apartments/down-payment-under-1m/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/properties/apartments/down-payment-under-200k/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/properties/apartments/down-payment-under-300k/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/properties/apartments/down-payment-under-500k/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/properties/azha-ras-el-hekma/": {
@@ -7218,15 +7218,15 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/properties/villas/down-payment-under-1m/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/properties/villas/down-payment-under-2m/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/properties/vinci-new-capital/": {
