@@ -1032,7 +1032,7 @@ for (const c of compounds.values()) {
   ]) + sectionsHtml(A.sections, ctx) : '';
   const bottom = (sameDev.length || A) ? `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-lg font-bold mb-3">روابط مهمة عن ${esc(c.ar)}</h2><div class="flex flex-wrap gap-2">${[d ? chip(devHref(d), `كل مشروعات ${d.ar}`) : '', chip(`/${OUT_DIR}/${c.area.en}/`, `عقارات للبيع في ${c.area.ar}`), ...sameDev.map((o) => chip(`/${OUT_DIR}/${o.en}/`, o.ar))].join('')}</div></section>` : '';
   hubUrls.push(hub({
-    extra: cc.extra + compoundExtra(c) + (K ? sourcesHtml(K.sources) : ''), faq: mergeFaq(faqOf(A, ctx), cc.faq, compoundFaq(c)),
+    extra: (['sarai-mnhd', 'taj-city-mnhd'].includes(c.en) ? `<p class="mt-8"><a class="g hover:underline font-bold" href="/guides/sarai-vs-taj-city/">سراي ولا تاج سيتي؟ شوف المقارنة الكاملة بالأسعار والموقع ←</a></p>` : '') + cc.extra + compoundExtra(c) + (K ? sourcesHtml(K.sources) : ''), faq: mergeFaq(faqOf(A, ctx), cc.faq, compoundFaq(c)),
     top, bottom: bottom + relHtmlAr(relAr({ c, a: c.area, d, self: `/${OUT_DIR}/${c.en}/` })), note: PRICE_NOTE_AR, noindex: !arIndex, gridTitle: A ? `الوحدات المتاحة للبيع في ${c.ar} (${c.list.length})` : '',
     links: filters.filter((f) => f.compound && f.compound.en === c.en).map((f) => chip(`/${OUT_DIR}/${f.dir}/`, `${f.kw} (${f.list.length})`)).join(''),
     dir: c.en,
@@ -1332,7 +1332,7 @@ ${rehRows.length ? `<h2 class="text-xl font-bold mt-8 mb-3">أسعار الوح�
 ${src([['المكتب الإعلامي لحكومة أبوظبي – ADQ-led consortium to invest USD35bn in Egypt (فبراير 2024)', 'https://www.mediaoffice.abudhabi/en/economy/adq-led-consortium-to-invest-usd35bn-in-egypt/'], ['The National – Egypt receives $14bn tranche from UAE to develop Ras Al Hekma (مايو 2024)', 'https://www.thenationalnews.com/business/economy/2024/05/15/egypt-receives-14bn-tranche-from-uae-to-develop-ras-al-hekma'], ['Fact Sheet رأس الحكمة الرسمي من مدن (نسخة مرسلة من فريق مبيعات المطور، 2026)', ''], ['Nawy – Egypt Real Estate 2025: Full Market Insights (آخر تحديث نوفمبر 2026)', 'https://www.nawy.com/blog/129623-egypt-real-estate-2025-nawys-guide-to-full-market-insights'], ['Nawy – Egypt Real Estate Market 2026 (15 نوفمبر 2026)', 'https://www.nawy.com/blog/133997-egypt-real-estate-market-2026']])}`,
     },
     {
-      slug: 'buying-property-in-egypt-from-abroad',
+      slug: 'buying-property-in-egypt-from-abroad', en: 'buying-property-in-egypt',
       title: 'شراء عقار في مصر من الخارج وتملك الأجانب: التوكيل والشروط 2026 | Ascend',
       h1: 'شراء عقار في مصر من الخارج وتملك الأجانب: التوكيل والشروط',
       desc: 'إزاي تشتري شقة في مصر وأنت مقيم في السعودية أو الخليج: التوكيل من القنصلية واعتماده، وشروط تملك الأجانب حسب القانون 230 لسنة 1996 (عقارين و4000 م² ومنع البيع 5 سنين).',
@@ -1424,12 +1424,128 @@ ${src([['عرض الوحدة الرسمي WY-BO-19-A103 – Modon Ras El Hekma،
 ${src([['أسعار وخطط سداد الوحدات: عروض المطورين الرسمية المنشورة على صفحات الوحدات في Ascend (تاريخ كل عرض مكتوب في صفحة الوحدة)', ''], ...((C.areas[a.en]?.sources) || []), ...rows.flatMap((r) => (C.compounds[r.c.en]?.sources || []).slice(0, 1))].filter((x, i, arr) => arr.findIndex((y) => y[0] === x[0]) === i).slice(0, 14))}`,
     });
   }
+  // ---------- live numbers shared by the investment guides (Arabic here, English in the /en/ block) ----------
+  const invRows = [...areas.values()].filter((a) => a.list.length >= 3).map((a) => ({ a, s: lstats(a.list), ppm: compoundStats(a.list).avgPpm })).sort((x, y) => y.s.n - x.s.n);
+  globalThis.__invRows = invRows;
+  const cell2 = (s) => `<td class="p-3 whitespace-nowrap">${s}</td>`;
+  const pfRows = [['التجمع الخامس (القاهرة الجديدة)', '61,824', '3.6%', '9.4%'], ['الشيخ زايد', '46,378', '6.1%', '9.8%'], ['6 أكتوبر', '39,797', '5.9%', '8.5%'], ['مدينتي', '59,292', '3.3%', '6.9%'], ['مصر الجديدة', '37,043', '4.7%', '7.5%'], ['مدينة نصر', '25,075', '5.8%', '10.8%'], ['المعادي', '29,241', '5.3%', '13.4%'], ['متوسط مصر كلها', '47,595', '4.2%', '10.2%']];
+  G.push({
+    slug: 'real-estate-investment-egypt', en: 'real-estate-investment-egypt',
+    title: `الاستثمار العقاري في مصر ${YEAR}: هل هو مربح؟ العائد والمناطق والشروط | ${BRAND}`,
+    h1: `الاستثمار العقاري في مصر ${YEAR}: هل لسه مربح؟ العائد والمخاطر وأفضل المناطق`,
+    desc: 'دليل الاستثمار العقاري في مصر بالأرقام: عائد الإيجار في كل منطقة، اتجاه الأسعار والتضخم، الضرائب، شروط الأجانب والإقامة مقابل العقار، ومقارنة المقدم والتقسيط في عروض المطورين.',
+    faq: [
+      { q: 'هل الاستثمار العقاري في مصر مربح؟', a: 'العائد من الإيجار لوحده متوسط (حوالي 4.2% سنويًا للشقق غير المفروشة حسب Property Finder في ديسمبر 2026)، والجزء الأكبر من الربح بييجي من زيادة سعر الوحدة مع الوقت. علشان كده اختيار المنطقة والمطور وخطة السداد بيفرق أكتر من أي حاجة.' },
+      { q: 'إيه أفضل منطقة للاستثمار العقاري في مصر؟', a: 'حسب هدفك: لو عايز إيجار طول السنة، أرقام Property Finder بتدي الشيخ زايد و6 أكتوبر أعلى عائد للشقق غير المفروشة بين المناطق الكبيرة. لو هدفك زيادة السعر على مدى طويل، العاصمة الإدارية والساحل الشمالي والتجمع هي الأكثر جذبًا للمستثمرين في استطلاع Knight Frank.' },
+      { q: 'هل الأجنبي يقدر يستثمر في العقار في مصر؟', a: 'أيوه، القانون 230 لسنة 1996 بيسمح للأجنبي يتملك لحد عقارين للسكن، كل واحد لحد 4,000 م²، ومايبيعش قبل 5 سنين، مع تسهيلات اتعلنت من 2023. راجع محامي قبل التوقيع لأن القواعد بتتغير.' },
+      { q: 'هل شراء عقار في مصر بيدي إقامة؟', a: 'أيوه، فيه إقامة مرتبطة بقيمة العقار. المنشور حاليًا إن العقار المسجل بقيمة 100 ألف دولار أو أكتر بيدي إقامة 3 سنين قابلة للتجديد، بشرط إثبات إن الفلوس اتحولت من بره. وفيه شرائح تانية منشورة، فاتأكد من الجوازات قبل الشراء.' },
+      { q: 'إيه الضرائب على بيع العقار في مصر؟', a: 'ضريبة التصرفات العقارية 2.5% من قيمة البيع، بيدفعها البايع خلال 60 يوم من البيع بعد تعديل القانون 151 لسنة 2026، والبيع لأقارب الدرجة الأولى معفي منها.' },
+    ],
+    body: `<p class="text-lg leading-9 mb-6"><b>الخلاصة:</b> العقار في مصر لسه بيحافظ على قيمة الفلوس قدام التضخم، لكن الربح الحقيقي مش من الإيجار لوحده. عائد الإيجار للشقق غير المفروشة متوسطه حوالي 4.2% في السنة [1]، في الوقت اللي سعر عائد الإيداع في البنك المركزي 20% [2]. يعني الاستثمار الناجح بيعتمد على 3 حاجات: منطقة عليها طلب حقيقي، مطور بيسلّم في معاده، وخطة تقسيط طويلة بتخلي فلوسك تشتغل وانت بتدفع على سنين.</p>
+<h2 class="text-xl font-bold mt-8 mb-3">السوق فين دلوقتي؟</h2>
+<ul class="list-disc pr-6 leading-8 text-white/85">
+<li>أسعار الوحدات السكنية زادت حوالي 20% لـ 30% في 2025، وأكتر الزيادة كانت في التجمع والعاصمة الإدارية والساحل، والجمعية المصرية للتطوير العقاري (arD) متوقعة زيادة أهدى من 8% لـ 12% في ${YEAR} مع طلب أعلى على الوحدات الصغيرة والمتوسطة [3].</li>
+<li>التضخم السنوي في مصر كان 12% في أكتوبر ${YEAR} حسب الجهاز المركزي للتعبئة والإحصاء، والبنك المركزي رفع الفايدة 1% لـ 20% في 29 أكتوبر [2].</li>
+<li>الاستثمار الأجنبي في العقار المصري وصل حوالي 2.8 مليار دولار في السنة المالية المنتهية في يونيو ${YEAR}، بزيادة 47.4% عن السنة اللي قبلها [4]، وصادرات العقار (البيع لغير المقيمين) وصلت 1.5 مليار دولار في 2025 [5].</li>
+<li>في استطلاع Knight Frank، العاصمة الإدارية كانت الأكثر جذبًا للمستثمرين (33.9%)، بعدها الساحل الشمالي (28%) والتجمع (27.1%)، و49% من المستثمرين السعوديين ناويين يستثمروا في مصر [6].</li>
+</ul>
+<h2 class="text-xl font-bold mt-8 mb-3">عائد الإيجار في كل منطقة</h2>
+<p class="leading-8 text-white/85 mb-3">العائد الإجمالي = إيجار سنة ÷ سعر الشراء. الأرقام دي من أسعار المعروض على Property Finder بتاريخ 8 ديسمبر 2026 للشقق الجاهزة [1]، وقبل خصم الصيانة والضرائب وشهور الفضا:</p>
+<div class="overflow-x-auto"><table class="w-full text-sm border border-white/10"><thead><tr class="bg-white/5"><th class="text-right p-3">المنطقة</th><th class="text-right p-3">متوسط سعر المتر (جنيه)</th><th class="text-right p-3">عائد غير مفروش</th><th class="text-right p-3">عائد مفروش</th></tr></thead><tbody>${pfRows.map((r) => `<tr class="border-b border-white/10">${r.map(cell2).join('')}</tr>`).join('')}</tbody></table></div>
+<p class="text-sm text-white/60 mt-3">الإيجار المفروش عائده أعلى بكتير، لكن فيه شهور فاضية ومصاريف فرش وإدارة أكتر.</p>
+<h2 class="text-xl font-bold mt-8 mb-3">ابدأ بكام؟ المتاح عندنا دلوقتي في كل منطقة</h2>
+<p class="leading-8 text-white/85 mb-3">الجدول ده محسوب أوتوماتيك من عروض المطورين الرسمية المتاحة عندنا، وبيتحدّث مع كل تحديث للأسعار. سعر المتر هنا أعلى من جدول Property Finder فوق، لأن ده سعر المطور لمشاريع جديدة في كمبوندات، مش متوسط إعادة بيع لشقق جاهزة في المنطقة كلها:</p>
+<div class="overflow-x-auto"><table class="w-full text-sm border border-white/10"><thead><tr class="bg-white/5"><th class="text-right p-3">المنطقة</th><th class="text-right p-3">الوحدات</th><th class="text-right p-3">السعر يبدأ من</th><th class="text-right p-3">متوسط سعر المتر</th><th class="text-right p-3">أقل مقدم</th><th class="text-right p-3">أطول تقسيط</th></tr></thead><tbody>${invRows.map((r) => `<tr class="border-b border-white/10">${cell2(`<a class="g hover:underline" href="/${OUT_DIR}/${r.a.en}/">${esc(r.a.ar)}</a>`)}${cell2(r.s.n)}${cell2(`${money(r.s.minP)} جنيه`)}${cell2(r.ppm ? `${money(r.ppm)} جنيه` : '–')}${cell2(r.s.minDown !== null ? `${r.s.minDown}%` : '–')}${cell2(r.s.maxYears ? esc(yrsTxt(r.s.maxYears)) : '–')}</tr>`).join('')}</tbody></table></div>
+<p class="text-sm mt-3">شوف كمان: <a class="g hover:underline" href="/${OUT_DIR}/apartments/down-payment-under-500k/">شقق بمقدم أقل من 500 ألف</a> · <a class="g hover:underline" href="/guides/best-compounds-new-cairo/">مقارنة كمبوندات التجمع</a> · <a class="g hover:underline" href="/guides/ras-el-hekma-investment-2026/">الاستثمار في رأس الحكمة</a></p>
+<h2 class="text-xl font-bold mt-8 mb-3">3 طرق للاستثمار وأيهم يناسبك</h2>
+<ol class="list-decimal pr-6 leading-8 text-white/85">
+<li><b>شراء تحت الإنشاء بالتقسيط:</b> أقل مقدم وأطول سداد، والمكسب من فرق السعر لحد الاستلام. المخاطرة الأساسية هي التأخير في التسليم، والوحدة مش هتجيب إيجار قبل الاستلام [1].</li>
+<li><b>شراء جاهز للإيجار:</b> دخل شهري من أول يوم، وأحسن في المناطق اللي الطلب على الإيجار فيها طول السنة زي التجمع وزايد وأكتوبر. اختار من <a class="g hover:underline" href="/${OUT_DIR}/ready-to-move/">الوحدات الاستلام الفوري</a>.</li>
+<li><b>مصيفي في الساحل أو السخنة:</b> إيجار موسمي عالي في الصيف، وطلب ضعيف باقي السنة. مناسب لو هتستخدمه بنفسك جزء من السنة.</li>
+</ol>
+<h2 class="text-xl font-bold mt-8 mb-3">التكاليف والضرائب</h2>
+<ul class="list-disc pr-6 leading-8 text-white/85">
+<li><b>ضريبة التصرفات العقارية:</b> 2.5% من قيمة البيع على البايع، تتدفع خلال 60 يوم بعد القانون 151 لسنة 2026 [1][7].</li>
+<li><b>الضريبة العقارية السنوية:</b> 10% من صافي القيمة الإيجارية السنوية بعد خصم 30% للسكن، والسكن الخاص معفي لو صافي قيمته الإيجارية أقل من 100 ألف جنيه في السنة [1].</li>
+<li><b>ضريبة دخل الإيجار:</b> بتتحسب على الإيجار بعد خصم 50% مصاريف، والنسبة حسب إجمالي دخلك [1].</li>
+<li><b>وديعة الصيانة:</b> نسبة من سعر الوحدة بتتدفع قبل أو مع الاستلام حسب العقد. احسبها من الأول بـ<a class="g hover:underline" href="/guides/installment-calculator/">حاسبة التقسيط</a>.</li>
+</ul>
+<h2 class="text-xl font-bold mt-8 mb-3">لو انت أجنبي أو مصري بالخارج</h2>
+<ul class="list-disc pr-6 leading-8 text-white/85">
+<li>الأجنبي يتملك لحد عقارين للسكن، كل واحد لحد 4,000 م²، وممنوع يبيع قبل 5 سنين، حسب القانون 230 لسنة 1996، وفيه قرارات من 2023 لـ 2026 خففت بعض القيود [1][8].</li>
+<li>العقار المسجل في الشهر العقاري بقيمة 100 ألف دولار أو أكتر بيدي إقامة 3 سنين قابلة للتجديد ليك ولمراتك وولادك، بشرط تثبت إن الفلوس اتحولت من بره بالدولار واتغيرت في بنك معتمد [9]. Property Finder بينشر شرائح تانية: سنة لعقار من 50 ألف دولار و5 سنين من 200 ألف دولار [1]، فاتأكد من الشريحة الحالية من مصلحة الجوازات.</li>
+<li>تقدر تشتري وانت بره بتوكيل من القنصلية. التفاصيل في <a class="g hover:underline" href="/guides/buying-property-in-egypt-from-abroad/">دليل الشراء من الخارج</a>.</li>
+</ul>
+<h2 class="text-xl font-bold mt-8 mb-3">5 مخاطر لازم تحسبها</h2>
+<ol class="list-decimal pr-6 leading-8 text-white/85">
+<li><b>تأخير التسليم:</b> اختار مطور له مشاريع اتسلمت فعلًا، واقرا بند غرامة التأخير في العقد.</li>
+<li><b>السيولة:</b> بيع الوحدة ممكن ياخد شهور، فما تحطش فلوس هتحتاجها قريب [1].</li>
+<li><b>شهور الفضا:</b> كل شهر من غير مستأجر بيقلل العائد، خصوصًا في المفروش [1].</li>
+<li><b>الورق:</b> العقد غير المسجل حمايته أضعف من التسجيل في الشهر العقاري [1].</li>
+<li><b>الفايدة:</b> طول ما فايدة البنوك عالية، ناس كتير بتفضل الإيداع، وده ممكن يبطّأ زيادة الأسعار [1].</li>
+</ol>
+<p class="text-sm text-white/60 mt-6">الكلام ده معلومات عامة مش نصيحة استثمارية أو قانونية. Ascend وسيط عقاري مسجل (سجل تجاري ${BIZ.cr})، ومش مستشار مالي.</p>
+<section class="border border-[#22e584]/40 bg-white/5 rounded-2xl p-6 mt-8"><h2 class="text-lg font-bold mb-2">عايز ترشيح على قد ميزانيتك؟</h2><p class="text-white/80 leading-8 mb-4">قولنا المبلغ المتاح للمقدم والقسط الشهري اللي يناسبك وهدفك (إيجار ولا زيادة سعر)، ونبعتلك أنسب 3 وحدات على واتساب.</p><a href="https://wa.me/${PHONE}?text=${encodeURIComponent(`مرحبًا Ascend، عايز أستثمر في عقار.\nالمقدم المتاح: \nالقسط الشهري: \nالهدف: إيجار / زيادة سعر\n${SITE}/guides/real-estate-investment-egypt/`)}" data-asc="guide" class="bg-g text-black font-bold px-6 py-3 rounded-xl inline-block">ابعت على واتساب</a></section>
+${src([['Property Finder – Real Estate Investing in Egypt (بيانات 8 ديسمبر 2026)', 'https://www.propertyfinder.eg/blog/en/real-estate-investing-egypt/'], ['Arab News – التضخم الحضري في أكتوبر 2026 وقرار البنك المركزي', 'https://www.arabnews.com/business/egypts-annual-urban-inflation-eases-to-127-in-october-3010895'], ['Daily News Egypt – arD: السوق العقاري يدخل 2026 بنضج أكبر (يناير 2026)', 'https://www.dailynewsegypt.com/2026/01/11/egypts-real-estate-market-enters-2026-with-greater-maturity-after-year-of-repositioning-ard/'], ['Egyptian Streets – الاستثمار الأجنبي في العقار المصري يرتفع 47% (أكتوبر 2026)', 'https://egyptianstreets.com/2026/10/19/foreign-investment-in-egyptian-real-estate-climbs-47-percent/'], ['Zawya – صادرات العقار المصري 1.5 مليار دولار في 2025', 'https://www.zawya.com/en/business/real-estate/egypts-property-exports-reach-15bln-in-2025-marking-200-growth-over-2024-wvoxyjfj'], ['Ahram Online – تقرير Knight Frank عن تفضيلات المستثمرين', 'https://english.ahram.org.eg/News/575117.aspx'], ['أخبار اليوم – رئيس مصلحة الضرائب: مد مهلة سداد ضريبة التصرفات إلى 60 يومًا (يوليو 2026)', 'https://m.akhbarelyom.com/news/newdetails/4845118/1/رشا-عبدالعال-مد-مهلة-سداد-ضريبة-التصرفات/amp'], ['Ahram Online – تسهيل تملك الأجانب للعقارات (يوليو 2026)', 'https://english.ahram.org.eg/News/571983.aspx'], ['فيتو – شروط الإقامة الثلاثية بعقار أو وديعة (نوفمبر 2026)', 'https://www.vetogate.com/5769464']])}`,
+  });
+
+  // ---------- Sarai vs Taj City (both Madinet Masr): fixed facts from sources + live numbers from our listings ----------
+  {
+    const S = [...compounds.values()].find((c) => c.en === 'sarai-mnhd'), T = [...compounds.values()].find((c) => c.en === 'taj-city-mnhd');
+    if (S && T) {
+      const st = (c) => ({ ...lstats(c.list), ppm: compoundStats(c.list).avgPpm, types: typesOf(c.list) });
+      const s = st(S), t = st(T);
+      const cheaperPpm = s.ppm && t.ppm ? (s.ppm < t.ppm ? S : T) : null;
+      const row = (k, a, b) => `<tr class="border-b border-white/10"><th class="text-right p-3 bg-white/5 w-48">${k}</th><td class="p-3">${a}</td><td class="p-3">${b}</td></tr>`;
+      G.push({
+        slug: 'sarai-vs-taj-city',
+        title: cut(`سراي ولا تاج سيتي؟ مقارنة الأسعار والموقع ${YEAR}`, 64) + ` | ${BRAND}`,
+        h1: `سراي ولا تاج سيتي؟ مقارنة كاملة بين مشروعي مدينة مصر ${YEAR}`,
+        desc: 'مقارنة سراي وتاج سيتي من مدينة مصر: الموقع والمساحة وسنة الإطلاق، والسعر اللي بيبدأ منه وسعر المتر وأقل مقدم وأطول تقسيط من العروض المتاحة دلوقتي، ولمين يناسب كل مشروع.',
+        faq: [
+          { q: 'إيه الفرق بين سراي وتاج سيتي؟', a: 'الاتنين من مدينة مصر. تاج سيتي أقدم (اتطلق 2012) وأصغر (حوالي 3.6 مليون م²) وقريب من المطار ومصر الجديدة ومدينة نصر، وسراي اتطلق 2017 وأكبر (حوالي 5.5 مليون م²) على طريق السويس قدام العاصمة الإدارية.' },
+          { q: 'أيهما أرخص، سراي ولا تاج سيتي؟', a: cheaperPpm ? `في العروض المتاحة عندنا دلوقتي، متوسط سعر المتر أقل في ${cheaperPpm.ar}. الأسعار بتتغير، فشوف الجدول المحدّث في الصفحة.` : 'قارن متوسط سعر المتر في الجدول المحدّث في الصفحة، لأنه محسوب من العروض المتاحة دلوقتي.' },
+          { q: 'سراي ولا تاج سيتي للاستثمار؟', a: 'تاج سيتي قريب من مناطق سكن وشغل قائمة، وده بيساعد على الإيجار. سراي فيه أرض ومراحل أكتر لسه بتتطلق، وده بيدي فرص شراء بدري بسعر أقل وتقسيط أطول.' },
+        ],
+        body: `<p class="text-lg leading-9 mb-6"><b>الخلاصة:</b> سراي وتاج سيتي الاتنين من <a class="g hover:underline" href="/${OUT_DIR}/developers/madinet-masr/">مدينة مصر</a>، والفرق الأساسي في الموقع والمرحلة. تاج سيتي مشروع أقدم وأقرب لمصر الجديدة ومدينة نصر والمطار. سراي أكبر وأحدث، على طريق السويس قدام العاصمة الإدارية، ولسه فيه مراحل كتير بتتطلق.</p>
+<h2 class="text-xl font-bold mt-8 mb-3">المقارنة في جدول</h2>
+<div class="overflow-x-auto"><table class="w-full text-sm border border-white/10"><thead><tr class="bg-white/5"><th class="p-3"></th><th class="text-right p-3"><a class="g hover:underline" href="/${OUT_DIR}/${S.en}/">سراي</a></th><th class="text-right p-3"><a class="g hover:underline" href="/${OUT_DIR}/${T.en}/">تاج سيتي</a></th></tr></thead><tbody>
+${row('الموقع', 'طريق القاهرة السويس، قدام العاصمة الإدارية وجنب مدينتي [1]', 'الدائري وطريق السويس، قدام مطار القاهرة وقريب من مصر الجديدة ومدينة نصر [2]')}
+${row('مساحة المشروع', 'حوالي 5.5 مليون م² [1]', 'حوالي 3.6 مليون م² [3]')}
+${row('سنة الإطلاق', '2017 [4]', '2012 [4]')}
+${row('ميزة مختلفة', 'محور أخضر مساحته مليون متر مربع [5]', 'مرحلة ETAJE اتطلقت على آخر قطعة سكنية في المشروع [6]')}
+${row('الوحدات المتاحة عندنا', `${s.n}: ${esc(s.types)}`, `${t.n}: ${esc(t.types)}`)}
+${row('السعر يبدأ من', `${money(s.minP)} جنيه`, `${money(t.minP)} جنيه`)}
+${row('متوسط سعر المتر', s.ppm ? `${money(s.ppm)} جنيه` : '–', t.ppm ? `${money(t.ppm)} جنيه` : '–')}
+${row('أقل مقدم', s.minDown !== null ? `${s.minDown}%` : '–', t.minDown !== null ? `${t.minDown}%` : '–')}
+${row('أطول تقسيط', s.maxYears ? esc(yrsTxt(s.maxYears)) : '–', t.maxYears ? esc(yrsTxt(t.maxYears)) : '–')}
+${row('نطاق المساحات', esc(rangeAr(s.minA, s.maxA, ' م²')), esc(rangeAr(t.minA, t.maxA, ' م²')))}
+</tbody></table></div>
+<p class="text-sm text-white/60 mt-3">الأسعار والمقدم والتقسيط محسوبين أوتوماتيك من عروض مدينة مصر الرسمية المتاحة عندنا. ${PRICE_NOTE_AR}</p>
+<h2 class="text-xl font-bold mt-8 mb-3">تاج سيتي يناسب مين؟</h2>
+<ul class="list-disc pr-6 leading-8 text-white/85">
+<li>اللي شغله أو عيلته في مصر الجديدة أو مدينة نصر أو قريب من المطار، وعايز مشوار يومي أقصر.</li>
+<li>اللي عايز مشروع ساكن فيه ناس فعلًا وخدمات شغالة، والمستثمر اللي هدفه إيجار من ناس شغالة في شرق القاهرة.</li>
+<li>لاحظ إن المشروع قرب يخلص مراحله السكنية [6]، فالمتاح من المطور بيقل مع الوقت.</li>
+</ul>
+<h2 class="text-xl font-bold mt-8 mb-3">سراي يناسب مين؟</h2>
+<ul class="list-disc pr-6 leading-8 text-white/85">
+<li>اللي عايز يدخل بدري في مرحلة جديدة بخطة سداد طويلة، ويستفيد من زيادة السعر لحد الاستلام.</li>
+<li>اللي شغله ناحية العاصمة الإدارية أو مدينتي أو الشروق.</li>
+<li>اللي بيدوّر على مساحات خضرا كبيرة جوه المشروع [5].</li>
+</ul>
+<section class="border border-[#22e584]/40 bg-white/5 rounded-2xl p-6 mt-8"><h2 class="text-lg font-bold mb-2">لسه محتار؟</h2><p class="text-white/80 leading-8 mb-4">ابعتلنا الميزانية والمساحة، ونبعتلك أحسن وحدة متاحة في كل مشروع جنب بعض بخطة السداد.</p><a href="https://wa.me/${PHONE}?text=${encodeURIComponent(`مرحبًا Ascend، محتار بين سراي وتاج سيتي.\nميزانيتي: \nالمساحة: \n${SITE}/guides/sarai-vs-taj-city/`)}" data-asc="guide" class="bg-g text-black font-bold px-6 py-3 rounded-xl inline-block">قارن لي على واتساب</a></section>
+<p class="text-sm mt-6"><a class="g hover:underline" href="/guides/best-compounds-mostakbal-city/">مقارنة كمبوندات مستقبل سيتي</a> · <a class="g hover:underline" href="/guides/best-compounds-new-cairo/">مقارنة كمبوندات التجمع</a></p>
+${src([['Zawya – مدينة مصر تطلق Elan في سراي (مساحة سراي وموقعه)', 'https://www.zawya.com/en/press-release/companies-news/madinet-masr-launches-elan-its-latest-project-in-sarai-dpf396dv'], ['Madinet Masr – التقرير السنوي 2023: Our Developments', 'https://ir.madinetmasr.com/annual-reports/2023/documents/Our-Developments.pdf'], ['Daily News Egypt – مدينة مصر تزود استثمارات الإنشاء في سراي وتاج سيتي', 'https://www.dailynewsegypt.com/?p=824851'], ['Nawy – صفحة المطور مدينة مصر (تواريخ الإطلاق)', 'https://nawy.com/developer/54'], ['Madinet Masr – Our Story', 'https://madinetmasr.com/our-story'], ['Zawya – إطلاق ETAJE على آخر قطعة سكنية في تاج سيتي', 'https://www.zawya.com/en/press-release/companies-news/madinet-masr-launches-etaje-in-taj-citys-final-residential-plot-in-new-cairo-1498368']])}`,
+      });
+    }
+  }
   fs.rmSync('guides', { recursive: true, force: true });
   const gUrls = [];
   for (const g of G) {
     const dir = path.join('guides', g.slug), canonical = `${SITE}/guides/${g.slug}/`;
     fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, 'index.html'), `${head(g.title, g.desc, canonical, img(props[0]?.img), '<meta property="article:modified_time" content="' + REVIEWED_ISO + '">')}
+    fs.writeFileSync(path.join(dir, 'index.html'), `${head(g.title, g.desc, canonical, img(props[0]?.img), '<meta property="article:modified_time" content="' + REVIEWED_ISO + '">' + (g.en ? '\n' + alt(canonical, `${SITE}/${EN_DIR.split('/')[0]}/guides/${g.en}/`) : ''))}
 <body>
 ${nav}
 <main class="max-w-3xl mx-auto px-4 py-8">
@@ -1437,8 +1553,11 @@ ${crumbs([{ name: 'الرئيسية', href: '/' }, { name: 'أدلة الشرا�
 <h1 class="text-2xl md:text-3xl font-bold mb-2">${esc(g.h1)}</h1>
 <p class="text-xs text-white/50 mb-6">إعداد فريق Ascend Real Estate · آخر مراجعة ${dayAr(REVIEWED)} · كل رقم في الصفحة له مصدر في الآخر</p>
 ${g.body}
+${(g.faq || []).length ? `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-4">أسئلة شائعة</h2>${g.faq.map((f) => `<details class="border border-white/10 rounded-xl p-4 mb-3"><summary class="font-bold cursor-pointer">${esc(f.q)}</summary><p class="mt-3 text-white/80 leading-8">${esc(f.a)}</p></details>`).join('\n')}</section>` : ''}
+${g.en ? `<p class="text-sm mt-6"><a class="g hover:underline" lang="en" href="/${EN_DIR.split('/')[0]}/guides/${g.en}/">Read this guide in English</a></p>` : ''}
 </main>
 ${footer()}
+${(g.faq || []).length ? ld({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: g.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }) : ''}
 ${ld({ '@context': 'https://schema.org', '@type': 'Article', headline: g.h1, description: g.desc, inLanguage: 'ar', datePublished: REVIEWED_ISO, dateModified: REVIEWED_ISO, mainEntityOfPage: canonical, author: { '@type': 'Organization', name: BIZ.nameEn, url: `${SITE}/about/` }, publisher: { '@id': `${SITE}/#org` } })}
 </body>
 </html>
@@ -1488,7 +1607,7 @@ ${footer()}
   const headEn = (title, desc, canonical, image, extra = '') => head(title, desc, canonical, image, extra).replace('<html lang="ar" dir="rtl">', '<html lang="en" dir="ltr">').replace('content="ar_EG"', 'content="en_US"');
   const navEn = (arHref) => `<header class="border-b border-white/10"><div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
 <a href="/${EN_DIR}/" class="text-2xl font-bold g">ASCEND</a>
-<nav class="flex gap-4 text-sm"><a href="/${EN_DIR}/" class="hover:underline">Properties for sale</a><a href="/about/" class="hover:underline">About</a><a href="${arHref}" class="hover:underline" lang="ar">العربية</a></nav>
+<nav class="flex gap-4 text-sm"><a href="/${EN_DIR}/" class="hover:underline">Properties for sale</a><a href="/en/guides/" class="hover:underline">Guides</a><a href="/about/" class="hover:underline">About</a><a href="${arHref}" class="hover:underline" lang="ar">العربية</a></nav>
 </div></header>`;
   const footerEn = `<footer class="border-t border-white/10 mt-12"><div class="max-w-5xl mx-auto px-4 py-6 text-sm text-white/60 leading-7">
 <p>Ascend Real Estate (${esc(BIZ.nameAr)}) · Registered real estate brokerage in Egypt · Commercial Register ${BIZ.cr} · Tax ID ${BIZ.tax}</p>
@@ -1725,6 +1844,146 @@ ${rel}`,
 ${enDevs.length ? `<div class="flex flex-wrap gap-2 mb-8">${chipEn(`/${EN_DIR}/developers/`, 'Developers')}${enDevs.map((d) => chipEn(`/${EN_DIR}/developers/${d.en}/`, d.enName)).join('')}</div>` : ''}
 ${secs}`,
   }));
+  // ---------- English buyer guides (/en/guides/), written fresh for Gulf buyers, expats and investors ----------
+  {
+    const GD = 'en/guides', TG = { name: 'Buyer guides', href: `/${GD}/` };
+    const srcEn = (list) => `<section class="border-t border-white/10 pt-6 mt-10 text-sm text-white/60"><h2 class="font-bold mb-2">Sources</h2><ol class="list-decimal pl-6 leading-7">${list.map(([t, u]) => `<li>${u ? `<a href="${u}" rel="nofollow noopener" target="_blank" class="hover:underline">${esc(t)}</a>` : esc(t)}</li>`).join('')}</ol></section>`;
+    const faqEn = (faq) => `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-4">Frequently asked questions</h2>${faq.map((f) => `<details class="border border-white/10 rounded-xl p-4 mb-3"><summary class="font-bold cursor-pointer">${esc(f.q)}</summary><p class="mt-3 text-white/80 leading-8">${esc(f.a)}</p></details>`).join('\n')}</section>`;
+    const td = (s) => `<td class="p-3 whitespace-nowrap">${s}</td>`;
+    const waEn = (msg, url) => `<section class="border border-[#22e584]/40 bg-white/5 rounded-2xl p-6 mt-8"><h2 class="text-lg font-bold mb-2">Get a shortlist for your budget</h2><p class="text-white/80 leading-8 mb-4">Tell us your down payment, the monthly instalment you are comfortable with and whether you want rental income or capital growth. We reply on WhatsApp with three matching units and their official payment plans.</p><a href="https://wa.me/${PHONE}?text=${encodeURIComponent(msg + '\n' + url)}" data-asc="guide" class="bg-g text-black font-bold px-6 py-3 rounded-xl inline-block">Message us on WhatsApp</a></section>`;
+    const art = (h, d, url) => ({ '@context': 'https://schema.org', '@type': 'Article', headline: h, description: d, inLanguage: 'en', datePublished: '2026-12-14', dateModified: '2026-12-14', mainEntityOfPage: url, author: { '@type': 'Organization', name: BIZ.nameEn, url: `${SITE}/about/` }, publisher: { '@id': `${SITE}/#org` } });
+    const fq = (faq) => ({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+    const rows = globalThis.__invRows || [];
+    const guidesEn = [];
+
+    // 1) Real estate investment in Egypt
+    {
+      const slug = 'real-estate-investment-egypt', url = `${SITE}/${GD}/${slug}/`;
+      const h1 = `Real Estate Investment in Egypt (${YEAR}): Returns, Risks and Where to Buy`;
+      const desc = 'Is Egyptian property a good investment? Rental yields by district, price trends, taxes, foreign ownership and residency rules, and live entry prices from developer payment plans.';
+      const faq = [
+        { q: 'Is real estate in Egypt a good investment?', a: 'It has worked mainly as a hedge against inflation and currency weakness. Rental yields alone are modest (about 4.2% gross for unfurnished apartments on Property Finder asking prices, December 2026), so most of the return has to come from price growth. Location, developer track record and the length of the payment plan matter most.' },
+        { q: 'Can foreigners buy property in Egypt?', a: 'Yes. Under Law 230 of 1996 a non-Egyptian can own up to two residential properties of up to 4,000 sqm each and cannot resell within five years. Several easing measures have been announced since 2023, so confirm the current position with an Egyptian lawyer.' },
+        { q: 'Does buying property in Egypt give residency?', a: 'Property-linked residence permits exist. Egyptian press reports a renewable 3-year permit for a registered property worth at least USD 100,000 bought with money transferred from abroad, and other tiers have been published. Check the current tier with the Passports and Immigration authority before you buy.' },
+        { q: 'Which area of Egypt has the best rental yield?', a: 'Among the large districts in Property Finder\'s December 2026 data, Sheikh Zayed (6.1%) and 6th of October (5.9%) lead for unfurnished apartments, while furnished units show higher gross yields everywhere but carry more vacancy and running costs.' },
+        { q: 'What taxes apply when I sell?', a: 'A 2.5% disposal tax on the sale value, paid by the seller within 60 days under Law 151 of 2026. Sales to first-degree relatives are exempt.' },
+      ];
+      const pf = [['New Cairo', '61,824', '3.6%', '9.4%'], ['Sheikh Zayed', '46,378', '6.1%', '9.8%'], ['6th of October', '39,797', '5.9%', '8.5%'], ['Madinaty', '59,292', '3.3%', '6.9%'], ['Heliopolis', '37,043', '4.7%', '7.5%'], ['Nasr City', '25,075', '5.8%', '10.8%'], ['Maadi', '29,241', '5.3%', '13.4%'], ['All Egypt', '47,595', '4.2%', '10.2%']];
+      const live = rows.map((r) => `<tr class="border-b border-white/10">${td(EN_ENTITY.areas(r.a).index ? `<a class="g hover:underline" href="/${EN_DIR}/${r.a.en}/">${esc(areaEn(r.a))}</a>` : esc(areaEn(r.a)))}${td(r.s.n)}${td(`EGP ${money(r.s.minP)}`)}${td(r.ppm ? `EGP ${money(r.ppm)}` : '–')}${td(r.s.minDown !== null ? `${r.s.minDown}%` : '–')}${td(r.s.maxYears ? `${r.s.maxYears} years` : '–')}</tr>`).join('');
+      guidesEn.push({ slug, h1, desc });
+      enUrls.push(page({
+        file: path.join(GD, slug, 'index.html'), canonical: url, arUrl: `${SITE}/guides/real-estate-investment-egypt/`, image: img(props[0]?.img),
+        title: `Real Estate Investment in Egypt ${YEAR}: Yields, Risks, Rules | Ascend`, desc, trail: [T0, TG, { name: 'Real estate investment in Egypt', href: `/${GD}/${slug}/` }],
+        ldObj: [art(h1, desc, url), fq(faq)],
+        body: `<article class="max-w-3xl"><h1 class="text-2xl md:text-3xl font-bold mb-2">${esc(h1)}</h1>
+<p class="text-xs text-white/50 mb-6">By the Ascend Real Estate team · Reviewed 14 December 2026 · Every figure is sourced at the end</p>
+<p class="text-lg leading-9 mb-6"><b>Short answer:</b> Egyptian property has protected savings against inflation, but rent alone rarely beats a bank deposit. Unfurnished apartments yield about 4.2% gross a year on asking prices [1], while the Central Bank's overnight deposit rate stands at 20% [2]. The investments that work combine three things: a district with real end-user demand, a developer that delivers on time, and a long interest-free instalment plan that keeps your cash working while you pay.</p>
+<h2 class="text-xl font-bold mt-8 mb-3">Where the market stands</h2>
+<ul class="list-disc pl-6 leading-8 text-white/85">
+<li>Residential prices rose roughly 20–30% in 2025, led by New Cairo, the New Administrative Capital and the coast; the developers' association arD expects calmer growth of 8–12% in ${YEAR}, with demand shifting to small and mid-sized units [3].</li>
+<li>Annual inflation was 12.0% in October ${YEAR} (CAPMAS) and the Central Bank raised rates by 100 bp to 20% on 29 October [2].</li>
+<li>Foreign investment in Egyptian real estate reached about USD 2.8 billion in the fiscal year to June ${YEAR}, up 47.4% [4]; property sales to non-residents were about USD 1.5 billion in 2025 [5].</li>
+<li>In Knight Frank's investor survey, the New Capital was the most preferred residential destination (33.9%), ahead of the North Coast (28%) and New Cairo (27.1%); 49% of Saudi investors said they intend to invest in Egypt [6].</li>
+</ul>
+<h2 class="text-xl font-bold mt-8 mb-3">Rental yields by district</h2>
+<p class="leading-8 text-white/85 mb-3">Gross yield is one year's rent divided by the purchase price, before service charges, tax and empty months. Ready apartments, Property Finder asking prices on 8 December 2026 [1]:</p>
+<div class="overflow-x-auto"><table class="w-full text-sm border border-white/10"><thead><tr class="bg-white/5"><th class="text-left p-3">District</th><th class="text-left p-3">Median EGP / sqm</th><th class="text-left p-3">Unfurnished yield</th><th class="text-left p-3">Furnished yield</th></tr></thead><tbody>${pf.map((r) => `<tr class="border-b border-white/10">${r.map(td).join('')}</tr>`).join('')}</tbody></table></div>
+<h2 class="text-xl font-bold mt-8 mb-3">What it costs to get in today</h2>
+<p class="leading-8 text-white/85 mb-3">Calculated automatically from the developer price lists we currently hold, and refreshed with every price update. Prices per sqm here sit well above the Property Finder medians above because they are developer prices for new compound units, not resale averages for the whole district:</p>
+<div class="overflow-x-auto"><table class="w-full text-sm border border-white/10"><thead><tr class="bg-white/5"><th class="text-left p-3">District</th><th class="text-left p-3">Units</th><th class="text-left p-3">From</th><th class="text-left p-3">Average per sqm</th><th class="text-left p-3">Lowest down payment</th><th class="text-left p-3">Longest plan</th></tr></thead><tbody>${live}</tbody></table></div>
+<h2 class="text-xl font-bold mt-8 mb-3">Three ways to invest</h2>
+<ol class="list-decimal pl-6 leading-8 text-white/85">
+<li><b>Off-plan on instalments.</b> The smallest down payment and the longest plan; the gain is the price difference by handover. The main risk is late delivery, and the unit earns nothing until it is handed over [1].</li>
+<li><b>Ready-to-move for rent.</b> Income from month one. Works best where tenants look year-round, such as New Cairo, Sheikh Zayed and 6th of October.</li>
+<li><b>A holiday home on the North Coast or in Ain Sokhna.</b> Strong summer lets and a quiet rest of the year; a good fit if you will use it yourself for part of the season. See our <a class="g hover:underline" href="/guides/ras-el-hekma-investment-2026/" lang="ar">Ras El Hekma guide (Arabic)</a>.</li>
+</ol>
+<h2 class="text-xl font-bold mt-8 mb-3">Taxes and running costs</h2>
+<ul class="list-disc pl-6 leading-8 text-white/85">
+<li><b>Disposal tax:</b> 2.5% of the sale price, paid by the seller within 60 days under Law 151 of 2026 [1][7].</li>
+<li><b>Annual built-property tax:</b> 10% of the net annual rental value after a 30% allowance for homes; a main home with a net annual rental value under EGP 100,000 is exempt [1].</li>
+<li><b>Tax on rent:</b> charged on rent after a 50% cost allowance, at your income-tax band [1].</li>
+<li><b>Maintenance deposit:</b> a percentage of the price, usually due before or at handover. Model it with our <a class="g hover:underline" href="/guides/installment-calculator/" lang="ar">instalment calculator</a>.</li>
+</ul>
+<h2 class="text-xl font-bold mt-8 mb-3">Foreign buyers and residency</h2>
+<ul class="list-disc pl-6 leading-8 text-white/85">
+<li>Law 230 of 1996 allows up to two residential properties of up to 4,000 sqm each, with a five-year resale restriction; government decrees between 2023 and 2026 have eased several constraints [1][8].</li>
+<li>Egyptian press reports a renewable 3-year residence permit for the owner, spouse and children of a registered property worth at least USD 100,000, provided the money was transferred from abroad and exchanged at an approved bank [9]. Property Finder lists other tiers (1 year from USD 50,000, 5 years from USD 200,000) [1]. Confirm the current tier before you commit.</li>
+<li>Buying from abroad is routine. Read <a class="g hover:underline" href="/${GD}/buying-property-in-egypt/">how to buy property in Egypt as a foreigner or expat</a>.</li>
+</ul>
+<h2 class="text-xl font-bold mt-8 mb-3">Five risks to price in</h2>
+<ol class="list-decimal pl-6 leading-8 text-white/85">
+<li><b>Delivery:</b> choose a developer with handed-over projects and read the delay-penalty clause.</li>
+<li><b>Liquidity:</b> a resale can take months [1].</li>
+<li><b>Vacancy:</b> every empty month cuts the yield, especially for furnished flats [1].</li>
+<li><b>Paperwork:</b> an unregistered contract protects you less than a registered title [1].</li>
+<li><b>Interest rates and currency:</b> high deposit rates can slow price growth [1], and prices are in Egyptian pounds, so a dollar investor carries exchange-rate risk.</li>
+</ol>
+<p class="text-sm text-white/60 mt-6">General information, not investment or legal advice. Ascend is a registered brokerage (Commercial Register ${BIZ.cr}), not a financial adviser.</p>
+${waEn('Hello Ascend, I want to invest in Egyptian property.\nDown payment: \nMonthly instalment: \nGoal: rental income / capital growth', url)}
+${faqEn(faq)}
+<p class="text-sm mt-6"><a class="g hover:underline" href="/guides/real-estate-investment-egypt/" lang="ar">اقرأ الدليل بالعربي</a> · <a class="g hover:underline" href="/${EN_DIR}/">Browse property for sale in Egypt</a></p>
+${srcEn([['Property Finder – Real Estate Investing in Egypt (data of 8 December 2026)', 'https://www.propertyfinder.eg/blog/en/real-estate-investing-egypt/'], ['Arab News – Egypt urban inflation, October 2026, and CBE rate decision', 'https://www.arabnews.com/business/egypts-annual-urban-inflation-eases-to-127-in-october-3010895'], ['Daily News Egypt – arD outlook for 2026 (January 2026)', 'https://www.dailynewsegypt.com/2026/01/11/egypts-real-estate-market-enters-2026-with-greater-maturity-after-year-of-repositioning-ard/'], ['Egyptian Streets – Foreign investment in Egyptian real estate climbs 47% (October 2026)', 'https://egyptianstreets.com/2026/10/19/foreign-investment-in-egyptian-real-estate-climbs-47-percent/'], ['Zawya – Egypt\'s property exports reach $1.5bn in 2025', 'https://www.zawya.com/en/business/real-estate/egypts-property-exports-reach-15bln-in-2025-marking-200-growth-over-2024-wvoxyjfj'], ['Ahram Online – Knight Frank investor survey', 'https://english.ahram.org.eg/News/575117.aspx'], ['Akhbar El Yom – Disposal-tax deadline extended to 60 days (July 2026)', 'https://m.akhbarelyom.com/news/newdetails/4845118/1/رشا-عبدالعال-مد-مهلة-سداد-ضريبة-التصرفات/amp'], ['Ahram Online – Real estate ownership eased for foreigners (July 2026)', 'https://english.ahram.org.eg/News/571983.aspx'], ['Vetogate – 3-year residency through property or a bank deposit (November 2026, Arabic)', 'https://www.vetogate.com/5769464']])}</article>`,
+      }));
+    }
+
+    // 2) Buying property in Egypt as a foreigner or expat
+    {
+      const slug = 'buying-property-in-egypt', url = `${SITE}/${GD}/${slug}/`;
+      const h1 = 'Buying Property in Egypt as a Foreigner or Expat: Steps, Rules and Pitfalls';
+      const desc = 'How to buy an apartment or villa in Egypt from Saudi Arabia, the UAE or anywhere abroad: power of attorney, foreign ownership limits, residency, paying the developer safely and the pitfalls to avoid.';
+      const faq = [
+        { q: 'Can I buy property in Egypt without travelling?', a: 'Yes. Egyptians abroad usually sign a power of attorney at an Egyptian embassy or consulate for someone they trust; the consul\'s signature must then be authenticated by Egypt\'s Ministry of Foreign Affairs before the real-estate registry accepts it.' },
+        { q: 'How many properties can a foreigner own in Egypt?', a: 'Up to two residential properties for the buyer and their immediate family, each up to 4,000 sqm, under Law 230 of 1996, with no resale for five years. The Minister of Justice can grant exceptions under a 2015 delegation.' },
+        { q: 'Can Saudi or Gulf citizens buy property in Egypt?', a: 'Yes, under the same foreign-ownership law that applies to all non-Egyptians. Many buy off-plan directly from developers on instalments.' },
+        { q: 'What are the most common pitfalls?', a: 'Paying into a personal account instead of the developer\'s company account, signing an open general power of attorney, ignoring the maintenance deposit, and using an unregistered broker. Ask for the broker\'s commercial register number.' },
+      ];
+      guidesEn.push({ slug, h1, desc });
+      enUrls.push(page({
+        file: path.join(GD, slug, 'index.html'), canonical: url, arUrl: `${SITE}/guides/buying-property-in-egypt-from-abroad/`, image: img(props[0]?.img),
+        title: 'Buying Property in Egypt as a Foreigner: Rules and Steps 2026 | Ascend', desc, trail: [T0, TG, { name: 'Buying property in Egypt', href: `/${GD}/${slug}/` }],
+        ldObj: [art(h1, desc, url), fq(faq)],
+        body: `<article class="max-w-3xl"><h1 class="text-2xl md:text-3xl font-bold mb-2">${esc(h1)}</h1>
+<p class="text-xs text-white/50 mb-6">By the Ascend Real Estate team · Reviewed 14 December 2026 · Every figure is sourced at the end</p>
+<p class="text-lg leading-9 mb-6"><b>In short:</b> you can buy without flying in. Egyptians abroad sign a power of attorney at their consulate; foreign nationals can own homes under Law 230 of 1996 within clear limits. Most buyers purchase directly from the developer on an instalment plan, so the key checks are the contract, the payment route and the broker. This is general information, not legal advice; have a lawyer review the contract before you sign.</p>
+<h2 class="text-xl font-bold mt-8 mb-3">Step by step</h2>
+<ol class="list-decimal pl-6 leading-8 text-white/85">
+<li><b>Choose the unit and get the official offer in writing:</b> price, payment schedule, delivery date and maintenance deposit. Each of our <a class="g hover:underline" href="/${EN_DIR}/">listings</a> shows the developer price list it comes from.</li>
+<li><b>Sign a power of attorney</b> at the Egyptian embassy or consulate where you live; missions issue them for residents abroad without a trip home [1]. It should name the act, for example buying a specific property [2]. Prefer a special power for that unit over a general one with open powers.</li>
+<li><b>Authenticate it:</b> a power signed before an Egyptian consul abroad must have the consul's signature authenticated by the Ministry of Foreign Affairs before the real-estate registry relies on it [3].</li>
+<li><b>Pay the developer directly</b> by bank transfer to the company's account, never to a personal account, and keep every receipt. If you want a property-linked residence permit, keep the proof that the money came from abroad [6].</li>
+<li><b>Sign and register.</b> A registered title protects you more than an unregistered contract [5].</li>
+</ol>
+<h2 class="text-xl font-bold mt-8 mb-3">Rules for foreign nationals</h2>
+<ul class="list-disc pl-6 leading-8 text-white/85">
+<li>Up to two residential properties for you and your immediate family, each up to 4,000 sqm [4].</li>
+<li>No resale within five years of ownership; the Prime Minister may waive the limits, a power delegated to the Minister of Justice by decree 2563 of 2015 [4].</li>
+<li>A company counts as foreign under this law if most of its capital is not Egyptian-owned, even when registered in Egypt [4].</li>
+<li>Sinai has separate, stricter rules [5].</li>
+</ul>
+<h2 class="text-xl font-bold mt-8 mb-3">Residency through property</h2>
+<p class="leading-8 text-white/85">Egyptian press reports a renewable 3-year residence permit for the owner, spouse and children of a property registered at the real-estate registry and worth at least USD 100,000, with proof that the purchase money was transferred from abroad and exchanged through an approved bank [6]. Other tiers have been published (1 year from USD 50,000, 5 years from USD 200,000) [5]. These are residence permits, not citizenship, and the thresholds change, so confirm with the Passports and Immigration authority.</p>
+<h2 class="text-xl font-bold mt-8 mb-3">Pitfalls to avoid</h2>
+<ul class="list-disc pl-6 leading-8 text-white/85">
+<li><b>Unregulated agents.</b> The UK government warns that estate agents in Egypt are not regulated as they are in Britain [7]. Ask for the broker's commercial register number; ours is ${BIZ.cr} (tax ID ${BIZ.tax}), published on our <a class="g hover:underline" href="/about/" lang="ar">About page</a>.</li>
+<li><b>Forgetting the maintenance deposit.</b> It is usually a percentage of the price due before or at handover; budget for it from day one.</li>
+<li><b>Ignoring the sale tax.</b> When you sell later, a 2.5% disposal tax on the sale value is due within 60 days [5].</li>
+<li><b>Currency.</b> Prices and instalments are in Egyptian pounds, so a buyer earning in dollars or riyals carries exchange-rate risk in both directions.</li>
+</ul>
+<p class="leading-8 text-white/85 mt-6">Weighing the numbers first? Read our <a class="g hover:underline" href="/${GD}/real-estate-investment-egypt/">guide to real estate investment in Egypt</a>.</p>
+${waEn('Hello Ascend, I live abroad and want to buy property in Egypt.\nBudget: \nPreferred area: ', url)}
+${faqEn(faq)}
+<p class="text-sm mt-6"><a class="g hover:underline" href="/guides/buying-property-in-egypt-from-abroad/" lang="ar">اقرأ الدليل بالعربي</a></p>
+${srcEn([['Egypt Telegraph – Powers of attorney for Egyptians abroad (November 2026, Arabic)', 'https://www.egypttelegraph.com/202798'], ['Al Mal – Egyptian consulate in Riyadh: power-of-attorney instructions (Arabic)', 'https://almalnews.com/1774090/تعليمات-جديدة-صادرة-عن-الشهر-العقاري-لعمل/'], ['Vetogate – Registry rules for powers of attorney issued abroad (Arabic)', 'https://www.vetogate.com/5642898'], ['Al Tamimi & Co – Foreign Ownership of Real Estate in Egypt', 'https://tamimi.com/law-update-articles/foreign-ownership-of-real-estate-in-egypt'], ['Property Finder – Real Estate Investing in Egypt (December 2026)', 'https://www.propertyfinder.eg/blog/en/real-estate-investing-egypt/'], ['Vetogate – 3-year residency through property or a bank deposit (November 2026, Arabic)', 'https://www.vetogate.com/5769464'], ['GOV.UK – Buying property in Egypt', 'https://www.gov.uk/guidance/buying-property-in-egypt']])}</article>`,
+      }));
+    }
+
+    enUrls.push(page({
+      file: path.join(GD, 'index.html'), canonical: `${SITE}/${GD}/`, arUrl: `${SITE}/guides/`, image: img(props[0]?.img),
+      title: 'Egypt Property Buyer Guides – Investment, Foreign Ownership | Ascend', desc: 'Practical, sourced guides for buying property in Egypt from abroad: investment returns, foreign ownership rules, residency and payment plans.',
+      trail: [T0, TG],
+      body: `<h1 class="text-2xl md:text-3xl font-bold mb-6">Egypt property buyer guides</h1><div class="grid gap-4 max-w-3xl">${guidesEn.map((g) => `<a href="/${GD}/${g.slug}/" class="block border border-white/10 rounded-xl p-5 hover:border-white/30"><h2 class="text-lg font-bold mb-1">${esc(g.h1)}</h2><p class="text-sm text-white/60">${esc(g.desc)}</p></a>`).join('\n')}</div>`,
+    }));
+  }
   globalThis.__enUrls = enUrls.filter(Boolean);
   console.log(`English: ${enUrls.length} pages, ${globalThis.__enUrls.length} indexable.`);
 }
@@ -1907,7 +2166,7 @@ ${ld({ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#we
 <div class="flex flex-wrap gap-2 mb-8">${compLinks}</div>
 <p class="mb-4"><a href="/${OUT_DIR}/" class="text-ascend-green font-bold">كل العقارات للبيع ←</a></p>
 <h3 class="text-xl font-bold text-white mb-4">أدلة الشراء</h3>
-<div class="flex flex-wrap gap-2 mb-8"><a href="/guides/ras-el-hekma-investment-2026/" class="text-ascend-green">الاستثمار في رأس الحكمة 2026</a> · <a href="/guides/buying-property-in-egypt-from-abroad/" class="text-ascend-green">شراء عقار في مصر من الخارج</a> · <a href="/guides/installment-calculator/" class="text-ascend-green">حاسبة التقسيط ووديعة الصيانة</a> · <a href="/en/properties/" lang="en" class="text-ascend-green">Property for sale in Egypt (English)</a></div>
+<div class="flex flex-wrap gap-2 mb-8"><a href="/guides/ras-el-hekma-investment-2026/" class="text-ascend-green">الاستثمار في رأس الحكمة 2026</a> · <a href="/guides/buying-property-in-egypt-from-abroad/" class="text-ascend-green">شراء عقار في مصر من الخارج</a> · <a href="/guides/installment-calculator/" class="text-ascend-green">حاسبة التقسيط ووديعة الصيانة</a> · <a href="/guides/real-estate-investment-egypt/" class="text-ascend-green">الاستثمار العقاري في مصر</a> · <a href="/guides/sarai-vs-taj-city/" class="text-ascend-green">سراي ولا تاج سيتي</a> · <a href="/en/guides/real-estate-investment-egypt/" lang="en" class="text-ascend-green">Real estate investment in Egypt</a> · <a href="/en/properties/" lang="en" class="text-ascend-green">Property for sale in Egypt (English)</a></div>
 <div class="rounded-2xl border border-ascend-cardBorder p-5 text-sm text-ascend-muted leading-7">
 <strong class="text-white">${esc(BIZ.nameAr)} – منشأة مسجلة رسميًا:</strong> سجل تجاري رقم ${BIZ.cr} (${esc(BIZ.crOffice)}) · رقم التسجيل الضريبي ${BIZ.tax} · النشاط: ${esc(BIZ.activity)}. <a href="/about/" class="text-ascend-green">من نحن</a>
 </div>
