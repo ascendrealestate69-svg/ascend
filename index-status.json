@@ -12,10 +12,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/guides/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-14"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
+  "checked": "2026-12-15"
  },
  "https://ascendrealestates.com/en/guides/buying-property-in-egypt/": {
   "verdict": "PASS",
@@ -1632,16 +1632,16 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/ivilla-for-sale-mostakbal-city-aliva-mountain-view-205m-1796560000019.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم استثناء الصفحة من الفهرسة بواسطة علامة \"noindex\"",
-  "lastCrawl": "2026-12-09",
-  "checked": "2026-12-14"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
+  "checked": "2026-12-15"
  },
  "https://ascendrealestates.com/en/properties/ivilla-for-sale-mostakbal-city-aliva-mountain-view-220m-1796560000022.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-14"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-15",
+  "checked": "2026-12-15"
  },
  "https://ascendrealestates.com/en/properties/ivilla-for-sale-mostakbal-city-nyoum-mostakbal-185m-1797200000063.html": {
   "verdict": "PASS",
@@ -2850,10 +2850,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/properties/villa-for-sale-6th-of-october-mountain-view-4-230m-1796560000015.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم استثناء الصفحة من الفهرسة بواسطة علامة \"noindex\"",
-  "lastCrawl": "2026-12-08",
-  "checked": "2026-12-14"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
+  "checked": "2026-12-15"
  },
  "https://ascendrealestates.com/en/properties/villa-for-sale-6th-of-october-mountain-view-icity-october-385m-1796560000016.html": {
   "verdict": "PASS",
@@ -3114,10 +3114,10 @@
   "checked": "2026-12-12"
  },
  "https://ascendrealestates.com/en/properties/villa-for-sale-sheikh-zayed-jirian-palm-hills-196m-1796530000024.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-14"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
+  "checked": "2026-12-15"
  },
  "https://ascendrealestates.com/en/properties/village-de-la-capitale/": {
   "verdict": "PASS",
@@ -3204,10 +3204,10 @@
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/guides/best-compounds-mostakbal-city/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-14"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
+  "checked": "2026-12-15"
  },
  "https://ascendrealestates.com/guides/best-compounds-new-cairo/": {
   "verdict": "PASS",
@@ -3264,10 +3264,10 @@
   "checked": "2026-12-14"
  },
  "https://ascendrealestates.com/guides/sarai-vs-taj-city/": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-14"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-14",
+  "checked": "2026-12-15"
  },
  "https://ascendrealestates.com/properties/": {
   "verdict": "PASS",
