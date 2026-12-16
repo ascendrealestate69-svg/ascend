@@ -989,6 +989,18 @@
   "lastCrawl": "2026-12-07",
   "checked": "2026-12-11"
  },
+ "https://ascendrealestates.com/en/properties/chalet-for-sale-north-coast-fouka-bay-tatweer-110m-1797500000005.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
+ },
+ "https://ascendrealestates.com/en/properties/chalet-for-sale-north-coast-fouka-bay-tatweer-80m-1797500000004.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
+ },
  "https://ascendrealestates.com/en/properties/chalet-for-sale-north-coast-hacienda-blue-115m-1796530000033.html": {
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -1060,6 +1072,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-11"
+ },
+ "https://ascendrealestates.com/en/properties/chalet-for-sale-north-coast-masyaf-ras-el-hekma-110m-1797500000001.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/en/properties/chalet-for-sale-north-coast-mountain-view-ras-el-hekma-130m-1796521296554.html": {
   "verdict": "PASS",
@@ -1289,6 +1307,12 @@
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-11"
  },
+ "https://ascendrealestates.com/en/properties/developers/m-squared/": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
+ },
  "https://ascendrealestates.com/en/properties/developers/madaar/": {
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -1487,6 +1511,12 @@
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-12"
  },
+ "https://ascendrealestates.com/en/properties/duplex-for-sale-north-coast-masyaf-ras-el-hekma-160m-1797500000002.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
+ },
  "https://ascendrealestates.com/en/properties/eastvale-sodic/": {
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -1522,6 +1552,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-12"
+ },
+ "https://ascendrealestates.com/en/properties/fouka-bay-tatweer/": {
+  "verdict": "NEUTRAL",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/en/properties/galala/": {
   "verdict": "PASS",
@@ -1804,6 +1840,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-12"
+ },
+ "https://ascendrealestates.com/en/properties/masyaf-ras-el-hekma/": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/en/properties/mayan-el-shorouk/": {
   "verdict": "PASS",
@@ -2668,6 +2710,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-11"
+ },
+ "https://ascendrealestates.com/en/properties/townhouse-for-sale-north-coast-masyaf-ras-el-hekma-165m-1797500000003.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/en/properties/townhouse-for-sale-north-coast-ramla-marakez-173m-1797300000057.html": {
   "verdict": "PASS",
@@ -3592,6 +3640,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-12"
+ },
+ "https://ascendrealestates.com/properties/apartment-for-sale-madinaty-49m-1797500000006.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/properties/apartment-for-sale-madinaty-privado-madinaty-83m-1796522803667.html": {
   "verdict": "PASS",
@@ -4529,6 +4583,18 @@
   "lastCrawl": "2026-12-06",
   "checked": "2026-12-11"
  },
+ "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-fouka-bay-tatweer-110m-1797500000005.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
+ },
+ "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-fouka-bay-tatweer-80m-1797500000004.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
+ },
  "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-hacienda-blue-115m-1796530000033.html": {
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -4600,6 +4666,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-11"
+ },
+ "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-masyaf-ras-el-hekma-110m-1797500000001.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-mountain-view-ras-el-hekma-130m-1796521296554.html": {
   "verdict": "PASS",
@@ -4841,6 +4913,12 @@
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-11"
  },
+ "https://ascendrealestates.com/properties/developers/m-squared/": {
+  "verdict": "NEUTRAL",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
+ },
  "https://ascendrealestates.com/properties/developers/madaar/": {
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -5063,6 +5141,12 @@
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-12"
  },
+ "https://ascendrealestates.com/properties/duplex-for-sale-north-coast-masyaf-ras-el-hekma-160m-1797500000002.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
+ },
  "https://ascendrealestates.com/properties/eastvale-sodic/": {
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -5110,6 +5194,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-12"
+ },
+ "https://ascendrealestates.com/properties/fouka-bay-tatweer/": {
+  "verdict": "NEUTRAL",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/properties/galala/": {
   "verdict": "PASS",
@@ -5434,6 +5524,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-12"
+ },
+ "https://ascendrealestates.com/properties/masyaf-ras-el-hekma/": {
+  "verdict": "NEUTRAL",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/properties/mayan-el-shorouk/": {
   "verdict": "PASS",
@@ -6724,6 +6820,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-11"
+ },
+ "https://ascendrealestates.com/properties/townhouse-for-sale-north-coast-masyaf-ras-el-hekma-165m-1797500000003.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/properties/townhouse-for-sale-north-coast-ramla-marakez-173m-1797300000057.html": {
   "verdict": "PASS",
