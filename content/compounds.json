@@ -9039,5 +9039,370 @@
         "فوكا باي"
       ]
     }
+  },
+  "solana-new-zayed": {
+    "nameAr": "سولانا الشيخ زايد الجديدة",
+    "nameEn": "Solana New Zayed",
+    "developer": "ora-developers",
+    "match": "solana(?! east)|سولانا(?! إيست| ايست)",
+    "sources": [
+      [
+        "Property Finder – Solana (أسعار المطور، ديسمبر 2026)",
+        "https://www.propertyfinder.eg/en/new-projects/ora-developers/solana"
+      ],
+      [
+        "Nawy – Solana New Zayed",
+        "https://www.nawy.com/compound/877-ora-new-zayed"
+      ],
+      [
+        "الموقع الرسمي – Solana by ORA",
+        "https://oradevelopers.com/properties/solana-by-ora"
+      ]
+    ],
+    "ar": {
+      "h1": "فيلات وتاون هاوس للبيع في سولانا الشيخ زايد الجديدة – أورا",
+      "title": "سولانا أورا الشيخ زايد الجديدة {year} – أسعار وتقسيط",
+      "desc": "تاون هاوس وفيلات وشقق للبيع في سولانا الشيخ زايد الجديدة من أورا نجيب ساويرس، {count} وحدة تبدأ من {min} جنيه بأسعار المطور.",
+      "short": "كمبوند أورا في الشيخ زايد الجديدة على حوالي 316 فدان، بفيلات متدرجة وفيلات دور واحد.",
+      "where": "الشيخ زايد الجديدة – بين الطريق الدائري الأوسطي وطريق الضبعة، قريب من مطار سفنكس (حسب Nawy)",
+      "delivery": "المراحل الجديدة يونيو 2031 (حسب المطور على Property Finder)",
+      "intro": "سولانا مشروع [أورا](/properties/developers/ora-developers/) في الشيخ زايد الجديدة غرب القاهرة ([الشيخ زايد](/properties/sheikh-zayed/)). عندنا {count} وحدة ({kinds}) تبدأ من {min} جنيه بأسعار المطور.",
+      "sections": [
+        {
+          "h": "عن المشروع",
+          "p": [
+            "حسب Property Finder المشروع على حوالي 316 فدان، منهم حوالي 31 فدان لاندسكيب وبحيرات، وفيه أنواع سكن مختلفة زي الفيلات المتدرجة والفيلات الدور الواحد بجانب التاون هاوس والشقق.",
+            "Nawy بيذكر إن المشروع فيه نادي كرة قدم كبير ومنطقة تجارية وخدمات تعليمية."
+          ]
+        },
+        {
+          "h": "يناسب مين؟",
+          "ul": [
+            "العيلة اللي عايزة تاون هاوس أو فيلا في زايد الجديدة بتقسيط طويل.",
+            "اللي شغله في زايد أو أكتوبر وعايز يقرب من المحور والدائري الأوسطي.",
+            "المستثمر اللي بيراهن على نمو الشيخ زايد الجديدة."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "سولانا الشيخ زايد من تطوير مين؟",
+          "a": "من تطوير أورا للتطوير العقاري المملوكة للمهندس نجيب ساويرس."
+        },
+        {
+          "q": "مساحة سولانا كام؟",
+          "a": "حوالي 316 فدان حسب Property Finder وNawy."
+        }
+      ],
+      "aliases": [
+        "سولانا",
+        "سولانا زايد",
+        "سولانا أورا",
+        "سولانا ويست",
+        "Solana",
+        "Solana West",
+        "Solana New Zayed"
+      ]
+    },
+    "en": {
+      "h1": "Townhouses and Villas for Sale in Solana New Zayed by ORA",
+      "title": "Solana New Zayed {year} – ORA Prices",
+      "desc": "Townhouses, villas and apartments for sale in Solana, New Zayed, by ORA Developers: {count} units from EGP {min} at developer prices.",
+      "short": "ORA community of about 316 acres in New Zayed with stepped and single-storey villas.",
+      "where": "New Zayed, between the Middle Ring Road and Dabaa Road near Sphinx Airport (per Nawy)",
+      "delivery": "New phases June 2031 (developer, via Property Finder)",
+      "intro": "Solana is the [ORA Developers](/en/properties/developers/ora-developers/) community in New Zayed ([Sheikh Zayed](/en/properties/sheikh-zayed/)). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Solana",
+          "p": [
+            "Property Finder puts the masterplan at about 316 acres, with roughly 31 acres of landscaping and lakes, and home types that include stepped villas and single-storey villas alongside townhouses and apartments."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who develops Solana?",
+          "a": "ORA Developers, founded by Naguib Sawiris."
+        }
+      ],
+      "aliases": [
+        "Solana",
+        "Solana West",
+        "سولانا"
+      ]
+    }
+  },
+  "silversands-north-coast": {
+    "nameAr": "سيلفر ساندز الساحل الشمالي",
+    "nameEn": "Silversands North Coast",
+    "developer": "ora-developers",
+    "match": "silver ?sands|سيلفر ?ساندز",
+    "sources": [
+      [
+        "Property Finder – Silver Sands (أسعار المطور، ديسمبر 2026)",
+        "https://www.propertyfinder.eg/en/new-projects/ora-developers/silver-sands"
+      ],
+      [
+        "Nawy – Silversands North Coast",
+        "https://www.nawy.com/blog/2932-silver-sands-north-coast-by-ora-developers/amp"
+      ],
+      [
+        "الموقع الرسمي – Silversands North Coast",
+        "https://oradevelopers.com/properties/silversands-north-coast"
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات وفيلات للبيع في سيلفر ساندز الساحل الشمالي – أورا",
+      "title": "سيلفر ساندز الساحل الشمالي {year} – أسعار المطور",
+      "desc": "شاليهات وشقق وفيلات للبيع في سيلفر ساندز سيدي حنيش من أورا نجيب ساويرس، {count} وحدة تبدأ من {min} جنيه بأسعار المطور.",
+      "short": "منتجع أورا في سيدي حنيش على البحر بين ألماظة باي وسيدي حنيش، وفيه سيلفر تاون والفندق البوتيك.",
+      "where": "سيدي حنيش – الساحل الشمالي، بين ألماظة باي وسيدي حنيش (حسب Nawy)",
+      "delivery": "المرحلة المعروضة ديسمبر 2028 (حسب المطور على Property Finder)",
+      "intro": "سيلفر ساندز منتجع [أورا](/properties/developers/ora-developers/) في سيدي حنيش بـ[الساحل الشمالي](/properties/north-coast/). عندنا {count} وحدة ({kinds}) تبدأ من {min} جنيه بأسعار المطور.",
+      "sections": [
+        {
+          "h": "عن المنتجع",
+          "p": [
+            "Nawy بيوصف المشروع بإنه منتجع بشاطئ طوله حوالي كيلو، على مساحة حوالي 500 فدان، وفيه فندق بوتيك وفيلات وتوين هاوس وشاليهات.",
+            "جوه المنتجع فيه سيلفر تاون، وهي منطقة تجارية وترفيهية بممشى طويل ومطاعم وسبا حسب Nawy."
+          ]
+        },
+        {
+          "h": "يناسب مين؟",
+          "ul": [
+            "اللي عايز مصيف هادي في منطقة راقية بعيد عن زحمة العلمين.",
+            "المستثمر اللي عايز وحدة تتأجر بسعر عالي في الموسم."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "سيلفر ساندز فين بالظبط؟",
+          "a": "في سيدي حنيش بالساحل الشمالي، قريب من ألماظة باي."
+        },
+        {
+          "q": "سيلفر ساندز تبع مين؟",
+          "a": "تطوير أورا للتطوير العقاري بتاعة نجيب ساويرس."
+        }
+      ],
+      "aliases": [
+        "سيلفر ساندز",
+        "سلفر ساندز",
+        "سيلفرساندز",
+        "سيلفر تاون",
+        "Silversands",
+        "Silver Sands",
+        "Silvertown"
+      ]
+    },
+    "en": {
+      "h1": "Chalets and Villas for Sale in Silversands North Coast by ORA",
+      "title": "Silversands North Coast {year} – Developer Prices",
+      "desc": "Chalets, apartments and villas for sale in Silversands, Sidi Heneish, by ORA Developers: {count} units from EGP {min}.",
+      "short": "ORA beach resort in Sidi Heneish near Almaza Bay, home to Silvertown and a boutique hotel.",
+      "where": "Sidi Heneish, North Coast, between Almaza Bay and Sidi Heneish (per Nawy)",
+      "delivery": "Current phase December 2028 (developer, via Property Finder)",
+      "intro": "Silversands is the [ORA Developers](/en/properties/developers/ora-developers/) resort in Sidi Heneish on the [North Coast](/en/properties/north-coast/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Silversands",
+          "p": [
+            "Nawy describes a resort of around 500 acres with about a kilometre of beach, a boutique hotel, villas, twin houses and chalets, plus Silvertown, a commercial and leisure strip with restaurants and a spa."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Silversands?",
+          "a": "In Sidi Heneish on the North Coast, close to Almaza Bay."
+        }
+      ],
+      "aliases": [
+        "Silversands",
+        "Silver Sands",
+        "سيلفر ساندز"
+      ]
+    }
+  },
+  "pyramid-hills-october": {
+    "nameAr": "بيراميد هيلز 6 أكتوبر",
+    "nameEn": "Pyramid Hills October",
+    "developer": "ora-developers",
+    "match": "pyramids? hills|بيراميدز? هيلز",
+    "sources": [
+      [
+        "Property Finder – Pyramid Hills Phase 2 (أسعار المطور، ديسمبر 2026)",
+        "https://www.propertyfinder.eg/en/new-projects/ora-developers/pyramid-hills-phase-2"
+      ],
+      [
+        "Nawy – Pyramid Hills",
+        "https://www.nawy.com/compound/151-pyramid-hills"
+      ],
+      [
+        "الموقع الرسمي – Pyramid Hills",
+        "https://oradevelopers.com/properties/pyramid-hills"
+      ]
+    ],
+    "ar": {
+      "h1": "تاون هاوس وشقق للبيع في بيراميد هيلز 6 أكتوبر – أورا",
+      "title": "بيراميد هيلز أكتوبر {year} – أسعار وفيو الأهرامات",
+      "desc": "تاون هاوس وشقق وفيلات للبيع في بيراميد هيلز على طريق مصر إسكندرية الصحراوي من أورا، {count} وحدة تبدأ من {min} جنيه بأسعار المطور.",
+      "short": "كمبوند أورا على هضبة جنب الأهرامات في 6 أكتوبر، قريب من الدائري والمتحف المصري الكبير.",
+      "where": "الكيلو 19 طريق مصر إسكندرية الصحراوي – 6 أكتوبر، بين الدائري والطريق الصحراوي",
+      "delivery": "المرحلة التانية: موعد التسليم المعلن نهاية 2024 (حسب Property Finder) – اسأل عن حالة الاستلام",
+      "intro": "بيراميد هيلز مشروع [أورا](/properties/developers/ora-developers/) في [6 أكتوبر](/properties/6th-of-october/) على طريق مصر إسكندرية الصحراوي. عندنا {count} وحدة ({kinds}) تبدأ من {min} جنيه بأسعار المطور.",
+      "sections": [
+        {
+          "h": "عن الكمبوند",
+          "p": [
+            "المشروع مبني على هضبة بتطل على الأهرامات، وحسب Nawy على بعد دقيقة من الدائري ودقايق من محور 26 يوليو والمتحف المصري الكبير.",
+            "فيه شقق ودوبلكس وبنتهاوس وتاون هاوس وتوين وفيلات، وممشى جري حوالي كيلو بيربط المراحل."
+          ]
+        },
+        {
+          "h": "يناسب مين؟",
+          "ul": [
+            "اللي عايز تاون هاوس قريب من الدائري بدل زايد الجديدة البعيدة.",
+            "اللي بيدوّر على مرحلة قربت أو خلصت تسليمها."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "بيراميد هيلز فين؟",
+          "a": "عند الكيلو 19 طريق مصر إسكندرية الصحراوي في 6 أكتوبر، بين الدائري والطريق الصحراوي."
+        },
+        {
+          "q": "بيراميد هيلز تبع مين؟",
+          "a": "تطوير أورا للتطوير العقاري."
+        }
+      ],
+      "aliases": [
+        "بيراميد هيلز",
+        "بيراميدز هيلز",
+        "بيراميدز هيلز أكتوبر",
+        "Pyramid Hills",
+        "Pyramids Hills"
+      ]
+    },
+    "en": {
+      "h1": "Townhouses and Apartments for Sale in Pyramid Hills, 6th of October, by ORA",
+      "title": "Pyramid Hills October {year} – ORA Prices",
+      "desc": "Townhouses, apartments and villas for sale in Pyramid Hills on the Cairo–Alexandria Desert Road by ORA Developers: {count} units from EGP {min}.",
+      "short": "ORA community on a plateau facing the Pyramids, near the Ring Road and the Grand Egyptian Museum.",
+      "where": "Km 19, Cairo–Alexandria Desert Road, 6th of October",
+      "delivery": "Phase 2 handover was scheduled for end-2024 (Property Finder) – ask us about current status",
+      "intro": "Pyramid Hills is the [ORA Developers](/en/properties/developers/ora-developers/) community in [6th of October](/en/properties/6th-of-october/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Pyramid Hills",
+          "p": [
+            "The compound sits on a plateau overlooking the Pyramids, about a minute from the Ring Road per Nawy, with apartments, duplexes, townhouses, twin houses and villas linked by a jogging track."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who develops Pyramid Hills?",
+          "a": "ORA Developers."
+        }
+      ],
+      "aliases": [
+        "Pyramid Hills",
+        "Pyramids Hills",
+        "بيراميد هيلز"
+      ]
+    }
+  },
+  "marassi-hana-bay": {
+    "nameAr": "مراسي هانا باي",
+    "nameEn": "Marassi Hana Bay",
+    "developer": "emaar-misr",
+    "match": "hana bay|هانا باي",
+    "sources": [
+      [
+        "Property Finder – Marassi Hana Bay (أسعار المطور، ديسمبر 2026)",
+        "https://www.propertyfinder.eg/en/new-projects/emaar-misr/marassi-hana-bay"
+      ],
+      [
+        "Hospitality Net – About Marassi (Emaar Misr)",
+        "https://www.hospitalitynet.org/news/4078462/marassi-continues-to-redefine-egypts-stunning-north-coast"
+      ],
+      [
+        "الموقع الرسمي – Marassi North Coast",
+        "https://www.emaarmisr.com/our-communities/marassi-north-coast/"
+      ]
+    ],
+    "ar": {
+      "h1": "فيلات للبيع في مراسي هانا باي الساحل الشمالي – إعمار مصر",
+      "title": "مراسي هانا باي {year} – فيلات مستقلة بأسعار إعمار",
+      "desc": "فيلات مستقلة للبيع في مراسي هانا باي بسيدي عبد الرحمن من إعمار مصر، {count} وحدة تبدأ من {min} جنيه بأسعار المطور.",
+      "short": "مرحلة فيلات مستقلة جديدة جوه مراسي إعمار في سيدي عبد الرحمن.",
+      "where": "مراسي – سيدي عبد الرحمن، الساحل الشمالي",
+      "delivery": "ديسمبر 2030 (حسب المطور على Property Finder)",
+      "intro": "هانا باي مرحلة فيلات جديدة من [إعمار مصر](/properties/developers/emaar-misr/) جوه مراسي في سيدي عبد الرحمن بـ[الساحل الشمالي](/properties/north-coast/). عندنا {count} وحدة تبدأ من {min} جنيه بأسعار المطور.",
+      "sections": [
+        {
+          "h": "عن مراسي وهانا باي",
+          "p": [
+            "مراسي من أقدم وأكبر مشروعات الساحل، وإعمار بتوصفه بإنه مشروع حوالي 1,500 فدان على خليج سيدي عبد الرحمن، فيه مارينا وفنادق Address وملاعب جولف.",
+            "هانا باي حسب Property Finder مجموعة فيلات مستقلة بمساحات مختلفة تناسب أحجام عائلات مختلفة."
+          ]
+        },
+        {
+          "h": "يناسب مين؟",
+          "ul": [
+            "اللي عايز فيلا مستقلة في كمبوند ساحلي مكتمل الخدمات وشغال طول السنة.",
+            "المستثمر اللي بيدوّر على اسم مطور قوي في أغلى مناطق الساحل."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "هانا باي تبع أي مشروع؟",
+          "a": "مرحلة جوه مراسي الساحل الشمالي من إعمار مصر في سيدي عبد الرحمن."
+        },
+        {
+          "q": "نوع الوحدات في هانا باي إيه؟",
+          "a": "فيلات مستقلة حسب صفحة المشروع على Property Finder."
+        }
+      ],
+      "aliases": [
+        "هانا باي",
+        "مراسي هانا باي",
+        "هانا باي مراسي",
+        "Hana Bay",
+        "Marassi Hana Bay"
+      ]
+    },
+    "en": {
+      "h1": "Villas for Sale in Marassi Hana Bay by Emaar Misr",
+      "title": "Marassi Hana Bay {year} – Standalone Villas",
+      "desc": "Standalone villas for sale in Marassi Hana Bay, Sidi Abdel Rahman, by Emaar Misr: {count} units from EGP {min} at developer prices.",
+      "short": "New standalone-villa phase inside Emaar Misr's Marassi in Sidi Abdel Rahman.",
+      "where": "Marassi, Sidi Abdel Rahman, North Coast",
+      "delivery": "December 2030 (developer, via Property Finder)",
+      "intro": "Hana Bay is a new villa phase by [Emaar Misr](/en/properties/developers/emaar-misr/) inside Marassi on the [North Coast](/en/properties/north-coast/). We list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Hana Bay",
+          "p": [
+            "Marassi is Emaar Misr's roughly 1,500-acre resort on Sidi Abdel Rahman Bay with a marina, Address hotels and golf. Hana Bay adds a collection of standalone villas in several sizes."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is Hana Bay?",
+          "a": "Inside Marassi, Sidi Abdel Rahman, on the North Coast."
+        }
+      ],
+      "aliases": [
+        "Hana Bay",
+        "Marassi Hana Bay",
+        "هانا باي"
+      ]
+    }
   }
 }

@@ -3339,5 +3339,121 @@
         "إم سكوير"
       ]
     }
+  },
+  "ora-developers": {
+    "nameAr": "أورا للتطوير العقاري (ORA Developers)",
+    "nameEn": "ORA Developers",
+    "website": "https://oradevelopers.com/",
+    "sources": [
+      [
+        "The National – ORA, founded in 2016 by Naguib Sawiris",
+        "https://www.thenationalnews.com/business/partner-content/2023/09/08/rise-of-a-lifestyle-development-giant-shaping-global-destinations"
+      ],
+      [
+        "Zawya – ORA Developers Egypt begins handover at ZED East",
+        "https://www.zawya.com/en/press-release/companies-news/life-begins-at-ora-ora-developers-egypt-begins-handover-of-first-homes-at-zed-east-346118"
+      ],
+      [
+        "Nawy – Ora Developers profile",
+        "https://www.nawy.com/en/developer/85-ora-developers"
+      ],
+      [
+        "Property Finder – مشروعات أورا وأسعار المطور (ديسمبر 2026)",
+        "https://www.propertyfinder.eg/en/new-projects/dev/ora-developers"
+      ],
+      [
+        "الموقع الرسمي لأورا",
+        "https://oradevelopers.com/properties"
+      ]
+    ],
+    "ar": {
+      "h1": "أورا للتطوير العقاري – مشروعات نجيب ساويرس: سولانا وزد وسيلفر ساندز",
+      "title": "أورا ORA Developers {year} – مشروعات نجيب ساويرس وأسعار المطور",
+      "desc": "كل حاجة عن أورا للتطوير العقاري بتاعة نجيب ساويرس: سولانا الشيخ زايد الجديدة، زد إيست وزد ويست، سيلفر ساندز الساحل، بيراميد هيلز أكتوبر، و{count} وحدة تبدأ من {min} جنيه.",
+      "short": "شركة التطوير العقاري اللي أسسها المهندس نجيب ساويرس سنة 2016، وصاحبة مشروعات زد وسولانا وسيلفر ساندز.",
+      "parent": "مملوكة للمهندس نجيب ساويرس",
+      "hq": "القاهرة",
+      "intro": "أورا (ORA Developers) شركة التطوير العقاري اللي أسسها المهندس نجيب ساويرس، ومشروعاتها في مصر موزعة بين غرب القاهرة وشرقها والساحل: [سولانا](/properties/solana-new-zayed/) في [الشيخ زايد](/properties/sheikh-zayed/)، و[سيلفر ساندز](/properties/silversands-north-coast/) في [الساحل الشمالي](/properties/north-coast/)، و[بيراميد هيلز](/properties/pyramid-hills-october/) في [6 أكتوبر](/properties/6th-of-october/). عندنا {count} وحدة من مشروعاتها تبدأ من {min} جنيه بأسعار المطور.",
+      "sections": [
+        {
+          "h": "مين أورا؟",
+          "p": [
+            "أورا اتأسست سنة 2016 على إيد المهندس نجيب ساويرس، وهو رئيس مجلس إدارتها ورئيسها التنفيذي، وشغلها بيجمع بين السكن والفنادق والمشروعات متعددة الاستخدامات.",
+            "برّه مصر الشركة عندها مشروعات زي مارينا آيا نابا في قبرص، وإيتين في باكستان، وسيلفر ساندز في جرينادا، وبين في الإمارات حسب موقعها الرسمي."
+          ]
+        },
+        {
+          "h": "مشروعات أورا في مصر",
+          "ul": [
+            "زد الشيخ زايد وزد ويست – أبراج ومنطقة متعددة الاستخدامات في الشيخ زايد.",
+            "زد إيست في التجمع الخامس – حسب Zawya على 332 فدان، وبدأ تسليم أول وحداته.",
+            "سولانا في الشيخ زايد الجديدة – كمبوند على حوالي 316 فدان حسب Property Finder.",
+            "سولانا إيست في التجمع الخامس.",
+            "سيلفر ساندز في سيدي حنيش بالساحل الشمالي.",
+            "بيراميد هيلز على طريق مصر إسكندرية الصحراوي في 6 أكتوبر."
+          ]
+        },
+        {
+          "h": "إزاي تختار مشروع أورا المناسب؟",
+          "ul": [
+            "لو عايز سكن عائلي هادي في غرب القاهرة: سولانا أو بيراميد هيلز.",
+            "لو عايز مصيف بفيو بحر في منطقة راقية: سيلفر ساندز.",
+            "لو شغلك في التجمع أو بتدوّر على إيجار: زد إيست وسولانا إيست."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "أورا للتطوير العقاري ملك مين؟",
+          "a": "أورا أسسها المهندس نجيب ساويرس سنة 2016، وهو رئيس مجلس إدارتها ورئيسها التنفيذي."
+        },
+        {
+          "q": "إيه أشهر مشروعات أورا في مصر؟",
+          "a": "زد الشيخ زايد، زد إيست، سولانا في الشيخ زايد الجديدة، سولانا إيست، سيلفر ساندز الساحل الشمالي، وبيراميد هيلز في أكتوبر."
+        },
+        {
+          "q": "مقدم مشروعات أورا كام؟",
+          "a": "بيختلف حسب المشروع والمرحلة؛ أسعار المطور المنشورة في ديسمبر 2026 كانت بمقدم من 5% لـ 10%، وبنأكد معاك الخطة الحالية قبل الحجز."
+        }
+      ],
+      "aliases": [
+        "أورا",
+        "اورا",
+        "أورا للتطوير العقاري",
+        "ORA",
+        "Ora Developers",
+        "شركة نجيب ساويرس العقارية",
+        "مشروعات نجيب ساويرس"
+      ]
+    },
+    "en": {
+      "h1": "ORA Developers – Naguib Sawiris Projects: Solana, ZED and Silversands",
+      "title": "ORA Developers {year} – Projects and Developer Prices",
+      "desc": "ORA Developers, the Naguib Sawiris real estate company behind Solana, ZED, Silversands North Coast and Pyramid Hills: {count} units from EGP {min} at developer prices.",
+      "short": "Real estate developer founded by Naguib Sawiris in 2016, known for ZED, Solana and Silversands.",
+      "parentEn": "Owned by Naguib Sawiris",
+      "hqEn": "Cairo",
+      "intro": "ORA Developers was founded by Naguib Sawiris and builds across West Cairo, East Cairo and the coast, including [Solana](/en/properties/solana-new-zayed/) in [Sheikh Zayed](/en/properties/sheikh-zayed/), [Silversands](/en/properties/silversands-north-coast/) on the [North Coast](/en/properties/north-coast/) and [Pyramid Hills](/en/properties/pyramid-hills-october/) in [6th of October](/en/properties/6th-of-october/). We list {count} of its units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About ORA",
+          "p": [
+            "Naguib Sawiris set up ORA in 2016 and serves as its chairman and CEO. The company works across homes, hotels and mixed-use schemes, with projects outside Egypt in Cyprus, Pakistan, Grenada and the UAE.",
+            "In Egypt its portfolio covers ZED in Sheikh Zayed, ZED East in New Cairo (332 feddans, with first handovers reported by Zawya), Solana in New Zayed, Solana East, Silversands in Sidi Heneish and Pyramid Hills on the Cairo–Alexandria Desert Road."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who owns ORA Developers?",
+          "a": "It was founded in 2016 by Naguib Sawiris, who chairs and runs the company."
+        }
+      ],
+      "aliases": [
+        "ORA",
+        "Ora Developers",
+        "أورا"
+      ]
+    }
   }
 }
