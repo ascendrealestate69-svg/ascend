@@ -8851,5 +8851,193 @@
         "ستودا"
       ]
     }
+  },
+  "masyaf-ras-el-hekma": {
+    "nameAr": "مصياف رأس الحكمة",
+    "nameEn": "Masyaf Ras Alhekma",
+    "developer": "m-squared",
+    "match": "masyaf|مصياف",
+    "sources": [
+      [
+        "Property Finder – Masyaf Ras Al Hekma (أسعار المطور، ديسمبر 2026)",
+        "https://www.propertyfinder.eg/en/new-projects/m-squared/el-masyaf"
+      ],
+      [
+        "Zawya Projects – Phase 2 construction at Masyaf",
+        "https://www.zawya.com/en/projects/egypts-m-squared-starts-phase-2-construction-at-masyaf-ras-alhekma-476613"
+      ],
+      [
+        "Nawy – El Masyaf Ras El Hekma",
+        "https://www.nawy.com/compound/232-el-masyaf/Villa"
+      ],
+      [
+        "الموقع الرسمي – Masyaf Ras Alhekma",
+        "https://msquaredev.com/project/masyaf-ras-alhekma/"
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات وتاون هاوس للبيع في مصياف رأس الحكمة – M Squared",
+      "title": "مصياف رأس الحكمة {year} – شاليهات وفيلات بالتقسيط",
+      "desc": "شاليهات ودوبلكس وتاون هاوس للبيع في مصياف رأس الحكمة من M Squared على خليج رأس الحكمة، {count} وحدة تبدأ من {min} جنيه بأسعار المطور.",
+      "short": "مشروع إم سكوير على خليج رأس الحكمة في الساحل الشمالي، بشاليهات وفيلات على البحر واللاجون.",
+      "where": "خليج رأس الحكمة – الكيلو 212 على الطريق الساحلي (حسب Nawy)",
+      "delivery": "المراحل الجديدة ديسمبر 2030 (حسب المطور على Property Finder)",
+      "intro": "مصياف رأس الحكمة مشروع [M Squared](/properties/developers/m-squared/) على خليج رأس الحكمة في [الساحل الشمالي](/properties/north-coast/). عندنا {count} وحدة ({kinds}) تبدأ من {min} جنيه بأسعار المطور.",
+      "sections": [
+        {
+          "h": "المشروع ومراحله",
+          "p": [
+            "المشروع بيقدّم شاليهات بفيو البحر أو اللاجون، ودوبلكس وتاون هاوس وتوين وفيلات، وفيه منطقة سيفرونت على البحر مباشرة حسب صفحة المشروع على موقع المطور.",
+            "حسب Zawya، مصياف فيه 1,546 وحدة، ونسبة الإنشاء وصلت حوالي 41% مع بداية المرحلة التانية."
+          ]
+        },
+        {
+          "h": "يناسب مين؟",
+          "ul": [
+            "اللي عايز مصيف في رأس الحكمة، أكتر منطقة عليها طلب في الساحل دلوقتي.",
+            "المستثمر اللي بيدوّر على وحدة يأجرها في الصيف بفيو بحر أو لاجون.",
+            "العائلة اللي عايزة فيلا أو تاون هاوس على البحر بدل الشاليه."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مصياف من تطوير مين؟",
+          "a": "من تطوير M Squared، الذراع العقاري لإنترو القابضة."
+        },
+        {
+          "q": "مصياف قريب من إيه؟",
+          "a": "على خليج رأس الحكمة، وجنبه مشروعات زي فوكا باي وهاسيندا ويست ولافيستا باي."
+        }
+      ],
+      "aliases": [
+        "مصياف",
+        "المصياف رأس الحكمة",
+        "Masyaf",
+        "El Masyaf",
+        "Al Masyaf"
+      ]
+    },
+    "en": {
+      "h1": "Chalets and Townhouses for Sale in Masyaf Ras Alhekma by M Squared",
+      "title": "Masyaf Ras Alhekma {year} – Chalets and Villas",
+      "desc": "Chalets, duplexes and townhouses for sale in Masyaf Ras Alhekma by M Squared on Ras El Hekma Bay: {count} units from EGP {min} at developer prices.",
+      "short": "M Squared's resort on Ras El Hekma Bay with sea- and lagoon-view chalets and villas.",
+      "where": "Ras El Hekma Bay, km 212 of the coastal road (per Nawy)",
+      "delivery": "New phases December 2030 (developer, via Property Finder)",
+      "intro": "Masyaf Ras Alhekma is the [M Squared](/en/properties/developers/m-squared/) resort on Ras El Hekma Bay, [North Coast](/en/properties/north-coast/). We list {count} units from EGP {min} at developer prices.",
+      "sections": [
+        {
+          "h": "About Masyaf",
+          "p": [
+            "The resort mixes sea- and lagoon-view chalets with duplexes, townhouses, twin houses and villas, including a seafront zone. Zawya reports 1,546 units in total and about 41% construction progress as phase two began."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who develops Masyaf?",
+          "a": "M Squared, the real estate arm of Intro Investments Holding."
+        }
+      ],
+      "aliases": [
+        "Masyaf",
+        "مصياف"
+      ]
+    }
+  },
+  "fouka-bay-tatweer": {
+    "nameAr": "فوكا باي",
+    "nameEn": "Fouka Bay",
+    "developer": "tatweer-misr",
+    "match": "fouka bay|فوكا باي",
+    "sources": [
+      [
+        "Property Finder – Fouka Bay (أسعار المطور، ديسمبر 2026)",
+        "https://www.propertyfinder.eg/en/new-projects/tatweer-misr/fouka-bay"
+      ],
+      [
+        "Nawy – Fouka Bay",
+        "https://nawy.com/compound/84-fouka-bay"
+      ],
+      [
+        "Invest-Gate – Tatweer Misr unveils details on Fouka Bay",
+        "https://invest-gate.me/?p=46435"
+      ],
+      [
+        "الموقع الرسمي – Fouka Bay",
+        "https://tatweermisr.com/fouka-bay"
+      ]
+    ],
+    "ar": {
+      "h1": "شاليهات للبيع في فوكا باي رأس الحكمة – تطوير مصر",
+      "title": "فوكا باي رأس الحكمة {year} – شاليهات تطوير مصر",
+      "desc": "شاليهات للبيع في فوكا باي من تطوير مصر على خليج رأس الحكمة، جزر ولاجونات على مساحة مليون متر، {count} وحدة تبدأ من {min} جنيه بأسعار المطور.",
+      "short": "منتجع تطوير مصر في رأس الحكمة، مقسّم لجزر حوالين اللاجونات على مليون متر مربع.",
+      "where": "خليج رأس الحكمة – الكيلو 211 من طريق الإسكندرية مطروح (حسب Nawy)",
+      "size": "حوالي مليون متر مربع (حسب Nawy)",
+      "delivery": "المراحل الجديدة ديسمبر 2030 (حسب المطور على Property Finder)",
+      "intro": "فوكا باي منتجع [تطوير مصر](/properties/developers/tatweer-misr/) على خليج رأس الحكمة في [الساحل الشمالي](/properties/north-coast/). عندنا {count} وحدة تبدأ من {min} جنيه بأسعار المطور.",
+      "sections": [
+        {
+          "h": "المشروع",
+          "p": [
+            "تطوير مصر أطلقت فوكا باي سنة 2015 حسب Invest-Gate، والمخطط اتعمل مع المعماريين الإيطاليين 5+1AA وGianluca Peluffo حسب Nawy، على شكل جزر بتطل على اللاجونات والبحر.",
+            "المشروع خد جايزة Mediterranean Resort & Hotel Real Estate سنة 2018 حسب صفحة تطوير مصر على Nawy."
+          ]
+        },
+        {
+          "h": "يناسب مين؟",
+          "ul": [
+            "اللي عايز مصيف بفيو لاجون أو بحر في رأس الحكمة.",
+            "المستثمر اللي بيدوّر على شاليه صغير يأجره في الموسم.",
+            "اللي يفضّل مطور له مشروع شغال ومسكون بالفعل."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "فوكا باي من تطوير مين؟",
+          "a": "من تطوير مصر، صاحبة إل مونت جلالة في السخنة وبلوم فيلدز في مستقبل سيتي."
+        },
+        {
+          "q": "فوكا باي فين بالظبط؟",
+          "a": "في خليج رأس الحكمة بين سيدي عبد الرحمن ورأس الحكمة، وجنبه مصياف."
+        }
+      ],
+      "aliases": [
+        "فوكا باي",
+        "فوكا",
+        "Fouka Bay",
+        "فوكا باي تطوير مصر"
+      ]
+    },
+    "en": {
+      "h1": "Chalets for Sale in Fouka Bay Ras El Hekma by Tatweer Misr",
+      "title": "Fouka Bay Ras El Hekma {year} – Tatweer Misr Chalets",
+      "desc": "Chalets for sale in Fouka Bay by Tatweer Misr on Ras El Hekma Bay, an island-and-lagoon resort on 1 million sqm: {count} units from EGP {min} at developer prices.",
+      "short": "Tatweer Misr's island-and-lagoon resort in Ras El Hekma on about 1 million sqm.",
+      "where": "Ras El Hekma Bay, km 211 Alexandria–Matrouh road (per Nawy)",
+      "delivery": "New phases December 2030 (developer, via Property Finder)",
+      "intro": "Fouka Bay is the [Tatweer Misr](/en/properties/developers/tatweer-misr/) resort on Ras El Hekma Bay, [North Coast](/en/properties/north-coast/). We list {count} units from EGP {min} at developer prices.",
+      "sections": [
+        {
+          "h": "About Fouka Bay",
+          "p": [
+            "Launched in 2015 (Invest-Gate) and master-planned with Italian architects 5+1AA and Gianluca Peluffo (Nawy), the resort is laid out as islands around lagoons and won a Mediterranean Resort & Hotel Real Estate award in 2018."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who develops Fouka Bay?",
+          "a": "Tatweer Misr, also behind IL Monte Galala and Bloomfields."
+        }
+      ],
+      "aliases": [
+        "Fouka Bay",
+        "فوكا باي"
+      ]
+    }
   }
 }

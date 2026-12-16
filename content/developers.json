@@ -3242,5 +3242,102 @@
         "سوديك"
       ]
     }
+  },
+  "m-squared": {
+    "nameAr": "M Squared (إم سكوير)",
+    "nameEn": "M Squared",
+    "website": "https://msquaredev.com/",
+    "sources": [
+      [
+        "Zawya – M squared launches Mist in New Cairo",
+        "https://www.zawya.com/en/press-release/companies-news/m-squared-launches-mist-a-nature-centric-mixed-use-community-in-new-cairo-rooted-in-sustainable-well-being-cw04nihy"
+      ],
+      [
+        "Zawya – M squared expands into West Cairo with 31WEST",
+        "https://zawya.com/press-release/companies-news/m-squared-expands-into-west-cairo-with-31west-a-landmark-resident-first-development-in-6th-of-october-bp7a9amd"
+      ],
+      [
+        "Zawya Projects – M squared starts Phase 2 at Masyaf Ras Alhekma",
+        "https://www.zawya.com/en/projects/egypts-m-squared-starts-phase-2-construction-at-masyaf-ras-alhekma-476613"
+      ],
+      [
+        "Daily News Egypt – Karim Malash named to Forbes Middle East real estate leaders list",
+        "https://www.dailynewsegypt.com/?p=848412"
+      ],
+      [
+        "الموقع الرسمي لـ M Squared",
+        "https://msquaredev.com/"
+      ]
+    ],
+    "ar": {
+      "h1": "M Squared للتطوير العقاري – مصياف رأس الحكمة ومشروعات إم سكوير",
+      "title": "إم سكوير M Squared {year} – مصياف رأس الحكمة وأسعار",
+      "desc": "نبذة عن M Squared للتطوير العقاري ومشروعاتها مصياف رأس الحكمة وMIST و31WEST، و{count} وحدة تبدأ من {min} جنيه بأسعار المطور.",
+      "short": "الذراع العقاري لإنترو القابضة، وأشهر مشروعاتها مصياف رأس الحكمة في الساحل الشمالي.",
+      "parent": "إنترو للاستثمارات القابضة",
+      "hq": "القاهرة",
+      "intro": "M Squared (إم سكوير) هي الذراع العقاري لمجموعة إنترو للاستثمارات القابضة، وأشهر مشروعاتها [مصياف رأس الحكمة](/properties/masyaf-ras-el-hekma/) في [الساحل الشمالي](/properties/north-coast/). عندنا {count} وحدة من مشروعاتها تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن إم سكوير",
+          "p": [
+            "إم سكوير شركة تطوير عقاري مصرية بتقدّم نفسها كذراع عقاري لمجموعة إنترو للاستثمارات القابضة، ورئيس مجلس إدارتها ورئيسها التنفيذي المهندس كريم ملش، اللي اختارته Forbes الشرق الأوسط ضمن قايمة أكثر قيادات العقار تأثيرًا في 2026.",
+            "المشروعات المعلنة للشركة بتغطي الساحل والقاهرة: مصياف رأس الحكمة على البحر، وMIST في القاهرة الجديدة، و31WEST في 6 أكتوبر."
+          ]
+        },
+        {
+          "h": "مصياف رأس الحكمة",
+          "p": [
+            "مصياف هو المشروع الساحلي الأكبر للشركة، وحسب Zawya المشروع فيه 1,546 وحدة، ووصلت نسبة الإنشاء فيه لحوالي 41% مع بداية تنفيذ المرحلة التانية."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "إم سكوير تبع مين؟",
+          "a": "إم سكوير هي الذراع العقاري لمجموعة إنترو للاستثمارات القابضة."
+        },
+        {
+          "q": "إيه أشهر مشروعات M Squared؟",
+          "a": "مصياف رأس الحكمة في الساحل الشمالي، وMIST في القاهرة الجديدة، و31WEST في 6 أكتوبر."
+        }
+      ],
+      "aliases": [
+        "إم سكوير",
+        "ام سكوير",
+        "M Squared",
+        "M2 Developments",
+        "مصياف"
+      ]
+    },
+    "en": {
+      "h1": "M Squared – Masyaf Ras Alhekma and M Squared Projects",
+      "title": "M Squared {year} – Masyaf Ras Alhekma Prices",
+      "desc": "Profile of M Squared, the developer of Masyaf Ras Alhekma, MIST and 31WEST, with {count} units from EGP {min} at developer prices.",
+      "short": "Real estate arm of Intro Investments Holding, best known for Masyaf Ras Alhekma on the North Coast.",
+      "parentEn": "Intro Investments Holding",
+      "hqEn": "Cairo",
+      "intro": "M Squared is the real estate arm of Intro Investments Holding and the developer behind [Masyaf Ras Alhekma](/en/properties/masyaf-ras-el-hekma/) on the [North Coast](/en/properties/north-coast/). We list {count} of its units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About M Squared",
+          "p": [
+            "The company is chaired and run by Karim Malash, who was named to Forbes Middle East's list of the region's most impactful real estate leaders in 2026. Its announced projects are Masyaf Ras Alhekma on the coast, MIST in New Cairo and 31WEST in 6th of October.",
+            "Zawya reports that Masyaf holds 1,546 units and had reached about 41% construction as work on its second phase began."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who owns M Squared?",
+          "a": "It is the real estate arm of Intro Investments Holding."
+        }
+      ],
+      "aliases": [
+        "M Squared",
+        "M2",
+        "إم سكوير"
+      ]
+    }
   }
 }
