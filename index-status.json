@@ -1145,6 +1145,12 @@
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-12"
  },
+ "https://ascendrealestates.com/en/properties/chalet-for-sale-north-coast-silversands-north-coast-173m-1797500000008.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
+ },
  "https://ascendrealestates.com/en/properties/chalet-for-sale-north-coast-solare-ras-el-hekma-114m-1797200000032.html": {
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -1372,6 +1378,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-11"
+ },
+ "https://ascendrealestates.com/en/properties/developers/ora-developers/": {
+  "verdict": "NEUTRAL",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/en/properties/developers/orascom-development/": {
   "verdict": "PASS",
@@ -1798,6 +1810,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-08",
   "checked": "2026-12-11"
+ },
+ "https://ascendrealestates.com/en/properties/marassi-hana-bay/": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/en/properties/marbay-ras-el-hekma/": {
   "verdict": "PASS",
@@ -2231,6 +2249,12 @@
   "lastCrawl": "2026-12-12",
   "checked": "2026-12-13"
  },
+ "https://ascendrealestates.com/en/properties/pyramid-hills-october/": {
+  "verdict": "NEUTRAL",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
+ },
  "https://ascendrealestates.com/en/properties/pyramids-city-capital/": {
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -2351,6 +2375,12 @@
   "lastCrawl": "2026-12-13",
   "checked": "2026-12-14"
  },
+ "https://ascendrealestates.com/en/properties/silversands-north-coast/": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
+ },
  "https://ascendrealestates.com/en/properties/sky-city-galala/": {
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -2362,6 +2392,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-12"
+ },
+ "https://ascendrealestates.com/en/properties/solana-new-zayed/": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/en/properties/solare-ras-el-hekma/": {
   "verdict": "PASS",
@@ -2566,6 +2602,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-10",
   "checked": "2026-12-11"
+ },
+ "https://ascendrealestates.com/en/properties/townhouse-for-sale-6th-of-october-pyramid-hills-october-287m-1797500000009.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/en/properties/townhouse-for-sale-6th-of-october-sun-capital-arabia-210m-1797200000005.html": {
   "verdict": "PASS",
@@ -2788,6 +2830,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-11"
+ },
+ "https://ascendrealestates.com/en/properties/townhouse-for-sale-sheikh-zayed-solana-new-zayed-210m-1797500000007.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/en/properties/townhouse-for-sale-sheikh-zayed-vye-sodic-196m-1797300000087.html": {
   "verdict": "PASS",
@@ -3088,6 +3136,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-08",
   "checked": "2026-12-11"
+ },
+ "https://ascendrealestates.com/en/properties/villa-for-sale-north-coast-marassi-hana-bay-265m-1797500000010.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/en/properties/villa-for-sale-north-coast-marbay-ras-el-hekma-420m-1797200000080.html": {
   "verdict": "PASS",
@@ -4739,6 +4793,12 @@
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-12"
  },
+ "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-silversands-north-coast-173m-1797500000008.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
+ },
  "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-solare-ras-el-hekma-114m-1797200000032.html": {
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -4978,6 +5038,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-11"
+ },
+ "https://ascendrealestates.com/properties/developers/ora-developers/": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/properties/developers/orascom-development/": {
   "verdict": "PASS",
@@ -5482,6 +5548,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-10",
   "checked": "2026-12-11"
+ },
+ "https://ascendrealestates.com/properties/marassi-hana-bay/": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/properties/marbay-ras-el-hekma/": {
   "verdict": "PASS",
@@ -6221,6 +6293,12 @@
   "lastCrawl": "2026-12-12",
   "checked": "2026-12-13"
  },
+ "https://ascendrealestates.com/properties/pyramid-hills-october/": {
+  "verdict": "NEUTRAL",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
+ },
  "https://ascendrealestates.com/properties/pyramids-city-capital/": {
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -6437,6 +6515,12 @@
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-12"
  },
+ "https://ascendrealestates.com/properties/silversands-north-coast/": {
+  "verdict": "NEUTRAL",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
+ },
  "https://ascendrealestates.com/properties/sky-city-galala/": {
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -6448,6 +6532,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-12",
   "checked": "2026-12-13"
+ },
+ "https://ascendrealestates.com/properties/solana-new-zayed/": {
+  "verdict": "NEUTRAL",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/properties/solare-ras-el-hekma/": {
   "verdict": "PASS",
@@ -6658,6 +6748,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-10",
   "checked": "2026-12-11"
+ },
+ "https://ascendrealestates.com/properties/townhouse-for-sale-6th-of-october-pyramid-hills-october-287m-1797500000009.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/properties/townhouse-for-sale-6th-of-october-sun-capital-arabia-210m-1797200000005.html": {
   "verdict": "PASS",
@@ -6898,6 +6994,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-11",
   "checked": "2026-12-11"
+ },
+ "https://ascendrealestates.com/properties/townhouse-for-sale-sheikh-zayed-solana-new-zayed-210m-1797500000007.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/properties/townhouse-for-sale-sheikh-zayed-vye-sodic-196m-1797300000087.html": {
   "verdict": "PASS",
@@ -7222,6 +7324,12 @@
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-06",
   "checked": "2026-12-11"
+ },
+ "https://ascendrealestates.com/properties/villa-for-sale-north-coast-marassi-hana-bay-265m-1797500000010.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "lastCrawl": "",
+  "checked": "2026-12-16"
  },
  "https://ascendrealestates.com/properties/villa-for-sale-north-coast-marbay-ras-el-hekma-420m-1797200000080.html": {
   "verdict": "PASS",
