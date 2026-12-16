@@ -1193,6 +1193,18 @@
   },
   "1797500000006": {
    "firstSeen": "2026-12-17"
+  },
+  "1797500000007": {
+   "firstSeen": "2026-12-17"
+  },
+  "1797500000008": {
+   "firstSeen": "2026-12-17"
+  },
+  "1797500000009": {
+   "firstSeen": "2026-12-17"
+  },
+  "1797500000010": {
+   "firstSeen": "2026-12-17"
   }
  },
  "pages": {
@@ -1597,11 +1609,11 @@
    "lastmod": "2026-12-12"
   },
   "https://ascendrealestates.com/": {
-   "hash": "6ec10df9125cd2dae28b89bec8f4ecab75e166db",
+   "hash": "582e6305b8d771e38b90d1e1fe211de4bba337c2",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/": {
-   "hash": "e18f844d94af8a7018f24e4c24acdcea44bea018",
+   "hash": "c64e3ece16cb9e180fdbe34242e9fc8c240b4cdc",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/new-cairo/": {
@@ -1613,11 +1625,11 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/6th-of-october/": {
-   "hash": "ed9c7c4b83850d47f97467f58ecfedc2562f3e17",
-   "lastmod": "2026-12-13"
+   "hash": "ece90055a57b7459c61afed6400ec0aac948445b",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/north-coast/": {
-   "hash": "644b28cfb31e7fa40fea1f66c25cb217b81f32e0",
+   "hash": "02026c6cde31f96bbe85ad0f6162c5fb43484c5b",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/madinaty/": {
@@ -1629,8 +1641,8 @@
    "lastmod": "2026-12-12"
   },
   "https://ascendrealestates.com/properties/sheikh-zayed/": {
-   "hash": "88fc8ed12f503e520d5f1812f27a9fd20362f485",
-   "lastmod": "2026-12-13"
+   "hash": "8c4c47d2dc472a15aba2894d2f4a84bb4bfdd54b",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/new-capital/": {
    "hash": "0b92d6eccd4b3d58c67a2ea67a2791fcc7537381",
@@ -1661,11 +1673,11 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/mountain-view-icity-october/": {
-   "hash": "a0cb383adb062c1e2322c0be36282b6b09a4ab36",
-   "lastmod": "2026-12-13"
+   "hash": "6c2f306a72f00f27c1223a633e4ba04aa498d17a",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/mountain-view-ras-el-hekma/": {
-   "hash": "cf5619e494e72791cde9b095199cf98d87744d44",
+   "hash": "59c4becdfbdc73337b425664467f819c01ee2974",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/el-patio-town/": {
@@ -1677,8 +1689,8 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/mivida-the-place/": {
-   "hash": "c3a8899e04affb4db50a6147aee13c5e260eada2",
-   "lastmod": "2026-12-13"
+   "hash": "aa4032e537e1e6a7d5b4528ba38b033149b4138d",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/the-one-mall-mokattam/": {
    "hash": "97b7635818d04fee0dd9652d5351ae6c28129377",
@@ -1701,16 +1713,16 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/badya-palm-hills/": {
-   "hash": "3eac57feaecbd6c8808bdc002201ea25448b7463",
-   "lastmod": "2026-12-13"
+   "hash": "ef295ea0f79b2a106157ffa64c0355421ac5012b",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/px-palm-hills/": {
-   "hash": "de92e69b13f40816bb3fbb4708df586e12534cd6",
-   "lastmod": "2026-12-13"
+   "hash": "2b6e9cfb8ed9db32541069e345043f4b3ec8d6e7",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/jirian-palm-hills/": {
-   "hash": "da5cae402e2f5b84c1b797a78321adf67e7db3ae",
-   "lastmod": "2026-12-13"
+   "hash": "2d28be059c44940931f8eaf53088c529b26ef95d",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/97-hills/": {
    "hash": "e6da69c97320d700573a76feeae180c09253b1f4",
@@ -1725,15 +1737,15 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/hacienda-ras-el-hekma/": {
-   "hash": "29617f8c4db5ca10563f53cd5b937e2e39829f08",
+   "hash": "348c4fbe08f5d23ce96b894e16cb22cfda3f69f4",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/hacienda-waters/": {
-   "hash": "f3f141a1f23a5532e2bcbfb8a5d034e957169fe9",
+   "hash": "645c1bd2351a9a06231b106de165c7c21b9e60b0",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/hacienda-blue/": {
-   "hash": "6df6c424ac1409282a8e1e73cd9df1e31ff132bb",
+   "hash": "deeb3febe3e5f527ff881ad0662fcc8898478d31",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/palm-hills-alexandria/": {
@@ -1745,27 +1757,27 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/mountain-view-4/": {
-   "hash": "d28c818fc7773151d4060fdb6df5c8b84bde7891",
-   "lastmod": "2026-12-13"
+   "hash": "fbcc7ee676b24f240d69000d9a1f5a04c0d32af7",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/chillout-park-mountain-view/": {
-   "hash": "2605596cac0338fbfeba41ed978cddc53b6f015c",
-   "lastmod": "2026-12-13"
+   "hash": "d5718ad586592b956b70b9507675a500f872b0d5",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/crysta-mountain-view/": {
-   "hash": "2cce89f0717360b67713a8a04612b04db29e5dd0",
+   "hash": "405fc6769f82de0c026936c41fc7a992851ac81f",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/hotel-indigo-mountain-view/": {
-   "hash": "0ac6a470a4b2e98cd77afbeaf1166604fc7ae9c4",
+   "hash": "1b89f60a45a8d2511ed243fedfce3c7c4fd80983",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/jirian-mountain-view/": {
-   "hash": "f99190859b26db4a8ac15948c7c8698869b34ae3",
-   "lastmod": "2026-12-13"
+   "hash": "67fec1c3f9cfeb2d54431b4d945ea234ab7dee36",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/wadi-yemm-modon-ras-el-hekma/": {
-   "hash": "73f5b54142150d42a4fd9efb9b4a9d88fac54857",
+   "hash": "685a99b8815cac0db6bb01931b164370fea5416b",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/new-cairo/apartments/": {
@@ -1821,8 +1833,8 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/6th-of-october/villas/": {
-   "hash": "e5bc8dc6b435f64dd2ab364144e94bbf9eb42680",
-   "lastmod": "2026-12-13"
+   "hash": "dc00ddf1dd4c320c2cf5509c0019b02427d88421",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/6th-of-october/finished/": {
    "hash": "93b02ac127f10e5fc5f239f1f3bd1c7d432d4fac",
@@ -1833,19 +1845,19 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/6th-of-october/installments/": {
-   "hash": "64b323000991bb48d22aac78e5d8f507dde95ad9",
-   "lastmod": "2026-12-13"
+   "hash": "7142e87b06b60eaa635e96b05729deb8046006d4",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/north-coast/apartments/": {
    "hash": "f2931b5a15e6263ac36e24f724cea3422dd2c60b",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/north-coast/villas/": {
-   "hash": "7a28bfc23b648baf698634109091010161798e93",
+   "hash": "c4668ecfd104a05ac7ba74449242d5caaa164f42",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/north-coast/chalets/": {
-   "hash": "52ad6330bf6e548b431f3cec8bc446126cc71953",
+   "hash": "fe879850d78db6a222bc1440fbec925030eb0698",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/north-coast/apartments/2-bedroom/": {
@@ -1861,7 +1873,7 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/north-coast/installments/": {
-   "hash": "ae550fcc7e812fecda522b0722a801ad2f58c5d4",
+   "hash": "ade0cf03bad09aa98501bfceb1b332ca23609b65",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/mokattam/apartments/": {
@@ -1889,8 +1901,8 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/sheikh-zayed/installments/": {
-   "hash": "150a0adc1babc14cf6ad78b1ca2426fc65c68242",
-   "lastmod": "2026-12-13"
+   "hash": "7c59c1d64b61537a3dcbab03e3533dffce8fed67",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/new-capital/installments/": {
    "hash": "575d0f0bd688f913f5110885a93abde2285cb33d",
@@ -1901,11 +1913,11 @@
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/villas/": {
-   "hash": "c6d29527027e3f19f2f9a9fc187ce1242149c2d8",
+   "hash": "76394bce0b620319d235c592d1da014485137313",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/chalets/": {
-   "hash": "cd991829c6f9e52546c734c37f910622e97658be",
+   "hash": "d0f491d9dd9f3cb1036b390cdb5dc1b3f05773a5",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/offices/": {
@@ -1921,7 +1933,7 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/installments/": {
-   "hash": "491457e4de923aebf17d23e719783caa4461f00c",
+   "hash": "bd911b70355414c1648930c0b8f85521b51f1f05",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/north-coast/ras-el-hekma/": {
@@ -1929,31 +1941,31 @@
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/mountain-view/": {
-   "hash": "2ddbc79675a1bebb3d465c369ae5164f1ebe5a7a",
+   "hash": "6b7ac069f09693e140b412a1150664589b94c8fa",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/palm-hills/": {
-   "hash": "aeacbf0801db674da38e3c52219f13585025e679",
+   "hash": "820ae8bbe9d91e450aa44fc5cee1ffa31144fd6c",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/hyde-park/": {
-   "hash": "b8a4eabcbee67e8c4f2e153d171e268c5a2a20f1",
+   "hash": "cd667cde575bb5ae61937f7f875a1c73cb35c87d",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/modon/": {
-   "hash": "70bc84bd161511775832b14809ebc803fa202db1",
+   "hash": "8dd4821483285eb8c928ca16789fc1557c91db53",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/": {
-   "hash": "3a2c0290f804a19e17bafe39e1d50516d94b78af",
+   "hash": "7cc662e3e79be3a84b9f20c5a1abcf0925d9cca7",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/about/": {
-   "hash": "1a77092f73ead3f28b71bba0797d5bc835081630",
+   "hash": "522d120bd72e55e584ee713594cade60af5812cb",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/guides/": {
-   "hash": "4e4993d0ccc095db96fa240311c3a64c78c9ba6b",
+   "hash": "57bf3c27926d6001383bb9b99e36763945f75583",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/guides/ras-el-hekma-investment-2026/": {
@@ -1969,7 +1981,7 @@
    "lastmod": "2026-12-14"
   },
   "https://ascendrealestates.com/en/properties/": {
-   "hash": "1b69cd1f1c04d45a4c771f8a7a67fb1ddcc60df2",
+   "hash": "a19bacc29530f32a4c03cfb25cc93108df4722cc",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/office-for-sale-new-cairo-cairo-business-park-55m-1792982871617.html": {
@@ -2225,12 +2237,12 @@
    "lastmod": "2026-12-14"
   },
   "https://ascendrealestates.com/en/properties/north-coast/": {
-   "hash": "637971fe16112925e8dc58ef1c5d8b86b970d70f",
+   "hash": "562fbeb3b3b6e5422c3a9efdfc6b8ad6c30ba499",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/sheikh-zayed/": {
-   "hash": "7d6247b1231531d76e77216f7692cc9ad6a42278",
-   "lastmod": "2026-12-14"
+   "hash": "6471e71b3968729d64a460ae9d3028cad46c1fb6",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/new-capital/": {
    "hash": "c48f2c5c9347c75ca7221637cc4a1df2699a3588",
@@ -2261,8 +2273,8 @@
    "lastmod": "2026-12-14"
   },
   "https://ascendrealestates.com/en/properties/mivida-the-place/": {
-   "hash": "333e6191052a9aa17650db53920de8b3754d8110",
-   "lastmod": "2026-12-14"
+   "hash": "dd9cc5b73629e0fc8bf64f2d8a8427a7ae72428b",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/hyde-park-new-cairo/": {
    "hash": "f33a1f179a0185108def5f4ca529b8962a0081d6",
@@ -2585,8 +2597,8 @@
    "lastmod": "2026-12-14"
   },
   "https://ascendrealestates.com/en/properties/6th-of-october/": {
-   "hash": "f9f0e44d6bcb69552773f9763feed2c26276c915",
-   "lastmod": "2026-12-14"
+   "hash": "a1ab7186f92e039efa2e6a0bf916893ed3e3d42f",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/aliva-mountain-view/": {
    "hash": "d3bb5bf395b68fd0c66f803ca3e4bfb891e43ba5",
@@ -2617,23 +2629,23 @@
    "lastmod": "2026-12-14"
   },
   "https://ascendrealestates.com/properties/developers/ghoneim-developments/": {
-   "hash": "eb5a75a927e4065cbf3c7f925d5e4115a2684f42",
+   "hash": "596a4ec1a676fe46ddfdf8f4e36c1fe179fc1b19",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/misr-italia/": {
-   "hash": "02ad2d88b7cd0739a7897a5d80fec863d976b8ae",
+   "hash": "e3c20be5b40fc18ea616d7959744b31545ce719e",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/la-vista/": {
-   "hash": "12681575f2121c689aa0ca1ebe724ea1f079ddb4",
+   "hash": "0269a6b2b66e8d15d31db76bb2d762233b3be28b",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/talaat-moustafa/": {
-   "hash": "3a8ae830703815ea1b6bc9621a58d3d04f1008c2",
+   "hash": "5b1674f5c9c6398ced7ee55eb37a375cd1c14eae",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/emaar-misr/": {
-   "hash": "ece693cd487b17cd8bcd575035b6f586783d5703",
+   "hash": "036b525273658d8835feaaa9e2c49f826fc8d698",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/madinaty/": {
@@ -2665,51 +2677,51 @@
    "lastmod": "2026-12-14"
   },
   "https://ascendrealestates.com/en/properties/developers/mountain-view/": {
-   "hash": "4983525db63a0a109d6671aa6259ea0b0bd7b8d9",
+   "hash": "044b49ae04f8d307c708773e3662f105d616f8e2",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/palm-hills/": {
-   "hash": "c24f9898a8a4a0653031f4da8b68af983ebfd424",
+   "hash": "15e73f252380d0d6f1c9e99ec3defcb98cf3b05a",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/ghoneim-developments/": {
-   "hash": "eb4b99319aa1319489525dbccc7d644c8302bc24",
+   "hash": "3a421d3bf786c9be03753bcf0ae2bde9a5ff21a4",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/modon/": {
-   "hash": "584ffd687a6a705d00a9a607fc3c5692626a852e",
+   "hash": "9473cdb293805d664c0140018819dbe6d007a7b5",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/hyde-park/": {
-   "hash": "6f4373eaf8609b637581eaf4db16ae7e002eaef5",
+   "hash": "4f8cc6bf251771386f4c70fec7ecde413ab40292",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/misr-italia/": {
-   "hash": "a8ba00e1ce721060f123aa383eed7c9497875697",
+   "hash": "202759f2d46d64c88a03ee03f39a68d572b2c069",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/la-vista/": {
-   "hash": "ebf908f591217ec79857b37110eee23b4330687c",
+   "hash": "aad13328d20bb7109dd4e125b5dc83d612e0ee20",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/talaat-moustafa/": {
-   "hash": "44d9667053ea453ab14db9ee4282775c21c8a154",
+   "hash": "993ed0beec43753464008c4e33eec5306b1e1501",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/emaar-misr/": {
-   "hash": "b2b23707e9eb293642804a424ffcf39639867a06",
+   "hash": "a78247cc393a9b07f4c8ed1e1f7f66e125874129",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/": {
-   "hash": "1aba063afbc0ccc98ca39f945030442c0d3f6aa1",
+   "hash": "93de3421d82b6e35476c216f8a54e86bdb3dd839",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/nations-of-sky/": {
-   "hash": "49bb2bdbe954ec23176a3ab8aac937a362174986",
+   "hash": "19d678db5d8f5991c83b23a4f633cd5f2f297ca2",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/nations-of-sky/": {
-   "hash": "cc7bebe1c62670c3f6191384582eb6c7fb72cc95",
+   "hash": "ecf94cbd491a3b5f6c5e48aa1488594490fe0ec2",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-new-cairo-address-east-dorra-140m-1797100000001.html": {
@@ -3061,20 +3073,20 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/ranches-dorra/": {
-   "hash": "f6dac22c928b0b2d64214709e4d40f3c1ca5483a",
-   "lastmod": "2026-12-13"
+   "hash": "e9e01f1b446f44c0d27d63b0547907648cd0cdc3",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/the-valleys-hassan-allam/": {
    "hash": "111462fd2f912f072e4b834c5bf8307b246d3268",
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/zoya-ghazala-bay/": {
-   "hash": "d620979d641bc1557f420c7e2a242fef32210bd9",
+   "hash": "4b75a2e460a0c642a9878a8711f1b2456a7fefa3",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/mindset-lmd/": {
-   "hash": "86c37d3802e111e20a1c6158618b11814316c492",
-   "lastmod": "2026-12-13"
+   "hash": "757c08fd51d1c11b9431cc94450e99aefaac7934",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/steight-lmd/": {
    "hash": "f635e5b63cbf449cf2ab86b996038fff245c0247",
@@ -3085,7 +3097,7 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/marseilia-beach-5/": {
-   "hash": "065b10649ae8a6d54f5bd9077458027bb4e3487d",
+   "hash": "137e5d752bf8b1722ef4a745c5e802c011052313",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/u-nurai-mercon/": {
@@ -3113,8 +3125,8 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/villagio-gray-modon/": {
-   "hash": "27742435edc723e107d635178b9fa89fb02b2d50",
-   "lastmod": "2026-12-13"
+   "hash": "9280b77eab44c8f23b15909cf00693a51baa470a",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/golf-town-modon/": {
    "hash": "9f93c98a797b81046c03f40992ed36a232e8701e",
@@ -3129,12 +3141,12 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/perla-nations-of-sky/": {
-   "hash": "f23b35dcc73b1daa4a62a32fe628f8e1afeb927f",
+   "hash": "6e34b4553ffc6114a0da8edb0318cb2b4bc116de",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/orb-nations-of-sky/": {
-   "hash": "f148495013477ce8f93883f030941504d014d9c8",
-   "lastmod": "2026-12-13"
+   "hash": "4c1c57e109961ea0a7071b030c79f68c1290c438",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/ivoire-east/": {
    "hash": "6f4987c65c4a65a08b73a0fafa693fdd53069be6",
@@ -3177,35 +3189,35 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/developers/modon-developments/": {
-   "hash": "b0991f5609e2fe6367ca0526db6cb6b7bdb6902b",
+   "hash": "3336ec373a34557f7299b0b75f86161a5e2577f8",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/madinet-masr/": {
-   "hash": "21d0f459827a1f55a01eab5e5eb6bc77075a7449",
+   "hash": "b4bd81b5bda1e237fd8a24784be69cd0c9cc06f7",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/lmd/": {
-   "hash": "7ad4b69fd6634349d9c11b5bf0cdcf22b24897a9",
+   "hash": "0f9960eda0eeaa9a77f54a4e2a7351302d623ce5",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/pre-group/": {
-   "hash": "1f1cf8374039e262550d792715aae323e64e2004",
+   "hash": "1e8ba9f9781d72894b6a1fba838df829ee2e9dd6",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/marseilia-group/": {
-   "hash": "eb07de0b5fe744161e341c60550e27c1c044e2f2",
+   "hash": "2229d4aa7e32b4500f57f63f09d9d15eafac6bb0",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/hassan-allam-properties/": {
-   "hash": "584d69f33dd818f44325ca344c4ed2470dc383e4",
+   "hash": "f82c1de9d1de43ad9a4523403a5227c98e3450f8",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/dorra-developments/": {
-   "hash": "542fee6415d2ce10460ebdf78ac194d900740de9",
+   "hash": "423cb574b679999ff04a8f9383c154c0a34bcdc3",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/mercon-developments/": {
-   "hash": "d7b8bd8df5b98ddfe8ee7f9397033dbab8bb0ef8",
+   "hash": "55ab3c3f8daddf3cbaa902355b22d1ef42fc6b9e",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/apartment-for-sale-new-cairo-address-east-dorra-140m-1797100000001.html": {
@@ -3629,35 +3641,35 @@
    "lastmod": "2026-12-14"
   },
   "https://ascendrealestates.com/en/properties/developers/modon-developments/": {
-   "hash": "871a1fddf7d642debca73129d6098444aa3052e4",
+   "hash": "f6c665f939e3f007b3e00439d2d16a58aca9db55",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/madinet-masr/": {
-   "hash": "af7aa28709e774a088d86006c77c68f9ffc40d36",
+   "hash": "02919af223e5e6114e5c3421b7ad96da4a95d39d",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/lmd/": {
-   "hash": "aaf216c85b0a7b0531268debe459de4666df11cc",
+   "hash": "ca3bf07d1382b2c63721dd05c24008d2f33f688f",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/pre-group/": {
-   "hash": "43134d6ad085d4b538f53a1c2509e728191bb345",
+   "hash": "0104a736887a7d88282b23251dd0234565c823ff",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/marseilia-group/": {
-   "hash": "276e79492ea93f7eb19896d0d959bcbe311522b0",
+   "hash": "63a04ffeaf95477c3506a6b7db1edadfb30244f6",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/hassan-allam-properties/": {
-   "hash": "c0859d318bd9b0939e7b94697308ce035a51e59c",
+   "hash": "5d326fe7424edfb0b616464267f900634a5d9ab2",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/dorra-developments/": {
-   "hash": "1b72ad1ee32f777593f3bf6f59d2ac60c3583c08",
+   "hash": "8f2d6ddef17f18ebbb574e45f30ab74b3e66e7f6",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/mercon-developments/": {
-   "hash": "00338cedcae4c0b779163a3e0e2599b1d48c5ad3",
+   "hash": "714f82da64e03c007d0055f2346a3460111caf4c",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-6th-of-october-sun-capital-arabia-117m-1797200000001.html": {
@@ -4021,12 +4033,12 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/sun-capital-arabia/": {
-   "hash": "86225e2d2fc59b515110217b411be0aee60a7cb6",
-   "lastmod": "2026-12-13"
+   "hash": "a4f1185d00e3ba3e9d6f0af3e0931dc6a5c2a0ca",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/elora-arabia/": {
-   "hash": "f807d882b4a45b040aa3115e7b5577c6649fc0a8",
-   "lastmod": "2026-12-13"
+   "hash": "87f1812b724fc5b81b5603be2b5f9bf0c9363edd",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/kor-new-capital/": {
    "hash": "b01e0788c9062765543c7df5bdaae48b1122e12a",
@@ -4049,7 +4061,7 @@
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/la-vista-ras-el-hekma/": {
-   "hash": "0b7852ea568bf0450d71af561ba228ae6759f12c",
+   "hash": "e1c361419bdfc4fe47176e61d78002321ad433a4",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/la-vista-6-sokhna/": {
@@ -4061,7 +4073,7 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/solare-ras-el-hekma/": {
-   "hash": "481ab6c122487f7595d12576a99209fc59e0dd09",
+   "hash": "55e8bf2bafcc8bc0e68a490c91abd960b794efdc",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/il-bosco-new-capital/": {
@@ -4113,8 +4125,8 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/nyoum-october/": {
-   "hash": "8952fe9096ed3316829c585e75fe39e7fdd2825d",
-   "lastmod": "2026-12-13"
+   "hash": "5c1f8b1fb3fc6f22a2ffe5d194f9e7c71aa20e2a",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/sia-lagoons/": {
    "hash": "d8cb5ae259098b42347730e5e2d33daf035d915b",
@@ -4125,20 +4137,20 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/marbay-ras-el-hekma/": {
-   "hash": "e62bb96a48cc708034093264e1b6d852927a7ae4",
+   "hash": "ca5a46d84130494e197dcc2ef476812c0e45dd1c",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/marville-new-zayed/": {
-   "hash": "6d912db521cf44d403145250c880465ccba6fc5f",
-   "lastmod": "2026-12-13"
+   "hash": "6ebde40ae0e59254258ee1d05c18c684f0ed531d",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/maresidence-rotana/": {
-   "hash": "dad8a48a6477a8e93c19ef8a3cc488566d951463",
-   "lastmod": "2026-12-13"
+   "hash": "88abf0022158038513e44add4ebaaf1de6b75a1b",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/sheikh-zayed/villas/": {
-   "hash": "cb65ac7b20251a06ad8837cbee36381e0e8a7737",
-   "lastmod": "2026-12-13"
+   "hash": "1aea719eb637afb55fef70752a7946451ac54c17",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/sheikh-zayed/apartments/1-bedroom/": {
    "hash": "bbf2cae1b1a53950cd20fc5a0e8ef5d400693d63",
@@ -4189,31 +4201,31 @@
    "lastmod": "2026-12-12"
   },
   "https://ascendrealestates.com/properties/developers/arabia-holding/": {
-   "hash": "bcb9d0de11825dd2453e8b0130472cd0bf49d44f",
+   "hash": "3cea471e9202ec0379686dc7396b3c36010586eb",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/al-marasem/": {
-   "hash": "d02e028ab026995b9a3fb2dae8b5a6316845559f",
+   "hash": "cf8c337878aa181752bd3493cbc3ef6d1e67f30f",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/rock-developments/": {
-   "hash": "357681b989ba050477bdb4021cf63fed487a6ae3",
+   "hash": "81145844b6e8536bdaa8ce748135864498207c2c",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/arab-developers-holding/": {
-   "hash": "9312909235a15d7eb5f9664f0d5daf87c77c60f5",
+   "hash": "afcbd579114a9acbc8e1050af1c507c5afd13413",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/stm/": {
-   "hash": "6d016ef8e093ae085cbe153a28e02241f62545cd",
+   "hash": "7eb9438184e39c46f8bbfe132b7a59d815301cb6",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/hdp/": {
-   "hash": "d1c8c9fe22fabd73deb6a4d71055a9b31aa10a6e",
+   "hash": "fa0e9b443e1ae2c0d4a461f84b383cd55ee0afaa",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/tatweer-misr/": {
-   "hash": "d639a57cae368236ca3f67013694ec9f4a04dd22",
+   "hash": "8a5ddb7e65afa88bb8c5e8701e948ccdbbb0948c",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/apartment-for-sale-6th-of-october-sun-capital-arabia-117m-1797200000001.html": {
@@ -4645,31 +4657,31 @@
    "lastmod": "2026-12-14"
   },
   "https://ascendrealestates.com/en/properties/developers/arabia-holding/": {
-   "hash": "58f902aa232e30770ff536221544c9058badd054",
+   "hash": "6246ba6c9093c7dd318d6539cae33376a98be85a",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/al-marasem/": {
-   "hash": "83080afecf0a4ab5d9e5f9b7f86dd22e805e4260",
+   "hash": "1e57b61a631a420a48b4e26527ce78cd651ba3a3",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/rock-developments/": {
-   "hash": "0f81c824471b8a4b45fbc394e7075769dbe32307",
+   "hash": "0f7148cfe4d028108aa612b4c69bcb2750d9a175",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/arab-developers-holding/": {
-   "hash": "0f7577b37c1b2d036c1abf2f15c84a0c6780a0f1",
+   "hash": "6fef2ff5e8f52004b098d2f59332372e254b8f80",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/stm/": {
-   "hash": "ac432fdc83a176b93946817c5734b096fa98915c",
+   "hash": "31484aa34640fd6fab7d20ada5c3479b753cd7dc",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/hdp/": {
-   "hash": "65b09c3b9f6bd152e1616eb3d4fd16f8ba47dfe0",
+   "hash": "f11c86afb1bb248d044e9488130397e23212e329",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/tatweer-misr/": {
-   "hash": "e3bb7cdfc07e992be0f6ba0143f4e4405361a974",
+   "hash": "e95b601cd6c4d6a0efc994809576f39ff5bbef67",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-new-capital-park-sight-il-cazar-102m-1797300000001.html": {
@@ -5037,27 +5049,27 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/masaya-egygab/": {
-   "hash": "c03884dda6ce63b6a626a470b9d3e8559fb7b11c",
+   "hash": "49b62e701f12946a709bcd8b692e5a6b466057d5",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/o-west-orascom/": {
-   "hash": "103395aabc56206af5cfe44d070c7d61c8ab1ab6",
-   "lastmod": "2026-12-13"
+   "hash": "b35e9d98f745eb5e6f8024bd35dfdd8f08344fc3",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/90-avenue-tbk/": {
    "hash": "2b4b87e57c89507547e3297f4c6916320907e17a",
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/key-of-greens-tbk/": {
-   "hash": "76f4da153af29fffd3e7b965a956128be1e0acf0",
-   "lastmod": "2026-12-13"
+   "hash": "009a5943d8228f71191c6cc443fe4fcbddabfba7",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/porto-grande-amer/": {
-   "hash": "89a60eacd2e3ba73264564b926f9d2528c573841",
+   "hash": "886a231145a446d95568ab8e78097066c964dd81",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/porto-golf-marina/": {
-   "hash": "854bac508884560f516df704b94cb4e6f17d3322",
+   "hash": "b4e575feffff2f5118c3378dd7ab6d8be6a2c09b",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/porto-sokhna-amer/": {
@@ -5065,7 +5077,7 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/azha-ras-el-hekma/": {
-   "hash": "3b7a084caac01146d56f8b7e305dc6689266f4b7",
+   "hash": "1bf6140870d9777df7df34265f59fcf586b1865e",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/district-5-marakez/": {
@@ -5077,7 +5089,7 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/ramla-marakez/": {
-   "hash": "5b0c609a1b3172b201488a511fab0ec876c5a23c",
+   "hash": "ec5caca5fe2c83edce61400c3607fed5b6afacdf",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/sky-city-galala/": {
@@ -5097,8 +5109,8 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/pyramids-city-october/": {
-   "hash": "aa4a494676cad031fd10644e22171933af34b7e3",
-   "lastmod": "2026-12-13"
+   "hash": "331da52d18b5e41c839d97b3392ab8ed47d030d7",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/eastvale-sodic/": {
    "hash": "c2f743d1e9a3e4e45e5b227e90f13d282d9cbd2c",
@@ -5113,16 +5125,16 @@
    "lastmod": "2026-12-13"
   },
   "https://ascendrealestates.com/properties/the-estates-sodic/": {
-   "hash": "50f04cab42400bffc41b1bad8a3fcfd8f603f1ef",
-   "lastmod": "2026-12-13"
+   "hash": "7c6640e7ea08302b60bd5aeb3bc0ac748e83f732",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/polygon-sodic-west/": {
-   "hash": "5599457944ceb28ee5cdd31b9f7f25dba4161d40",
-   "lastmod": "2026-12-13"
+   "hash": "d4cad307ce22657db165ec71c84d4ff254c74589",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/vye-sodic/": {
-   "hash": "319a9a1fc996f17cb9afe866016cebf65e5755d0",
-   "lastmod": "2026-12-13"
+   "hash": "8adcbac9e24ad21fa1203df11cd224224ca08743",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/mostakbal-city/apartments/3-bedroom/": {
    "hash": "d54dc2041bb73427f3b7ecff60b3a3a5b0ad48d2",
@@ -5161,39 +5173,39 @@
    "lastmod": "2026-12-12"
   },
   "https://ascendrealestates.com/properties/developers/sodic/": {
-   "hash": "0d3e514ed4c8bb4c4223eaea1cced5a2dc51d2e0",
+   "hash": "f73482f3d1e1d1b24f1e6f401b1205844f7e114e",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/orascom-development/": {
-   "hash": "3468896cfd78a17e3612a900cb2031af2abdae5a",
+   "hash": "6eae3855ba489098481a2e837351f5d4a3f8ff5e",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/marakez/": {
-   "hash": "fc8a1953cee1d6bd2fa3e8f907c022b15fb67f6b",
+   "hash": "c49932a8f12a312ff9d7e77f37100eccd6f4a076",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/pyramids-developments/": {
-   "hash": "8e4fefbfd991f6bcf3b22d761d5a02421a08f12d",
+   "hash": "dbd88e9ea185fd49b365c3e814e7606aeb84ac16",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/tbk-developments/": {
-   "hash": "34e67c25e3cf7e7a9d67b5564e4c4709ce867060",
+   "hash": "02b8623c0face3dd13c22b5dab2dc4e94f970562",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/il-cazar/": {
-   "hash": "c393b4ea74cf785ed5569e8639f6ad585a92ee26",
+   "hash": "0cbadead2340c7ea3c6afc8b131c34d4c835bd14",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/egygab/": {
-   "hash": "cadae4158e038fd551769043ef35ce8556a9233c",
+   "hash": "a47a3853f39334f88bf9c20012e8b2bf4ea5c2bd",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/amer-group/": {
-   "hash": "58ca101c5f6f3f071e21f46e4ea300eabc567c3c",
+   "hash": "9245c1f90c22ed27d275b97941f0e403ba2bc1c3",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/madaar/": {
-   "hash": "9569c6545849bb4fe991a7aff4efd3408f945ab6",
+   "hash": "9294935adac503a2a3ab22414aad6dea7da9174d",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/apartment-for-sale-new-capital-park-sight-il-cazar-102m-1797300000001.html": {
@@ -5593,39 +5605,39 @@
    "lastmod": "2026-12-14"
   },
   "https://ascendrealestates.com/en/properties/developers/sodic/": {
-   "hash": "4115642250a4deddbaa6e8bff646b406ec6d438e",
+   "hash": "c96b64e80c2de93779acac35a0215f818bbc273a",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/orascom-development/": {
-   "hash": "a8b7550ab24914b42f349d12c299ad89e87f1b22",
+   "hash": "a845da3c6a4a5fd25dff745776b2ca3145920048",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/marakez/": {
-   "hash": "f115d52eb6d338c6ce8d6c0e5600b317d27a9750",
+   "hash": "aea462bb685db81d7fdb3112a2ad765e15ab04c7",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/pyramids-developments/": {
-   "hash": "0bc0bca9e877a2acffdaa6cf8fee754b8c72d885",
+   "hash": "ce4d10b6bfc4abc206845272efc0d53f4acbbfdb",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/tbk-developments/": {
-   "hash": "a7f75b140e10483de15ee3cda82049ab3598a0de",
+   "hash": "5d198ebd38004b595515e278472745f5745fa61b",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/il-cazar/": {
-   "hash": "ced2ccd24922d3a1aedd19584367472c46b01c80",
+   "hash": "4a7f8df440c5324e60d7091a13508dad9621756f",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/egygab/": {
-   "hash": "d896b0b900b87a4e44805fdc553bb3437e0cbc5d",
+   "hash": "2417a7c455987cde5227ad494404fd43744cdaf7",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/amer-group/": {
-   "hash": "7f821ede6b68a65bc3d54d98dd764bb114831977",
+   "hash": "46bb35a506defeafc870d99badc222b5f880a5f3",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/madaar/": {
-   "hash": "ec0a167e6d41e9c8be074051ebe6181f66f318ba",
+   "hash": "5e3abae0ad5d56b568a9ad3eacd35db910eb3fd5",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/apartment-for-sale-new-cairo-the-median-egygab-120m-1797400000001.html": {
@@ -5993,12 +6005,12 @@
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/villas/down-payment-under-1m/": {
-   "hash": "c203aee0e16509318d1bb880393a005b25a92ae2",
-   "lastmod": "2026-12-13"
+   "hash": "44c0074cfbdd6777f68581e222085b22aa1913dd",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/villas/down-payment-under-2m/": {
-   "hash": "4e69bec4f8bd7e76ff1d0159b3fc1fe57f4b40f5",
-   "lastmod": "2026-12-13"
+   "hash": "1d3debe2c3a06e95ee5c4264694e5317c0159658",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/guides/best-compounds-new-cairo/": {
    "hash": "1d496c263af700a4d1df994f37f608223d70a35e",
@@ -6009,16 +6021,16 @@
    "lastmod": "2026-12-14"
   },
   "https://ascendrealestates.com/guides/best-compounds-6th-of-october/": {
-   "hash": "4726bca3e99ae3ed94deba17998986e8074350d9",
-   "lastmod": "2026-12-14"
+   "hash": "5a7662c7f4b0f46b58e20c949fad8c0365929a0f",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/guides/best-compounds-north-coast/": {
-   "hash": "757b37fc3099f09fff454dfa43d28edfa9daf6b1",
+   "hash": "6875892778c01ff602cb1804b6a3010da57d08a6",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/guides/best-compounds-sheikh-zayed/": {
-   "hash": "b271f5bcee59be4fc0918f44d8b34d0fb08aa2b8",
-   "lastmod": "2026-12-14"
+   "hash": "3fc7eb3bea20f208df117f46c80a1aac5d1afd49",
+   "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/guides/best-compounds-new-capital/": {
    "hash": "068610c555a1f97008cd21816e0bf5f847483db4",
@@ -6033,7 +6045,7 @@
    "lastmod": "2026-12-14"
   },
   "https://ascendrealestates.com/guides/real-estate-investment-egypt/": {
-   "hash": "95cde5bc1a5a456cec2eb99910edb1dddab049e7",
+   "hash": "2c8affa902a860a0678be49fde9f9e6b565de69f",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/guides/sarai-vs-taj-city/": {
@@ -6041,7 +6053,7 @@
    "lastmod": "2026-12-14"
   },
   "https://ascendrealestates.com/en/guides/real-estate-investment-egypt/": {
-   "hash": "4a5f307ad2761cc07c2628fd2ebae56254cf81dc",
+   "hash": "ef294cbe5a21b362dfdb063fab1366780a409648",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/guides/buying-property-in-egypt/": {
@@ -6077,15 +6089,15 @@
    "lastmod": "2026-12-17"
   },
   "https://ascendrealestates.com/properties/masyaf-ras-el-hekma/": {
-   "hash": "665a5f2eef86dc4e10262c412a43d2b22233f9dc",
+   "hash": "b700839b713c5427e43ab513712003e6bc3850d6",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/fouka-bay-tatweer/": {
-   "hash": "f003c83fbb3f2174244a1e99c805f02bfb8bda12",
+   "hash": "586284f37a29bcbbdd89f335ef6981c68690a459",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/properties/developers/m-squared/": {
-   "hash": "b4fad9f1256e674d5327275064e631f80d8dde57",
+   "hash": "4bb69185d1fe05a663468df31c57b1d3fc65bf0b",
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/chalet-for-sale-north-coast-masyaf-ras-el-hekma-110m-1797500000001.html": {
@@ -6117,7 +6129,79 @@
    "lastmod": "2026-12-16"
   },
   "https://ascendrealestates.com/en/properties/developers/m-squared/": {
-   "hash": "2bcea639bdc327a55d37e65ecc58292d2aca3dcb",
+   "hash": "4cfec8aaf8660ce2b6240b8cca0376e77693edaf",
+   "lastmod": "2026-12-16"
+  },
+  "https://ascendrealestates.com/properties/townhouse-for-sale-sheikh-zayed-solana-new-zayed-210m-1797500000007.html": {
+   "hash": "caea4a5e39732fdd35785ea2518700a1f4535844",
+   "lastmod": "2026-12-17"
+  },
+  "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-silversands-north-coast-173m-1797500000008.html": {
+   "hash": "8a240ea342a5659ac3bf3cbe811043b2cf4805c3",
+   "lastmod": "2026-12-17"
+  },
+  "https://ascendrealestates.com/properties/townhouse-for-sale-6th-of-october-pyramid-hills-october-287m-1797500000009.html": {
+   "hash": "08b4f90418fa8723297450a3a20f2a1ba55a9209",
+   "lastmod": "2026-12-17"
+  },
+  "https://ascendrealestates.com/properties/villa-for-sale-north-coast-marassi-hana-bay-265m-1797500000010.html": {
+   "hash": "10f8c6b8d26b3be07e7dc8f2af09fd7818552ceb",
+   "lastmod": "2026-12-17"
+  },
+  "https://ascendrealestates.com/properties/solana-new-zayed/": {
+   "hash": "825d9fc5a39ae0b6b623ffd1277193568164933c",
+   "lastmod": "2026-12-16"
+  },
+  "https://ascendrealestates.com/properties/silversands-north-coast/": {
+   "hash": "c0f23da4a89e002fe13e7f8589c7ccc999afdbe3",
+   "lastmod": "2026-12-16"
+  },
+  "https://ascendrealestates.com/properties/pyramid-hills-october/": {
+   "hash": "20f0cda5bd439c9937a68f960a1d50dafebee620",
+   "lastmod": "2026-12-16"
+  },
+  "https://ascendrealestates.com/properties/marassi-hana-bay/": {
+   "hash": "dab357b6bf994d5c8c689d9271199c46a6a644be",
+   "lastmod": "2026-12-16"
+  },
+  "https://ascendrealestates.com/properties/developers/ora-developers/": {
+   "hash": "3f83cbe9114122450adf0bd91bde467b0e4aca6c",
+   "lastmod": "2026-12-16"
+  },
+  "https://ascendrealestates.com/en/properties/townhouse-for-sale-sheikh-zayed-solana-new-zayed-210m-1797500000007.html": {
+   "hash": "f901e36a78f0162e09f89b2de040f21351efa392",
+   "lastmod": "2026-12-16"
+  },
+  "https://ascendrealestates.com/en/properties/chalet-for-sale-north-coast-silversands-north-coast-173m-1797500000008.html": {
+   "hash": "b49aa48567700f5cc6f157766745276d58bb086a",
+   "lastmod": "2026-12-16"
+  },
+  "https://ascendrealestates.com/en/properties/townhouse-for-sale-6th-of-october-pyramid-hills-october-287m-1797500000009.html": {
+   "hash": "8a0a5f3596ff6f2d940a647d249de8f1b611334c",
+   "lastmod": "2026-12-16"
+  },
+  "https://ascendrealestates.com/en/properties/villa-for-sale-north-coast-marassi-hana-bay-265m-1797500000010.html": {
+   "hash": "1bc7feb1b5372b82cb04aead110d0961c67a736e",
+   "lastmod": "2026-12-16"
+  },
+  "https://ascendrealestates.com/en/properties/solana-new-zayed/": {
+   "hash": "bb716d351204d51fb09d0a3e8be564df84c7c816",
+   "lastmod": "2026-12-16"
+  },
+  "https://ascendrealestates.com/en/properties/silversands-north-coast/": {
+   "hash": "05ef59b98fe3c37bf4acc76ec1e01344753aee30",
+   "lastmod": "2026-12-16"
+  },
+  "https://ascendrealestates.com/en/properties/pyramid-hills-october/": {
+   "hash": "6c58e91e4401309cd066028077aab6b067618faa",
+   "lastmod": "2026-12-16"
+  },
+  "https://ascendrealestates.com/en/properties/marassi-hana-bay/": {
+   "hash": "54c4cb8e55e30bf8d6a20cab4ce057bf28902bab",
+   "lastmod": "2026-12-16"
+  },
+  "https://ascendrealestates.com/en/properties/developers/ora-developers/": {
+   "hash": "4eba251c342715ffce27dbaa7c65aaa00ac9ce08",
    "lastmod": "2026-12-16"
   }
  },
