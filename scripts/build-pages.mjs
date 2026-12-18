@@ -383,17 +383,56 @@ const oldSlugOf = (p) => {
 };
 const urlOf = (p) => `${SITE}/${OUT_DIR}/${slugOf(p)}.html`;
 
+// ---------- search-result titles ----------
+// The search phrase comes first and a slogan closes the title instead of the brand (Google shows the site name separately).
+// Mokattam pages have their own slogan. Listing, guide and developer pages carry no slogan.
+const SLOGANS = { ar: { mokattam: 'اسكن في العالي', other: 'العقار الصاعد' }, en: { mokattam: 'Move Up', other: 'On the Rise' } };
+const TITLE_MAX = 65;
+const noBrand = (t) => String(t).replace(/ \| Ascend$/, '');
+// Rounded up, so a title never shows less than the real starting price.
+const millions = (n) => String(Math.ceil(n / 1e4 - 1e-6) / 100);
+const hasPlace = (t, place) => place.split(' ').some((w) => w.length > 3 && !/^(الجديدة|الإدارية|مدينة|City|North|East|West)$/.test(w) && t.includes(w));
+// h1 = the page's search phrase; old = the editorial title, kept as the source of hooks (down payment, ready to move).
+const hubTitle = ({ h1, old, dir, lang = 'ar', place = '', from = 0 }) => {
+  old = noBrand(old);
+  if (dir.startsWith('developers')) return old;
+  const en = lang === 'en';
+  const slogan = SLOGANS[lang][/mokattam|المقطم/i.test(`${dir} ${h1} ${old} ${place}`) ? 'mokattam' : 'other'];
+  const inst = /(^|\/)installments$/.test(dir); // the payment plan is the search phrase here, so it stays in the title
+  let main = (inst ? h1.replace(/ بالتقسيط/, '').replace(/ للبيع(?= في |$)/, ' للبيع بالتقسيط') : h1).split(/ [–—] /)[0].replace(/ \([^)]*\)/g, '').replace(/ 20\d\d$/, '').replace(/, Egypt$/, '').trim();
+  if (en) main = main.replace(/ and /g, ' & ');
+  if (/التجمع السادس/.test(h1 + old)) place = 'التجمع السادس';
+  const bare = en ? main : main.replace(/ بالتقسيط$/, '');
+  const short = (en ? bare.replace(/ by [^,]+/, '') : bare).replace('في كمبوند ', 'في ');
+  const put = (t) => place && !hasPlace(t, place) ? `${t}${en ? ', ' : /\d$/.test(t) && /^\d/.test(place) ? ' – ' : ' '}${place}` : t;
+  const down = old.match(en ? /(\d[\d.]*%) Down/ : /مقدم (\d[\d.]*%)/);
+  const hook = from >= 1e6 && !inst ? (en ? ` from EGP ${millions(from)}M` : ` من ${millions(from)} مليون`)
+    : down ? (en ? `, ${down[1]} Down` : ` بمقدم ${down[1]}`)
+    : en && /Ready to Move/.test(old) && !/Ready/.test(main) ? ', Ready to Move'
+    : !en && /استلام فوري/.test(old) && !/استلام فوري/.test(main) ? ' استلام فوري'
+    : en ? (place || !/^(Apartments|Villas|Chalets)/.test(main) ? '' : ' with Installments') : / بالتقسيط$/.test(main) ? ' بالتقسيط' : '';
+  const tries = [put(bare) + hook, put(short) + hook, bare + hook, short + hook, ...(inst ? [] : [...(en && !from ? [`${put(bare)} ${YEAR}`] : []), put(bare), put(short), bare, short, short.replace(/( in [^,]+),.*$/, '$1')])].map((t) => `${t} | ${slogan}`);
+  // A long project name may push only the slogan past the visible width, never the search phrase.
+  return tries.find((t) => t.length <= TITLE_MAX) || tries.find((t) => t.length <= TITLE_MAX + 8) || short + (inst ? hook : '');
+};
+const unitTitle = (p) => {
+  const a = areaOf(p).ar, c = compoundOf(p)?.ar, t = seoTitleOf(p);
+  const out = (c ? t.replace(`في ${a} – ${c}`, `في ${c}${hasPlace(c, a) || c.includes(' – ') ? '' : ' ' + a}`) : t).replace(/(\d) متر(?= )/, '$1م');
+  const full = c && !c.includes(' – ') && !out.includes(a) && !hasPlace(out, a) ? out.replace(`في ${c}`, `في ${c} ${a}`) : out;
+  return full.length <= TITLE_MAX ? full : out;
+};
+
 // ---------- layout ----------
 const head = (title, desc, canonical, image, extra = '') => `<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>${esc(title)}</title>
+<title>${esc(noBrand(title))}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${canonical}">
 <meta property="og:type" content="website">
-<meta property="og:title" content="${esc(title)}">
+<meta property="og:title" content="${esc(noBrand(title))}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${canonical}">
 ${image ? `<meta property="og:image" content="${esc(image)}">` : ''}
@@ -659,7 +698,7 @@ for (const p of props) {
   const images = (Array.isArray(p.images) && p.images.length ? p.images : [p.img]).filter(Boolean).map(img);
   const seo = seoTitleOf(p);
   const a = areaOf(p), c = compoundOf(p);
-  const title = `${seo} | ${BRAND}`;
+  const title = unitTitle(p);
   const fin = finishingOf(p), dlv = deliveryOf(p), dn = downOf(p), yrs = yearsOf(p), sd = srcDateOf(p), src = srcLineOf(p), d0 = devOf(p);
   const facts = [Number(p.beds) > 0 && !NO_ROOMS.includes(kindOf(p).en) ? bedsTxt(p.beds) : '', fin, dlv, dn ? `مقدم ${dn}` : '', yrs ? `تقسيط ${yrsTxt(yrs)}` : ''].filter(Boolean);
   const desc = cut(`${seo}${facts.length ? ' – ' + facts.join('، ') : ''}. يبدأ من ${money(p.price)} جنيه${sd ? ` (حسب قائمة ${dayAr(sd)})` : ''}. ${p.description || ''}`, 158);
@@ -842,7 +881,8 @@ const AREA_GEO = {
 const geoLd = (pt) => pt ? { '@type': 'GeoCoordinates', latitude: pt[0], longitude: pt[1] } : undefined;
 
 // ---------- hub pages ----------
-const hub = ({ dir, h1, title, desc, intro, list, trail, links, extra = '', faq = [], noindex = false, en = '', top = '', gridTitle = '', bottom = '', ldExtra = [], note = '' }) => {
+const hub = ({ dir, h1, title, desc, intro, list, trail, links, extra = '', faq = [], noindex = false, en = '', top = '', gridTitle = '', bottom = '', ldExtra = [], note = '', place = '', from = 0 }) => {
+  title = hubTitle({ h1, old: title, dir, place, from });
   fs.mkdirSync(path.join(OUT_DIR, dir), { recursive: true });
   const canonical = `${SITE}/${OUT_DIR}/${dir}/`;
   const itemList = { '@context': 'https://schema.org', '@type': 'ItemList', name: gridTitle || h1, numberOfItems: list.length, itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: urlOf(p), name: seoTitleOf(p) })) };
@@ -1035,7 +1075,7 @@ for (const c of compounds.values()) {
     extra: (['sarai-mnhd', 'taj-city-mnhd'].includes(c.en) ? `<p class="mt-8"><a class="g hover:underline font-bold" href="/guides/sarai-vs-taj-city/">سراي ولا تاج سيتي؟ شوف المقارنة الكاملة بالأسعار والموقع ←</a></p>` : '') + cc.extra + compoundExtra(c) + (K ? sourcesHtml(K.sources) : ''), faq: mergeFaq(faqOf(A, ctx), cc.faq, compoundFaq(c)),
     top, bottom: bottom + relHtmlAr(relAr({ c, a: c.area, d, self: `/${OUT_DIR}/${c.en}/` })), note: PRICE_NOTE_AR, noindex: !arIndex, gridTitle: A ? `الوحدات المتاحة للبيع في ${c.ar} (${c.list.length})` : '',
     links: filters.filter((f) => f.compound && f.compound.en === c.en).map((f) => chip(`/${OUT_DIR}/${f.dir}/`, `${f.kw} (${f.list.length})`)).join(''),
-    dir: c.en,
+    dir: c.en, place: c.area.ar,
     h1: A?.h1 ? fill(A.h1, ctx) : `${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`,
     en: enI.index && arIndex ? enEntityUrl('compounds', c) : '',
     title: (A?.title ? cut(fill(A.title, ctx), 64) : (((sd) => [sd ? `${kp} للبيع في ${c.ar} – أسعار ${monthAr(sd)} بالتقسيط` : '', sd ? `${kp} للبيع في ${c.ar} – أسعار ${monthAr(sd)}` : '', sd ? `${pre(c)}${c.ar} ${c.area.ar} – أسعار ${monthAr(sd)} (${c.list.length} عرض)` : '', sd ? `${pre(c)}${c.ar} – أسعار ${monthAr(sd)} (${c.list.length} عرض)` : '', `${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`, `${kp} للبيع في ${pre(c)}${c.ar}`].find((t) => t && t.length <= 64) || `${pre(c)}${c.ar}`)(latestSrc(c.list)))) + ` | ${BRAND}`,
@@ -1083,7 +1123,7 @@ for (const f of filters) {
   const payTxt = f.pay === 'rtm' ? 'جاهزة للاستلام' : f.pay === 'inst' ? 'بمقدم وأقساط من المطور' : '';
   const enTwin = f.compound && !f.noindex && EN_ENTITY.compounds(f.compound).index && (C.compounds[f.compound.en]?.en ? f.list : f.list.filter(hasEn)).length >= MIN_INDEX ? `${SITE}/${EN_DIR}/${f.dir}/` : '';
   const fu = (hub({
-    noindex: f.noindex, en: enTwin,
+    noindex: f.noindex, en: enTwin, from: fc.min, place: f.compound ? f.compound.area.ar : '',
     extra: (f.guide ? guideHtml(f.guide) : '') + fc.extra + ((f.compound || f.area) ? relHtmlAr(relAr({ c: f.compound, a: f.area || f.compound.area, d: f.compound ? devOf(f.compound.list[0]) : null, fam: f.fam, self: `/${OUT_DIR}/${f.dir}/` })) : ''), faq: fc.faq, dir: f.dir, list: f.list, trail,
     h1: `${f.kw}${(f.fam || f.sub) && !f.pay ? ' بالتقسيط' : ''}`,
     title: [`${f.kw} ${YEAR} – تبدأ من ${money(fc.min)} جنيه`, `${f.kw} ${YEAR} | الأسعار والتقسيط`, `${f.kw} ${YEAR}`, cut(f.kw, 64)].find((t) => t.length <= 64) + ` | ${BRAND}`,
@@ -1672,7 +1712,7 @@ ${[].concat(ldObj || []).filter(Boolean).map(ld).join('\n')}
     const trail = [T0, T1, enAreaSet.has(a.en) ? { name: `Properties for sale in ${areaEn(a)}`, href: `/${EN_DIR}/${a.en}/` } : null, c && enCompSet.has(c.en) ? { name: compEn(c), href: `/${EN_DIR}/${c.en}/` } : null, { name: t, href: `/${EN_DIR}/${slugOf(p)}.html` }].filter(Boolean);
     enUrls.push(page({
       file: path.join(EN_DIR, slugOf(p) + '.html'), canonical, arUrl: urlOf(p), image: images[0], trail, noindex: !EN_INDEX_AREAS.has(a.en),
-      title: `${t} | Ascend`, desc: cut(`${t}. Starting from EGP ${money(p.price)}. ${p.descriptionEn}`, 158),
+      title: !hasPlace(t, areaEn(a)) && `${t}, ${areaEn(a)}`.length <= TITLE_MAX ? `${t}, ${areaEn(a)}` : t, desc: cut(`${t}. Starting from EGP ${money(p.price)}. ${p.descriptionEn}`, 158),
       body: `<h1 class="text-2xl md:text-3xl font-bold mb-2">${esc(t)}</h1>
 ${p.titleEn ? `<p class="text-white/70 mb-4">${esc(p.titleEn)}</p>` : ''}
 <p class="text-2xl font-bold g mb-1">Starting from EGP ${money(p.price)}</p>
@@ -1712,8 +1752,8 @@ ${relHtmlEn(relEn({ c, a, d: d0, fam: familyOf(p), self: `/${EN_DIR}/${slugOf(p)
   const ctxEn = (list) => { const s = lstats(list); return { year: YEAR, count: s.n, min: money(s.minP), max: money(s.maxP), kinds: kindsEn(list) }; };
   const faqHtmlEn = (faq) => faq.length ? `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-4">Frequently asked questions</h2>${faq.map((f) => `<details class="border border-white/10 rounded-xl p-4 mb-3"><summary class="font-bold cursor-pointer">${esc(f.q)}</summary><p class="mt-3 text-white/80 leading-8">${esc(f.a)}</p></details>`).join('\n')}</section>` : '';
   const faqLd = (faq) => faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) } : null;
-  const hubEn = ({ dir, arDir, h1, title, desc, intro, list, trail, extra = '', links = '', noindex = false, top = '', gridTitle = '', faq = [], bottom = '', ldExtra = [], rel = '' }) => page({
-    noindex, file: path.join(EN_DIR, dir, 'index.html'), canonical: `${SITE}/${EN_DIR}/${dir}/`, arUrl: `${SITE}/${OUT_DIR}/${arDir}/`, image: img(list[0]?.img), title, desc, trail,
+  const hubEn = ({ dir, arDir, h1, title, desc, intro, list, trail, extra = '', links = '', noindex = false, top = '', gridTitle = '', faq = [], bottom = '', ldExtra = [], rel = '', place = '', from = 0 }) => page({
+    noindex, file: path.join(EN_DIR, dir, 'index.html'), canonical: `${SITE}/${EN_DIR}/${dir}/`, arUrl: `${SITE}/${OUT_DIR}/${arDir}/`, image: img(list[0]?.img), title: hubTitle({ h1, old: title, dir, lang: 'en', place, from }), desc, trail,
     body: `<h1 class="text-2xl md:text-3xl font-bold mb-3">${esc(h1)}</h1>
 <p class="text-white/80 leading-8 mb-6">${intro}</p>
 ${links ? `<div class="flex flex-wrap gap-2 mb-6">${links}</div>` : ''}
@@ -1766,7 +1806,7 @@ ${rel}`,
       { q: `Who is the developer of ${compEn(c)}?`, a: d0 ? `${compEn(c)} is developed by ${d0.enName}.` : '' },
     ]) : [];
     enUrls.push(hubEn({
-      dir: c.en, arDir: c.en, list, noindex: !e.index, faq, rel: relHtmlEn(relEn({ c, a: c.area, d: d0, self: `/${EN_DIR}/${c.en}/` })),
+      dir: c.en, place: areaEn(c.area), arDir: c.en, list, noindex: !e.index, faq, rel: relHtmlEn(relEn({ c, a: c.area, d: d0, self: `/${EN_DIR}/${c.en}/` })),
       links: famPagesEn(c).map(({ f, list: l }) => chipEn(`/${EN_DIR}/${c.en}/${f.fam.en}/`, `${FAM_EN[f.fam.en]} for sale in ${compEn(c)} (${l.length})`)).join(''),
       gridTitle: E ? `Units for sale in ${compEn(c)} (${list.length})` : '',
       top: E ? factsHtml([['Developer', d0 ? `<a class="g hover:underline" href="${hrefEn('developers', d0)}">${esc(d0.enName)}</a>` : ''], ['District', `<a class="g hover:underline" href="${hrefEn('areas', c.area)}">${esc(areaEn(c.area))}</a>`], ['Development partners', linkListEn(partnersOf(c.en).map((s2) => [hrefEn('developers', devMeta(s2)), devMeta(s2).enName]))], ['Location', esc(E.where || '')], ['Project size', esc(E.size || '')], ['Delivery', esc(E.delivery || '')], aliasRow(K, 'en'), ...statRowsEn(list)], 'ltr') + sectionsHtml(E.sections, ctx, 'ltr') : '',
@@ -1787,7 +1827,7 @@ ${rel}`,
       const fam = FAM_EN[f.fam.en], kw = `${fam} for Sale in ${compEn(c)}`, prices = list.map((p) => Number(p.price) || 0).filter(Boolean), min = Math.min(...prices), max = Math.max(...prices);
       const sizes = list.map((p) => Number(p.area) || 0).filter(Boolean), sib = famPagesEn(c).filter((x) => x.f !== f);
       enUrls.push(hubEn({
-        dir: `${c.en}/${f.fam.en}`, arDir: f.dir, list, noindex: !e.index || list.length < MIN_INDEX, rel: relHtmlEn(relEn({ c, a: c.area, d: d0, fam: f.fam, self: `/${EN_DIR}/${c.en}/${f.fam.en}/` })),
+        dir: `${c.en}/${f.fam.en}`, place: areaEn(c.area), from: min, arDir: f.dir, list, noindex: !e.index || list.length < MIN_INDEX, rel: relHtmlEn(relEn({ c, a: c.area, d: d0, fam: f.fam, self: `/${EN_DIR}/${c.en}/${f.fam.en}/` })),
         h1: `${kw} – Installments`,
         title: [`${kw} ${YEAR} – from EGP ${money(min)}`, `${kw} ${YEAR} – Prices & Installments`, `${kw} ${YEAR}`, kw].find((t) => t.length <= 64) + ' | Ascend',
         desc: cut(`${list.length} ${fam.toLowerCase()} for sale in ${compEn(c)}, ${areaEn(c.area)}${d0 ? ` by ${d0.enName}` : ''}, from EGP ${money(min)}. Sizes, developer payment plans and official photos.`, 158),
