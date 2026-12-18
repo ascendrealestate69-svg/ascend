@@ -53,14 +53,21 @@ const readContent = (f) => {
 const C = { developers: readContent('content/developers.json'), compounds: readContent('content/compounds.json'), areas: readContent('content/areas.json') };
 // Search-result titles written from real search demand; every page not listed there keeps its generated title.
 const TITLES = readContent('content/titles.json'), TITLES_USED = new Set();
+// {unit} names the unit the starting price belongs to, so a studio's price is never read as the price of a 3-bedroom flat.
+const lowUnit = (p) => {
+  const k = kindOf(p).ar, n = Number(p.beds) || 0;
+  if (!/^(شقة|شاليه|استوديو)/.test(k)) return /^مكتب/.test(k) && p.area ? `مكتب ${p.area}م` : k;
+  return n === 1 ? 'غرفة' : n === 2 ? 'غرفتين' : n > 2 ? `${n} غرف` : /استوديو/.test(`${k} ${p.title}`) ? 'استوديو' : `${k} ${p.area}م`;
+};
 const titleOf = (key, title, list) => {
   const t = TITLES[key];
   if (!t) return title;
   TITLES_USED.add(key);
-  const min = Math.min(...list.map((p) => Number(p.price) || Infinity));
-  if (t.includes('{from}') && !Number.isFinite(min)) return title;
+  const low = list.filter((p) => Number(p.price) > 0).sort((x, y) => x.price - y.price)[0];
+  if (t.includes('{from}') && !low) return title;
+  const min = low ? Number(low.price) : 0;
   // {from} is rounded up, so a title never shows less than the real starting price.
-  return t.replace('{from}', String(Math.ceil(min / 1e4 - 1e-6) / 100)).replace('{year}', String(new Date().getFullYear()));
+  return t.replace('{unit}', low ? lowUnit(low) : '').replace('{from}', String(Math.ceil(min / 1e4 - 1e-6) / 100)).replace('{year}', String(new Date().getFullYear()));
 };
 const MISSING = { developers: new Set(), compounds: new Set(), areas: new Set() };
 // Never publish EOI (expression of interest) wording on the site, even if it comes back in a listing from the admin panel.
