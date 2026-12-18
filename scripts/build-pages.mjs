@@ -51,6 +51,24 @@ const readContent = (f) => {
   catch (e) { console.log(`::warning file=${f}::${f} is not valid JSON (${e.message}); its pages are built as placeholders.`); return {}; }
 };
 const C = { developers: readContent('content/developers.json'), compounds: readContent('content/compounds.json'), areas: readContent('content/areas.json') };
+// Search-result titles written from real search demand; every page not listed there keeps its generated title.
+const TITLES = readContent('content/titles.json'), TITLES_USED = new Set();
+// {unit} names the unit the starting price belongs to, so a studio's price is never read as the price of a 3-bedroom flat.
+const lowUnit = (p) => {
+  const k = kindOf(p).ar, n = Number(p.beds) || 0;
+  if (!/^(شقة|شاليه|استوديو)/.test(k)) return /^مكتب/.test(k) && p.area ? `مكتب ${p.area}م` : k;
+  return n === 1 ? 'غرفة' : n === 2 ? 'غرفتين' : n > 2 ? `${n} غرف` : /استوديو/.test(`${k} ${p.title}`) ? 'استوديو' : `${k} ${p.area}م`;
+};
+const titleOf = (key, title, list) => {
+  const t = TITLES[key];
+  if (!t) return title;
+  TITLES_USED.add(key);
+  const low = list.filter((p) => Number(p.price) > 0).sort((x, y) => x.price - y.price)[0];
+  if (t.includes('{from}') && !low) return title;
+  const min = low ? Number(low.price) : 0;
+  // {from} is rounded up, so a title never shows less than the real starting price.
+  return t.replace('{unit}', low ? lowUnit(low) : '').replace('{from}', String(Math.ceil(min / 1e4 - 1e-6) / 100)).replace('{year}', String(new Date().getFullYear()));
+};
 const MISSING = { developers: new Set(), compounds: new Set(), areas: new Set() };
 // Never publish EOI (expression of interest) wording on the site, even if it comes back in a listing from the admin panel.
 const NO_EOI = (s) => String(s || '').split('\n').filter((l) => !/^\s*[•\-*]?\s*EOI\b/i.test(l)).join('\n').replace(/,?\s*with a fully refundable EOI for priority booking/gi, '').replace(/[،,]?\s*(?:مع\s+)?EOI[^\n.،]*/g, '');
@@ -843,6 +861,7 @@ const geoLd = (pt) => pt ? { '@type': 'GeoCoordinates', latitude: pt[0], longitu
 
 // ---------- hub pages ----------
 const hub = ({ dir, h1, title, desc, intro, list, trail, links, extra = '', faq = [], noindex = false, en = '', top = '', gridTitle = '', bottom = '', ldExtra = [], note = '' }) => {
+  title = titleOf(dir, title, list);
   fs.mkdirSync(path.join(OUT_DIR, dir), { recursive: true });
   const canonical = `${SITE}/${OUT_DIR}/${dir}/`;
   const itemList = { '@context': 'https://schema.org', '@type': 'ItemList', name: gridTitle || h1, numberOfItems: list.length, itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: urlOf(p), name: seoTitleOf(p) })) };
@@ -1713,7 +1732,7 @@ ${relHtmlEn(relEn({ c, a, d: d0, fam: familyOf(p), self: `/${EN_DIR}/${slugOf(p)
   const faqHtmlEn = (faq) => faq.length ? `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-4">Frequently asked questions</h2>${faq.map((f) => `<details class="border border-white/10 rounded-xl p-4 mb-3"><summary class="font-bold cursor-pointer">${esc(f.q)}</summary><p class="mt-3 text-white/80 leading-8">${esc(f.a)}</p></details>`).join('\n')}</section>` : '';
   const faqLd = (faq) => faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) } : null;
   const hubEn = ({ dir, arDir, h1, title, desc, intro, list, trail, extra = '', links = '', noindex = false, top = '', gridTitle = '', faq = [], bottom = '', ldExtra = [], rel = '' }) => page({
-    noindex, file: path.join(EN_DIR, dir, 'index.html'), canonical: `${SITE}/${EN_DIR}/${dir}/`, arUrl: `${SITE}/${OUT_DIR}/${arDir}/`, image: img(list[0]?.img), title, desc, trail,
+    noindex, file: path.join(EN_DIR, dir, 'index.html'), canonical: `${SITE}/${EN_DIR}/${dir}/`, arUrl: `${SITE}/${OUT_DIR}/${arDir}/`, image: img(list[0]?.img), title: titleOf(`en/${dir}`, title, list), desc, trail,
     body: `<h1 class="text-2xl md:text-3xl font-bold mb-3">${esc(h1)}</h1>
 <p class="text-white/80 leading-8 mb-6">${intro}</p>
 ${links ? `<div class="flex flex-wrap gap-2 mb-6">${links}</div>` : ''}
@@ -2238,5 +2257,7 @@ ${ld({ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#we
 fs.writeFileSync('indexnow.json', JSON.stringify({ host: 'ascendrealestates.com', key: INDEXNOW_KEY, keyLocation: `${SITE}/${INDEXNOW_KEY}.txt`, urlList: urls }));
 
 // ---------- missing editorial content: build continues with placeholder pages, but list what still needs writing ----------
+const unusedTitles = Object.keys(TITLES).filter((k) => !TITLES_USED.has(k));
+if (unusedTitles.length) console.log(`::warning file=content/titles.json::No page for: ${unusedTitles.join(', ')}`);
 for (const [kind, set] of Object.entries(MISSING)) if (set.size) console.log(`::warning title=Missing ${kind} content::No content/${kind}.json entry for: ${[...set].join(', ')}. Placeholder pages were built; research and add the content (see content/README.md).`);
 console.log(`Built ${props.length} property pages, ${hubUrls.length} hub pages, index and sitemap.`);
