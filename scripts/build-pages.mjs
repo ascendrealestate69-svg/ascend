@@ -1273,16 +1273,47 @@ const ORG = {
   areaServed: [...areas.values()].map((a) => a.ar),
   knowsAbout: ['شقق للبيع بالتقسيط', 'فيلات للبيع', 'شاليهات الساحل الشمالي', 'محلات ومكاتب للبيع', ...[...compounds.values()].slice(0, 12).map((c) => c.ar)],
 };
+// Company profile (vision, mission, values) from the Ascend brand guidelines; shared by /about/ and /en/about/.
+const BRAND_IMG = (n, alt, w, h, cls, eager) => `<img src="/images/brand/${n}" alt="${esc(alt)}" width="${w}" height="${h}" class="${cls}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
+const PROFILE = {
+  ar: {
+    hero: 'شعار شركة أسيند للتسويق العقاري Ascend Real Estate', tag: 'شريكك في النمو العقاري', tag2: 'حلول حديثة. أقصى تأثير.',
+    nameT: 'ليه اسمنا Ascend؟', name: 'Ascend معناها الصعود. الاسم بيعبر عن الحركة لأعلى والنمو والوصول لمستويات أعلى من النجاح والتميز. وده اللي بنشتغل عليه: نساعد عملاءنا يرتقوا بمشروعاتهم العقارية ويوصلوا بيها لأفضل مكانة ممكنة في السوق.',
+    cards: [['رؤيتنا', 'نكون الشريك الرائد والأكثر ثقة في التسويق العقاري، ونمكّن عملاءنا من الوصول لآفاق جديدة ونجاح مستمر في مشروعاتهم.'], ['رسالتنا', 'نقدم حلول تسويق عقاري مبتكرة واستراتيجية بتجمع بين الإبداع والفاعلية، عشان نعزز قيمة العقار وحضوره في السوق، وهدفنا أفضل عائد ممكن لعملائنا.']],
+    valuesT: 'قيمنا', values: [['الارتقاء', 'سعي مستمر للتطوير ومعايير أعلى.'], ['الابتكار', 'أساليب وحلول تسويقية جديدة ومبدعة.'], ['التميز', 'خدمات عالية الجودة تتخطى التوقعات.'], ['الشراكة', 'علاقات قوية ومستدامة مع عملائنا.'], ['الشفافية', 'وضوح وأمانة في كل تعاملاتنا.']],
+    idT: 'هويتنا', id: 'رمزنا حرف a على شكل سهم صاعد: بداية اسم Ascend، واتجاهنا دايمًا لفوق.', alts: ['تصميم هوية Ascend: Modern Solutions. Maximum Impact.', 'رمز Ascend: حرف a على شكل سهم صاعد', 'تصميم هوية Ascend: Your Partner in Real Estate Growth'],
+  },
+  en: {
+    hero: 'Ascend Real Estate logo', tag: 'Your partner in real estate growth', tag2: 'Modern solutions. Maximum impact.',
+    nameT: 'Why “Ascend”?', name: 'Ascend is a real estate marketing company that helps its clients elevate their real estate projects and reach their full market potential. The name stands for upward movement, growth, and reaching higher levels of success and excellence.',
+    cards: [['Our vision', 'To be the leading and most trusted partner in real estate marketing, empowering our clients to reach new horizons and continued success in their projects.'], ['Our mission', 'To deliver innovative, strategic real estate marketing that combines creativity with effectiveness, strengthening property value and market presence, with the best possible return for our clients as the goal.']],
+    valuesT: 'Our values', values: [['Ascension', 'A continuous pursuit of improvement and higher standards.'], ['Innovation', 'New and creative marketing methods and solutions.'], ['Excellence', 'High-quality services that exceed expectations.'], ['Partnership', 'Strong, sustainable relationships with our clients.'], ['Transparency', 'Clarity and honesty in all our dealings.']],
+    idT: 'Our identity', id: 'Our symbol is the letter “a” drawn as a rising arrow: the first letter of Ascend, always pointing up.', alts: ['Ascend brand design: Modern Solutions. Maximum Impact.', 'Ascend symbol: the letter a as a rising arrow', 'Ascend brand design: Your Partner in Real Estate Growth'],
+  },
+};
+const profileHtml = (t) => `<figure class="mb-8">${BRAND_IMG('ascend-logo-hero.webp', t.hero, 1600, 579, 'w-full h-auto rounded-2xl border border-white/10', true)}</figure>
+<p class="text-xl md:text-2xl font-bold g">${esc(t.tag)}</p>
+<p class="text-white/70 mb-6">${esc(t.tag2)}</p>
+<h2 class="text-xl font-bold mt-8 mb-3">${esc(t.nameT)}</h2>
+<p class="mb-6">${esc(t.name)}</p>
+<div class="grid md:grid-cols-2 gap-4 mb-8">${t.cards.map(([h, x]) => `<section class="border border-white/10 bg-white/5 rounded-2xl p-6"><h2 class="text-xl font-bold g mb-2">${esc(h)}</h2><p>${esc(x)}</p></section>`).join('')}</div>
+<h2 class="text-xl font-bold mt-8 mb-3">${esc(t.valuesT)}</h2>
+<ul class="grid sm:grid-cols-2 gap-3 mb-8">${t.values.map(([h, x]) => `<li class="border border-white/10 rounded-xl p-4 sm:last:col-span-2"><b class="g">${esc(h)}</b><br>${esc(x)}</li>`).join('')}</ul>
+<h2 class="text-xl font-bold mt-8 mb-3">${esc(t.idT)}</h2>
+<p class="mb-4">${esc(t.id)}</p>
+<div class="grid grid-cols-3 gap-3 mb-8">${['ascend-modern-solutions.webp', 'ascend-symbol.webp', 'ascend-real-estate-growth.webp'].map((n, i) => BRAND_IMG(n, t.alts[i], 700, n === 'ascend-symbol.webp' ? 700 : 928, 'w-full h-full object-cover rounded-xl border border-white/10')).join('')}</div>`;
+const ABOUT_OG = `${SITE}/images/brand/ascend-og.jpg`;
 fs.mkdirSync('about', { recursive: true });
 const aboutTitle = `من نحن – ${BIZ.nameAr} (Ascend Real Estate) | سجل تجاري ${BIZ.cr}`;
 const aboutDesc = `${BIZ.nameAr} وسيط عقاري مسجل بالسجل التجاري رقم ${BIZ.cr} ورقم تسجيل ضريبي ${BIZ.tax}. عروض رسمية من المطورين في التجمع الخامس والمقطم و6 أكتوبر والعاصمة والساحل الشمالي.`;
-fs.writeFileSync('about/index.html', `${head(aboutTitle, aboutDesc, `${SITE}/about/`, img(props[0]?.img))}
+fs.writeFileSync('about/index.html', `${head(aboutTitle, aboutDesc, `${SITE}/about/`, ABOUT_OG, alt(`${SITE}/about/`, `${SITE}/en/about/`))}
 <body>
-${nav}
+${nav.replace('href="/en/properties/"', 'href="/en/about/"')}
 <main class="max-w-5xl mx-auto px-4 py-8 leading-8">
 ${crumbs([{ name: 'الرئيسية', href: '/' }, { name: 'من نحن', href: '/about/' }])}
 <h1 class="text-2xl md:text-3xl font-bold mb-4">من نحن – ${esc(BIZ.nameAr)} (Ascend Real Estate)</h1>
 <p class="mb-4">Ascend Real Estate منشأة وساطة وتسويق عقاري مسجلة رسميًا في مصر، بيديرها ${esc(BIZ.owner)}، ولها مقر رئيسي في منوف وفرعين في التجمع الخامس والشيخ زايد. بنعرض وحدات المطورين بأسعارهم وخطط سدادهم الرسمية، وبنساعدك تقارن بين المشروعات وتختار الوحدة المناسبة لميزانيتك.</p>
+${profileHtml(PROFILE.ar)}
 <h2 class="text-xl font-bold mt-8 mb-3">البيانات الرسمية للمنشأة</h2>
 <table class="w-full text-sm border border-white/10 mb-6"><tbody>
 <tr class="border-b border-white/10"><th class="text-right p-3 w-56">الاسم التجاري</th><td class="p-3">${esc(BIZ.nameAr)} – Ascend Realstate</td></tr>
@@ -1626,7 +1657,7 @@ ${footer()}
   const headEn = (title, desc, canonical, image, extra = '') => head(title, desc, canonical, image, extra).replace('<html lang="ar" dir="rtl">', '<html lang="en" dir="ltr">').replace('content="ar_EG"', 'content="en_US"');
   const navEn = (arHref) => `<header class="border-b border-white/10"><div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
 <a href="/${EN_DIR}/" class="text-2xl font-bold g">ASCEND</a>
-<nav class="flex gap-4 text-sm"><a href="/${EN_DIR}/" class="hover:underline">Properties for sale</a><a href="/en/guides/" class="hover:underline">Guides</a><a href="/about/" class="hover:underline">About</a><a href="${arHref}" class="hover:underline" lang="ar">العربية</a></nav>
+<nav class="flex gap-4 text-sm"><a href="/${EN_DIR}/" class="hover:underline">Properties for sale</a><a href="/en/guides/" class="hover:underline">Guides</a><a href="/en/about/" class="hover:underline">About</a><a href="${arHref}" class="hover:underline" lang="ar">العربية</a></nav>
 </div></header>`;
   const footerEn = `<footer class="border-t border-white/10 mt-12"><div class="max-w-5xl mx-auto px-4 py-6 text-sm text-white/60 leading-7">
 <p>Ascend Real Estate (${esc(BIZ.nameAr)}) · Registered real estate brokerage in Egypt · Commercial Register ${BIZ.cr} · Tax ID ${BIZ.tax}</p>
@@ -1863,6 +1894,36 @@ ${rel}`,
 ${enDevs.length ? `<div class="flex flex-wrap gap-2 mb-8">${chipEn(`/${EN_DIR}/developers/`, 'Developers')}${enDevs.map((d) => chipEn(`/${EN_DIR}/developers/${d.en}/`, d.enName)).join('')}</div>` : ''}
 ${secs}`,
   }));
+  // ---------- English About page (/en/about/) ----------
+  {
+    const canonical = `${SITE}/en/about/`;
+    const OFF = [['Registered head office – Menouf', 'Borg El Hossam, El Mahatta Street, 4th floor, Menouf, Menoufia'], ['New Cairo branch', 'North 90th Street, Fifth Settlement, New Cairo, Cairo'], ['Sheikh Zayed branch', 'District 7, Sheikh Zayed, 6th of October City, Giza']];
+    const row = (h, v) => `<tr class="border-b border-white/10"><th class="text-left p-3 md:w-56">${h}</th><td class="p-3">${v}</td></tr>`;
+    page({
+      file: 'en/about/index.html', canonical, arUrl: `${SITE}/about/`, image: ABOUT_OG,
+      title: 'About Ascend Real Estate – Registered Broker in Egypt',
+      desc: `Ascend Real Estate is a registered real estate marketing company in Egypt (Commercial Register ${BIZ.cr}). Our vision, mission, values, offices and official details.`,
+      trail: [{ name: 'Home', href: `/${EN_DIR}/` }, { name: 'About', href: '/en/about/' }],
+      body: `<div class="leading-8"><h1 class="text-2xl md:text-3xl font-bold mb-4">About Ascend Real Estate</h1>
+<p class="mb-6">Ascend Real Estate is an officially registered real estate brokerage and marketing firm in Egypt, led by founder and CEO Ahmed El-Sendbesy, with a head office in Menouf and branches in New Cairo and Sheikh Zayed. We list developers' units at their official prices and payment plans, and help you compare projects and choose a unit that fits your budget.</p>
+${profileHtml(PROFILE.en)}
+<h2 class="text-xl font-bold mt-8 mb-3">Official company details</h2>
+<table class="w-full text-sm border border-white/10 mb-6"><tbody>
+${[['Trade name', `Ascend Realstate (<span lang="ar" dir="rtl">${esc(BIZ.nameAr)}</span>)`], ['Founder & CEO', 'Ahmed El-Sendbesy'], ['Commercial Register no.', `${BIZ.cr} (Menouf office)`], ['Registered on', '15 July 2025'], ['Tax ID', `${BIZ.tax} – Egyptian Tax Authority`], ['Activity', 'Real estate activities on a fee or contract basis (activity code 6820)'], ...OFF, ['Contact', `<a href="tel:+${PHONE}" class="g">+20 100 410 4887</a> · <a href="mailto:${BIZ.email}" class="g">${BIZ.email}</a>`]].map(([h, v]) => row(h, v)).join('\n')}
+</tbody></table>
+<h2 class="text-xl font-bold mt-8 mb-3">How we work</h2>
+<ul class="list-disc pl-6 mb-6">
+<li>Prices, sizes and payment plans in our listings come from developers' official offers and price lists.</li>
+<li>Photos come from the developer's official material and show only the unit or project being listed.</li>
+<li>Prices are "starting from" figures and are confirmed at booking, subject to availability.</li>
+</ul>
+<h2 class="text-xl font-bold mt-8 mb-3">Areas we cover</h2>
+<div class="flex flex-wrap gap-2 mb-6">${[...areas.values()].filter((a) => enA(a)).map((a) => `<a href="${enA(a)}" class="border border-white/20 rounded-full px-4 py-1 text-sm hover:border-white/50">Property for sale in ${esc(areaEn(a))}</a>`).join('')}</div></div>`,
+      ldObj: { ...ORG, '@type': 'RealEstateAgent' },
+    });
+    enUrls.push(canonical);
+  }
+
   // ---------- English buyer guides (/en/guides/), written fresh for Gulf buyers, expats and investors ----------
   {
     const GD = 'en/guides', TG = { name: 'Buyer guides', href: `/${GD}/` };
@@ -1983,7 +2044,7 @@ ${srcEn([['Property Finder – Real Estate Investing in Egypt (data of 8 Decembe
 <p class="leading-8 text-white/85">Egyptian press reports a renewable 3-year residence permit for the owner, spouse and children of a property registered at the real-estate registry and worth at least USD 100,000, with proof that the purchase money was transferred from abroad and exchanged through an approved bank [6]. Other tiers have been published (1 year from USD 50,000, 5 years from USD 200,000) [5]. These are residence permits, not citizenship, and the thresholds change, so confirm with the Passports and Immigration authority.</p>
 <h2 class="text-xl font-bold mt-8 mb-3">Pitfalls to avoid</h2>
 <ul class="list-disc pl-6 leading-8 text-white/85">
-<li><b>Unregulated agents.</b> The UK government warns that estate agents in Egypt are not regulated as they are in Britain [7]. Ask for the broker's commercial register number; ours is ${BIZ.cr} (tax ID ${BIZ.tax}), published on our <a class="g hover:underline" href="/about/" lang="ar">About page</a>.</li>
+<li><b>Unregulated agents.</b> The UK government warns that estate agents in Egypt are not regulated as they are in Britain [7]. Ask for the broker's commercial register number; ours is ${BIZ.cr} (tax ID ${BIZ.tax}), published on our <a class="g hover:underline" href="/en/about/">About page</a>.</li>
 <li><b>Forgetting the maintenance deposit.</b> It is usually a percentage of the price due before or at handover; budget for it from day one.</li>
 <li><b>Ignoring the sale tax.</b> When you sell later, a 2.5% disposal tax on the sale value is due within 60 days [5].</li>
 <li><b>Currency.</b> Prices and instalments are in Egyptian pounds, so a buyer earning in dollars or riyals carries exchange-rate risk in both directions.</li>
