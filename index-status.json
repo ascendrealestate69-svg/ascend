@@ -11,6 +11,12 @@
   "lastCrawl": "2026-12-08",
   "checked": "2026-12-11"
  },
+ "https://ascendrealestates.com/en/about/": {
+  "verdict": "NEUTRAL",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "lastCrawl": "",
+  "checked": "2026-12-20"
+ },
  "https://ascendrealestates.com/en/guides/": {
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -2253,7 +2259,7 @@
   "verdict": "NEUTRAL",
   "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
   "lastCrawl": "",
-  "checked": "2026-12-19"
+  "checked": "2026-12-20"
  },
  "https://ascendrealestates.com/en/properties/pyramids-city-capital/": {
   "verdict": "PASS",
