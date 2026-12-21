@@ -12,10 +12,10 @@
   "checked": "2026-12-11"
  },
  "https://ascendrealestates.com/en/about/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-20"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-20",
+  "checked": "2026-12-21"
  },
  "https://ascendrealestates.com/en/guides/": {
   "verdict": "PASS",
@@ -2256,10 +2256,10 @@
   "checked": "2026-12-13"
  },
  "https://ascendrealestates.com/en/properties/pyramid-hills-october/": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-20"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-20",
+  "checked": "2026-12-21"
  },
  "https://ascendrealestates.com/en/properties/pyramids-city-capital/": {
   "verdict": "PASS",
