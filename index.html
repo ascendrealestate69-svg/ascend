@@ -754,7 +754,12 @@
         let activeGalleryPropertyId = null;
         const API_BASE_URL = String(window.ASCEND_API_URL || '').replace(/\/+$/, '');
 
+        let unitUrls = {};
+        const unitHref = (id) => unitUrls[String(id)] || `property.html?id=${encodeURIComponent(id)}`;
+
         async function loadSiteData() {
+            /* Static, indexable page of each listing (written by scripts/build-pages.mjs) */
+            const urlsPromise = fetch('unit-urls.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : {}).catch(() => ({}));
             try {
                 const [propertiesResponse, logoResponse] = await Promise.all([
                     fetch(`properties.json?updated=${Date.now()}`, { cache: 'no-store' }),
@@ -764,6 +769,7 @@
                 const properties = await propertiesResponse.json();
                 const logo = await logoResponse.json();
                 if (!Array.isArray(properties)) throw new Error('Published property data has an invalid format.');
+                unitUrls = (await urlsPromise) || {};
                 publishedProperties = properties.map(mapApiProperty);
                 if (logo.logoUrl) localStorage.setItem('ascend_logo', logo.logoUrl);
                 else localStorage.removeItem('ascend_logo');
@@ -949,7 +955,7 @@
                             </div>
 
                             <div class="p-6">
-                                <h3 class="font-bold text-lg text-white mb-2 line-clamp-2 leading-[1.4]"><a href="property.html?id=${encodeURIComponent(p.id)}" class="text-white hover:text-ascend-green transition">${escapeHtml(getSiteLanguage() === 'en' && p.titleEn ? p.titleEn : p.title)}</a></h3>
+                                <h3 class="font-bold text-lg text-white mb-2 line-clamp-2 leading-[1.4]"><a href="${unitHref(p.id)}" class="text-white hover:text-ascend-green transition">${escapeHtml(getSiteLanguage() === 'en' && p.titleEn ? p.titleEn : p.title)}</a></h3>
                                 <div class="text-xl font-black text-ascend-green mb-4 font-sans">${priceText}</div>
 
                                 ${(() => {
@@ -966,7 +972,7 @@
                         </div>
 
                         <div class="px-6 pb-6 flex gap-2">
-                            <a href="property.html?id=${encodeURIComponent(p.id)}" class="flex-1 py-3 rounded-xl font-bold bg-ascend-green/10 border border-ascend-green/30 text-ascend-green hover:bg-ascend-green hover:text-black transition text-sm flex items-center justify-center gap-1.5">
+                            <a href="${unitHref(p.id)}" class="flex-1 py-3 rounded-xl font-bold bg-ascend-green/10 border border-ascend-green/30 text-ascend-green hover:bg-ascend-green hover:text-black transition text-sm flex items-center justify-center gap-1.5">
                                 <i class="fas fa-circle-info"></i> ${siteText('تفاصيل العقار')}
                             </a>
                             <a href="#contact" class="flex-1 py-3 rounded-xl font-bold bg-ascend-accent border border-ascend-cardBorder text-white text-center hover:bg-ascend-green hover:text-black transition text-sm">

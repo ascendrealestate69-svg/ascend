@@ -1506,6 +1506,7 @@ ${src([['أسعار وخطط سداد الوحدات: عروض المطورين 
 <h2 class="text-xl font-bold mt-8 mb-3">ابدأ بكام؟ المتاح عندنا دلوقتي في كل منطقة</h2>
 <p class="leading-8 text-white/85 mb-3">الجدول ده محسوب أوتوماتيك من عروض المطورين الرسمية المتاحة عندنا، وبيتحدّث مع كل تحديث للأسعار. سعر المتر هنا أعلى من جدول Property Finder فوق، لأن ده سعر المطور لمشاريع جديدة في كمبوندات، مش متوسط إعادة بيع لشقق جاهزة في المنطقة كلها:</p>
 <div class="overflow-x-auto"><table class="w-full text-sm border border-white/10"><thead><tr class="bg-white/5"><th class="text-right p-3">المنطقة</th><th class="text-right p-3">الوحدات</th><th class="text-right p-3">السعر يبدأ من</th><th class="text-right p-3">متوسط سعر المتر</th><th class="text-right p-3">أقل مقدم</th><th class="text-right p-3">أطول تقسيط</th></tr></thead><tbody>${invRows.map((r) => `<tr class="border-b border-white/10">${cell2(`<a class="g hover:underline" href="/${OUT_DIR}/${r.a.en}/">${esc(r.a.ar)}</a>`)}${cell2(r.s.n)}${cell2(`${money(r.s.minP)} جنيه`)}${cell2(r.ppm ? `${money(r.ppm)} جنيه` : '–')}${cell2(r.s.minDown !== null ? `${r.s.minDown}%` : '–')}${cell2(r.s.maxYears ? esc(yrsTxt(r.s.maxYears)) : '–')}</tr>`).join('')}</tbody></table></div>
+<p class="leading-8 text-white/85 mt-4">كمبوندات عليها طلب عالي دلوقتي: <a class="g hover:underline" href="/${OUT_DIR}/hyde-park-new-cairo/">شقق للبيع في هايد بارك التجمع الخامس</a> · <a class="g hover:underline" href="/${OUT_DIR}/mountain-view-icity/">ماونتن فيو آي سيتي التجمع</a> · <a class="g hover:underline" href="/${OUT_DIR}/badya-palm-hills/">شقق للبيع في بادية بالم هيلز</a> · <a class="g hover:underline" href="/${OUT_DIR}/mountain-view-ras-el-hekma/">شاليهات ماونتن فيو رأس الحكمة</a> · <a class="g hover:underline" href="/${OUT_DIR}/mokattam/apartments/">شقق للبيع في المقطم بالتقسيط</a></p>
 <p class="text-sm mt-3">شوف كمان: <a class="g hover:underline" href="/${OUT_DIR}/apartments/down-payment-under-500k/">شقق بمقدم أقل من 500 ألف</a> · <a class="g hover:underline" href="/guides/best-compounds-new-cairo/">مقارنة كمبوندات التجمع</a> · <a class="g hover:underline" href="/guides/ras-el-hekma-investment-2026/">الاستثمار في رأس الحكمة</a></p>
 <h2 class="text-xl font-bold mt-8 mb-3">3 طرق للاستثمار وأيهم يناسبك</h2>
 <ol class="list-decimal pr-6 leading-8 text-white/85">
@@ -2153,11 +2154,14 @@ ${index.map((x) => `  <sitemap><loc>${SITE}/${x.file}</loc><lastmod>${x.lm}</las
 for (const u of Object.keys(state.pages)) if (!urls.includes(u)) delete state.pages[u];
 console.log(`Sitemaps: ${index.map((x) => `${x.file} ${groups[x.file].length}`).join(', ')}.`);
 
+// ---------- unit-urls.json ----------
+// id → static listing page. The homepage links its cards there, and property.html (noindex) points its canonical there.
+fs.writeFileSync('unit-urls.json', JSON.stringify(Object.fromEntries(props.map((p) => [String(p.id), `/${OUT_DIR}/${slugOf(p)}.html`]))));
+
 // ---------- robots.txt ----------
 fs.writeFileSync('robots.txt', `User-agent: *
 Allow: /
 Disallow: /admin.html
-Disallow: /property.html
 Disallow: /worker/
 Disallow: /*?*sort=
 Disallow: /*?*order=

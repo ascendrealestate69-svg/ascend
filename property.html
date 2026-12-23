@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="تفاصيل العقار من Ascend Real Estate">
+    <meta name="robots" content="noindex,follow">
     <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png?v=2">
     <link rel="apple-touch-icon" href="/favicon.png?v=2">
     <title>تفاصيل العقار | Ascend Real Estate</title>
@@ -191,6 +192,15 @@
                 const property = properties.find(item => String(item.id) === id);
                 if (!property) throw new Error('العقار المطلوب غير موجود أو تم حذفه.');
                 currentProperty = property;
+                /* Point search engines at the listing's static page */
+                fetch('unit-urls.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : {}).then((m) => {
+                    const href = m && m[id];
+                    if (!href) return;
+                    const link = document.createElement('link');
+                    link.rel = 'canonical';
+                    link.href = 'https://ascendrealestates.com' + href;
+                    document.head.appendChild(link);
+                }).catch(() => {});
                 renderProperty(property);
             } catch (error) {
                 const status = document.getElementById('property-status');
