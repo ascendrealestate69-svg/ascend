@@ -1004,10 +1004,6 @@
       [
         "Daily News Egypt – Rock Developments unveils Rock Green",
         "https://www.dailynewsegypt.com/2025/07/06/rock-developments-unveils-rock-green-project-in-new-heliopolis-with-egp-7bn-investment/"
-      ],
-      [
-        "Nawy – The Lakes SODIC East",
-        "https://www.nawy.com/compound/2726-the-lakes-sodic"
       ]
     ],
     "ar": {
@@ -1083,8 +1079,8 @@
         ""
       ],
       [
-        "Nawy – IL Monte Galala, Ain Sokhna",
-        "https://www.nawy.com/blog/76409-whos-the-developer-of-monte-galala-sokhna-its-time-to-know"
+        "Zawya – One on one with Tatweer Misr’s Shalaby (IL Monte Galala)",
+        "https://www.zawya.com/en/business/one-on-one-with-tatweer-misrs-shalaby-1652851"
       ]
     ],
     "ar": {
@@ -1156,8 +1152,8 @@
     "nameEn": "El Shorouk",
     "sources": [
       [
-        "Aqarmap – Mayan El Shorouk",
-        "https://aqarmap.com.eg/en/listing/7112484-projects-mayan-elshorouk"
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
       ]
     ],
     "ar": {
@@ -1171,7 +1167,7 @@
         {
           "h": "ليه الشروق؟",
           "p": [
-            "الشروق على طريق القاهرة السويس قريبة من مدينتي ومستقبل سيتي وهليوبوليس الجديدة، وفيها مدارس وجامعات وخدمات قايمة. وحسب Aqarmap ميان الشروق عند مدخل الشروق 2 بواجهة حوالي كيلو على طريق السويس."
+            "الشروق على طريق القاهرة السويس قريبة من مدينتي ومستقبل سيتي وهليوبوليس الجديدة، وفيها مدارس وجامعات وخدمات قايمة. و[ميان الشروق](/properties/mayan-el-shorouk/) عند مدخل الشروق على طريق السويس."
           ]
         }
       ],
@@ -1198,7 +1194,7 @@
         {
           "h": "About El Shorouk",
           "p": [
-            "On Cairo–Suez Road near Madinaty, Mostakbal City and New Heliopolis with established schools and services. Aqarmap places Mayan El Shorouk at the El Shorouk 2 entrance on Suez Road."
+            "On Cairo–Suez Road near Madinaty, Mostakbal City and New Heliopolis with established schools and services; Mayan El Shorouk sits at the El Shorouk entrance on Suez Road."
           ]
         }
       ],
@@ -1287,12 +1283,8 @@
     "nameEn": "Galala",
     "sources": [
       [
-        "Aqarmap – Sky City Galala",
-        "https://aqarmap.com.eg/en/listing/2743972-projects-sky-city"
-      ],
-      [
-        "Nawy – Pyramids Developments (Sky City in Galala)",
-        "https://www.nawy.com/blog/12656-pyramids-new-capital-everything-you-need-to-know/amp"
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
       ]
     ],
     "ar": {
@@ -1306,7 +1298,7 @@
         {
           "h": "موقع الجلالة",
           "p": [
-            "حسب Aqarmap مشروع سكاي سيتي في مدينة الجلالة بين العين السخنة والزعفرانة، قريب من وسط المدينة ومحطة التلفريك."
+            "مدينة الجلالة بين العين السخنة والزعفرانة، ومشروع [سكاي سيتي](/properties/sky-city-galala/) فيها قريب من وسط المدينة ومحطة التلفريك."
           ]
         }
       ],
@@ -1333,7 +1325,7 @@
         {
           "h": "About Galala",
           "p": [
-            "Aqarmap places Sky City in Galala City between Ain Sokhna and Zaafarana, near downtown and the cable car station."
+            "Galala City lies between Ain Sokhna and Zaafarana; Sky City sits near its downtown and the cable car station."
           ]
         }
       ],
@@ -1354,12 +1346,12 @@
     "nameEn": "Maadi",
     "sources": [
       [
-        "عقارماب – دجلة سكوير مول المعادي",
-        "https://aqarmap.com.eg/ar/listing/2848135-projects-degla-square-mall/"
-      ],
-      [
         "البورصة – البستاني تطرح المرحلة الثالثة من دجلة سكوير",
         "https://www.alborsaanews.com/?p=1458672"
+      ],
+      [
+        "رسائل فريق مبيعات البستاني للتطوير العقاري (يونيو–ديسمبر 2026)",
+        ""
       ]
     ],
     "ar": {
@@ -1373,7 +1365,7 @@
         {
           "h": "ليه المعادي ودجلة؟",
           "p": [
-            "المعادي جنوب القاهرة على النيل وقريبة من الدائري وكورنيش المعادي، وفيها جاليات أجنبية مقيمة وسفارات وشركات كتير، وده بيخلي الطلب على المكاتب ثابت. ودجلة سكوير من البستاني عند تقاطع شارعي 233 و218 حسب عقارماب."
+            "المعادي جنوب القاهرة على النيل وقريبة من الدائري وكورنيش المعادي، وفيها جاليات أجنبية مقيمة وسفارات وشركات كتير، وده بيخلي الطلب على المكاتب ثابت. ودجلة سكوير من البستاني عند تقاطع شارعي 233 و218 حسب المطور."
           ]
         }
       ],
@@ -1401,7 +1393,7 @@
         {
           "h": "Why Maadi",
           "p": [
-            "South Cairo on the Nile, close to the Ring Road and the Maadi Corniche, with long-standing expatriate communities, embassies and company offices that keep office demand steady. Degla Square sits at Streets 233 and 218 (Aqarmap)."
+            "South Cairo on the Nile, close to the Ring Road and the Maadi Corniche, with long-standing expatriate communities, embassies and company offices that keep office demand steady. Degla Square sits at Streets 233 and 218 (developer)."
           ]
         }
       ],

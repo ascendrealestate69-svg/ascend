@@ -11,10 +11,6 @@
       [
         "Zawya – Misr Italia launches fourth-floor offices at Cairo Business Park",
         "https://www.zawya.com/en/press-release/companies-news/misr-italia-properties-launches-fourth-floor-offices-at-cairo-business-park-with-delivery-set-for-2026-vmeh3s3q"
-      ],
-      [
-        "Aqarmap – Cairo Business Park New Cairo",
-        "https://aqarmap.com.eg/en/advice/cairo-business-park-new-cairo/"
       ]
     ],
     "ar": {
@@ -731,12 +727,8 @@
     "developer": "la-vista",
     "sources": [
       [
-        "Property Finder – El Patio Town (La Vista)",
-        "https://www.propertyfinder.eg/en/new-projects/dev/la-vista-developments/cairo/new-cairo-city"
-      ],
-      [
-        "Nawy – El Patio Town",
-        "https://www.nawy.com/compound/1113-el-patio-town"
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
       ]
     ],
     "ar": {
@@ -3040,10 +3032,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Nawy – The Valleys by Hassan Allam Properties",
-        "https://nawy.com/new-launches/43-the-valleys-by-hassan-allam-properties"
       ]
     ],
     "ar": {
@@ -3433,10 +3421,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Property Finder – Marseilia Beach 5 by Marseilia Group",
-        "https://propertyfinder.eg/en/new-projects/marseilia-group/marseilia-beach-5"
       ]
     ],
     "ar": {
@@ -3903,10 +3887,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Property Finder – Gardens by Modon Developments",
-        "https://www.propertyfinder.eg/en/new-projects/modon-developments/gardens"
       ]
     ],
     "ar": {
@@ -4449,10 +4429,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Nawy – Telal East by PRE Group",
-        "https://www.nawy.com/compound/939-telal-east"
       ]
     ],
     "ar": {
@@ -4606,10 +4582,6 @@
         ""
       ],
       [
-        "Nawy – Arabia Holding",
-        "https://www.nawy.com/developer/68"
-      ],
-      [
         "Enterprise – Arabia Developments hotel plans at Sun Capital",
         "https://enterpriseam.com/egypt/?p=670722"
       ]
@@ -4620,7 +4592,6 @@
       "desc": "شقق ودوبلكس وبنتهاوس وفيلات Westwood للبيع في صن كابيتال من أرابيا هولدنج قدام المتحف المصري الكبير، {count} وحدة تبدأ من {min} جنيه.",
       "short": "أكبر مشروعات أرابيا هولدنج في غرب القاهرة، مسكون ومطل على الأهرامات والمتحف المصري الكبير.",
       "where": "حدائق أكتوبر قدام الأهرامات والمتحف المصري الكبير",
-      "size": "557 فدان (حسب Nawy)",
       "intro": "صن كابيتال من المشروعات القليلة في [6 أكتوبر](/properties/6th-of-october/) اللي بتجمع بين السكن الفعلي والفيو المفتوح على الأهرامات. المشروع من [أرابيا هولدنج](/properties/developers/arabia-holding/)، وعندنا {count} وحدة فيه بين شقق وفيلات بأسعار تبدأ من {min} جنيه.",
       "sections": [
         {
@@ -4632,7 +4603,7 @@
         {
           "h": "المشروع ومراحله",
           "p": [
-            "حسب Nawy المشروع على مساحة 557 فدان. فيه مرحلة Cyra للشقق الجاهزة، وفيلات Westwood من تصميم المعماري هاني سعد واستلامها خلال شهور، وحسب Enterprise الشركة بتخطط لغرف فندقية وشقق مخدومة جوه المشروع."
+            "المشروع في حدائق أكتوبر قصاد الأهرامات والمتحف المصري الكبير. فيه مرحلة Cyra للشقق الجاهزة، وفيلات Westwood من تصميم المعماري هاني سعد واستلامها خلال شهور، وحسب Enterprise الشركة بتخطط لغرف فندقية وشقق مخدومة جوه المشروع."
           ]
         },
         {
@@ -4669,13 +4640,12 @@
       "desc": "Apartments, duplexes, penthouses and Westwood villas for sale in Sun Capital by Arabia Holding facing the Grand Egyptian Museum: {count} units from EGP {min}.",
       "short": "Arabia Holding's flagship in West Cairo, inhabited and overlooking the Pyramids and the Grand Egyptian Museum.",
       "where": "October Gardens, facing the Pyramids and the Grand Egyptian Museum",
-      "size": "557 acres (per Nawy)",
       "intro": "Sun Capital combines an already lived-in community in [6th of October](/en/properties/6th-of-october/) with open views of the Pyramids. Developed by [Arabia Holding](/en/properties/developers/arabia-holding/), it has {count} units listed from EGP {min}.",
       "sections": [
         {
           "h": "About Sun Capital",
           "p": [
-            "Nawy puts the project at 557 acres in October Gardens facing the Pyramids and the Grand Egyptian Museum. It includes the ready Cyra apartment phase and Westwood villas by architect Hany Saad, and Enterprise reports plans for hotel rooms and serviced apartments. Apartments are offered with 10% down, 5% after 6 months and 8 years; Westwood villas with 10% down over 7 years (November 2026)."
+            "In October Gardens facing the Pyramids and the Grand Egyptian Museum, the project includes the ready Cyra apartment phase and Westwood villas by architect Hany Saad, and Enterprise reports plans for hotel rooms and serviced apartments. Apartments are offered with 10% down, 5% after 6 months and 8 years; Westwood villas with 10% down over 7 years (November 2026)."
           ]
         }
       ],
@@ -4700,10 +4670,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Nawy – Arabia Holding",
-        "https://www.nawy.com/developer/68"
       ]
     ],
     "ar": {
@@ -4781,14 +4747,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Property Finder – Galleria Moon Valley",
-        "https://www.propertyfinder.eg/en/new-projects/arabia-developments/galleria-moon-valey"
-      ],
-      [
-        "Nawy – Arabia Holding",
-        "https://www.nawy.com/developer/68"
       ]
     ],
     "ar": {
@@ -4850,7 +4808,7 @@
         {
           "h": "About Galleria",
           "p": [
-            "Property Finder describes a low-density community in the South Investors Area of New Cairo. The developer cites about 73 acres in 7 zones of G+3 buildings with elevators and underground parking, a clubhouse, 4 pools, a commercial strip, medical centre and mosque. Units are ready to move with 2.5% down over 8 years (November 2026)."
+            "A low-density community in the South Investors Area of New Cairo. The developer cites about 73 acres in 7 zones of G+3 buildings with elevators and underground parking, a clubhouse, 4 pools, a commercial strip, medical centre and mosque. Units are ready to move with 2.5% down over 8 years (November 2026)."
           ]
         }
       ],
@@ -4875,10 +4833,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Nawy – Arabia Holding",
-        "https://www.nawy.com/developer/68"
       ]
     ],
     "ar": {
@@ -4956,10 +4910,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Property Finder – R Five by Housing and Development Company",
-        "https://www.propertyfinder.eg/en/new-projects/housing-and-development-company-for-real-estate/r-five"
       ]
     ],
     "ar": {
@@ -4968,7 +4918,6 @@
       "desc": "شقق متشطبة بتكييفات VRF للبيع في R.Five بحي R5 في العاصمة الإدارية، تقسيط لحد 15 سنة وخصم للكاش، {count} وحدة تبدأ من {min} جنيه.",
       "short": "مشروع ضخم في حي R5 بالعاصمة مملوك لهيئة المجتمعات العمرانية وبتسوقه HDP.",
       "where": "حي R5 – العاصمة الإدارية الجديدة",
-      "size": "885 فدان (حسب Property Finder)",
       "intro": "آر فايف من أكبر المشروعات السكنية في [العاصمة الإدارية](/properties/new-capital/)، والمميز فيه إن الشقق متشطبة بالكامل بالتكييفات وفيه وحدات استلام فوري. التسويق من [HDP](/properties/developers/hdp/)، وعندنا {count} وحدة تبدأ من {min} جنيه.",
       "sections": [
         {
@@ -4980,7 +4929,7 @@
         {
           "h": "المشروع والتشطيب",
           "p": [
-            "Property Finder بيذكر إن المشروع على 885 فدان ونسبة البناء 18% بس والباقي لاندسكيب وخدمات. الشقق متشطبة بالكامل بتكييفات VRF، والمساحات من غرفة لحد 4 غرف."
+            "الشقق متشطبة بالكامل بتكييفات VRF، والمساحات من غرفة لحد 4 غرف، والمشروع ملك هيئة المجتمعات العمرانية حسب مواد البيع."
           ]
         },
         {
@@ -5017,13 +4966,12 @@
       "desc": "Fully finished apartments with VRF ACs for sale in R.Five, R5 district of the New Capital, up to 15 years and cash discounts: {count} units from EGP {min}.",
       "short": "Large NUCA-owned community in the R5 district, marketed by HDP.",
       "where": "R5 district, New Capital",
-      "size": "885 acres (per Property Finder)",
       "intro": "R.Five is one of the largest residential communities in the [New Capital](/en/properties/new-capital/), with fully finished apartments and ready units, marketed by [HDP](/en/properties/developers/hdp/). We list {count} units from EGP {min}.",
       "sections": [
         {
           "h": "About R.Five",
           "p": [
-            "Property Finder puts R.Five at 885 acres with an 18% building footprint. Per sales materials, NUCA owns the project, HDP, City Edge and Founders sell it, ECG is the consultant and contractors include Hassan Allam, Orascom and Al Marasem. Apartments come fully finished with VRF AC; payment is 5% down, 5% after 3 months and up to 15 years, with up to 40% cash discount (December 2026)."
+            "Per sales materials, NUCA owns the project, HDP, City Edge and Founders sell it, ECG is the consultant and contractors include Hassan Allam, Orascom and Al Marasem. Apartments come fully finished with VRF AC; payment is 5% down, 5% after 3 months and up to 15 years, with up to 40% cash discount (December 2026)."
           ]
         }
       ],
@@ -5051,8 +4999,8 @@
         ""
       ],
       [
-        "Nawy – Tatweer Misr",
-        "https://www.nawy.com/en/developer/33-tatweer-misr"
+        "MIDAR (المطور الرئيسي لمستقبل سيتي) – Tatweer Misr و Bloomfields",
+        "https://www.midar.org/cities/mostakbal-city/developers/tatweer-misr/"
       ]
     ],
     "ar": {
@@ -5066,7 +5014,7 @@
         {
           "h": "المشروع",
           "p": [
-            "حسب Nawy بلوم فيلدز مشروع متكامل فيه خدمات تعليمية وترفيهية وطبية جوه الكمبوند، وتطوير مصر بتقدمه كأول مشروع ليها في السكن الدائم بعد مشروعاتها الساحلية."
+            "بلوم فيلدز مشروع متكامل في مستقبل سيتي فيه خدمات تعليمية وترفيهية وطبية جوه الكمبوند (حسب المطور)، وMIDAR المطور الرئيسي لمستقبل سيتي بيعرضه ضمن مشروعات المدينة. وتطوير مصر بتقدمه كأول مشروع ليها في السكن الدائم بعد مشروعاتها الساحلية."
           ]
         },
         {
@@ -5103,7 +5051,7 @@
         {
           "h": "About Bloomfields",
           "p": [
-            "Nawy describes Bloomfields as an integrated community with educational, recreational and medical amenities inside the compound, located in Mostakbal City between Golden Square and the New Capital."
+            "An integrated community with educational, recreational and medical amenities inside the compound (developer), listed by MIDAR among Mostakbal City’s projects, between Golden Square and the New Capital."
           ]
         }
       ],
@@ -5130,8 +5078,8 @@
         ""
       ],
       [
-        "Nawy – Tatweer Misr",
-        "https://www.nawy.com/en/developer/33-tatweer-misr"
+        "Zawya – One on one with Tatweer Misr’s Shalaby (IL Monte Galala)",
+        "https://www.zawya.com/en/business/one-on-one-with-tatweer-misrs-shalaby-1652851"
       ]
     ],
     "ar": {
@@ -5624,14 +5572,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Nawy – Mayan New Cairo",
-        "https://www.nawy.com/compound/2001-mayan"
-      ],
-      [
-        "Nawy – STM Developments",
-        "https://www.nawy.com/developer/524-stm-developments"
       ]
     ],
     "ar": {
@@ -5645,7 +5585,7 @@
         {
           "h": "الموقع",
           "p": [
-            "حسب Nawy المشروع في التجمع الخامس مباشرة على طريق القاهرة السويس، وقريب من الجامعة الأمريكية والرحاب وكايرو فستيفال سيتي، والوصول له من الدائري والتسعين ومحور محمد نجيب."
+            "المشروع في التجمع الخامس مباشرة على طريق القاهرة السويس، وقريب من الجامعة الأمريكية والرحاب وكايرو فستيفال سيتي، والوصول له من الدائري والتسعين ومحور محمد نجيب (حسب المطور)."
           ]
         },
         {
@@ -5683,7 +5623,7 @@
         {
           "h": "About Mayan",
           "p": [
-            "Nawy places Mayan in the Fifth Settlement directly on Cairo–Suez Road near AUC, Rehab and Cairo Festival City. Apartments are fully finished, with 10% down over 10 years and delivery in 9–12 months (September 2026)."
+            "Mayan sits in the Fifth Settlement directly on Cairo–Suez Road near AUC, Rehab and Cairo Festival City (developer). Apartments are fully finished, with 10% down over 10 years and delivery in 9–12 months (September 2026)."
           ]
         }
       ],
@@ -5708,10 +5648,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Aqarmap – Mayan El Shorouk",
-        "https://aqarmap.com.eg/en/listing/7112484-projects-mayan-elshorouk"
       ]
     ],
     "ar": {
@@ -5726,7 +5662,7 @@
         {
           "h": "الموقع",
           "p": [
-            "حسب Aqarmap المشروع عند مدخل الشروق 2 بواجهة حوالي كيلو على طريق السويس، وقريب من مدينتي ومستقبل سيتي والطريق الإقليمي."
+            "المشروع عند مدخل الشروق على طريق السويس، وقريب من مدينتي ومستقبل سيتي والطريق الإقليمي (حسب المطور)."
           ]
         },
         {
@@ -5764,7 +5700,7 @@
         {
           "h": "About Mayan El Shorouk",
           "p": [
-            "Aqarmap places it at the El Shorouk 2 entrance with about 1 km of frontage on Suez Road near Madinaty. The developer cites 36 acres and 68 buildings with malls, a club and pools; apartments are fully finished with up to 10 years of installments."
+            "At the El Shorouk entrance on Suez Road near Madinaty (developer). The developer cites 36 acres and 68 buildings with malls, a club and pools; apartments are fully finished with up to 10 years of installments."
           ]
         }
       ],
@@ -5791,8 +5727,8 @@
         ""
       ],
       [
-        "Nawy – La Vista City by STM",
-        "https://www.nawy.com/compound/2003-la-vista-city"
+        "Invest-Gate – STM Investment and La Vista sign MoU on La Vista City",
+        "https://invest-gate.me/news/stm-investment-and-la-vista-developments-sign-mou-to-boost-real-estate-collaboration/"
       ]
     ],
     "ar": {
@@ -5807,7 +5743,7 @@
         {
           "h": "الموقع والشراكة",
           "p": [
-            "حسب Nawy المشروع في حي R4 بالعاصمة على الدائري الأوسطي وقريب من محور محمد بن زايد، وهو شراكة بين STM ولافيستا للتطوير العقاري."
+            "المشروع في حي R4 بالعاصمة على الدائري الأوسطي وقريب من محور محمد بن زايد (حسب المطور). وحسب Invest-Gate لافيستا سيتي أكبر مشروع في قلب العاصمة على 910 فدان، وSTM ولافيستا وقّعوا مذكرة تفاهم لتسويقه وتطويره."
           ]
         },
         {
@@ -5845,7 +5781,7 @@
         {
           "h": "About La Vista City",
           "p": [
-            "Nawy places it in R4 on the Middle Ring Road near Bin Zayed Axis as an STM–La Vista partnership. Classic and Modern townhouses and twin houses, ready and fully finished, 10% down over 10 years (October 2026)."
+            "In R4 on the Middle Ring Road near Bin Zayed Axis (developer); Invest-Gate describes La Vista City as a 910-feddan development and reports an STM–La Vista MoU on it. Classic and Modern townhouses and twin houses, ready and fully finished, 10% down over 10 years (October 2026)."
           ]
         }
       ],
@@ -6016,10 +5952,6 @@
         ""
       ],
       [
-        "Nawy – Rock Developments",
-        "https://www.nawy.com/developer/447-rock-developments"
-      ],
-      [
         "Invest-Gate – Rock Developments offer on four projects",
         "https://invest-gate.me/news/rock-developments-returning-old-prices-by-launching-units-cash-and-2-year-plans/"
       ]
@@ -6035,7 +5967,7 @@
         {
           "h": "المشروع",
           "p": [
-            "حسب Nawy المشروع على 45 ألف م² في التجمع الخامس، وطرازه مستوحى من المدن الإيطالية، وفيه حمامات سباحة كبيرة وتراك للجري. وحسب Invest-Gate فيه وحدات جاهزة للسكن."
+            "المشروع في التجمع الخامس، وطرازه مستوحى من المدن الإيطالية، وفيه حمامات سباحة كبيرة وتراك للجري (حسب المطور). وحسب Invest-Gate فيه وحدات جاهزة للسكن."
           ]
         }
       ],
@@ -6061,7 +5993,7 @@
         {
           "h": "About Rock Vera",
           "p": [
-            "Nawy cites 45,000 sqm in the Fifth Settlement with an Italian-inspired design, large pools and a jogging track; Invest-Gate notes ready-to-move units."
+            "In the Fifth Settlement with an Italian-inspired design, large pools and a jogging track (developer); Invest-Gate notes ready-to-move units."
           ]
         }
       ],
@@ -6298,14 +6230,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Aqarmap – Nyoum Mostakbal City",
-        "https://aqarmap.com.eg/en/listing/7446821-projects-nyoum-mostakbal-city/"
-      ],
-      [
-        "Nawy – Arab Developers Holding",
-        "https://www.nawy.com/developer/240-arab-developers-holding"
       ]
     ],
     "ar": {
@@ -6314,13 +6238,12 @@
       "desc": "شقق وتاون هاوس وتوين وفيلات للبيع في نيوم مستقبل من Arab Developers Holding، تقسيط لحد 12 سنة، {count} وحدة تبدأ من {min} جنيه.",
       "short": "مشروع شقق وفيلات على ملاعب جولف في مستقبل سيتي من Arab Developers Holding.",
       "where": "مستقبل سيتي – محور الأمل",
-      "size": "حوالي 151 فدان (حسب Aqarmap)",
       "intro": "نيوم مستقبل مشروع كبير لـ[Arab Developers Holding](/properties/developers/arab-developers-holding/) في [مستقبل سيتي](/properties/mostakbal-city/)، فيه وحدات بفيو جولف وتقسيط طويل. عندنا {count} وحدة تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "الموقع والمساحة",
           "p": [
-            "حسب Aqarmap المشروع على حوالي 151 فدان قريب من طريق السويس والعاصمة، وفيه حوالي 3000 شقة و490 فيلا. والمطور بيقول إنه مباشرة على محور الأمل وخلف مدينتي."
+            "المطور بيقول إن المشروع مباشرة على محور الأمل وخلف مدينتي، قريب من طريق السويس والعاصمة الإدارية."
           ]
         },
         {
@@ -6352,13 +6275,12 @@
       "desc": "Apartments, townhouses, twin houses and villas for sale in Nyoum Mostakbal by Arab Developers Holding, up to 12 years: {count} units from EGP {min}.",
       "short": "Golf-side apartments and villas in Mostakbal City by Arab Developers Holding.",
       "where": "Mostakbal City, El Amal Axis",
-      "size": "About 151 acres (per Aqarmap)",
       "intro": "Nyoum Mostakbal is a large [Arab Developers Holding](/en/properties/developers/arab-developers-holding/) community in [Mostakbal City](/en/properties/mostakbal-city/). We list {count} units from EGP {min}.",
       "sections": [
         {
           "h": "About Nyoum Mostakbal",
           "p": [
-            "Aqarmap cites about 151 acres with some 3,000 apartments and 490 villas near Suez Road and the New Capital; the developer places it on El Amal Axis behind Madinaty. 10% down, 10% after 4 years and up to 12 years; core and shell within 3 years (October 2026)."
+            "The developer places it on El Amal Axis behind Madinaty, near Suez Road and the New Capital. 10% down, 10% after 4 years and up to 12 years; core and shell within 3 years (October 2026)."
           ]
         }
       ],
@@ -6522,8 +6444,12 @@
         ""
       ],
       [
-        "Nawy – Al Marasem Development",
-        "https://nawy.com/developer/62"
+        "المال – المراسم تسلم المرحلة الأولى من فيفث سكوير (إطلاق 2017)",
+        "https://almalnews.com/904780/"
+      ],
+      [
+        "مصراوي – تسليم 42 عمارة و576 وحدة في فيفث سكوير",
+        "https://www.masrawy.com/news/news_egypt/details/2021/1/21/1955942/-المراسم-للتطوير-العمراني-تسلم-المرحلة-الأولى-من-فيفث-سكوير-التجمع-الخامس"
       ]
     ],
     "ar": {
@@ -6532,13 +6458,12 @@
       "desc": "شقق بجاردن وروف للبيع في فيفث سكوير من المراسم بالتجمع الخامس، استلام فوري ومرحلة Moon Residences، {count} وحدة تبدأ من {min} جنيه.",
       "short": "المشروع الأشهر للمراسم في التجمع الخامس على 158 فدان.",
       "where": "التجمع الخامس",
-      "size": "158 فدان (حسب Nawy)",
       "intro": "فيفث سكوير من أشهر كمبوندات [التجمع الخامس](/properties/new-cairo/)، وهو أول مشروع لـ[المراسم](/properties/developers/al-marasem/). عندنا {count} وحدة تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "المشروع",
           "p": [
-            "حسب Nawy المشروع على 158 فدان وكان أول مشروع للمراسم في التطوير سنة 2017، وفيه مول وكلوب هاوس للشقق وتاني للفلل. والمتاح عندنا شقق استلام فوري بجاردن ومرحلة Moon Residences استلام سنة."
+            "حسب جريدة المال فيفث سكوير اتطلق سنة 2017 كأول مشروع للمراسم في التطوير باستثمارات حوالي 23.5 مليار جنيه، والمرحلة الأولى اتسلمت (42 عمارة فيها 576 وحدة حسب مصراوي). وفيه مول وكلوب هاوس للشقق وتاني للفلل. والمتاح عندنا شقق استلام فوري بجاردن ومرحلة Moon Residences استلام سنة."
           ]
         },
         {
@@ -6571,13 +6496,12 @@
       "desc": "Garden and roof apartments for sale in Fifth Square by Al Marasem, New Cairo, ready units and Moon Residences: {count} units from EGP {min}.",
       "short": "Al Marasem's flagship 158-acre New Cairo compound.",
       "where": "Fifth Settlement",
-      "size": "158 acres (per Nawy)",
       "intro": "Fifth Square is one of [New Cairo](/en/properties/new-cairo/)’s best-known compounds and the first project of [Al Marasem](/en/properties/developers/al-marasem/). We list {count} units from EGP {min}.",
       "sections": [
         {
           "h": "About Fifth Square",
           "p": [
-            "Nawy cites 158 acres, launched in 2017 as Al Marasem’s first development, with a mall and separate clubhouses. Ready units: 25% down over 6 years; Moon Residences (1-year delivery): 5% down over 8 years (December 2026)."
+            "Launched in 2017 as Al Marasem’s first development with about EGP 23.5bn of investment (Al Mal); its first phase of 42 buildings and 576 homes has been delivered (Masrawy). It has a mall and separate clubhouses. Ready units: 25% down over 6 years; Moon Residences (1-year delivery): 5% down over 8 years (December 2026)."
           ]
         }
       ],
@@ -6606,10 +6530,6 @@
       [
         "Eleqtisade News – Al Marasem launches Mar Bay at km 191",
         "https://eleqtisadenews.com/?p=142751"
-      ],
-      [
-        "Nawy – Al Marasem Development",
-        "https://nawy.com/developer/62"
       ]
     ],
     "ar": {
@@ -6837,10 +6757,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Nawy – Park Sight New Capital",
-        "https://www.nawy.com/compound/2341-park-sight"
       ]
     ],
     "ar": {
@@ -6855,7 +6771,7 @@
         {
           "h": "الموقع",
           "p": [
-            "حسب Nawy المشروع في حي R4 مباشرة على محور محمد بن زايد الجنوبي قدام النهر الأخضر، والمطور بيقول إنه جنب مشروعات بالم هيلز ولافيستا وسيتي إيدج."
+            "المطور بيقول إن المشروع في حي R4 مباشرة على محور محمد بن زايد الجنوبي قدام النهر الأخضر، وجنب مشروعات بالم هيلز ولافيستا وسيتي إيدج."
           ]
         },
         {
@@ -6894,7 +6810,7 @@
         {
           "h": "About Park Sight",
           "p": [
-            "Nawy places it in R4 on South Bin Zayed Axis opposite the Green River. The developer cites 140 acres, a 40-acre central park and a 13% footprint. The December 2026 second release is 2.5% four times then 10 years, with discounts on 8- or 6-year plans."
+            "The developer places it in R4 on South Bin Zayed Axis opposite the Green River and cites 140 acres, a 40-acre central park and a 13% footprint. The December 2026 second release is 2.5% four times then 10 years, with discounts on 8- or 6-year plans."
           ]
         }
       ],
@@ -6919,10 +6835,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Aqarmap – Glen by Il Cazar",
-        "https://aqarmap.com.eg/en/listing/7324991-projects-glen/"
       ]
     ],
     "ar": {
@@ -6936,7 +6848,7 @@
         {
           "h": "المشروع",
           "p": [
-            "حسب Aqarmap جلين أحدث مشروعات الكازار في التجمع السادس. والمطور بيقول إنه على 200 فدان، فيه شقق Twin أرضي + 3 أدوار وبنتهاوس بروف، والتسليم خلال 3 سنين، والتشطيب الكامل اختياري بسعر 10 آلاف جنيه للمتر (عرض نوفمبر 2026)."
+            "جلين أحدث مشروعات الكازار في التجمع السادس. والمطور بيقول إنه على 200 فدان، فيه شقق Twin أرضي + 3 أدوار وبنتهاوس بروف، والتسليم خلال 3 سنين، والتشطيب الكامل اختياري بسعر 10 آلاف جنيه للمتر (عرض نوفمبر 2026)."
           ]
         }
       ],
@@ -6963,7 +6875,7 @@
         {
           "h": "About Glen",
           "p": [
-            "Aqarmap lists Glen as IL Cazar’s newest Sixth Settlement project. The developer cites 200 acres of G+3 twin-style buildings with roof penthouses, 3-year delivery and optional full finishing at EGP 10,000 per sqm (November 2026)."
+            "Glen is IL Cazar’s newest Sixth Settlement project. The developer cites 200 acres of G+3 twin-style buildings with roof penthouses, 3-year delivery and optional full finishing at EGP 10,000 per sqm (November 2026)."
           ]
         }
       ],
@@ -6988,10 +6900,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Nawy – The Islands New Capital",
-        "https://nawy.com/compound/1302-the-islands"
       ]
     ],
     "ar": {
@@ -7000,13 +6908,12 @@
       "desc": "شقق ودوبلكس وتاون هاوس للبيع في ذا آيلاندز من إيجي جاب بحي R8، مقدم 5% وتقسيط لحد 12 سنة، {count} وحدة تبدأ من {min} جنيه.",
       "short": "كمبوند إيجي جاب في R8 بالعاصمة على 36 فدان.",
       "where": "حي R8 – العاصمة الإدارية",
-      "size": "36 فدان (حسب Nawy)",
       "intro": "ذا آيلاندز من أرخص مداخل العاصمة لشقة في كمبوند بتقسيط طويل. عندنا {count} وحدة من [إيجي جاب](/properties/developers/egygab/) في [العاصمة الإدارية](/properties/new-capital/) بأسعار تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "المشروع",
           "p": [
-            "حسب Nawy المشروع على 36 فدان في حي R8 بالعاصمة الإدارية. والمطور بيقول إن المرحلة التالتة متاحة دلوقتي بعد بيع المرحلتين الأولى والتانية، والتصميم من SGA."
+            "المشروع في حي R8 بالعاصمة الإدارية. والمطور بيقول إن المرحلة التالتة متاحة دلوقتي بعد بيع المرحلتين الأولى والتانية، والتصميم من SGA."
           ]
         },
         {
@@ -7038,13 +6945,12 @@
       "desc": "Apartments, duplexes and townhouses for sale in The Islands by EGYGAB, R8 New Capital, 5% down and up to 12 years: {count} units from EGP {min}.",
       "short": "EGYGAB compound in R8, New Capital, on 36 acres.",
       "where": "R8, New Capital",
-      "size": "36 acres (per Nawy)",
       "intro": "The Islands is one of the most affordable ways into a New Capital compound with long installments. We list {count} units by [EGYGAB](/en/properties/developers/egygab/) in [the New Capital](/en/properties/new-capital/) from EGP {min}.",
       "sections": [
         {
           "h": "About The Islands",
           "p": [
-            "Nawy cites 36 acres in R8. The developer says phase 3 is on sale after phases 1 and 2 sold out, designed by SGA; 5% down, 5% after 3 months and 10 or 12 years."
+            "In R8 of the New Capital. The developer says phase 3 is on sale after phases 1 and 2 sold out, designed by SGA; 5% down, 5% after 3 months and 10 or 12 years."
           ]
         }
       ],
@@ -7140,10 +7046,6 @@
         ""
       ],
       [
-        "Aqarmap – O West by Orascom",
-        "https://aqarmap.com.eg/en/listing/7445936-projects-o-west/"
-      ],
-      [
         "Zawya – O West by Orascom Development",
         "https://www.zawya.com/en/projects/projects-o-west-by-orascom-development-set-to-deliver-phase-1-in-q3-2023-awvkrc8j"
       ]
@@ -7160,7 +7062,7 @@
         {
           "h": "المشروع",
           "p": [
-            "حسب Zawya المشروع على 1000 فدان، وحسب Aqarmap موقعه على طريق الواحات خلف مدينة الإنتاج الإعلامي وفيه نادي رياضي ومدارس ومستشفى ومنطقة أعمال."
+            "حسب Zawya المشروع على 1000 فدان، والمطور بيقول إن موقعه على طريق الواحات خلف مدينة الإنتاج الإعلامي وفيه نادي رياضي ومدارس ومستشفى ومنطقة أعمال."
           ]
         },
         {
@@ -7199,7 +7101,7 @@
         {
           "h": "About O West",
           "p": [
-            "Zawya cites 1,000 acres; Aqarmap places it on Wahat Road behind Media Production City with a sports club, schools, a hospital and a business district. October 2026 phases: Mid Park, Parkside, Green Valley, O Views and Club Yard; 5% down over 9 years, with a EGP 485K club membership and 6% maintenance per the developer."
+            "Zawya cites 1,000 acres; the developer places it on Wahat Road behind Media Production City with a sports club, schools, a hospital and a business district. October 2026 phases: Mid Park, Parkside, Green Valley, O Views and Club Yard; 5% down over 9 years, with a EGP 485K club membership and 6% maintenance per the developer."
           ]
         }
       ],
@@ -7224,14 +7126,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Nawy – 90 Avenue",
-        "https://www.nawy.com/compound/754-ninety-avenue/Duplex"
-      ],
-      [
-        "Nawy – TBK Developments",
-        "https://www.nawy.com/developer/221-tbk-developments"
       ]
     ],
     "ar": {
@@ -7246,7 +7140,7 @@
         {
           "h": "المشروع",
           "p": [
-            "حسب Nawy الكمبوند مطل على الجامعة الأمريكية وجامعة المستقبل، وفيه 3 حمامات سباحة، ومرحلة N Residence على حوالي 42 ألف م². والمطور بيقول إن المبنى قايم والاستلام خلال سنة ونص، والوحدات متشطبة بالتكييفات والجراج ضمن السعر."
+            "المطور بيقول إن الكمبوند مطل على الجامعة الأمريكية وجامعة المستقبل وفيه 3 حمامات سباحة، وإن مبنى مرحلة N Residence قايم والاستلام خلال سنة ونص، والوحدات متشطبة بالتكييفات والجراج ضمن السعر."
           ]
         },
         {
@@ -7285,7 +7179,7 @@
         {
           "h": "About 90 Avenue",
           "p": [
-            "Nawy says it overlooks AUC and Future University with 3 pools; N Residence covers about 42,000 sqm. The developer says the building is up, delivery is in 18 months, units are finished with ACs and parking is included. December 2026: 7 years instead of 5 at the same price, 15% down."
+            "The developer says it overlooks AUC and Future University with 3 pools, the N Residence building is up with delivery in 18 months, and units are finished with ACs and parking included. December 2026: 7 years instead of 5 at the same price, 15% down."
           ]
         }
       ],
@@ -7310,10 +7204,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Nawy – Key of Greens",
-        "https://www.nawy.com/compound/1570-key-of-greens"
       ]
     ],
     "ar": {
@@ -7322,13 +7212,12 @@
       "desc": "تاون هاوس متشطب للبيع في مرحلة Gardens بكي أوف جرينز من TBK قدام مطار سفنكس، {count} وحدة تبدأ من {min} جنيه.",
       "short": "مجتمع فيلات من TBK على 50 فدان قدام مطار سفنكس.",
       "where": "الشيخ زايد الجديدة – قدام مطار سفنكس",
-      "size": "50 فدان (حسب Nawy)",
       "intro": "كي أوف جرينز من الأماكن القليلة اللي فيها تاون هاوس متشطب بالكامل في زايد الجديدة بسعر في المتناول. عندنا {count} وحدة من [TBK](/properties/developers/tbk-developments/) في [الشيخ زايد](/properties/sheikh-zayed/) بأسعار تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "المشروع",
           "p": [
-            "حسب Nawy المشروع على 50 فدان عند الكيلو 47 قدام مطار سفنكس، وفيه تاون هاوس وتوين وفيلات مستقلة. ومرحلة Gardens فيلات بس ومتشطبة بالكامل، وفيها نادي KOG وكلوب هاوس وبحيرة طولها كيلو حسب المطور."
+            "المشروع في زايد الجديدة قريب من مطار سفنكس، وفيه تاون هاوس وتوين وفيلات مستقلة. ومرحلة Gardens فيلات بس ومتشطبة بالكامل، وفيها نادي KOG وكلوب هاوس وبحيرة طولها كيلو حسب المطور."
           ]
         },
         {
@@ -7360,13 +7249,12 @@
       "desc": "Finished townhouses for sale in the Gardens phase of Key of Greens by TBK, opposite Sphinx Airport: {count} units from EGP {min}.",
       "short": "TBK 50-acre villa community opposite Sphinx Airport.",
       "where": "New Zayed, opposite Sphinx Airport",
-      "size": "50 acres (per Nawy)",
       "intro": "Key of Greens offers fully finished townhouses in New Zayed at accessible prices. We list {count} units by [TBK Developments](/en/properties/developers/tbk-developments/) in [Sheikh Zayed](/en/properties/sheikh-zayed/) from EGP {min}.",
       "sections": [
         {
           "h": "About Key of Greens",
           "p": [
-            "Nawy cites 50 acres at km 47 opposite Sphinx Airport. Gardens is villas only and fully finished, with the KOG club, a clubhouse and a 1 km lake per the developer; 5-year (7% down), 6-year (6%) or 8-year (8%) plans."
+            "In New Zayed near Sphinx Airport. Gardens is villas only and fully finished, with the KOG club, a clubhouse and a 1 km lake per the developer; 5-year (7% down), 6-year (6%) or 8-year (8%) plans."
           ]
         }
       ],
@@ -7391,14 +7279,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Property Finder – Porto Grande",
-        "https://www.propertyfinder.eg/en/new-projects/amer-group-company/porto-grande"
-      ],
-      [
-        "Aqarmap – Porto Grande New Alamein",
-        "https://aqarmap.com.eg/7077276"
       ]
     ],
     "ar": {
@@ -7407,13 +7287,12 @@
       "desc": "شاليهات واستوديوهات فندقية للبيع في بورتو جراندي من عامر جروب بالعلمين الجديدة، بدون مقدم وتقسيط 8 سنين، {count} وحدة تبدأ من {min} جنيه.",
       "short": "مدينة عامر جروب على 388 فدان في قلب العلمين الجديدة، ومرحلة Aqua Wonders بأكوا بارك.",
       "where": "العلمين الجديدة – الكيلو 108",
-      "size": "388 فدان (حسب Aqarmap)",
       "intro": "بورتو جراندي من أرخص الأسعار في الساحل، والوحدات بإدارة فندقية وعائد إيجاري. عندنا {count} وحدة من [عامر جروب](/properties/developers/amer-group/) في [الساحل الشمالي](/properties/north-coast/) بأسعار تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "الموقع",
           "p": [
-            "حسب Property Finder المشروع عند الكيلو 108 في العلمين الجديدة، وحسب Aqarmap مساحته 388 فدان. والمطور بيقول إنه قدام الأكاديمية العربية وجنب الأبراج."
+            "المشروع في العلمين الجديدة، والمطور بيقول إنه قدام الأكاديمية العربية وجنب الأبراج، وإنه بالشراكة مع هيئة المجتمعات العمرانية."
           ]
         },
         {
@@ -7445,13 +7324,12 @@
       "desc": "Serviced chalets and studios for sale in Porto Grande by Amer Group, New Alamein, no down payment over 8 years: {count} units from EGP {min}.",
       "short": "Amer Group 388-acre city in central New Alamein with the Aqua Wonders phase.",
       "where": "New Alamein, km 108",
-      "size": "388 acres (per Aqarmap)",
       "intro": "Porto Grande has some of the lowest prices on the North Coast, with hotel management and rental returns. We list {count} units by [Amer Group](/en/properties/developers/amer-group/) in [the North Coast](/en/properties/north-coast/) from EGP {min}.",
       "sections": [
         {
           "h": "About Porto Grande",
           "p": [
-            "Property Finder places it at km 108 in New Alamein; Aqarmap cites 388 acres. Aqua Wonders units of 34, 55 and 84 sqm are fully finished, managed by M Hotels, with no down payment over 8 years and 3-year delivery per the developer."
+            "In New Alamein opposite the Arab Academy near the towers, in partnership with NUCA (developer). Aqua Wonders units of 34, 55 and 84 sqm are fully finished, managed by M Hotels, with no down payment over 8 years and 3-year delivery per the developer."
           ]
         }
       ],
@@ -7693,12 +7571,8 @@
         ""
       ],
       [
-        "Nawy – Marakez",
-        "https://www.nawy.com/developer/65-marakez"
-      ],
-      [
-        "Property Finder – Marakez projects",
-        "https://www.propertyfinder.eg/en/new-projects/dev/marakez"
+        "Zawya – Marakez (Fawaz AlHokair Group) expands District Five Residences to 168 acres",
+        "https://www.zawya.com/en/press-release/marakez-continues-to-build-on-the-success-of-district-five-in-new-katameya-and-expands-its-residential-y4qhf52y"
       ]
     ],
     "ar": {
@@ -7707,13 +7581,13 @@
       "desc": "شقق ودوبلكس ومكاتب للبيع في ديستريكت 5 من مراكز على طريق القطامية العين السخنة، جاهزة أو قريبة الاستلام، {count} وحدة تبدأ من {min} جنيه.",
       "short": "مشروع مراكز المتعدد الاستخدامات على 268 فدان جنوب القاهرة الجديدة.",
       "where": "طريق القطامية العين السخنة",
-      "size": "حوالي 268 فدان (حسب Nawy)",
+      "size": "168 إيكر للسكني (حسب Zawya)",
       "intro": "ديستريكت 5 مشروع متكامل فيه سكن ومكاتب ومول، والوحدات المعروضة جاهزة أو قريبة. عندنا {count} وحدة من [مراكز](/properties/developers/marakez/) في [القاهرة الجديدة](/properties/new-cairo/) بأسعار تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "المشروع",
           "p": [
-            "حسب Nawy المشروع على طريق القاهرة العين السخنة في منطقة القطامية الجديدة على حوالي 268 فدان، وحسب Property Finder فيه مناطق District 5 Parks وPlateau. وفيه مكاتب Mindhaus وCampus+ ومول D5M."
+            "المشروع على طريق القاهرة العين السخنة في منطقة القطامية الجديدة، وحسب Zawya مراكز زودت الجزء السكني District Five Residences بـ 68 إيكر فوق الـ 100 الأصليين ليوصل 168 إيكر. وفيه مكاتب Mindhaus وCampus+ ومول D5M."
           ]
         },
         {
@@ -7745,13 +7619,13 @@
       "desc": "Apartments, duplexes and offices for sale in District 5 by Marakez on the Katameya–Sokhna road, ready or near delivery: {count} units from EGP {min}.",
       "short": "Marakez's 268-acre mixed-use project in south New Cairo.",
       "where": "Katameya–Ain Sokhna road",
-      "size": "About 268 acres (per Nawy)",
+      "size": "168 acres residential (Zawya)",
       "intro": "District 5 combines homes, offices and a mall, with ready or near-ready units. We list {count} units by [Marakez](/en/properties/developers/marakez/) in [New Cairo](/en/properties/new-cairo/) from EGP {min}.",
       "sections": [
         {
           "h": "About District 5",
           "p": [
-            "Nawy places it on the Cairo–Ain Sokhna road in New Katameya on about 268 acres, with Mindhaus and Campus+ offices and D5M mall. Apartments: 10% down over 7 years; offices: 10% + 10% after 3 months, then 5 years."
+            "On the Cairo–Ain Sokhna road in New Katameya; Zawya reports that District Five Residences grew by 68 acres to 168 acres. It also has Mindhaus and Campus+ offices and D5M mall. Apartments: 10% down over 7 years; offices: 10% + 10% after 3 months, then 5 years."
           ]
         }
       ],
@@ -7847,10 +7721,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Property Finder – Marakez projects",
-        "https://www.propertyfinder.eg/en/new-projects/dev/marakez"
       ]
     ],
     "ar": {
@@ -7864,7 +7734,7 @@
         {
           "h": "المنتجع",
           "p": [
-            "حسب Property Finder رملة في رأس الحكمة. والمطور بيقول إن الوحدات متشطبة بالتكييفات والسداد مقدم 5% وتقسيط لحد 8 سنين."
+            "رملة في رأس الحكمة. والمطور بيقول إن الوحدات متشطبة بالتكييفات والسداد مقدم 5% وتقسيط لحد 8 سنين."
           ]
         }
       ],
@@ -7891,7 +7761,7 @@
         {
           "h": "About Ramla",
           "p": [
-            "Property Finder places Ramla in Ras El Hekma; the developer says units are finished with ACs, 5% down and up to 8 years."
+            "Ramla is in Ras El Hekma; the developer says units are finished with ACs, 5% down and up to 8 years."
           ]
         }
       ],
@@ -7916,10 +7786,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Aqarmap – Sky City Galala",
-        "https://aqarmap.com.eg/en/listing/2743972-projects-sky-city"
       ]
     ],
     "ar": {
@@ -7934,7 +7800,7 @@
         {
           "h": "المشروع",
           "p": [
-            "حسب Aqarmap المشروع في مدينة الجلالة بين العين السخنة والزعفرانة، قريب من وسط المدينة ومحطة التلفريك. والمطور بيقول إن الوحدات متشطبة بالكامل واستلامها خلال 6 شهور، بأنظمة من 5% مقدم على 6 سنين لحد 25% على 10 سنين."
+            "المشروع في مدينة الجلالة بين العين السخنة والزعفرانة، قريب من وسط المدينة ومحطة التلفريك. والمطور بيقول إن الوحدات متشطبة بالكامل واستلامها خلال 6 شهور، بأنظمة من 5% مقدم على 6 سنين لحد 25% على 10 سنين."
           ]
         }
       ],
@@ -7967,7 +7833,7 @@
         {
           "h": "About Sky City",
           "p": [
-            "Aqarmap places it in Galala City between Ain Sokhna and Zaafarana near downtown and the cable car. The developer says units are fully finished and delivered within 6 months, with plans from 5% over 6 years to 25% over 10."
+            "In Galala City between Ain Sokhna and Zaafarana near downtown and the cable car. The developer says units are fully finished and delivered within 6 months, with plans from 5% over 6 years to 25% over 10."
           ]
         }
       ],
@@ -7994,8 +7860,8 @@
         ""
       ],
       [
-        "Nawy – Pyramids Developments",
-        "https://www.nawy.com/developer/113-pyramids-developments"
+        "Amwal Al Ghad – Pyramids launches Paris Mall; 13-feddan La Capitale",
+        "https://en.amwalalghad.com/?p=92289"
       ]
     ],
     "ar": {
@@ -8146,8 +8012,8 @@
         ""
       ],
       [
-        "Nawy – Pyramids Developments",
-        "https://www.nawy.com/developer/113-pyramids-developments"
+        "Daily News Egypt – Pyramids Developments starts construction of Paris Mall (يوليو 2019)",
+        "https://www.dailynewsegypt.com/2019/07/11/pyramids-developments-starts-construction-of-egp-2bn-paris-mall-in-nac/"
       ]
     ],
     "ar": {
@@ -8278,8 +8144,8 @@
         ""
       ],
       [
-        "Nawy – EastVale by SODIC",
-        "https://www.nawy.com/compound/1846-sodic-mostakbal-city/Loft"
+        "Aldar (الشركة الأم لسوديك) – EASTVALE, Mada City",
+        "https://www.aldar.com/properties/en/eastvale"
       ]
     ],
     "ar": {
@@ -8294,7 +8160,7 @@
         {
           "h": "الموقع",
           "p": [
-            "حسب Nawy المشروع في مدى سيتي شرق القاهرة، على بعد حوالي 5 دقايق من العاصمة الإدارية وقريب من مستقبل سيتي."
+            "حسب موقع الدار (الشركة الأم لسوديك) إيست فيل في مدى سيتي شرق القاهرة، وبتقدمه كأول مجتمع متكامل للـ Wellness في مصر بممرات مايه وحدائق ومسارات خضرا. وهو قريب من مستقبل سيتي والعاصمة الإدارية."
           ]
         },
         {
@@ -8333,7 +8199,7 @@
         {
           "h": "About EastVale",
           "p": [
-            "Nawy places it in Mada City, East Cairo, about 5 minutes from the New Capital and near Mostakbal City. Apartments, roof duplexes, lofts, townhouses and one-storey villas, all finished with ACs, delivering 2030; 2.5% down over 10 years."
+            "Aldar, SODIC’s parent, presents EastVale in Mada City, East Cairo, as Egypt’s first wellness mixed-use community with waterways, gardens and trails, near Mostakbal City and the New Capital. Apartments, roof duplexes, lofts, townhouses and one-storey villas, all finished with ACs, delivering 2030; 2.5% down over 10 years."
           ]
         }
       ],
@@ -8358,14 +8224,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Nawy – The Lakes SODIC East",
-        "https://www.nawy.com/compound/2726-the-lakes-sodic"
-      ],
-      [
-        "Property Finder – The Lakes by SODIC",
-        "https://www.propertyfinder.eg/en/new-projects/sodic/the-lakes"
       ]
     ],
     "ar": {
@@ -8374,13 +8232,12 @@
       "desc": "شقق ودوبلكس ولوفت وفيلات للبيع في ذا ليكس أحدث مراحل سوديك إيست بهليوبوليس الجديدة، مقدم 1.5% وتقسيط 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
       "short": "أحدث مراحل سوديك إيست على 65 فدان.",
       "where": "سوديك إيست – هليوبوليس الجديدة",
-      "size": "65 فدان (حسب Nawy)",
       "intro": "ذا ليكس أقل مقدم ممكن تدخل بيه مشروع لسوديك (1.5%). عندنا {count} وحدة من [سوديك](/properties/developers/sodic/) في [هليوبوليس الجديدة](/properties/new-heliopolis/) بأسعار تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "المرحلة",
           "p": [
-            "حسب Property Finder ذا ليكس مرحلة سكنية جوه ماستر بلان سوديك إيست في هليوبوليس الجديدة، وحسب Nawy مساحتها 65 فدان. الوحدات بتشطيب Flexi، والسداد مقدم 1.5% وتقسيط 10 سنين (ديسمبر 2026)."
+            "ذا ليكس مرحلة سكنية جوه ماستر بلان سوديك إيست في هليوبوليس الجديدة (حسب المطور). الوحدات بتشطيب Flexi، والسداد مقدم 1.5% وتقسيط 10 سنين (ديسمبر 2026)."
           ]
         }
       ],
@@ -8406,13 +8263,12 @@
       "desc": "Apartments, duplexes, lofts and villas for sale in The Lakes, the newest SODIC East phase in New Heliopolis, 1.5% down over 10 years: {count} units from EGP {min}.",
       "short": "Newest SODIC East phase on 65 acres.",
       "where": "SODIC East, New Heliopolis",
-      "size": "65 acres (per Nawy)",
       "intro": "The Lakes is the lowest down payment into a SODIC project (1.5%). We list {count} units by [SODIC](/en/properties/developers/sodic/) in [New Heliopolis](/en/properties/new-heliopolis/) from EGP {min}.",
       "sections": [
         {
           "h": "About The Lakes",
           "p": [
-            "Property Finder describes it as a residential phase within the SODIC East masterplan; Nawy cites 65 acres. Flexi finishing, 1.5% down over 10 years (December 2026)."
+            "A residential phase within the SODIC East masterplan (developer). Flexi finishing, 1.5% down over 10 years (December 2026)."
           ]
         }
       ],
@@ -8437,10 +8293,6 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
-      ],
-      [
-        "Aqarmap – SODIC East",
-        "https://aqarmap.com.eg/en/listing/2741738-projects-sodic-east/"
       ]
     ],
     "ar": {
@@ -8454,7 +8306,7 @@
         {
           "h": "الموقع",
           "p": [
-            "حسب Aqarmap المشروع بين طريق القاهرة السويس وطريق الإسماعيلية جنب مدينة الشروق وقريب من العاصمة."
+            "المشروع بين طريق القاهرة السويس وطريق الإسماعيلية جنب مدينة الشروق وقريب من العاصمة (حسب المطور)."
           ]
         },
         {
@@ -8487,7 +8339,7 @@
         {
           "h": "About SODIC East",
           "p": [
-            "Aqarmap places it between Cairo–Suez and Cairo–Ismailia roads next to El Shorouk. Available: a 208 sqm 3-bedroom standalone on 366 sqm (December 2029) and a 219 sqm 5-bedroom Hazel townhouse (2 years), both finished, 1.5% down over 10 years."
+            "Between Cairo–Suez and Cairo–Ismailia roads next to El Shorouk (developer). Available: a 208 sqm 3-bedroom standalone on 366 sqm (December 2029) and a 219 sqm 5-bedroom Hazel townhouse (2 years), both finished, 1.5% down over 10 years."
           ]
         }
       ],
@@ -8859,20 +8711,16 @@
     "match": "masyaf|مصياف",
     "sources": [
       [
-        "Property Finder – Masyaf Ras Al Hekma (أسعار المطور، ديسمبر 2026)",
-        "https://www.propertyfinder.eg/en/new-projects/m-squared/el-masyaf"
-      ],
-      [
         "Zawya Projects – Phase 2 construction at Masyaf",
         "https://www.zawya.com/en/projects/egypts-m-squared-starts-phase-2-construction-at-masyaf-ras-alhekma-476613"
       ],
       [
-        "Nawy – El Masyaf Ras El Hekma",
-        "https://www.nawy.com/compound/232-el-masyaf/Villa"
-      ],
-      [
         "الموقع الرسمي – Masyaf Ras Alhekma",
         "https://msquaredev.com/project/masyaf-ras-alhekma/"
+      ],
+      [
+        "قوائم أسعار المطور الرسمية (ديسمبر 2026)",
+        ""
       ]
     ],
     "ar": {
@@ -8880,8 +8728,8 @@
       "title": "مصياف رأس الحكمة {year} – شاليهات وفيلات بالتقسيط",
       "desc": "شاليهات ودوبلكس وتاون هاوس للبيع في مصياف رأس الحكمة من M Squared على خليج رأس الحكمة، {count} وحدة تبدأ من {min} جنيه بأسعار المطور.",
       "short": "مشروع إم سكوير على خليج رأس الحكمة في الساحل الشمالي، بشاليهات وفيلات على البحر واللاجون.",
-      "where": "خليج رأس الحكمة – الكيلو 212 على الطريق الساحلي (حسب Nawy)",
-      "delivery": "المراحل الجديدة ديسمبر 2030 (حسب المطور على Property Finder)",
+      "where": "خليج رأس الحكمة – على بعد 10 كيلو من طريق فوكا و40 دقيقة من العلمين الجديدة (حسب الموقع الرسمي)",
+      "delivery": "المراحل الجديدة ديسمبر 2030 (حسب قوائم أسعار المطور)",
       "intro": "مصياف رأس الحكمة مشروع [M Squared](/properties/developers/m-squared/) على خليج رأس الحكمة في [الساحل الشمالي](/properties/north-coast/). عندنا {count} وحدة ({kinds}) تبدأ من {min} جنيه بأسعار المطور.",
       "sections": [
         {
@@ -8923,8 +8771,8 @@
       "title": "Masyaf Ras Alhekma {year} – Chalets and Villas",
       "desc": "Chalets, duplexes and townhouses for sale in Masyaf Ras Alhekma by M Squared on Ras El Hekma Bay: {count} units from EGP {min} at developer prices.",
       "short": "M Squared's resort on Ras El Hekma Bay with sea- and lagoon-view chalets and villas.",
-      "where": "Ras El Hekma Bay, km 212 of the coastal road (per Nawy)",
-      "delivery": "New phases December 2030 (developer, via Property Finder)",
+      "where": "Ras El Hekma Bay, 10 km from Fouka Road and 40 minutes from New Alamein (official site)",
+      "delivery": "New phases December 2030 (developer price lists)",
       "intro": "Masyaf Ras Alhekma is the [M Squared](/en/properties/developers/m-squared/) resort on Ras El Hekma Bay, [North Coast](/en/properties/north-coast/). We list {count} units from EGP {min} at developer prices.",
       "sections": [
         {
@@ -8953,20 +8801,16 @@
     "match": "fouka bay|فوكا باي",
     "sources": [
       [
-        "Property Finder – Fouka Bay (أسعار المطور، ديسمبر 2026)",
-        "https://www.propertyfinder.eg/en/new-projects/tatweer-misr/fouka-bay"
-      ],
-      [
-        "Nawy – Fouka Bay",
-        "https://nawy.com/compound/84-fouka-bay"
-      ],
-      [
         "Invest-Gate – Tatweer Misr unveils details on Fouka Bay",
         "https://invest-gate.me/?p=46435"
       ],
       [
         "الموقع الرسمي – Fouka Bay",
         "https://tatweermisr.com/fouka-bay"
+      ],
+      [
+        "قوائم أسعار المطور الرسمية (ديسمبر 2026)",
+        ""
       ]
     ],
     "ar": {
@@ -8974,16 +8818,14 @@
       "title": "فوكا باي رأس الحكمة {year} – شاليهات تطوير مصر",
       "desc": "شاليهات للبيع في فوكا باي من تطوير مصر على خليج رأس الحكمة، جزر ولاجونات على مساحة مليون متر، {count} وحدة تبدأ من {min} جنيه بأسعار المطور.",
       "short": "منتجع تطوير مصر في رأس الحكمة، مقسّم لجزر حوالين اللاجونات على مليون متر مربع.",
-      "where": "خليج رأس الحكمة – الكيلو 211 من طريق الإسكندرية مطروح (حسب Nawy)",
-      "size": "حوالي مليون متر مربع (حسب Nawy)",
-      "delivery": "المراحل الجديدة ديسمبر 2030 (حسب المطور على Property Finder)",
+      "where": "خليج رأس الحكمة – الساحل الشمالي",
+      "delivery": "المراحل الجديدة ديسمبر 2030 (حسب قوائم أسعار المطور)",
       "intro": "فوكا باي منتجع [تطوير مصر](/properties/developers/tatweer-misr/) على خليج رأس الحكمة في [الساحل الشمالي](/properties/north-coast/). عندنا {count} وحدة تبدأ من {min} جنيه بأسعار المطور.",
       "sections": [
         {
           "h": "المشروع",
           "p": [
-            "تطوير مصر أطلقت فوكا باي سنة 2015 حسب Invest-Gate، والمخطط اتعمل مع المعماريين الإيطاليين 5+1AA وGianluca Peluffo حسب Nawy، على شكل جزر بتطل على اللاجونات والبحر.",
-            "المشروع خد جايزة Mediterranean Resort & Hotel Real Estate سنة 2018 حسب صفحة تطوير مصر على Nawy."
+            "تطوير مصر أطلقت فوكا باي سنة 2015 حسب Invest-Gate، والمشروع مصمم على شكل جزر بتطل على اللاجونات والبحر، وZawya بتذكره ضمن مشروعات الشركة اللي بتدمج فيها معايير الاستدامة."
           ]
         },
         {
@@ -9017,14 +8859,14 @@
       "title": "Fouka Bay Ras El Hekma {year} – Tatweer Misr Chalets",
       "desc": "Chalets for sale in Fouka Bay by Tatweer Misr on Ras El Hekma Bay, an island-and-lagoon resort on 1 million sqm: {count} units from EGP {min} at developer prices.",
       "short": "Tatweer Misr's island-and-lagoon resort in Ras El Hekma on about 1 million sqm.",
-      "where": "Ras El Hekma Bay, km 211 Alexandria–Matrouh road (per Nawy)",
-      "delivery": "New phases December 2030 (developer, via Property Finder)",
+      "where": "Ras El Hekma Bay, North Coast",
+      "delivery": "New phases December 2030 (developer price lists)",
       "intro": "Fouka Bay is the [Tatweer Misr](/en/properties/developers/tatweer-misr/) resort on Ras El Hekma Bay, [North Coast](/en/properties/north-coast/). We list {count} units from EGP {min} at developer prices.",
       "sections": [
         {
           "h": "About Fouka Bay",
           "p": [
-            "Launched in 2015 (Invest-Gate) and master-planned with Italian architects 5+1AA and Gianluca Peluffo (Nawy), the resort is laid out as islands around lagoons and won a Mediterranean Resort & Hotel Real Estate award in 2018."
+            "Launched in 2015 (Invest-Gate), the resort is laid out as islands around lagoons, and Zawya lists it among the Tatweer Misr projects built with sustainability features."
           ]
         }
       ],
@@ -9047,16 +8889,12 @@
     "match": "solana(?! east)|سولانا(?! إيست| ايست)",
     "sources": [
       [
-        "Property Finder – Solana (أسعار المطور، ديسمبر 2026)",
-        "https://www.propertyfinder.eg/en/new-projects/ora-developers/solana"
-      ],
-      [
-        "Nawy – Solana New Zayed",
-        "https://www.nawy.com/compound/877-ora-new-zayed"
-      ],
-      [
         "الموقع الرسمي – Solana by ORA",
         "https://oradevelopers.com/properties/solana-by-ora"
+      ],
+      [
+        "قوائم أسعار المطور الرسمية (ديسمبر 2026)",
+        ""
       ]
     ],
     "ar": {
@@ -9064,15 +8902,15 @@
       "title": "سولانا أورا الشيخ زايد الجديدة {year} – أسعار وتقسيط",
       "desc": "تاون هاوس وفيلات وشقق للبيع في سولانا الشيخ زايد الجديدة من أورا نجيب ساويرس، {count} وحدة تبدأ من {min} جنيه بأسعار المطور.",
       "short": "كمبوند أورا في الشيخ زايد الجديدة على حوالي 316 فدان، بفيلات متدرجة وفيلات دور واحد.",
-      "where": "الشيخ زايد الجديدة – بين الطريق الدائري الأوسطي وطريق الضبعة، قريب من مطار سفنكس (حسب Nawy)",
-      "delivery": "المراحل الجديدة يونيو 2031 (حسب المطور على Property Finder)",
+      "where": "الشيخ زايد الجديدة – بين الطريق الدائري الأوسطي وطريق الضبعة",
+      "delivery": "المراحل الجديدة يونيو 2031 (حسب قوائم أسعار المطور)",
       "intro": "سولانا مشروع [أورا](/properties/developers/ora-developers/) في الشيخ زايد الجديدة غرب القاهرة ([الشيخ زايد](/properties/sheikh-zayed/)). عندنا {count} وحدة ({kinds}) تبدأ من {min} جنيه بأسعار المطور.",
       "sections": [
         {
           "h": "عن المشروع",
           "p": [
-            "حسب Property Finder المشروع على حوالي 316 فدان، منهم حوالي 31 فدان لاندسكيب وبحيرات، وفيه أنواع سكن مختلفة زي الفيلات المتدرجة والفيلات الدور الواحد بجانب التاون هاوس والشقق.",
-            "Nawy بيذكر إن المشروع فيه نادي كرة قدم كبير ومنطقة تجارية وخدمات تعليمية."
+            "حسب موقع أورا الرسمي المشروع على 316 فدان (حوالي 1.33 مليون م²)، فيه 870 فيلا وتاون هاوس و1,300 شقة، وفيه فيلات متدرجة وفيلات دور واحد جنب التاون هاوس والشقق.",
+            "وحسب الموقع نفسه فيه نادي كرة قدم على 130 ألف م² وكلوب هاوس 10 آلاف م²، ومدارس وحضانة وعيادات وسبا ومناطق مطاعم وترفيه وشقق فندقية."
           ]
         },
         {
@@ -9091,7 +8929,7 @@
         },
         {
           "q": "مساحة سولانا كام؟",
-          "a": "حوالي 316 فدان حسب Property Finder وNawy."
+          "a": "316 فدان حسب موقع أورا الرسمي."
         }
       ],
       "aliases": [
@@ -9109,14 +8947,14 @@
       "title": "Solana New Zayed {year} – ORA Prices",
       "desc": "Townhouses, villas and apartments for sale in Solana, New Zayed, by ORA Developers: {count} units from EGP {min} at developer prices.",
       "short": "ORA community of about 316 acres in New Zayed with stepped and single-storey villas.",
-      "where": "New Zayed, between the Middle Ring Road and Dabaa Road near Sphinx Airport (per Nawy)",
-      "delivery": "New phases June 2031 (developer, via Property Finder)",
+      "where": "New Zayed, between the Middle Ring Road and Dabaa Road",
+      "delivery": "New phases June 2031 (developer price lists)",
       "intro": "Solana is the [ORA Developers](/en/properties/developers/ora-developers/) community in New Zayed ([Sheikh Zayed](/en/properties/sheikh-zayed/)). We list {count} units from EGP {min}.",
       "sections": [
         {
           "h": "About Solana",
           "p": [
-            "Property Finder puts the masterplan at about 316 acres, with roughly 31 acres of landscaping and lakes, and home types that include stepped villas and single-storey villas alongside townhouses and apartments."
+            "ORA’s site gives 316 feddans (about 1.33 million m²) with 870 villas and townhouses and 1,300 apartments, a 130,000 m² football club and a 10,000 m² clubhouse, plus schools, a nursery, clinics, a spa, F&B and serviced apartments."
           ]
         }
       ],
@@ -9140,16 +8978,12 @@
     "match": "silver ?sands|سيلفر ?ساندز",
     "sources": [
       [
-        "Property Finder – Silver Sands (أسعار المطور، ديسمبر 2026)",
-        "https://www.propertyfinder.eg/en/new-projects/ora-developers/silver-sands"
-      ],
-      [
-        "Nawy – Silversands North Coast",
-        "https://www.nawy.com/blog/2932-silver-sands-north-coast-by-ora-developers/amp"
-      ],
-      [
         "الموقع الرسمي – Silversands North Coast",
         "https://oradevelopers.com/properties/silversands-north-coast"
+      ],
+      [
+        "قوائم أسعار المطور الرسمية (ديسمبر 2026)",
+        ""
       ]
     ],
     "ar": {
@@ -9157,15 +8991,15 @@
       "title": "سيلفر ساندز الساحل الشمالي {year} – أسعار المطور",
       "desc": "شاليهات وشقق وفيلات للبيع في سيلفر ساندز سيدي حنيش من أورا نجيب ساويرس، {count} وحدة تبدأ من {min} جنيه بأسعار المطور.",
       "short": "منتجع أورا في سيدي حنيش على البحر بين ألماظة باي وسيدي حنيش، وفيه سيلفر تاون والفندق البوتيك.",
-      "where": "سيدي حنيش – الساحل الشمالي، بين ألماظة باي وسيدي حنيش (حسب Nawy)",
-      "delivery": "المرحلة المعروضة ديسمبر 2028 (حسب المطور على Property Finder)",
+      "where": "سيدي حنيش – الساحل الشمالي",
+      "delivery": "المرحلة المعروضة ديسمبر 2028 (حسب قوائم أسعار المطور)",
       "intro": "سيلفر ساندز منتجع [أورا](/properties/developers/ora-developers/) في سيدي حنيش بـ[الساحل الشمالي](/properties/north-coast/). عندنا {count} وحدة ({kinds}) تبدأ من {min} جنيه بأسعار المطور.",
       "sections": [
         {
           "h": "عن المنتجع",
           "p": [
-            "Nawy بيوصف المشروع بإنه منتجع بشاطئ طوله حوالي كيلو، على مساحة حوالي 500 فدان، وفيه فندق بوتيك وفيلات وتوين هاوس وشاليهات.",
-            "جوه المنتجع فيه سيلفر تاون، وهي منطقة تجارية وترفيهية بممشى طويل ومطاعم وسبا حسب Nawy."
+            "حسب موقع أورا الرسمي المنتجع على 503 فدان بشاطئ طوله أكتر من كيلو، وفيه فيلات وتوين هاوس وشاليهات.",
+            "وحسب الموقع نفسه فيه فندقين ومطاعم وسبا وعيادات ومراكز صحية جوه المنتجع."
           ]
         },
         {
@@ -9201,14 +9035,14 @@
       "title": "Silversands North Coast {year} – Developer Prices",
       "desc": "Chalets, apartments and villas for sale in Silversands, Sidi Heneish, by ORA Developers: {count} units from EGP {min}.",
       "short": "ORA beach resort in Sidi Heneish near Almaza Bay, home to Silvertown and a boutique hotel.",
-      "where": "Sidi Heneish, North Coast, between Almaza Bay and Sidi Heneish (per Nawy)",
-      "delivery": "Current phase December 2028 (developer, via Property Finder)",
+      "where": "Sidi Heneish, North Coast",
+      "delivery": "Current phase December 2028 (developer price lists)",
       "intro": "Silversands is the [ORA Developers](/en/properties/developers/ora-developers/) resort in Sidi Heneish on the [North Coast](/en/properties/north-coast/). We list {count} units from EGP {min}.",
       "sections": [
         {
           "h": "About Silversands",
           "p": [
-            "Nawy describes a resort of around 500 acres with about a kilometre of beach, a boutique hotel, villas, twin houses and chalets, plus Silvertown, a commercial and leisure strip with restaurants and a spa."
+            "ORA’s site gives 503 feddans with more than a kilometre of beach, villas, twin houses and chalets, two hotels, casual dining, a spa and health clinics."
           ]
         }
       ],
@@ -9232,14 +9066,6 @@
     "match": "pyramids? hills|بيراميدز? هيلز",
     "sources": [
       [
-        "Property Finder – Pyramid Hills Phase 2 (أسعار المطور، ديسمبر 2026)",
-        "https://www.propertyfinder.eg/en/new-projects/ora-developers/pyramid-hills-phase-2"
-      ],
-      [
-        "Nawy – Pyramid Hills",
-        "https://www.nawy.com/compound/151-pyramid-hills"
-      ],
-      [
         "الموقع الرسمي – Pyramid Hills",
         "https://oradevelopers.com/properties/pyramid-hills"
       ]
@@ -9250,13 +9076,13 @@
       "desc": "تاون هاوس وشقق وفيلات للبيع في بيراميد هيلز على طريق مصر إسكندرية الصحراوي من أورا، {count} وحدة تبدأ من {min} جنيه بأسعار المطور.",
       "short": "كمبوند أورا على هضبة جنب الأهرامات في 6 أكتوبر، قريب من الدائري والمتحف المصري الكبير.",
       "where": "الكيلو 19 طريق مصر إسكندرية الصحراوي – 6 أكتوبر، بين الدائري والطريق الصحراوي",
-      "delivery": "المرحلة التانية: موعد التسليم المعلن نهاية 2024 (حسب Property Finder) – اسأل عن حالة الاستلام",
+      "delivery": "حسب موقع أورا الرسمي الإنشاءات اكتملت على مرحلتين – اسأل عن حالة استلام الوحدة",
       "intro": "بيراميد هيلز مشروع [أورا](/properties/developers/ora-developers/) في [6 أكتوبر](/properties/6th-of-october/) على طريق مصر إسكندرية الصحراوي. عندنا {count} وحدة ({kinds}) تبدأ من {min} جنيه بأسعار المطور.",
       "sections": [
         {
           "h": "عن الكمبوند",
           "p": [
-            "المشروع مبني على هضبة بتطل على الأهرامات، وحسب Nawy على بعد دقيقة من الدائري ودقايق من محور 26 يوليو والمتحف المصري الكبير.",
+            "المشروع مبني على هضبة بتطل على الأهرامات، وحسب موقع أورا الرسمي على 93 فدان بين وسط القاهرة وغربها قريب من الشيخ زايد وهضبة الجيزة، والإنشاءات اكتملت على مرحلتين ومرحلة West Gate تحت الإنشاء.",
             "فيه شقق ودوبلكس وبنتهاوس وتاون هاوس وتوين وفيلات، وممشى جري حوالي كيلو بيربط المراحل."
           ]
         },
@@ -9292,13 +9118,13 @@
       "desc": "Townhouses, apartments and villas for sale in Pyramid Hills on the Cairo–Alexandria Desert Road by ORA Developers: {count} units from EGP {min}.",
       "short": "ORA community on a plateau facing the Pyramids, near the Ring Road and the Grand Egyptian Museum.",
       "where": "Km 19, Cairo–Alexandria Desert Road, 6th of October",
-      "delivery": "Phase 2 handover was scheduled for end-2024 (Property Finder) – ask us about current status",
+      "delivery": "Construction completed in two phases per ORA’s site – ask us about the unit’s handover",
       "intro": "Pyramid Hills is the [ORA Developers](/en/properties/developers/ora-developers/) community in [6th of October](/en/properties/6th-of-october/). We list {count} units from EGP {min}.",
       "sections": [
         {
           "h": "About Pyramid Hills",
           "p": [
-            "The compound sits on a plateau overlooking the Pyramids, about a minute from the Ring Road per Nawy, with apartments, duplexes, townhouses, twin houses and villas linked by a jogging track."
+            "The compound sits on a plateau overlooking the Pyramids; ORA’s site gives 93 feddans between central and west Cairo near Sheikh Zayed and the Giza Plateau, built in two completed phases with West Gate under construction, offering apartments, duplexes, townhouses, twin houses and villas."
           ]
         }
       ],
@@ -9322,16 +9148,16 @@
     "match": "hana bay|هانا باي",
     "sources": [
       [
-        "Property Finder – Marassi Hana Bay (أسعار المطور، ديسمبر 2026)",
-        "https://www.propertyfinder.eg/en/new-projects/emaar-misr/marassi-hana-bay"
-      ],
-      [
         "Hospitality Net – About Marassi (Emaar Misr)",
         "https://www.hospitalitynet.org/news/4078462/marassi-continues-to-redefine-egypts-stunning-north-coast"
       ],
       [
         "الموقع الرسمي – Marassi North Coast",
         "https://www.emaarmisr.com/our-communities/marassi-north-coast/"
+      ],
+      [
+        "قوائم أسعار المطور الرسمية (ديسمبر 2026)",
+        ""
       ]
     ],
     "ar": {
@@ -9340,14 +9166,14 @@
       "desc": "فيلات مستقلة للبيع في مراسي هانا باي بسيدي عبد الرحمن من إعمار مصر، {count} وحدة تبدأ من {min} جنيه بأسعار المطور.",
       "short": "مرحلة فيلات مستقلة جديدة جوه مراسي إعمار في سيدي عبد الرحمن.",
       "where": "مراسي – سيدي عبد الرحمن، الساحل الشمالي",
-      "delivery": "ديسمبر 2030 (حسب المطور على Property Finder)",
+      "delivery": "ديسمبر 2030 (حسب قوائم أسعار المطور)",
       "intro": "هانا باي مرحلة فيلات جديدة من [إعمار مصر](/properties/developers/emaar-misr/) جوه مراسي في سيدي عبد الرحمن بـ[الساحل الشمالي](/properties/north-coast/). عندنا {count} وحدة تبدأ من {min} جنيه بأسعار المطور.",
       "sections": [
         {
           "h": "عن مراسي وهانا باي",
           "p": [
             "مراسي من أقدم وأكبر مشروعات الساحل، وإعمار بتوصفه بإنه مشروع حوالي 1,500 فدان على خليج سيدي عبد الرحمن، فيه مارينا وفنادق Address وملاعب جولف.",
-            "هانا باي حسب Property Finder مجموعة فيلات مستقلة بمساحات مختلفة تناسب أحجام عائلات مختلفة."
+            "هانا باي حسب قوائم المطور مجموعة فيلات مستقلة بمساحات مختلفة. وحسب موقع إعمار مصر مراسي على أكتر من 6.5 مليون م² بشاطئ 6.5 كيلو و6 شواطئ و11 فندق وملعب جولف 18 حفرة ومارينا فيها 267 مرسى، وعلى بعد 140 كيلو من الإسكندرية."
           ]
         },
         {
@@ -9365,7 +9191,7 @@
         },
         {
           "q": "نوع الوحدات في هانا باي إيه؟",
-          "a": "فيلات مستقلة حسب صفحة المشروع على Property Finder."
+          "a": "فيلات مستقلة حسب قوائم أسعار المطور."
         }
       ],
       "aliases": [
@@ -9382,7 +9208,7 @@
       "desc": "Standalone villas for sale in Marassi Hana Bay, Sidi Abdel Rahman, by Emaar Misr: {count} units from EGP {min} at developer prices.",
       "short": "New standalone-villa phase inside Emaar Misr's Marassi in Sidi Abdel Rahman.",
       "where": "Marassi, Sidi Abdel Rahman, North Coast",
-      "delivery": "December 2030 (developer, via Property Finder)",
+      "delivery": "December 2030 (developer price lists)",
       "intro": "Hana Bay is a new villa phase by [Emaar Misr](/en/properties/developers/emaar-misr/) inside Marassi on the [North Coast](/en/properties/north-coast/). We list {count} units from EGP {min}.",
       "sections": [
         {
@@ -9416,10 +9242,6 @@
         "https://www.zawya.com/en/press-release/companies-news/al-bostany-real-estate-development-launches-construction-of-nova-square-in-new-cairo-spanning-9-124-sqm-iaipjggg"
       ],
       [
-        "Aqarmap – Nova Square Business Complex",
-        "https://aqarmap.com.eg/en/listing/4632452-projects-nova-square-complex"
-      ],
-      [
         "عروض أسعار البستاني للتطوير العقاري للوسطاء (نوفمبر وديسمبر 2026)",
         ""
       ]
@@ -9439,6 +9261,19 @@
           "p": [
             "المشروع أرضيين و3 أدوار علوية: التجزئة في الأرضي والدور الأول، والعيادات في الدورين التاني والتالت، والمكاتب الإدارية في الدور التاني (حسب عروض المطور). العيادات والمكاتب ليها مدخل خاص ومصاعد منفصلة عن جمهور المول، وده بيفرق مع المريض والعميل.",
             "وحسب Zawya الشركة بدأت الحفر والإنشاءات على مساحة 9,124 م²، والمشروع بيجمع التجاري والإداري والطبي في مكان واحد."
+          ]
+        },
+        {
+          "h": "المسافات من نوفا سكوير",
+          "ul": [
+            "الجامعة الألمانية (GUC): دقيقتين",
+            "شارع التسعين الجنوبي: دقيقتين",
+            "الجامعة الأمريكية: 8 دقايق",
+            "مدينة الرحاب: 8 دقايق",
+            "الطريق الدائري: 8 دقايق"
+          ],
+          "p": [
+            "المسافات حسب عرض السعر الرسمي من البستاني (نوفمبر 2026). المشروع أرضيين + 3 أدوار علوية، والإدارة والتأجير لشركة Incomercial والاستشاري الهندسي مكتب حسين صبور."
           ]
         },
         {
@@ -9469,6 +9304,10 @@
         {
           "q": "مين بيدير مول نوفا سكوير؟",
           "a": "حسب المطور شركة Incomercial مسؤولة عن الإدارة والتشغيل، والاستشاري الهندسي مكتب حسين صبور."
+        },
+        {
+          "q": "هل فيه عيادة للبيع في التجمع الخامس تشطيب كامل بالتقسيط؟",
+          "a": "أيوه، عيادات نوفا سكوير بتتسلم كاملة التشطيب بمقدم من 10% وتقسيط لحد 9 سنين، ولها مدخل ومصاعد خاصة بالجناح الطبي حسب المطور."
         }
       ],
       "aliases": [
@@ -9476,7 +9315,10 @@
         "مول نوفا سكوير",
         "نوفا اسكوير",
         "Nova Square Mall",
-        "نوفا سكوير البستاني"
+        "نوفا سكوير البستاني",
+        "عيادة للبيع في التجمع الخامس",
+        "عيادات للبيع في التجمع الخامس تشطيب كامل",
+        "مكتب إداري للبيع في التجمع الخامس"
       ]
     },
     "en": {
@@ -9494,6 +9336,12 @@
           "p": [
             "Two ground levels plus three upper floors: retail on the ground and first floors, clinics on the second and third, offices on the second, with a separate entrance and lifts for the medical and office wings (developer material). Zawya reports that excavation and construction began on the 9,124 m² site.",
             "Footfall comes from a roughly 2,000 m² plaza, a food court, a hypermarket, a gym and spa and a dedicated gold market; Incomercial is named as operator. It suits doctors wanting a finished clinic near the German University, small firms close to South 90th Street and investors after long payment plans."
+          ]
+        },
+        {
+          "h": "Distances from Nova Square",
+          "p": [
+            "Per El Bostany’s official quote (November 2026): two minutes to the German University and South 90th Street, eight minutes to AUC, Rehab and the Ring Road. Two ground levels plus three upper floors; leasing and facility management by Incomercial, engineering consultant Hussein Sabbour."
           ]
         }
       ],
@@ -9546,6 +9394,20 @@
           ]
         },
         {
+          "h": "المسافات من لاديرا هاب",
+          "ul": [
+            "شارع التسعين الجنوبي: 50 متر (دقيقة مشي)",
+            "شارع التسعين الشمالي: 700 متر (2–3 دقايق)",
+            "الطريق الدائري: 1.7 كيلو (4–6 دقايق)",
+            "طريق السويس: 7 كيلو (10–12 دقيقة)",
+            "مدينة نصر: 8 كيلو (12–15 دقيقة)",
+            "العاصمة الإدارية الجديدة: 16 كيلو (18–22 دقيقة)"
+          ],
+          "p": [
+            "المسافات حسب عرض السعر الرسمي من البستاني (ديسمبر 2026). المشروع فيه 3 أدوار أرضية ودور علوي متكرر، و7 مداخل رئيسية و9 مصاعد و7 سلالم متحركة مزدوجة، وحوالي 13,000 م² جراج."
+          ]
+        },
+        {
           "h": "إيه اللي جوه المول؟",
           "ul": [
             "هايبر ماركت وبنك ومكتب صرافة",
@@ -9573,6 +9435,10 @@
         {
           "q": "لاديرا هاب فيها عيادات أو مكاتب؟",
           "a": "المشروع تجاري وترفيهي، والمعروض للبيع فيه محلات ومطاعم ومعارض وصيدليات."
+        },
+        {
+          "q": "هل فيه محلات للبيع على التسعين الجنوبي بالتقسيط في لاديرا هاب؟",
+          "a": "أيوه، المحلات والمطاعم في لاديرا هاب بمقدم من 10% وتقسيط لحد 8 سنين، والاستلام حوالي 3 سنين حسب المطور."
         }
       ],
       "aliases": [
@@ -9580,7 +9446,10 @@
         "مول لاديرا هاب",
         "لاديرا هب",
         "Ladera Hub Mall",
-        "لاديرا التسعين"
+        "لاديرا التسعين",
+        "محل للبيع على التسعين الجنوبي",
+        "محلات للبيع في التجمع الخامس بالتقسيط",
+        "مطعم للبيع في التجمع الخامس"
       ]
     },
     "en": {
@@ -9598,6 +9467,12 @@
           "p": [
             "Zawya describes a mixed retail and hotel concept next to Tabarak Hospital, managed and operated by Marron Properties. Developer material gives a 13,303 m² site with only 20% built up, a stepped design with about 500 m of frontage, and open plazas around the units.",
             "Inside: a hypermarket, a bank and exchange office, bowling, squash courts, kids’ play areas, three event halls, an open gym, restaurants and cafés, pharmacies, beauty centres and a gold market. It suits F&B operators, beauty, electronics and gold brands, and investors who want a unit on one of New Cairo’s main streets."
+          ]
+        },
+        {
+          "h": "Distances from Ladera Hub",
+          "p": [
+            "Per El Bostany’s official quote (December 2026): South 90th Street 50 m, North 90th Street 700 m, Ring Road 1.7 km, Suez Road 7 km, Nasr City 8 km and the New Capital 16 km. Three ground levels plus a repeated upper floor, 7 main entrances, 9 lifts, 7 double escalators and about 13,000 m² of parking."
           ]
         }
       ],
@@ -9624,15 +9499,15 @@
     "match": "degla square|دجلة سكوير|دجله سكوير|دجلة اسكوير",
     "sources": [
       [
-        "عقارماب – دجلة سكوير مول المعادي",
-        "https://aqarmap.com.eg/ar/listing/2848135-projects-degla-square-mall/"
-      ],
-      [
         "البورصة – البستاني تطرح المرحلة الثالثة من دجلة سكوير",
         "https://www.alborsaanews.com/?p=1458672"
       ],
       [
         "عروض أسعار البستاني للتطوير العقاري للوسطاء (نوفمبر وديسمبر 2026)",
+        ""
+      ],
+      [
+        "رسائل فريق مبيعات البستاني للتطوير العقاري (يونيو–ديسمبر 2026)",
         ""
       ]
     ],
@@ -9642,14 +9517,14 @@
       "desc": "مكاتب إدارية متشطبة ومحلات للبيع في دجلة سكوير مول بدجلة المعادي، مول شغال فعلًا: {count} وحدة تبدأ من {min} جنيه.",
       "short": "مول تجاري إداري من البستاني شغال فعلًا في دجلة المعادي.",
       "where": "تقاطع شارع 233 مع شارع 218، دجلة المعادي",
-      "size": "حوالي 3,000 م² حسب البورصة وعقارماب",
+      "size": "حوالي 3,000 م² حسب البورصة",
       "delivery": "المول شغال، والمكاتب استلام خلال حوالي 6 شهور (حسب المطور)",
       "intro": "دجلة سكوير مول من [البستاني للتطوير العقاري](/properties/developers/el-bostany-development/) في دجلة، واحدة من أهدى مناطق [المعادي](/properties/maadi/). لو بتدور على **مكتب إداري للبيع في المعادي** في مول شغال فعلًا، عندنا {count} وحدة تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "عن دجلة سكوير",
           "p": [
-            "حسب عقارماب المشروع على مساحة أكتر من 3,000 م² عند تقاطع شارع 233 وشارع 218، وفيه دور أرضي تجاري و3 أدوار إدارية و3 أدوار سكنية وجراج. وحسب البورصة الشركة طرحت المرحلة التالتة منه بنشاط تجاري وإداري وسكني.",
+            "حسب جريدة البورصة المشروع تجاري إداري سكني على مساحة 3 آلاف م²، والشركة طرحت المرحلة التالتة منه. وحسب المطور المول عند تقاطع شارع 233 وشارع 218 في دجلة.",
             "القسم التجاري شغال فعلًا، ومن البراندات اللي فيه McDonald's وCircle K وAMA وSecond Cup حسب المطور، والمكاتب بتتسلم متشطبة."
           ]
         },
@@ -9683,14 +9558,14 @@
       "desc": "Fully finished offices and shops for sale in Degla Square Mall, Degla, Maadi, an operating mall: {count} units from EGP {min}.",
       "short": "Operating retail and office mall by El Bostany in Degla, Maadi.",
       "where": "Junction of Street 233 and Street 218, Degla, Maadi",
-      "size": "About 3,000 m² (Al Borsa, Aqarmap)",
+      "size": "About 3,000 m² (Al Borsa)",
       "delivery": "Mall operating; offices delivered in about 6 months (developer)",
       "intro": "Degla Square Mall is an [El Bostany Development](/en/properties/developers/el-bostany-development/) project in Degla, one of the calmest parts of Maadi. For an **office for sale in Maadi** inside a mall that already trades, we list {count} units from EGP {min}.",
       "sections": [
         {
           "h": "About Degla Square",
           "p": [
-            "Aqarmap describes a site of over 3,000 m² at Streets 233 and 218 with retail on the ground floor, three office floors, three residential floors and parking; Al Borsa reported the launch of its third phase. The retail floor already trades, with brands such as McDonald’s, Circle K, AMA and Second Cup according to the developer, and offices are handed over finished."
+            "Al Borsa describes a 3,000 m² retail, office and residential project and reported the launch of its third phase; the developer places it at Streets 233 and 218 in Degla. The retail floor already trades, with brands such as McDonald’s, Circle K, AMA and Second Cup according to the developer, and offices are handed over finished."
           ]
         }
       ],

@@ -814,16 +814,12 @@
     "hqEn": "Cairo",
     "sources": [
       [
-        "Nawy – La Vista Developments",
-        "https://www.nawy.com/en/developer/11-la-vista-developments"
-      ],
-      [
-        "Property Finder – La Vista projects in New Cairo",
-        "https://www.propertyfinder.eg/en/new-projects/dev/la-vista-developments/cairo/new-cairo-city"
-      ],
-      [
         "قوايم متاح لافيستا الساحل والسخنة (أبريل 2026)",
         ""
+      ],
+      [
+        "Invest-Gate – STM Investment and La Vista sign MoU on La Vista City",
+        "https://invest-gate.me/news/stm-investment-and-la-vista-developments-sign-mou-to-boost-real-estate-collaboration/"
       ]
     ],
     "ar": {
@@ -1217,10 +1213,6 @@
         "https://enterpriseam.com/egypt/2025/06/02/palm-hills-mountain-view-nations-of-sky-mostakbal-misr-ink-partnership-and-development-contract-for-jirian-project/"
       ],
       [
-        "Nawy – Jirian by Nations of Sky",
-        "https://nawy.com/compound/1771-jirian-nations-of-sky"
-      ],
-      [
         "Zawya – Nations of Sky launches Zomra in the Fifth Settlement",
         "https://www.zawya.com/en/press-release/companies-news/nations-of-sky-launches-zomra-in-the-fifth-settlement-r0xmg06b"
       ],
@@ -1416,10 +1408,6 @@
     "parentEn": "Hassan Allam Holding",
     "sources": [
       [
-        "Nawy – The Valleys by Hassan Allam Properties",
-        "https://nawy.com/new-launches/43-the-valleys-by-hassan-allam-properties"
-      ],
-      [
         "ملفات المتاح الرسمية من حسن علام للعقارات (فبراير 2026)",
         ""
       ]
@@ -1575,10 +1563,6 @@
     "nameAr": "مرسيليا جروب",
     "nameEn": "Marseilia Group",
     "sources": [
-      [
-        "Property Finder – Marseilia Beach 5 by Marseilia Group",
-        "https://propertyfinder.eg/en/new-projects/marseilia-group/marseilia-beach-5"
-      ],
       [
         "رسائل فريق مبيعات مرسيليا (2026)",
         ""
@@ -1905,8 +1889,8 @@
         "https://www.zawya.com/en/economy/north-africa/egypt-pre-group-launches-zag-at-ivoire-east-project-ax6yy4vb"
       ],
       [
-        "Nawy – Roya Developments",
-        "https://www.nawy.com/developer/25-roya-developments"
+        "Roya Developments – الصفحة الرسمية على LinkedIn",
+        "https://www.linkedin.com/company/roya-developments"
       ]
     ],
     "ar": {
@@ -1920,7 +1904,7 @@
         {
           "h": "نبذة عن المجموعة",
           "p": [
-            "حسب Zawya محفظة PRE Group فيها 16 مشروع سكني وتجاري وساحلي، منها ستون بارك وستون ريزيدنس و[آيفوري إيست](/properties/ivoire-east/) وPoint 90 في شرق القاهرة، وآيفوري ويست وهضبة في غرب القاهرة، وتلال السخنة وتلال نورث على الساحل. ورؤية للتطوير العقاري اتأسست سنة 2007 كذراع عقاري لمجموعة رؤية حسب Nawy."
+            "حسب Zawya محفظة PRE Group فيها 16 مشروع سكني وتجاري وساحلي، منها ستون بارك وستون ريزيدنس و[آيفوري إيست](/properties/ivoire-east/) وPoint 90 في شرق القاهرة، وآيفوري ويست وهضبة في غرب القاهرة، وتلال السخنة وتلال نورث على الساحل. ورؤية للتطوير العقاري اتأسست سنة 2007 كذراع عقاري لمجموعة رؤية اللي أسسها المهندس هشام شكري سنة 1997، حسب صفحة الشركة الرسمية."
           ]
         },
         {
@@ -1980,10 +1964,6 @@
     "foundingDate": "1992",
     "sources": [
       [
-        "Nawy – Arabia Holding",
-        "https://www.nawy.com/developer/68"
-      ],
-      [
         "Invest-Gate – Arabia Development delivers 1,500 Sun Capital units",
         "https://invest-gate.me/?p=46407"
       ],
@@ -2001,14 +1981,13 @@
       "title": "أرابيا هولدنج {year} – مشروعات وأسعار",
       "desc": "نبذة عن أرابيا هولدنج ومشروعاتها: صن كابيتال في أكتوبر، جاليريا في التجمع، إيلورا في زايد الجديدة، وكور في العاصمة، و{count} وحدة تبدأ من {min} جنيه.",
       "short": "مطور مصري بدأ نشاطه في التسويق العقاري سنة 1992، وأشهر مشروعاته صن كابيتال وجاليريا.",
-      "founded": "1992 (حسب Nawy)",
       "hq": "القاهرة",
       "intro": "أرابيا هولدنج (العربية للتطوير العقاري) من الأسماء القديمة في السوق، ومشروعاتها موزعة بين [6 أكتوبر](/properties/6th-of-october/) و[التجمع الخامس](/properties/new-cairo/) و[الشيخ زايد](/properties/sheikh-zayed/) و[العاصمة الإدارية](/properties/new-capital/). عندنا {count} وحدة متاحة تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "نبذة عن أرابيا",
           "p": [
-            "حسب Nawy الشركة اتأسست سنة 1992 كشركة تسويق عقاري وبعدين اتجهت للتطوير. ومن مشروعاتها السابقة مون فالي 1 و2 في التجمع، وقرية بانجلوز في الساحل الشمالي، ومول جاليريا. وحسب Invest-Gate مشروع جاليريا ريزيدنس على حوالي 72 فدان."
+            "أرابيا بدأت في التسويق العقاري وبعدين اتجهت للتطوير. ومن مشروعاتها السابقة مون فالي 1 و2 في التجمع، وقرية بانجلوز في الساحل الشمالي، ومول جاليريا. وحسب Invest-Gate مشروع جاليريا ريزيدنس على حوالي 72 فدان."
           ]
         },
         {
@@ -2025,7 +2004,7 @@
         },
         {
           "q": "أرابيا هولدنج اتأسست إمتى؟",
-          "a": "حسب Nawy سنة 1992 كشركة تسويق عقاري."
+          "a": "بدأت كشركة تسويق عقاري وبعدين دخلت التطوير، ومن أقدم مشروعاتها مون فالي في التجمع."
         }
       ],
       "aliases": [
@@ -2041,14 +2020,13 @@
       "title": "Arabia Holding {year} – Projects and Prices",
       "desc": "Profile of Arabia Holding and its projects: Sun Capital in October, Galleria in New Cairo, Elora in New Zayed and KOR in the New Capital, {count} units from EGP {min}.",
       "short": "Egyptian developer that started in property marketing in 1992, best known for Sun Capital and Galleria.",
-      "founded": "1992 (per Nawy)",
       "hq": "Cairo",
       "intro": "Arabia Holding has projects in [6th of October](/en/properties/6th-of-october/), [New Cairo](/en/properties/new-cairo/), [Sheikh Zayed](/en/properties/sheikh-zayed/) and the [New Capital](/en/properties/new-capital/). We list {count} units from EGP {min}.",
       "sections": [
         {
           "h": "About Arabia Holding",
           "p": [
-            "Nawy says the company was established in 1992 as a property marketing firm. Past projects include Moon Valley 1 and 2, Bungalows on the North Coast and Galleria Mall. Current projects: [Sun Capital](/en/properties/sun-capital-arabia/), [Galleria Moon Valley](/en/properties/galleria-moon-valley/), [Elora](/en/properties/elora-arabia/) and [KOR](/en/properties/kor-new-capital/)."
+            "The company began in property marketing before moving into development. Past projects include Moon Valley 1 and 2, Bungalows on the North Coast and Galleria Mall. Current projects: [Sun Capital](/en/properties/sun-capital-arabia/), [Galleria Moon Valley](/en/properties/galleria-moon-valley/), [Elora](/en/properties/elora-arabia/) and [KOR](/en/properties/kor-new-capital/)."
           ]
         }
       ],
@@ -2069,16 +2047,16 @@
     "nameEn": "HDP (Housing & Development Properties)",
     "sources": [
       [
-        "Property Finder – R Five by Housing and Development Company",
-        "https://www.propertyfinder.eg/en/new-projects/housing-and-development-company-for-real-estate/r-five"
-      ],
-      [
-        "Aqarmap – SQ1 by Housing & Development Properties",
-        "https://aqarmap.com.eg/en/listing/7090934-projects-sq1"
-      ],
-      [
         "قايمة أسعار R.Five من فريق مبيعات HDP (ديسمبر 2026)",
         ""
+      ],
+      [
+        "Zawya – HDP, the real estate arm of Housing and Development Bank",
+        "https://www.zawya.com/en/projects/construction/hdp-launches-club-hills-residence-in-egypt-with-203mln-investments-pqz0svgz"
+      ],
+      [
+        "Daily News Egypt – HDB launches Housing & Development Properties",
+        "https://www.dailynewsegypt.com/?p=789056"
       ]
     ],
     "ar": {
@@ -2093,7 +2071,7 @@
         {
           "h": "مين هي HDP؟",
           "p": [
-            "حسب Aqarmap الشركة اتولدت كذراع الاستثمار والتطوير العقاري لبنك التعمير والإسكان، وبتتولى بيع وإعادة بيع مشروعات كبيرة وتأجيرها وتشغيلها بعد التسليم، ومن مشروعاتها SQ1 في التجمع الخامس."
+            "حسب Zawya الشركة هي ذراع الاستثمار والتطوير العقاري لبنك التعمير والإسكان، وحسب Daily News Egypt البنك أطلقها كشركة تابعة للتسويق العقاري. ومن مشروعاتها SQ1 وجراند لين في التجمع الخامس وكلوب هيلز ريزيدنس في أكتوبر."
           ]
         },
         {
@@ -2132,7 +2110,7 @@
         {
           "h": "About HDP",
           "p": [
-            "Aqarmap describes HDP as the real estate investment and development arm of Housing and Development Bank, handling sales, resales, leasing and operation of large projects, including SQ1 in New Cairo. R.Five is NUCA-owned and marketed by HDP among others."
+            "Zawya describes HDP as the real estate investment and development arm of Housing and Development Bank, which launched it as an affiliate, per Daily News Egypt. Projects include SQ1 and Grand Lane in New Cairo and Club Hills Residence in October. R.Five is NUCA-owned and marketed by HDP among others."
           ]
         }
       ],
@@ -2154,16 +2132,16 @@
     "foundingDate": "2014",
     "sources": [
       [
-        "Aqarmap – Tatweer Misr (founded 2014)",
-        "https://aqarmap.com.eg/en/advice/?p=3452"
-      ],
-      [
-        "Nawy – Tatweer Misr",
-        "https://www.nawy.com/en/developer/33-tatweer-misr"
-      ],
-      [
         "Zawya – One on one with Tatweer Misr’s Shalaby",
         "https://www.zawya.com/en/business/one-on-one-with-tatweer-misrs-shalaby-1652851"
+      ],
+      [
+        "Forbes Middle East – Ahmed Shalaby, Tatweer Misr (established 2014)",
+        "https://www.forbesmiddleeast.com/lists/most-impactful-real-estate-leaders-2024/ahmed-shalaby/"
+      ],
+      [
+        "Daily News Egypt – Tatweer Misr, founded in 2014, on IL Monte Galala",
+        "https://www.dailynewsegypt.com/?p=348443"
       ]
     ],
     "ar": {
@@ -2171,27 +2149,27 @@
       "title": "تطوير مصر {year} – مشروعات وأسعار",
       "desc": "نبذة عن تطوير مصر ومشروعاتها: بلوم فيلدز وسينز في مستقبل سيتي، وإل مونت جلالة وفوكا باي ودي باي، و{count} وحدة تبدأ من {min} جنيه.",
       "short": "مطور اتأسس 2014، صاحب إل مونت جلالة في السخنة وفوكا باي في الساحل وبلوم فيلدز في مستقبل سيتي.",
-      "founded": "2014 (حسب Aqarmap)",
+      "founded": "2014 (حسب Forbes Middle East وDaily News Egypt)",
       "hq": "القاهرة",
       "intro": "تطوير مصر عملت اسمها الأول من المشروعات الساحلية زي إل مونت جلالة وفوكا باي، وبعدين دخلت السكن الدائم في [مستقبل سيتي](/properties/mostakbal-city/). عندنا {count} وحدة تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "نبذة عن تطوير مصر",
           "p": [
-            "حسب Aqarmap الشركة اتأسست سنة 2014. وفي حوار مع Zawya قال رئيسها التنفيذي أحمد شلبي إن إل مونت جلالة متبني على جبال الجلالة في العين السخنة ومستوحى من بورتوفينو في إيطاليا."
+            "حسب Forbes Middle East وDaily News Egypt الشركة اتأسست سنة 2014، ورئيسها التنفيذي أحمد شلبي من مؤسسيها. وفي حوار مع Zawya قال شلبي إن إل مونت جلالة متبني على جبال الجلالة في العين السخنة ومستوحى من بورتوفينو في إيطاليا."
           ]
         },
         {
           "h": "مشروعات تطوير مصر",
           "p": [
-            "حسب Nawy مشروعاتها بتشمل إل مونت جلالة في السخنة، وفوكا باي وسولت في رأس الحكمة، ودي باي في الضبعة، وريفرز في زايد الجديدة، و[بلوم فيلدز](/properties/bloomfields-tatweer/) و[سينز](/properties/scenes-tatweer/) في مستقبل سيتي."
+            "حسب Forbes Middle East محفظتها فيها إل مونت جلالة في السخنة، و[بلوم فيلدز](/properties/bloomfields-tatweer/) في مستقبل سيتي، وفوكا باي وسولت في رأس الحكمة، ودي باي في الضبعة، وريفرز في زايد الجديدة، وأحدث مشروعاتها [سينز](/properties/scenes-tatweer/) في مستقبل سيتي."
           ]
         }
       ],
       "faq": [
         {
           "q": "تطوير مصر اتأسست إمتى؟",
-          "a": "سنة 2014 حسب Aqarmap."
+          "a": "سنة 2014 حسب Forbes Middle East وDaily News Egypt."
         },
         {
           "q": "إيه مشروعات تطوير مصر في القاهرة؟",
@@ -2209,21 +2187,21 @@
       "title": "Tatweer Misr {year} – Projects and Prices",
       "desc": "Profile of Tatweer Misr and its projects: Bloomfields and Scenes in Mostakbal City, IL Monte Galala, Fouka Bay and D-Bay, {count} units from EGP {min}.",
       "short": "Developer founded in 2014, behind IL Monte Galala, Fouka Bay and Bloomfields.",
-      "founded": "2014 (per Aqarmap)",
+      "founded": "2014 (Forbes Middle East, Daily News Egypt)",
       "hq": "Cairo",
       "intro": "Tatweer Misr made its name with coastal projects before entering primary homes in [Mostakbal City](/en/properties/mostakbal-city/). We list {count} units from EGP {min}.",
       "sections": [
         {
           "h": "About Tatweer Misr",
           "p": [
-            "Founded in 2014 per Aqarmap. Its portfolio per Nawy includes IL Monte Galala, Fouka Bay, Salt, D-Bay, Rivers, [Bloomfields](/en/properties/bloomfields-tatweer/) and [Scenes](/en/properties/scenes-tatweer/). CEO Ahmed Shalaby told Zawya IL Monte Galala is carved into the Galala Mountains, inspired by Portofino."
+            "Founded in 2014 (Forbes Middle East, Daily News Egypt). Forbes lists IL Monte Galala, Bloomfields, Fouka Bay, D-Bay, Salt and Rivers; [Bloomfields](/en/properties/bloomfields-tatweer/) and [Scenes](/en/properties/scenes-tatweer/) are in Mostakbal City. CEO Ahmed Shalaby told Zawya IL Monte Galala is carved into the Galala Mountains, inspired by Portofino."
           ]
         }
       ],
       "faq": [
         {
           "q": "When was Tatweer Misr founded?",
-          "a": "2014, per Aqarmap."
+          "a": "2014, per Forbes Middle East and Daily News Egypt."
         }
       ],
       "aliases": [
@@ -2237,16 +2215,12 @@
     "nameEn": "STM Developments",
     "sources": [
       [
-        "Nawy – STM Developments",
-        "https://www.nawy.com/developer/524-stm-developments"
-      ],
-      [
-        "Nawy – La Vista City by STM",
-        "https://www.nawy.com/compound/2003-la-vista-city"
-      ],
-      [
         "رسائل فريق مبيعات STM (سبتمبر–أكتوبر 2026)",
         ""
+      ],
+      [
+        "Invest-Gate – STM Investment and La Vista sign MoU on La Vista City",
+        "https://invest-gate.me/news/stm-investment-and-la-vista-developments-sign-mou-to-boost-real-estate-collaboration/"
       ]
     ],
     "ar": {
@@ -2260,7 +2234,7 @@
         {
           "h": "نبذة عن STM",
           "p": [
-            "حسب Nawy الشركة دخلت في شراكات مع مطورين كبار زي لافيستا، ورئيس مجلس إدارتها عبد الرحمن الجوهري. ومشروعها الأشهر ميان في التجمع الخامس."
+            "حسب Invest-Gate STM وقعت مذكرة تفاهم مع لافيستا للتطوير العقاري لتسويق وتطوير لافيستا سيتي في العاصمة الإدارية والتعاون في مشروعات جاية، والعضو المنتدب عبد الرحمن الجوهري. ومشروعها الأشهر ميان في التجمع الخامس."
           ]
         },
         {
@@ -2273,7 +2247,7 @@
       "faq": [
         {
           "q": "STM ليها علاقة بلافيستا؟",
-          "a": "أيوه، لافيستا سيتي في العاصمة شراكة بين STM ولافيستا حسب Nawy."
+          "a": "أيوه، حسب Invest-Gate STM ولافيستا متعاونين في لافيستا سيتي بالعاصمة الإدارية."
         },
         {
           "q": "مشروعات STM متشطبة؟",
@@ -2297,14 +2271,14 @@
         {
           "h": "About STM",
           "p": [
-            "Per Nawy, STM partners with leading developers including La Vista and is chaired by Abdel Rahman El-Gohary. Projects: [Mayan New Cairo](/en/properties/mayan-new-cairo/), [Mayan El Shorouk](/en/properties/mayan-el-shorouk/) and [La Vista City](/en/properties/la-vista-city-stm/)."
+            "Invest-Gate reports an MoU between STM and La Vista Developments on La Vista City in the New Capital and future projects, with Abdel Rahman El-Gohary as managing director. Projects: [Mayan New Cairo](/en/properties/mayan-new-cairo/), [Mayan El Shorouk](/en/properties/mayan-el-shorouk/) and [La Vista City](/en/properties/la-vista-city-stm/)."
           ]
         }
       ],
       "faq": [
         {
           "q": "Is STM linked to La Vista?",
-          "a": "Yes, La Vista City is an STM–La Vista partnership per Nawy."
+          "a": "Yes, STM and La Vista cooperate on La Vista City, per Invest-Gate."
         }
       ],
       "aliases": [
@@ -2320,10 +2294,6 @@
       [
         "Rock Developments – official site",
         "https://rock-developments.com/?p=4527"
-      ],
-      [
-        "Nawy – Rock Developments",
-        "https://www.nawy.com/developer/447-rock-developments"
       ],
       [
         "Daily News Egypt – Rock Developments unveils Rock Green",
@@ -2345,7 +2315,7 @@
         {
           "h": "نبذة عن روك",
           "p": [
-            "حسب Nawy الشركة شغالة من أكتر من 40 سنة، وحسب موقعها الرسمي ليها مشروعات في مصر وكندا. وحسب Invest-Gate محفظتها فيها أكتر من 10 مشروعات سكنية وتجارية وإدارية، والعضو المنتدب عماد دوس."
+            "حسب موقعها الرسمي الشركة ليها مشروعات في مصر وكندا. وحسب Invest-Gate محفظتها فيها أكتر من 10 مشروعات سكنية وتجارية وإدارية، والعضو المنتدب عماد دوس."
           ]
         },
         {
@@ -2382,7 +2352,7 @@
         {
           "h": "About Rock",
           "p": [
-            "Nawy says the company has operated for over 40 years; its site lists projects in Egypt and Canada, and Invest-Gate cites more than 10 projects under managing director Emad Doss: [Rock White](/en/properties/rock-white/), [Rock Green](/en/properties/rock-green/), [Rock Vera](/en/properties/rock-vera/), [Rock Gold](/en/properties/rock-gold/), [Rock Eden](/en/properties/rock-eden/), [Rock Yard](/en/properties/rock-yard/), Rock Capital 1 and Rock Ville."
+            "Its site lists projects in Egypt and Canada, and Invest-Gate cites more than 10 projects under managing director Emad Doss: [Rock White](/en/properties/rock-white/), [Rock Green](/en/properties/rock-green/), [Rock Vera](/en/properties/rock-vera/), [Rock Gold](/en/properties/rock-gold/), [Rock Eden](/en/properties/rock-eden/), [Rock Yard](/en/properties/rock-yard/), Rock Capital 1 and Rock Ville."
           ]
         }
       ],
@@ -2404,16 +2374,20 @@
     "foundingDate": "2005",
     "sources": [
       [
-        "Nawy – Arab Developers Holding",
-        "https://www.nawy.com/developer/240-arab-developers-holding"
-      ],
-      [
         "Invest-Gate – Arab Developers Holding launches Nyoum and Sia",
         "https://invest-gate.me/?p=43134"
       ],
       [
         "رسائل فريق مبيعات Arab Developers (2026)",
         ""
+      ],
+      [
+        "Zawya – Porto Group rebrands to Arab Developers Holding (chairman Gamal Fathallah)",
+        "https://www.zawya.com/en/markets/porto-group-rebrands-to-arab-developers-holding-pph2zoss"
+      ],
+      [
+        "MIDAR – Arab Developers Holding, developing since 2005",
+        "https://midar.org/?p=4280"
       ]
     ],
     "ar": {
@@ -2421,14 +2395,14 @@
       "title": "Arab Developers Holding {year} – نيوم وسيا",
       "desc": "نبذة عن Arab Developers Holding (بورتو جروب سابقًا) ومشروعاتها: نيوم مستقبل ونيوم أكتوبر وسيا لاجونز، و{count} وحدة تبدأ من {min} جنيه.",
       "short": "المطور اللي كان اسمه بورتو جروب، ومشروعاته تحت علامتي نيوم للسكني وسيا للساحلي.",
-      "founded": "2005 (حسب Nawy)",
+      "founded": "2005 (حسب MIDAR)",
       "hq": "القاهرة",
       "intro": "Arab Developers Holding هو الاسم الجديد لبورتو جروب، ومشروعاته السكنية بقت تحت اسم نيوم والساحلية تحت اسم سيا. عندنا {count} وحدة تبدأ من {min} جنيه في [مستقبل سيتي](/properties/mostakbal-city/) و[6 أكتوبر](/properties/6th-of-october/) و[الساحل الشمالي](/properties/north-coast/).",
       "sections": [
         {
           "h": "نبذة عن الشركة",
           "p": [
-            "حسب Nawy الشركة اتأسست سنة 2005 ورئيس مجلس إدارتها جمال فتح الله. وحسب Invest-Gate اسمها اتغير من بورتو جروب لـ Arab Developers Holding بعد دخول مستثمرين عرب، وقسمت مشروعاتها لعلامة نيوم للسكني وسيا للساحلي."
+            "حسب MIDAR (المطور الرئيسي لمستقبل سيتي) الشركة بتطور من سنة 2005، وحسب Zawya رئيس مجلس إدارتها جمال فتح الله واسمها اتغير من بورتو جروب لـ Arab Developers Holding. وحسب Invest-Gate قسمت مشروعاتها لعلامة نيوم للسكني وسيا للساحلي."
           ]
         },
         {
@@ -2461,14 +2435,14 @@
       "title": "Arab Developers Holding {year} – Nyoum and Sia",
       "desc": "Profile of Arab Developers Holding (formerly Porto Group) and its projects Nyoum Mostakbal, Nyoum October and Sia Lagoons: {count} units from EGP {min}.",
       "short": "Formerly Porto Group, now selling homes under the Nyoum and Sia brands.",
-      "founded": "2005 (per Nawy)",
+      "founded": "2005 (MIDAR)",
       "hq": "Cairo",
       "intro": "Arab Developers Holding, formerly Porto Group, sells residential projects as Nyoum and coastal ones as Sia. We list {count} units from EGP {min}.",
       "sections": [
         {
           "h": "About the company",
           "p": [
-            "Founded in 2005 and chaired by Gamal Fathallah per Nawy; Invest-Gate reports the rename from Porto Group and the Nyoum and Sia brands. Projects: [Nyoum Mostakbal](/en/properties/nyoum-mostakbal/), [Nyoum October](/en/properties/nyoum-october/) and [Sia Lagoons](/en/properties/sia-lagoons/)."
+            "Developing since 2005 per MIDAR; Zawya reports the rename from Porto Group under chairman Gamal Fathallah, and Invest-Gate the Nyoum and Sia brands. Projects: [Nyoum Mostakbal](/en/properties/nyoum-mostakbal/), [Nyoum October](/en/properties/nyoum-october/) and [Sia Lagoons](/en/properties/sia-lagoons/)."
           ]
         }
       ],
@@ -2489,16 +2463,16 @@
     "nameEn": "Al Marasem Development",
     "sources": [
       [
-        "Nawy – Al Marasem Development",
-        "https://nawy.com/developer/62"
-      ],
-      [
         "Eleqtisade News – Al Marasem launches Mar Bay",
         "https://eleqtisadenews.com/?p=142751"
       ],
       [
         "Daily News Egypt – AlMarasem launches Mar Ville in New Sheikh Zayed",
         "https://www.dailynewsegypt.com/?p=845067"
+      ],
+      [
+        "المال – المراسم تسلم المرحلة الأولى من فيفث سكوير (إطلاق 2017)",
+        "https://almalnews.com/904780/"
       ]
     ],
     "ar": {
@@ -2512,7 +2486,7 @@
         {
           "h": "نبذة عن المراسم",
           "p": [
-            "حسب Nawy المراسم دخلت التطوير العقاري سنة 2017 بمشروع فيفث سكوير بعد تاريخ طويل في المقاولات. وحسب Daily News Egypt الشركة بتنوع استثماراتها بين شرق القاهرة وغربها ورأس الحكمة."
+            "المراسم اسم معروف في المقاولات قبل التطوير، وحسب جريدة المال أطلقت فيفث سكوير في التجمع الخامس سنة 2017 باستثمارات حوالي 23.5 مليار جنيه وسلّمت أول مرحلة (42 عمارة و576 وحدة). وحسب Daily News Egypt الشركة بتنوع استثماراتها بين شرق القاهرة وغربها ورأس الحكمة."
           ]
         },
         {
@@ -2525,7 +2499,7 @@
       "faq": [
         {
           "q": "إيه أول مشروع للمراسم؟",
-          "a": "فيفث سكوير في التجمع الخامس سنة 2017 حسب Nawy."
+          "a": "فيفث سكوير في التجمع الخامس، اتطلق سنة 2017 حسب جريدة المال."
         },
         {
           "q": "المراسم عندها مشروع في الساحل؟",
@@ -2550,14 +2524,14 @@
         {
           "h": "About Al Marasem",
           "p": [
-            "Per Nawy it entered development in 2017 with Fifth Square; Daily News Egypt reports diversification across East and West Cairo and Ras El Hekma. Projects: [Fifth Square](/en/properties/fifth-square-marasem/), [MarBay](/en/properties/marbay-ras-el-hekma/), [MarVille](/en/properties/marville-new-zayed/) and [MAResidence](/en/properties/maresidence-rotana/)."
+            "Al Marasem launched Fifth Square in 2017 with about EGP 23.5bn of investment and delivered its first phase of 42 buildings and 576 homes (Al Mal); Daily News Egypt reports diversification across East and West Cairo and Ras El Hekma. Projects: [Fifth Square](/en/properties/fifth-square-marasem/), [MarBay](/en/properties/marbay-ras-el-hekma/), [MarVille](/en/properties/marville-new-zayed/) and [MAResidence](/en/properties/maresidence-rotana/)."
           ]
         }
       ],
       "faq": [
         {
           "q": "What was Al Marasem’s first project?",
-          "a": "Fifth Square in 2017, per Nawy."
+          "a": "Fifth Square, launched in 2017 (Al Mal)."
         }
       ],
       "aliases": [
@@ -2572,16 +2546,12 @@
     "foundingDate": "2019",
     "sources": [
       [
-        "Nawy – IL Cazar Developments",
-        "https://www.nawy.com/en/developer/213-il-cazar-developments"
-      ],
-      [
-        "Aqarmap – Park Sight by Il Cazar",
-        "https://aqarmap.com.eg/en/listing/7047279-projects-park-sight"
-      ],
-      [
         "IL Cazar – Stoda (official site)",
         "https://ilcazar.com/stoda/"
+      ],
+      [
+        "Daily News Egypt – Go Khozam rebrands to IL CAZAR Developments",
+        "https://www.dailynewsegypt.com/?p=777755"
       ]
     ],
     "ar": {
@@ -2589,21 +2559,20 @@
       "title": "الكازار للتطوير العقاري {year} – مشروعات وأسعار",
       "desc": "نبذة عن الكازار ومشروعاتها: بارك سايت في العاصمة، جلين في التجمع السادس، كريك تاون وستودا، و{count} وحدة تبدأ من {min} جنيه.",
       "short": "مطور اتأسس 2019، صاحب كريك تاون وGo Heliopolis وبارك سايت.",
-      "founded": "2019 (حسب Nawy)",
       "hq": "القاهرة",
       "intro": "الكازار من المطورين اللي كبروا بسرعة بعد Go Heliopolis وكريك تاون، ومشروعاتها في القاهرة الجديدة والعاصمة والساحل وأكتوبر. عندنا {count} وحدة في [بارك سايت](/properties/park-sight-il-cazar/) و[جلين](/properties/glen-il-cazar/) و[ستودا](/properties/stoda-il-cazar/) تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "نبذة عن الكازار",
           "p": [
-            "حسب Nawy الشركة اتأسست سنة 2019 تحت اسم Go Khozam ومشروعها الأساسي كان Go Heliopolis، ورئيسها التنفيذي نادر خزام. وحسب Aqarmap من مشروعاتها كريك تاون وذا كريست وجلين وVEA وستودا وصافية وذا سي وويست دايز وبارك سايت."
+            "حسب Daily News Egypt الشركة كانت اسمها Go Khozam وغيرت اسمها لـ IL CAZAR من غير تغيير في الملاك، وبدأت في السوق بمشروع Go Heliopolis، ورئيس مجلس إدارتها نادر خزام. ومن مشروعاتها كريك تاون وذا كريست و[جلين](/properties/glen-il-cazar/) وVEA و[ستودا](/properties/stoda-il-cazar/) وصافية وذا سي وويست دايز و[بارك سايت](/properties/park-sight-il-cazar/)."
           ]
         }
       ],
       "faq": [
         {
           "q": "الكازار اتأسست إمتى؟",
-          "a": "سنة 2019 حسب Nawy."
+          "a": "الشركة كانت Go Khozam وغيرت اسمها لـ IL CAZAR، وأول مشروع ليها Go Heliopolis حسب Daily News Egypt."
         },
         {
           "q": "إيه أحدث مشروعاتها؟",
@@ -2622,21 +2591,20 @@
       "title": "IL Cazar Developments {year} – Projects and Prices",
       "desc": "Profile of IL Cazar and its projects Park Sight, Glen, Creek Town and Stoda: {count} units from EGP {min}.",
       "short": "Developer founded in 2019, behind Creek Town, Go Heliopolis and Park Sight.",
-      "founded": "2019 (per Nawy)",
       "hq": "Cairo",
       "intro": "IL Cazar grew quickly after Go Heliopolis and Creek Town, with projects in New Cairo, the New Capital, the coast and October. We list {count} units in [Park Sight](/en/properties/park-sight-il-cazar/) and [Glen](/en/properties/glen-il-cazar/) from EGP {min}.",
       "sections": [
         {
           "h": "About IL Cazar",
           "p": [
-            "Per Nawy it was founded in 2019 as Go Khozam with Go Heliopolis as its main project, led by CEO Nader Khozam. Aqarmap lists Creek Town, The Crest, Glen, VEA, Stoda, Safia, The C, West Days and Park Sight."
+            "Daily News Egypt reports that Go Khozam rebranded as IL CAZAR with no change in ownership; its first project was Go Heliopolis, and chairman Nader Khozam leads it. Projects include Creek Town, The Crest, Glen, VEA, Stoda, Safia, The C, West Days and Park Sight."
           ]
         }
       ],
       "faq": [
         {
           "q": "When was IL Cazar founded?",
-          "a": "2019, per Nawy."
+          "a": "It began as Go Khozam, whose first project was Go Heliopolis, per Daily News Egypt."
         }
       ],
       "aliases": [
@@ -2651,14 +2619,6 @@
     "foundingDate": "1977",
     "sources": [
       [
-        "Nawy – EGYGAB Developments",
-        "https://www.nawy.com/en/developer/216-egygab"
-      ],
-      [
-        "Nawy – The Islands New Capital",
-        "https://nawy.com/compound/1302-the-islands"
-      ],
-      [
         "ملف شركة إيجي جاب (يوليو 2026)",
         ""
       ],
@@ -2672,21 +2632,21 @@
       "title": "إيجي جاب {year} – ذا آيلاندز وماسايا",
       "desc": "نبذة عن إيجي جاب (EGYGAB) ومشروعاتها: ذا آيلاندز في العاصمة وماسايا في الساحل، و{count} وحدة تبدأ من {min} جنيه.",
       "short": "مطور مصري بدأ سنة 1977، صاحب ذا آيلاندز وماسايا.",
-      "founded": "1977 (حسب Nawy)",
+      "founded": "1977 (حسب ملف الشركة)",
       "hq": "القاهرة",
       "intro": "إيجي جاب اسم قديم في المقاولات والتطوير، ومشروعاتها في القاهرة الجديدة والشروق والعاصمة والساحل. عندنا {count} وحدة في [ذا آيلاندز](/properties/the-islands-egygab/) و[ماسايا](/properties/masaya-egygab/) و[ذا ميديان](/properties/the-median-egygab/) تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "نبذة عن إيجي جاب",
           "p": [
-            "حسب Nawy الشركة بدأت سنة 1977 ومؤسسها المهندس سمير جاب الله. وحسب ملف الشركة اشتغلت في المقاولات والتعليم والزراعة والصناعة، ومن مشروعاتها العقارية Family City وGranda في الشروق وThe Median في القاهرة الجديدة وماسايا وذا آيلاندز."
+            "حسب ملف الشركة أول شركة مقاولات في المجموعة اتأسست سنة 1977 على يد المهندس سمير جاب الله، واشتغلت المجموعة في المقاولات والتعليم والزراعة والصناعة، ومن مشروعاتها العقارية Family City وGranda في الشروق وThe Median في القاهرة الجديدة وماسايا وذا آيلاندز."
           ]
         }
       ],
       "faq": [
         {
           "q": "إيجي جاب اتأسست إمتى؟",
-          "a": "سنة 1977 حسب Nawy."
+          "a": "سنة 1977 بأول شركة مقاولات أسسها المهندس سمير جاب الله، حسب ملف الشركة."
         },
         {
           "q": "إيه مشروعاتها المتاحة؟",
@@ -2705,21 +2665,21 @@
       "title": "EGYGAB {year} – The Islands and Masaya",
       "desc": "Profile of EGYGAB and its projects The Islands in the New Capital and Masaya on the coast: {count} units from EGP {min}.",
       "short": "Egyptian developer since 1977, behind The Islands and Masaya.",
-      "founded": "1977 (per Nawy)",
+      "founded": "1977 (company profile)",
       "hq": "Cairo",
       "intro": "EGYGAB has decades in contracting and development across New Cairo, El Shorouk, the New Capital and the coast. We list {count} units in [The Islands](/en/properties/the-islands-egygab/) and [Masaya](/en/properties/masaya-egygab/) from EGP {min}.",
       "sections": [
         {
           "h": "About EGYGAB",
           "p": [
-            "Nawy says it began in 1977, founded by Eng. Samir Gaballah. Its projects include Family City and Granda in El Shorouk, The Median in New Cairo, Masaya and The Islands."
+            "Per the company profile, its first contracting company was founded in 1977 by Eng. Samir Gaballah. Its projects include Family City and Granda in El Shorouk, The Median in New Cairo, Masaya and The Islands."
           ]
         }
       ],
       "faq": [
         {
           "q": "When was EGYGAB founded?",
-          "a": "1977, per Nawy."
+          "a": "1977, per the company profile."
         }
       ],
       "aliases": [
@@ -2737,10 +2697,6 @@
         "https://www.zawya.com/en/projects/projects-o-west-by-orascom-development-set-to-deliver-phase-1-in-q3-2023-awvkrc8j"
       ],
       [
-        "Aqarmap – O West by Orascom",
-        "https://aqarmap.com.eg/en/listing/7445936-projects-o-west/"
-      ],
-      [
         "قايمة متاح أو ويست (أكتوبر 2026)",
         ""
       ]
@@ -2756,7 +2712,7 @@
         {
           "h": "نبذة عن أوراسكوم",
           "p": [
-            "حسب Aqarmap محفظة أوراسكوم في مصر فيها الجونة ومكادي هايتس وطابا هايتس وبيوم في الفيوم، وأو ويست أول مشروع ليها في 6 أكتوبر. وحسب Zawya أو ويست على 1000 فدان."
+            "أوراسكوم للتنمية صاحبة الجونة على البحر الأحمر، وأو ويست أول مشروع ليها في 6 أكتوبر. وحسب Zawya أو ويست على 1000 فدان."
           ]
         }
       ],
@@ -2784,7 +2740,7 @@
         {
           "h": "About Orascom",
           "p": [
-            "Aqarmap lists El Gouna, Makadi Heights, Taba Heights and Byoum in Egypt, with O West as its first 6th of October project; Zawya cites 1,000 acres."
+            "Orascom Development, the company behind El Gouna on the Red Sea, chose O West as its first 6th of October project; Zawya cites 1,000 acres."
           ]
         }
       ],
@@ -2805,12 +2761,8 @@
     "nameEn": "TBK Developments",
     "sources": [
       [
-        "Nawy – TBK Developments",
-        "https://www.nawy.com/developer/221-tbk-developments"
-      ],
-      [
-        "Nawy – Key of Greens",
-        "https://www.nawy.com/compound/1570-key-of-greens"
+        "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
+        ""
       ]
     ],
     "ar": {
@@ -2824,7 +2776,7 @@
         {
           "h": "نبذة عن TBK",
           "p": [
-            "حسب Nawy مشروعات تبارك القابضة بتشمل 90 أفينيو في القاهرة الجديدة وكي أوف جرينز في زايد الجديدة وتبارك سيتي في المعادي وكابيتال إيست في مدينة نصر، ودخلت السوق العقاري سنة 2019."
+            "من مشروعات تبارك اللي عندنا وحداتها [90 أفينيو](/properties/90-avenue-tbk/) في القاهرة الجديدة و[كي أوف جرينز](/properties/key-of-greens-tbk/) في زايد الجديدة."
           ]
         }
       ],
@@ -2856,7 +2808,7 @@
         {
           "h": "About TBK",
           "p": [
-            "Per Nawy, Tabarak Holding projects include 90 Avenue, Key of Greens, Tabarak City in Maadi and Capital East in Nasr City; it entered real estate development in 2019."
+            "We list units in two Tabarak projects: [90 Avenue](/en/properties/90-avenue-tbk/) in New Cairo and [Key of Greens](/en/properties/key-of-greens-tbk/) in New Zayed."
           ]
         }
       ],
@@ -2878,16 +2830,16 @@
     "foundingDate": "1985",
     "sources": [
       [
-        "Property Finder – Porto Grande",
-        "https://www.propertyfinder.eg/en/new-projects/amer-group-company/porto-grande"
-      ],
-      [
-        "Aqarmap – Porto Grande New Alamein",
-        "https://aqarmap.com.eg/7077276"
-      ],
-      [
         "رسائل فريق مبيعات عامر جروب (2026)",
         ""
+      ],
+      [
+        "Cityscape Egypt – Amer Group exhibitor profile (since 1985)",
+        "https://cityscape-events.com/egypt/en/exhibit/exhibitor-directory/exhibitor-detail.amer-group.html"
+      ],
+      [
+        "Zawya – Amer Group Holding company profile",
+        "https://www.zawya.com/company/5001167150/amer-group"
       ]
     ],
     "ar": {
@@ -2895,21 +2847,21 @@
       "title": "عامر جروب {year} – قرى بورتو وأسعار",
       "desc": "نبذة عن عامر جروب صاحبة قرى بورتو: بورتو جراندي في العلمين وبورتو جولف مارينا وبورتو السخنة، و{count} وحدة تبدأ من {min} جنيه.",
       "short": "صاحبة قرى بورتو، من أقدم مطوري المصايف في مصر.",
-      "founded": "1985 (حسب Aqarmap)",
+      "founded": "1985 (حسب Cityscape Egypt)",
       "hq": "القاهرة",
       "intro": "عامر جروب صاحبة سلسلة قرى بورتو، من بورتو مارينا لبورتو السخنة وبورتو جراندي. عندنا {count} وحدة في [بورتو جراندي](/properties/porto-grande-amer/) و[بورتو جولف مارينا](/properties/porto-golf-marina/) و[بورتو السخنة](/properties/porto-sokhna-amer/) تبدأ من {min} جنيه.",
       "sections": [
         {
           "h": "نبذة عن عامر جروب",
           "p": [
-            "حسب Aqarmap عامر جروب اتأسست سنة 1985، ومن مشروعاتها بورتو السخنة وبورتو مارينا وبورتو سعيد وCelebration رأس الحكمة. وأحدث مشروعاتها بورتو جراندي في العلمين الجديدة بالشراكة مع هيئة المجتمعات العمرانية."
+            "حسب ملف الشركة في معرض Cityscape Egypt عامر جروب شغالة من سنة 1985، وحسب Zawya مشروعاتها العقارية بتشمل بورتو مارينا وبورتو السخنة وجولف بورتو مارينا وبورتو القاهرة الجديدة وبورتو أكتوبر، غير الفنادق والمولات والمطاعم. وأحدث مشروعاتها بورتو جراندي في العلمين الجديدة بالشراكة مع هيئة المجتمعات العمرانية."
           ]
         }
       ],
       "faq": [
         {
           "q": "عامر جروب اتأسست إمتى؟",
-          "a": "سنة 1985 حسب Aqarmap."
+          "a": "من سنة 1985 حسب ملفها في Cityscape Egypt."
         },
         {
           "q": "إيه أحدث مشروعاتها؟",
@@ -2927,21 +2879,21 @@
       "title": "Amer Group {year} – Porto Resorts and Prices",
       "desc": "Profile of Amer Group and its Porto resorts: Porto Grande, Porto Golf Marina and Porto Sokhna, {count} units from EGP {min}.",
       "short": "Developer of the Porto resorts, one of Egypt’s oldest resort developers.",
-      "founded": "1985 (per Aqarmap)",
+      "founded": "1985 (Cityscape Egypt)",
       "hq": "Cairo",
       "intro": "Amer Group is behind the Porto resorts, from Porto Marina to Porto Sokhna and Porto Grande. We list {count} units in [Porto Grande](/en/properties/porto-grande-amer/), [Porto Golf Marina](/en/properties/porto-golf-marina/) and [Porto Sokhna](/en/properties/porto-sokhna-amer/) from EGP {min}.",
       "sections": [
         {
           "h": "About Amer Group",
           "p": [
-            "Aqarmap says it was founded in 1985; projects include Porto Sokhna, Porto Marina, Porto Said and Celebration Ras El Hekma, with Porto Grande in New Alamein in partnership with NUCA."
+            "Active since 1985 per its Cityscape Egypt profile; Zawya lists Porto Marina, Porto Sokhna, Golf Porto Marina, Porto New Cairo and Porto October among its projects, alongside hotels, malls and restaurants. Porto Grande in New Alamein is in partnership with NUCA."
           ]
         }
       ],
       "faq": [
         {
           "q": "When was Amer Group founded?",
-          "a": "1985, per Aqarmap."
+          "a": "Since 1985, per its Cityscape Egypt profile."
         }
       ],
       "aliases": [
@@ -3023,16 +2975,16 @@
     "foundingDate": "2015",
     "sources": [
       [
-        "Nawy – Marakez",
-        "https://www.nawy.com/developer/65-marakez"
-      ],
-      [
         "Invest-Gate – Marakez launches Crescent Walk",
         "https://invest-gate.me/news/marakez-launches-crescent-walk-a-118-feddans-urban-oasis-in-new-cairo/"
       ],
       [
-        "Property Finder – Marakez projects",
-        "https://www.propertyfinder.eg/en/new-projects/dev/marakez"
+        "Zawya – Marakez (Fawaz AlHokair Group) expands District Five Residences to 168 acres",
+        "https://www.zawya.com/en/press-release/marakez-continues-to-build-on-the-success-of-district-five-in-new-katameya-and-expands-its-residential-y4qhf52y"
+      ],
+      [
+        "Daily News Egypt – Fawaz Alhokair Group and Marakez in Egypt",
+        "https://www.dailynewsegypt.com/?p=620361"
       ]
     ],
     "ar": {
@@ -3040,7 +2992,7 @@
       "title": "مراكز للتطوير {year} – مشروعات وأسعار",
       "desc": "نبذة عن مراكز ومشروعاتها: ديستريكت 5 وكريسنت ووك في القاهرة الجديدة ورملة في الساحل، و{count} وحدة تبدأ من {min} جنيه.",
       "short": "جزء من مجموعة فواز الحكير، صاحبة ديستريكت 5 ومول العرب.",
-      "founded": "2015 (حسب Nawy)",
+      "founded": "2015 (حسب Daily News Egypt)",
       "parent": "مجموعة فواز الحكير",
       "hq": "القاهرة",
       "intro": "مراكز من أكبر مطوري المشروعات متعددة الاستخدامات في مصر. عندنا {count} وحدة في [ديستريكت 5](/properties/district-5-marakez/) و[كريسنت ووك](/properties/crescent-walk-marakez/) و[رملة](/properties/ramla-marakez/) تبدأ من {min} جنيه.",
@@ -3048,14 +3000,14 @@
         {
           "h": "نبذة عن مراكز",
           "p": [
-            "حسب Nawy مراكز اتأسست سنة 2015 كجزء من مجموعة فواز الحكير، ومشروعاتها بتشمل ديستريكت 5 وأيون تاورز ورملة وشمس سوما وكريسنت ووك ومول العرب ومولات المنصورة وطنطا."
+            "حسب Zawya مراكز هي ذراع مجموعة فواز الحكير السعودية في مصر، وحسب Daily News Egypt المجموعة كونت فريقها الجديد في أكتوبر 2015 عشان تحول مراكز لذراعها الاستثماري. ومشروعاتها بتشمل ديستريكت 5 وأيون تاورز ورملة وشمس سوما وكريسنت ووك ومول العرب."
           ]
         }
       ],
       "faq": [
         {
           "q": "مراكز تبع مين؟",
-          "a": "تبع مجموعة فواز الحكير حسب Nawy."
+          "a": "تبع مجموعة فواز الحكير السعودية حسب Zawya."
         },
         {
           "q": "إيه مشروعات مراكز السكنية؟",
@@ -3073,7 +3025,7 @@
       "title": "Marakez {year} – Projects and Prices",
       "desc": "Profile of Marakez and its projects District 5 and Crescent Walk in New Cairo and Ramla on the coast: {count} units from EGP {min}.",
       "short": "Part of the Fawaz Alhokair Group, behind District 5 and Mall of Arabia.",
-      "founded": "2015 (per Nawy)",
+      "founded": "2015 (Daily News Egypt)",
       "parent": "Fawaz Alhokair Group",
       "hq": "Cairo",
       "intro": "Marakez is one of Egypt’s largest mixed-use developers. We list {count} units in [District 5](/en/properties/district-5-marakez/), [Crescent Walk](/en/properties/crescent-walk-marakez/) and [Ramla](/en/properties/ramla-marakez/) from EGP {min}.",
@@ -3081,14 +3033,14 @@
         {
           "h": "About Marakez",
           "p": [
-            "Per Nawy it was founded in 2015 as part of the Fawaz Alhokair Group; projects include District 5, Aeon Towers, Ramla, Shams Soma, Crescent Walk, Mall of Arabia and malls in Mansoura and Tanta."
+            "Zawya describes Marakez as the Egyptian arm of Saudi Arabia’s Fawaz AlHokair Group, which built its new Egypt team in October 2015 (Daily News Egypt). Projects include District 5, Aeon Towers, Ramla, Shams Soma, Crescent Walk and Mall of Arabia."
           ]
         }
       ],
       "faq": [
         {
           "q": "Who owns Marakez?",
-          "a": "The Fawaz Alhokair Group, per Nawy."
+          "a": "The Fawaz AlHokair Group, per Zawya."
         }
       ],
       "aliases": [
@@ -3102,16 +3054,16 @@
     "nameEn": "Pyramids Developments",
     "sources": [
       [
-        "Nawy – Pyramids Developments",
-        "https://www.nawy.com/developer/113-pyramids-developments"
-      ],
-      [
-        "Aqarmap – Sky City Galala",
-        "https://aqarmap.com.eg/en/listing/2743972-projects-sky-city"
-      ],
-      [
         "Daily News Egypt – Pyramids Developments launches Pyramids City",
         "https://www.dailynewsegypt.com/?p=770793"
+      ],
+      [
+        "Daily News Egypt – Pyramids: NAC investments began with La Capitale",
+        "https://www.dailynewsegypt.com/?p=704567"
+      ],
+      [
+        "Daily News Egypt – Pyramids Developments starts construction of Paris Mall (يوليو 2019)",
+        "https://www.dailynewsegypt.com/2019/07/11/pyramids-developments-starts-construction-of-egp-2bn-paris-mall-in-nac/"
       ]
     ],
     "ar": {
@@ -3125,7 +3077,7 @@
         {
           "h": "نبذة عن بيراميدز",
           "p": [
-            "حسب Nawy الشركة دخلت العاصمة الإدارية سنة 2019، ومن مشروعاتها باريس مول وجراند سكوير مول ولا كابيتال وبيراميدز مول وبيراميدز بيزنس تاور، غير سكاي سيتي في الجلالة. وحسب Daily News Egypt أطلقت بيراميدز سيتي باستثمارات 25 مليار جنيه."
+            "حسب Daily News Egypt الشركة بدأت في العاصمة الإدارية بكمبوند لا كابيتال ومول لا كابيتال، وبعدين جراند سكوير وشانزليزيه، وبدأت إنشاءات باريس مول في يوليو 2019، غير سكاي سيتي في الجلالة. وأطلقت كمان بيراميدز سيتي باستثمارات 25 مليار جنيه."
           ]
         }
       ],
@@ -3152,7 +3104,7 @@
         {
           "h": "About Pyramids",
           "p": [
-            "Per Nawy it entered the New Capital in 2019; projects include Paris Mall, Grand Square Mall, La Capitale, Pyramids Mall and Pyramids Business Tower, plus Sky City in Galala. Daily News Egypt reports an EGP 25bn Pyramids City launch."
+            "Per Daily News Egypt it began in the New Capital with La Capitale and its mall, then Grand Square and Champs Elysees, starting Paris Mall construction in July 2019; it also has Sky City in Galala and launched the EGP 25bn Pyramids City."
           ]
         }
       ],
@@ -3173,16 +3125,8 @@
     "nameEn": "SODIC",
     "sources": [
       [
-        "Nawy – EastVale by SODIC",
-        "https://www.nawy.com/compound/1846-sodic-mostakbal-city/Loft"
-      ],
-      [
-        "Property Finder – The Lakes by SODIC",
-        "https://www.propertyfinder.eg/en/new-projects/sodic/the-lakes"
-      ],
-      [
-        "Aqarmap – SODIC East",
-        "https://aqarmap.com.eg/en/listing/2741738-projects-sodic-east/"
+        "Aldar (الشركة الأم لسوديك) – EASTVALE, Mada City",
+        "https://www.aldar.com/properties/en/eastvale"
       ]
     ],
     "ar": {
@@ -3196,7 +3140,7 @@
         {
           "h": "نبذة عن سوديك",
           "p": [
-            "سوديك (السادس من أكتوبر للتنمية والاستثمار) بدأت في غرب القاهرة بمشروعات زي سوديك ويست وذا إستيتس وڤاي، وفي الشرق عندها سوديك إيست في هليوبوليس الجديدة وإيست فيل في مدى سيتي. وحسب Nawy إيست فيل بالشراكة مع شركة تطوير في مدى سيتي."
+            "سوديك (السادس من أكتوبر للتنمية والاستثمار) بدأت في غرب القاهرة بمشروعات زي سوديك ويست وذا إستيتس وڤاي، وفي الشرق عندها سوديك إيست في هليوبوليس الجديدة وإيست فيل في مدى سيتي، اللي الدار (الشركة الأم) بتقدمه كأول مجتمع متكامل للـ Wellness في مصر."
           ]
         }
       ],
@@ -3227,7 +3171,7 @@
         {
           "h": "About SODIC",
           "p": [
-            "SODIC (Sixth of October Development and Investment Company) began in West Cairo with SODIC West, The Estates and VYE; in the east it has SODIC East in New Heliopolis and EastVale in Mada City, developed with a partner per Nawy."
+            "SODIC (Sixth of October Development and Investment Company) began in West Cairo with SODIC West, The Estates and VYE; in the east it has SODIC East in New Heliopolis and EastVale in Mada City, which parent company Aldar presents as Egypt’s first wellness mixed-use community."
           ]
         }
       ],
@@ -3354,16 +3298,12 @@
         "https://www.zawya.com/en/press-release/companies-news/life-begins-at-ora-ora-developers-egypt-begins-handover-of-first-homes-at-zed-east-346118"
       ],
       [
-        "Nawy – Ora Developers profile",
-        "https://www.nawy.com/en/developer/85-ora-developers"
-      ],
-      [
-        "Property Finder – مشروعات أورا وأسعار المطور (ديسمبر 2026)",
-        "https://www.propertyfinder.eg/en/new-projects/dev/ora-developers"
-      ],
-      [
         "الموقع الرسمي لأورا",
         "https://oradevelopers.com/properties"
+      ],
+      [
+        "الموقع الرسمي – Solana by ORA",
+        "https://oradevelopers.com/properties/solana-by-ora"
       ]
     ],
     "ar": {
@@ -3387,7 +3327,7 @@
           "ul": [
             "زد الشيخ زايد وزد ويست – أبراج ومنطقة متعددة الاستخدامات في الشيخ زايد.",
             "زد إيست في التجمع الخامس – حسب Zawya على 332 فدان، وبدأ تسليم أول وحداته.",
-            "سولانا في الشيخ زايد الجديدة – كمبوند على حوالي 316 فدان حسب Property Finder.",
+            "سولانا في الشيخ زايد الجديدة – كمبوند على 316 فدان حسب موقع أورا الرسمي.",
             "سولانا إيست في التجمع الخامس.",
             "سيلفر ساندز في سيدي حنيش بالساحل الشمالي.",
             "بيراميد هيلز على طريق مصر إسكندرية الصحراوي في 6 أكتوبر."
@@ -3466,10 +3406,6 @@
         ""
       ],
       [
-        "Aqarmap – Nova Square Business Complex",
-        "https://aqarmap.com.eg/en/listing/4632452-projects-nova-square-complex"
-      ],
-      [
         "Zawya – Al-Bostany launches construction of Nova Square (9,124 m²)",
         "https://www.zawya.com/en/press-release/companies-news/al-bostany-real-estate-development-launches-construction-of-nova-square-in-new-cairo-spanning-9-124-sqm-iaipjggg"
       ],
@@ -3480,6 +3416,10 @@
       [
         "البورصة – البستاني تطرح المرحلة الثالثة من دجلة سكوير",
         "https://www.alborsaanews.com/?p=1458672"
+      ],
+      [
+        "رسائل فريق مبيعات البستاني للتطوير العقاري (يونيو–ديسمبر 2026)",
+        ""
       ]
     ],
     "ar": {
@@ -3494,7 +3434,7 @@
         {
           "h": "نبذة عن البستاني",
           "p": [
-            "الشركة اتأسست سنة 1985 حسب عقارماب وعروض المطور، ورئيس مجلس إدارتها المهندس محمد البستاني. وحسب Zawya الشركة بتكمل خبرة 40 سنة في التطوير العقاري، وأغلب شغلها في القاهرة الجديدة والمعادي.",
+            "الشركة اتأسست سنة 1985 حسب عروض المطور الرسمية، ورئيس مجلس إدارتها المهندس محمد البستاني. وحسب Zawya الشركة بتكمل خبرة 40 سنة في التطوير العقاري، وأغلب شغلها في القاهرة الجديدة والمعادي.",
             "وحسب جريدة البورصة الشركة عندها حوالي 30 مشروع منفصل في بيت الوطن والنرجس بالقاهرة الجديدة، غير دجلة سكوير في المعادي. وفي عروضها للوسطاء بتقول إن سابقة أعمالها أكتر من 350 مشروع سكني وتجاري وإداري وطبي وفندقي (حسب المطور)."
           ]
         },
@@ -3503,7 +3443,7 @@
           "p": [
             "**نوفا سكوير** في النرجس الجديدة على محور جمال عبد الناصر: مجمع تجاري إداري طبي، والشركة أعلنت بدء الحفر والإنشاءات فيه على مساحة 9,124 م² حسب Zawya.",
             "**لاديرا هاب** على التسعين الجنوبي جنب مستشفى تبارك: مشروع تجاري ترفيهي وفندقي أطلقته الشركة سنة 2025، وإدارته وتشغيله لشركة Marron Properties حسب Zawya.",
-            "**دجلة سكوير مول** في دجلة المعادي: مول تجاري إداري بيشتغل فعلًا عند تقاطع شارعي 233 و218 حسب عقارماب."
+            "**دجلة سكوير مول** في دجلة المعادي: مول تجاري إداري بيشتغل فعلًا عند تقاطع شارعي 233 و218 حسب المطور."
           ]
         }
       ],
@@ -3541,7 +3481,7 @@
         {
           "h": "About El Bostany",
           "p": [
-            "Founded in 1985 (Aqarmap and developer material) and chaired by Eng. Mohamed El Bostany, the company describes four decades of work centred on New Cairo and Maadi. Al Borsa reports around 30 separate projects in Beit El Watan and El Narges plus Degla Square in Maadi; the developer itself cites more than 350 projects across residential, retail, office, medical and hospitality use.",
+            "Founded in 1985 (developer material) and chaired by Eng. Mohamed El Bostany, the company describes four decades of work centred on New Cairo and Maadi. Al Borsa reports around 30 separate projects in Beit El Watan and El Narges plus Degla Square in Maadi; the developer itself cites more than 350 projects across residential, retail, office, medical and hospitality use.",
             "Its current commercial line-up: Nova Square on Gamal Abdel Nasser Axis (construction started on 9,124 m², per Zawya), Ladera Hub on South 90th Street next to Tabarak Hospital (launched in 2025 and operated by Marron Properties, per Zawya) and the operating Degla Square Mall in Maadi."
           ]
         }
