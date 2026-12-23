@@ -3455,5 +3455,112 @@
         "أورا"
       ]
     }
+  },
+  "el-bostany-development": {
+    "nameAr": "البستاني للتطوير العقاري",
+    "nameEn": "El Bostany Development",
+    "foundingDate": "1985",
+    "sources": [
+      [
+        "عروض أسعار البستاني للتطوير العقاري للوسطاء (نوفمبر وديسمبر 2026)",
+        ""
+      ],
+      [
+        "Aqarmap – Nova Square Business Complex",
+        "https://aqarmap.com.eg/en/listing/4632452-projects-nova-square-complex"
+      ],
+      [
+        "Zawya – Al-Bostany launches construction of Nova Square (9,124 m²)",
+        "https://www.zawya.com/en/press-release/companies-news/al-bostany-real-estate-development-launches-construction-of-nova-square-in-new-cairo-spanning-9-124-sqm-iaipjggg"
+      ],
+      [
+        "Zawya – Al Bostany Developments launches Ladera Hub in New Cairo",
+        "https://www.zawya.com/en/press-release/companies-news/al-bostany-developments-launches-ladera-hub-in-the-heart-of-new-cairo-fny09duk"
+      ],
+      [
+        "البورصة – البستاني تطرح المرحلة الثالثة من دجلة سكوير",
+        "https://www.alborsaanews.com/?p=1458672"
+      ]
+    ],
+    "ar": {
+      "h1": "البستاني للتطوير العقاري – نوفا سكوير ولاديرا هاب ودجلة سكوير",
+      "title": "البستاني للتطوير العقاري {year} – مولات ومشروعات وأسعار",
+      "desc": "نبذة عن البستاني للتطوير العقاري ومولاتها التجارية: نوفا سكوير ولاديرا هاب في التجمع الخامس ودجلة سكوير في المعادي، و{count} وحدة تبدأ من {min} جنيه.",
+      "short": "مطور من 1985 في القاهرة الجديدة والمعادي، وعنده مولات تجارية وإدارية وطبية في التجمع.",
+      "founded": "1985",
+      "hq": "القاهرة الجديدة",
+      "intro": "البستاني من أقدم المطورين اللي اشتغلوا في القاهرة الجديدة، وبدأت بالعمارات السكنية في بيت الوطن والنرجس وبعدين دخلت المولات. عندنا {count} وحدة ({kinds}) في [نوفا سكوير](/properties/nova-square/) و[لاديرا هاب](/properties/ladera-hub/) بالتجمع الخامس و[دجلة سكوير مول](/properties/degla-square-mall/) في المعادي، بأسعار تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "نبذة عن البستاني",
+          "p": [
+            "الشركة اتأسست سنة 1985 حسب عقارماب وعروض المطور، ورئيس مجلس إدارتها المهندس محمد البستاني. وحسب Zawya الشركة بتكمل خبرة 40 سنة في التطوير العقاري، وأغلب شغلها في القاهرة الجديدة والمعادي.",
+            "وحسب جريدة البورصة الشركة عندها حوالي 30 مشروع منفصل في بيت الوطن والنرجس بالقاهرة الجديدة، غير دجلة سكوير في المعادي. وفي عروضها للوسطاء بتقول إن سابقة أعمالها أكتر من 350 مشروع سكني وتجاري وإداري وطبي وفندقي (حسب المطور)."
+          ]
+        },
+        {
+          "h": "مولات البستاني التجارية",
+          "p": [
+            "**نوفا سكوير** في النرجس الجديدة على محور جمال عبد الناصر: مجمع تجاري إداري طبي، والشركة أعلنت بدء الحفر والإنشاءات فيه على مساحة 9,124 م² حسب Zawya.",
+            "**لاديرا هاب** على التسعين الجنوبي جنب مستشفى تبارك: مشروع تجاري ترفيهي وفندقي أطلقته الشركة سنة 2025، وإدارته وتشغيله لشركة Marron Properties حسب Zawya.",
+            "**دجلة سكوير مول** في دجلة المعادي: مول تجاري إداري بيشتغل فعلًا عند تقاطع شارعي 233 و218 حسب عقارماب."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "البستاني للتطوير العقاري اتأسست إمتى؟",
+          "a": "سنة 1985، وأغلب مشروعاتها في القاهرة الجديدة والمعادي."
+        },
+        {
+          "q": "إيه مشروعات البستاني الحالية؟",
+          "a": "مولات نوفا سكوير ولاديرا هاب في التجمع الخامس ودجلة سكوير في المعادي، ومشروعات سكنية في بيت الوطن والنورث هاوس والنرجس الجديدة."
+        },
+        {
+          "q": "مين بيدير مولات البستاني؟",
+          "a": "حسب المطور شركة Incomercial بتدير وتشغّل نوفا سكوير، وحسب Zawya Marron Properties مسؤولة عن إدارة وتشغيل لاديرا هاب."
+        }
+      ],
+      "aliases": [
+        "البستاني",
+        "مجموعة البستاني",
+        "البستاني للتنمية العقارية",
+        "El Bostany",
+        "Al Bostany Developments"
+      ]
+    },
+    "en": {
+      "h1": "El Bostany Development – Nova Square, Ladera Hub and Degla Square",
+      "title": "El Bostany Development {year} – Malls and Projects",
+      "desc": "Profile of El Bostany Development and its commercial projects: Nova Square and Ladera Hub in New Cairo and Degla Square in Maadi, {count} units from EGP {min}.",
+      "short": "New Cairo and Maadi developer since 1985, now building retail, office and medical malls.",
+      "founded": "1985",
+      "hq": "New Cairo",
+      "intro": "El Bostany built its name on residential blocks in Beit El Watan and El Narges before moving into malls. We list {count} units in [Nova Square](/en/properties/nova-square/), [Ladera Hub](/en/properties/ladera-hub/) and [Degla Square Mall](/en/properties/degla-square-mall/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "About El Bostany",
+          "p": [
+            "Founded in 1985 (Aqarmap and developer material) and chaired by Eng. Mohamed El Bostany, the company describes four decades of work centred on New Cairo and Maadi. Al Borsa reports around 30 separate projects in Beit El Watan and El Narges plus Degla Square in Maadi; the developer itself cites more than 350 projects across residential, retail, office, medical and hospitality use.",
+            "Its current commercial line-up: Nova Square on Gamal Abdel Nasser Axis (construction started on 9,124 m², per Zawya), Ladera Hub on South 90th Street next to Tabarak Hospital (launched in 2025 and operated by Marron Properties, per Zawya) and the operating Degla Square Mall in Maadi."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "When was El Bostany founded?",
+          "a": "In 1985; most of its projects are in New Cairo and Maadi."
+        },
+        {
+          "q": "Which malls does El Bostany develop?",
+          "a": "Nova Square and Ladera Hub in New Cairo, and Degla Square Mall in Maadi."
+        }
+      ],
+      "aliases": [
+        "El Bostany",
+        "Al Bostany Developments",
+        "البستاني"
+      ]
+    }
   }
 }

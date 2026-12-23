@@ -9404,5 +9404,306 @@
         "هانا باي"
       ]
     }
+  },
+  "nova-square": {
+    "nameEn": "Nova Square",
+    "nameAr": "نوفا سكوير",
+    "developer": "el-bostany-development",
+    "match": "nova square|نوفا سكوير|نوفا اسكوير",
+    "sources": [
+      [
+        "Zawya – Al-Bostany launches construction of Nova Square (9,124 m²)",
+        "https://www.zawya.com/en/press-release/companies-news/al-bostany-real-estate-development-launches-construction-of-nova-square-in-new-cairo-spanning-9-124-sqm-iaipjggg"
+      ],
+      [
+        "Aqarmap – Nova Square Business Complex",
+        "https://aqarmap.com.eg/en/listing/4632452-projects-nova-square-complex"
+      ],
+      [
+        "عروض أسعار البستاني للتطوير العقاري للوسطاء (نوفمبر وديسمبر 2026)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "عيادات ومكاتب ومحلات للبيع في نوفا سكوير التجمع الخامس – النرجس الجديدة",
+      "title": "عيادات ومحلات للبيع في نوفا سكوير التجمع {year}",
+      "desc": "عيادات ومكاتب إدارية متشطبة ومحلات للبيع في مول نوفا سكوير على محور جمال عبد الناصر بالنرجس الجديدة: {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مجمع تجاري إداري طبي من البستاني على محور جمال عبد الناصر في النرجس الجديدة.",
+      "where": "على محور جمال عبد الناصر في النرجس الجديدة، التجمع الخامس",
+      "size": "9,124 م² حسب المطور",
+      "delivery": "حوالي 3 سنين من الطرح الحالي (حسب المطور)",
+      "intro": "نوفا سكوير مجمع أعمال من [البستاني للتطوير العقاري](/properties/developers/el-bostany-development/) في قلب النرجس الجديدة بـ[التجمع الخامس](/properties/new-cairo/). لو بتدور على **عيادة للبيع في التجمع الخامس** أو مكتب إداري متشطب أو محل، عندنا {count} وحدة ({kinds}) تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "تقسيم نوفا سكوير",
+          "p": [
+            "المشروع أرضيين و3 أدوار علوية: التجزئة في الأرضي والدور الأول، والعيادات في الدورين التاني والتالت، والمكاتب الإدارية في الدور التاني (حسب عروض المطور). العيادات والمكاتب ليها مدخل خاص ومصاعد منفصلة عن جمهور المول، وده بيفرق مع المريض والعميل.",
+            "وحسب Zawya الشركة بدأت الحفر والإنشاءات على مساحة 9,124 م²، والمشروع بيجمع التجاري والإداري والطبي في مكان واحد."
+          ]
+        },
+        {
+          "h": "الخدمات اللي بتجيب حركة",
+          "ul": [
+            "بلازا مفتوحة حوالي 2000 م² وممر \"الشانزليزيه\" بنافورة",
+            "فود كورت وهايبر ماركت وجيم وسبا ومنطقة تزلج",
+            "سوق دهب متخصص (Gold Cluster)",
+            "جراج وشحن عربيات كهربا، والإدارة والتشغيل لشركة Incomercial (حسب المطور)"
+          ]
+        },
+        {
+          "h": "لمين تناسب نوفا سكوير؟",
+          "p": [
+            "للدكتور اللي عايز عيادة متشطبة في منطقة سكنية كثيفة جنب الجامعة الألمانية، ولشركة صغيرة محتاجة مقر قريب من التسعين الجنوبي، وللمستثمر اللي بيدور على محل بتقسيط طويل في مول بيتبني على محور رئيسي."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "مين المطور بتاع نوفا سكوير؟",
+          "a": "البستاني للتطوير العقاري، اللي بتشتغل في القاهرة الجديدة والمعادي من 1985."
+        },
+        {
+          "q": "العيادات في نوفا سكوير متشطبة؟",
+          "a": "أيوه، المطور بيطرح العيادات والمكاتب الإدارية كاملة التشطيب."
+        },
+        {
+          "q": "مين بيدير مول نوفا سكوير؟",
+          "a": "حسب المطور شركة Incomercial مسؤولة عن الإدارة والتشغيل، والاستشاري الهندسي مكتب حسين صبور."
+        }
+      ],
+      "aliases": [
+        "نوفا سكوير",
+        "مول نوفا سكوير",
+        "نوفا اسكوير",
+        "Nova Square Mall",
+        "نوفا سكوير البستاني"
+      ]
+    },
+    "en": {
+      "h1": "Clinics, Offices and Shops for Sale in Nova Square New Cairo",
+      "title": "Clinics & Shops for Sale in Nova Square {year}",
+      "desc": "Fully finished clinics and offices plus shops for sale in Nova Square on Gamal Abdel Nasser Axis, New Narges: {count} units from EGP {min}.",
+      "short": "Retail, office and medical complex by El Bostany on Gamal Abdel Nasser Axis, New Narges.",
+      "where": "Gamal Abdel Nasser Axis, New Narges, Fifth Settlement",
+      "size": "9,124 m² (developer)",
+      "delivery": "About 3 years for the current release (developer)",
+      "intro": "Nova Square is a business complex by [El Bostany Development](/en/properties/developers/el-bostany-development/) in New Narges, [New Cairo](/en/properties/new-cairo/). For a **clinic for sale in New Cairo**, a finished office or a shop, we list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "How Nova Square is laid out",
+          "p": [
+            "Two ground levels plus three upper floors: retail on the ground and first floors, clinics on the second and third, offices on the second, with a separate entrance and lifts for the medical and office wings (developer material). Zawya reports that excavation and construction began on the 9,124 m² site.",
+            "Footfall comes from a roughly 2,000 m² plaza, a food court, a hypermarket, a gym and spa and a dedicated gold market; Incomercial is named as operator. It suits doctors wanting a finished clinic near the German University, small firms close to South 90th Street and investors after long payment plans."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who is developing Nova Square?",
+          "a": "El Bostany Development, active in New Cairo and Maadi since 1985."
+        },
+        {
+          "q": "Are Nova Square clinics finished?",
+          "a": "Yes, clinics and offices are offered fully finished."
+        }
+      ],
+      "aliases": [
+        "Nova Square Mall",
+        "نوفا سكوير"
+      ]
+    }
+  },
+  "ladera-hub": {
+    "nameEn": "Ladera Hub",
+    "nameAr": "لاديرا هاب",
+    "developer": "el-bostany-development",
+    "match": "ladera hub|laddera hub|لاديرا هاب",
+    "sources": [
+      [
+        "Zawya – Al Bostany Developments launches Ladera Hub in New Cairo",
+        "https://www.zawya.com/en/press-release/companies-news/al-bostany-developments-launches-ladera-hub-in-the-heart-of-new-cairo-fny09duk"
+      ],
+      [
+        "عروض أسعار البستاني للتطوير العقاري للوسطاء (نوفمبر وديسمبر 2026)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "محلات ومطاعم للبيع في لاديرا هاب التجمع الخامس – التسعين الجنوبي",
+      "title": "محلات للبيع في لاديرا هاب التسعين الجنوبي {year}",
+      "desc": "محلات ومطاعم وكافيهات ومعارض للبيع في مول لاديرا هاب على التسعين الجنوبي جنب الداون تاون بتقسيط لحد 8 سنين: {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مشروع تجاري ترفيهي من البستاني على التسعين الجنوبي جنب مستشفى تبارك.",
+      "where": "على شارع التسعين الجنوبي جنب مستشفى تبارك، التجمع الخامس",
+      "size": "13,303 م² حسب المطور",
+      "delivery": "حوالي 3 سنين (حسب المطور)",
+      "intro": "لاديرا هاب مشروع تجاري ترفيهي من [البستاني للتطوير العقاري](/properties/developers/el-bostany-development/) على التسعين الجنوبي في [التجمع الخامس](/properties/new-cairo/)، دقيقتين من الداون تاون. لو بتدور على **محل للبيع على التسعين الجنوبي** أو مطعم أو معرض، عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "فكرة لاديرا هاب",
+          "p": [
+            "حسب Zawya المشروع بيجمع الاستخدام التجاري والفندقي، وموقعه على التسعين الجنوبي جنب مستشفى تبارك، والإدارة والتشغيل لشركة Marron Properties.",
+            "وحسب عروض المطور المساحة 13,303 م² ونسبة المباني 20% بس، والباقي بلازا مفتوحة وممشى تجاري، والتصميم مدرّج بواجهة حوالي 500 متر على التسعين، و3 أدوار أرضية ودور علوي متكرر."
+          ]
+        },
+        {
+          "h": "إيه اللي جوه المول؟",
+          "ul": [
+            "هايبر ماركت وبنك ومكتب صرافة",
+            "صالة بولينج وملاعب اسكواش وألعاب أطفال",
+            "3 قاعات مناسبات وجيم مفتوح",
+            "منطقة مطاعم وكافيهات وصيدليات ومراكز تجميل وسوق دهب"
+          ]
+        },
+        {
+          "h": "لمين تناسب لاديرا هاب؟",
+          "p": [
+            "لأصحاب المطاعم والكافيهات اللي عايزين بلازا عليها حركة طول اليوم، ولبراندات التجميل والإلكترونيات والدهب، وللمستثمر اللي عايز محل على واحد من أهم شوارع التجمع بتقسيط على سنين."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "لاديرا هاب تبع مين؟",
+          "a": "تبع البستاني للتطوير العقاري، والإدارة والتشغيل لشركة Marron Properties حسب Zawya."
+        },
+        {
+          "q": "فيه إيه في لاديرا هاب غير المحلات؟",
+          "a": "صالة بولينج وملاعب اسكواش وقاعات مناسبات وهايبر ماركت وبنك ومنطقة مطاعم وكافيهات."
+        },
+        {
+          "q": "لاديرا هاب فيها عيادات أو مكاتب؟",
+          "a": "المشروع تجاري وترفيهي، والمعروض للبيع فيه محلات ومطاعم ومعارض وصيدليات."
+        }
+      ],
+      "aliases": [
+        "لاديرا هاب",
+        "مول لاديرا هاب",
+        "لاديرا هب",
+        "Ladera Hub Mall",
+        "لاديرا التسعين"
+      ]
+    },
+    "en": {
+      "h1": "Shops and Restaurants for Sale in Ladera Hub, South 90th Street",
+      "title": "Shops for Sale in Ladera Hub New Cairo {year}",
+      "desc": "Shops, restaurants, cafés and showrooms for sale in Ladera Hub on South 90th Street near Downtown, with plans up to 8 years: {count} units from EGP {min}.",
+      "short": "Retail and leisure project by El Bostany on South 90th Street next to Tabarak Hospital.",
+      "where": "South 90th Street next to Tabarak Hospital, Fifth Settlement",
+      "size": "13,303 m² (developer)",
+      "delivery": "About 3 years (developer)",
+      "intro": "Ladera Hub is a retail and leisure project by [El Bostany Development](/en/properties/developers/el-bostany-development/) on South 90th Street in [New Cairo](/en/properties/new-cairo/), two minutes from Downtown. We list {count} shops, restaurants and showrooms from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Ladera Hub",
+          "p": [
+            "Zawya describes a mixed retail and hotel concept next to Tabarak Hospital, managed and operated by Marron Properties. Developer material gives a 13,303 m² site with only 20% built up, a stepped design with about 500 m of frontage, and open plazas around the units.",
+            "Inside: a hypermarket, a bank and exchange office, bowling, squash courts, kids’ play areas, three event halls, an open gym, restaurants and cafés, pharmacies, beauty centres and a gold market. It suits F&B operators, beauty, electronics and gold brands, and investors who want a unit on one of New Cairo’s main streets."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who develops Ladera Hub?",
+          "a": "El Bostany Development; Marron Properties manages and operates it, per Zawya."
+        },
+        {
+          "q": "Does Ladera Hub have offices or clinics?",
+          "a": "No, it is a retail and leisure project: shops, restaurants, showrooms and pharmacies."
+        }
+      ],
+      "aliases": [
+        "Ladera Hub Mall",
+        "لاديرا هاب"
+      ]
+    }
+  },
+  "degla-square-mall": {
+    "nameEn": "Degla Square Mall",
+    "nameAr": "دجلة سكوير مول",
+    "developer": "el-bostany-development",
+    "match": "degla square|دجلة سكوير|دجله سكوير|دجلة اسكوير",
+    "sources": [
+      [
+        "عقارماب – دجلة سكوير مول المعادي",
+        "https://aqarmap.com.eg/ar/listing/2848135-projects-degla-square-mall/"
+      ],
+      [
+        "البورصة – البستاني تطرح المرحلة الثالثة من دجلة سكوير",
+        "https://www.alborsaanews.com/?p=1458672"
+      ],
+      [
+        "عروض أسعار البستاني للتطوير العقاري للوسطاء (نوفمبر وديسمبر 2026)",
+        ""
+      ]
+    ],
+    "ar": {
+      "h1": "مكاتب إدارية ومحلات للبيع في دجلة سكوير مول المعادي",
+      "title": "مكاتب إدارية للبيع في دجلة سكوير المعادي {year}",
+      "desc": "مكاتب إدارية متشطبة ومحلات للبيع في دجلة سكوير مول بدجلة المعادي، مول شغال فعلًا: {count} وحدة تبدأ من {min} جنيه.",
+      "short": "مول تجاري إداري من البستاني شغال فعلًا في دجلة المعادي.",
+      "where": "تقاطع شارع 233 مع شارع 218، دجلة المعادي",
+      "size": "حوالي 3,000 م² حسب البورصة وعقارماب",
+      "delivery": "المول شغال، والمكاتب استلام خلال حوالي 6 شهور (حسب المطور)",
+      "intro": "دجلة سكوير مول من [البستاني للتطوير العقاري](/properties/developers/el-bostany-development/) في دجلة، واحدة من أهدى مناطق [المعادي](/properties/maadi/). لو بتدور على **مكتب إداري للبيع في المعادي** في مول شغال فعلًا، عندنا {count} وحدة تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "عن دجلة سكوير",
+          "p": [
+            "حسب عقارماب المشروع على مساحة أكتر من 3,000 م² عند تقاطع شارع 233 وشارع 218، وفيه دور أرضي تجاري و3 أدوار إدارية و3 أدوار سكنية وجراج. وحسب البورصة الشركة طرحت المرحلة التالتة منه بنشاط تجاري وإداري وسكني.",
+            "القسم التجاري شغال فعلًا، ومن البراندات اللي فيه McDonald's وCircle K وAMA وSecond Cup حسب المطور، والمكاتب بتتسلم متشطبة."
+          ]
+        },
+        {
+          "h": "لمين يناسب دجلة سكوير؟",
+          "p": [
+            "للشركات والمكاتب المهنية اللي عايزة عنوان في المعادي قريب من الدائري وكورنيش المعادي، وللمستثمر اللي عايز وحدة في مول شغال بدل ما يستنى سنين للاستلام."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "دجلة سكوير مول شغال؟",
+          "a": "أيوه، المول والقسم التجاري شغالين، وفيه براندات زي McDonald's وCircle K حسب المطور."
+        },
+        {
+          "q": "مين المطور بتاع دجلة سكوير؟",
+          "a": "البستاني للتطوير العقاري، صاحبة نوفا سكوير ولاديرا هاب في التجمع الخامس."
+        }
+      ],
+      "aliases": [
+        "دجلة سكوير",
+        "مول دجلة سكوير",
+        "Degla Square",
+        "دجله سكوير المعادي"
+      ]
+    },
+    "en": {
+      "h1": "Offices and Shops for Sale in Degla Square Mall, Maadi",
+      "title": "Offices for Sale in Degla Square Mall Maadi {year}",
+      "desc": "Fully finished offices and shops for sale in Degla Square Mall, Degla, Maadi, an operating mall: {count} units from EGP {min}.",
+      "short": "Operating retail and office mall by El Bostany in Degla, Maadi.",
+      "where": "Junction of Street 233 and Street 218, Degla, Maadi",
+      "size": "About 3,000 m² (Al Borsa, Aqarmap)",
+      "delivery": "Mall operating; offices delivered in about 6 months (developer)",
+      "intro": "Degla Square Mall is an [El Bostany Development](/en/properties/developers/el-bostany-development/) project in Degla, one of the calmest parts of Maadi. For an **office for sale in Maadi** inside a mall that already trades, we list {count} units from EGP {min}.",
+      "sections": [
+        {
+          "h": "About Degla Square",
+          "p": [
+            "Aqarmap describes a site of over 3,000 m² at Streets 233 and 218 with retail on the ground floor, three office floors, three residential floors and parking; Al Borsa reported the launch of its third phase. The retail floor already trades, with brands such as McDonald’s, Circle K, AMA and Second Cup according to the developer, and offices are handed over finished."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Degla Square Mall open?",
+          "a": "Yes, the mall and its retail floor are operating."
+        }
+      ],
+      "aliases": [
+        "Degla Square",
+        "دجلة سكوير"
+      ]
+    }
   }
 }

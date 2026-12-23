@@ -523,6 +523,11 @@ for (const a of areas.values()) {
       addFilter({ dir: `${a.en}/apartments/${n}-bedroom`, list, parentSize: apts.length, kw: `${label} للبيع في ${a.ar}`, chip: label, area: a, beds: n, parent: aptPage ? { name: `شقق للبيع في ${a.ar}`, href: `/${OUT_DIR}/${a.en}/apartments/` } : { name: `عقارات للبيع في ${a.ar}`, href: pHref } });
     }
   }
+  {
+    // Clinics get their own page once an area has enough of them ("عيادات للبيع في التجمع الخامس").
+    const shopPage = filters.some((g) => g.dir === `${a.en}/shops`);
+    addFilter({ dir: `${a.en}/clinics`, list: a.list.filter((p) => kindOf(p).en === 'clinic'), parentSize: a.list.length, kw: `عيادات للبيع في ${a.ar}`, chip: 'عيادات', area: a, parent: shopPage ? { name: `محلات وعيادات للبيع في ${a.ar}`, href: `/${OUT_DIR}/${a.en}/shops/` } : { name: `عقارات للبيع في ${a.ar}`, href: pHref } });
+  }
   addFilter({ dir: `${a.en}/finished`, list: a.list.filter((p) => finishingOf(p) === 'متشطبة بالكامل'), parentSize: a.list.length + 1, kw: `عقارات متشطبة بالكامل للبيع في ${a.ar}`, chip: 'متشطبة بالكامل', area: a, parent: { name: `عقارات للبيع في ${a.ar}`, href: pHref } });
   addFilter({ dir: `${a.en}/resale`, list: a.list.filter(isResale), parentSize: a.list.length + 1, kw: `عقارات ريسيل للبيع في ${a.ar}`, chip: 'ريسيل', area: a, parent: { name: `عقارات للبيع في ${a.ar}`, href: pHref } });
   addFilter({ dir: `${a.en}/ready-to-move`, list: a.list.filter(isRTM), parentSize: a.list.length + 1, kw: `عقارات استلام فوري في ${a.ar}`, area: a, pay: 'rtm', parent: { name: `عقارات للبيع في ${a.ar}`, href: pHref } });

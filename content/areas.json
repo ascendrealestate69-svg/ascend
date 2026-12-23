@@ -1348,5 +1348,73 @@
         "الجلالة"
       ]
     }
+  },
+  "maadi": {
+    "nameAr": "المعادي",
+    "nameEn": "Maadi",
+    "sources": [
+      [
+        "عقارماب – دجلة سكوير مول المعادي",
+        "https://aqarmap.com.eg/ar/listing/2848135-projects-degla-square-mall/"
+      ],
+      [
+        "البورصة – البستاني تطرح المرحلة الثالثة من دجلة سكوير",
+        "https://www.alborsaanews.com/?p=1458672"
+      ]
+    ],
+    "ar": {
+      "h1": "مكاتب ومحلات للبيع في المعادي – دجلة {year}",
+      "title": "مكاتب إدارية للبيع في المعادي {year} – دجلة",
+      "desc": "مكاتب إدارية ومحلات للبيع في المعادي ودجلة: {count} وحدة في دجلة سكوير مول تبدأ من {min} جنيه.",
+      "short": "حي هادي وراقي جنوب القاهرة، ودجلة من أكتر مناطقه طلبًا.",
+      "governorate": "القاهرة",
+      "intro": "المعادي من أقدم الأحياء الراقية في القاهرة، ومنطقة دجلة فيها من أهدى مناطقه. الوحدات الجديدة فيها قليلة، فلما يظهر مكتب أو محل في مول شغال بيبقى فرصة. عندنا {count} وحدة في [دجلة سكوير مول](/properties/degla-square-mall/) تبدأ من {min} جنيه.",
+      "sections": [
+        {
+          "h": "ليه المعادي ودجلة؟",
+          "p": [
+            "المعادي جنوب القاهرة على النيل وقريبة من الدائري وكورنيش المعادي، وفيها جاليات أجنبية مقيمة وسفارات وشركات كتير، وده بيخلي الطلب على المكاتب ثابت. ودجلة سكوير من البستاني عند تقاطع شارعي 233 و218 حسب عقارماب."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "فيه مكاتب إدارية جديدة للبيع في المعادي؟",
+          "a": "أيوه، في دجلة سكوير مول بدجلة المعادي، متشطبة واستلام خلال حوالي 6 شهور حسب المطور."
+        }
+      ],
+      "aliases": [
+        "المعادي",
+        "دجلة المعادي",
+        "Maadi",
+        "دجلة"
+      ]
+    },
+    "en": {
+      "h1": "Offices and Shops for Sale in Maadi – Degla {year}",
+      "title": "Offices for Sale in Maadi {year} – Degla",
+      "desc": "Offices and shops for sale in Maadi and Degla: {count} units in Degla Square Mall from EGP {min}.",
+      "short": "Leafy, established district in south Cairo; Degla is one of its most sought-after parts.",
+      "governorate": "Cairo",
+      "intro": "Maadi is one of Cairo’s oldest upscale districts and new commercial space there is scarce. We list {count} units in [Degla Square Mall](/en/properties/degla-square-mall/) from EGP {min}.",
+      "sections": [
+        {
+          "h": "Why Maadi",
+          "p": [
+            "South Cairo on the Nile, close to the Ring Road and the Maadi Corniche, with long-standing expatriate communities, embassies and company offices that keep office demand steady. Degla Square sits at Streets 233 and 218 (Aqarmap)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are there new offices for sale in Maadi?",
+          "a": "Yes, finished offices in Degla Square Mall with delivery in about 6 months (developer)."
+        }
+      ],
+      "aliases": [
+        "Maadi",
+        "المعادي"
+      ]
+    }
   }
 }
