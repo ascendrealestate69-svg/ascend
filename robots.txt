@@ -1,7 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /admin.html
-Disallow: /property.html
 Disallow: /worker/
 Disallow: /*?*sort=
 Disallow: /*?*order=
