@@ -853,7 +853,7 @@ const compoundExtra = (c) => {
   {
     const seen = new Set(), pics = [];
     for (const p of c.list) for (const u of [p.img, ...(p.images || [])]) { if (u && !seen.has(u) && pics.length < 8) { seen.add(u); pics.push({ u, p }); } }
-    if (pics.length >= 2) parts.push(`<h2 class="text-xl font-bold mb-3 mt-10">صور ${esc(name)} من الوحدات المتاحة</h2><div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">${pics.map(({ u, p }) => `<a href="/${OUT_DIR}/${slugOf(p)}.html"><img src="${esc(img(u))}" alt="${esc(seoTitleOf(p))} – صور ${esc(name)}" loading="lazy" width="400" height="267" class="w-full h-32 object-cover rounded-lg"></a>`).join('')}</div>`);
+    if (pics.length >= 2) parts.push(`<h2 class="text-xl font-bold mb-3 mt-10">صور ${esc(name)} من الوحدات المتاحة</h2><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-bottom:2rem">${pics.map(({ u, p }) => `<a href="/${OUT_DIR}/${slugOf(p)}.html"><img src="${esc(img(u))}" alt="${esc(seoTitleOf(p))} – صور ${esc(name)}" loading="lazy" width="400" height="267" style="width:100%;height:130px;object-fit:cover;border-radius:10px;display:block"></a>`).join('')}</div>`);
   }
   return `<section class="leading-8">${parts.join('\n')}</section>`;
 };
