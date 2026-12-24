@@ -2087,6 +2087,12 @@
   "lastCrawl": "2026-12-12",
   "checked": "2026-12-13"
  },
+ "https://ascendrealestates.com/en/properties/office-for-sale-maadi-degla-square-mall-75m-1798000000007.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "lastCrawl": "",
+  "checked": "2026-12-24"
+ },
  "https://ascendrealestates.com/en/properties/office-for-sale-mostakbal-city-sarai-mnhd-47m-1797100000040.html": {
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
