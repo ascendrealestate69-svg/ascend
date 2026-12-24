@@ -919,7 +919,10 @@
             // New properties are appended to properties.json, so the newest come last.
             const HOME_LATEST_COUNT = 10;
             const isHomeDefault = city === 'all' && type === 'all' && priceRange === 'all';
-            const toShow = isHomeDefault ? [...filtered].reverse().slice(0, HOME_LATEST_COUNT) : filtered;
+            // Latest first, at most 2 per compound so the homepage shows a mix of projects.
+            const homeKey = (p) => String(p.location || p.title || '').split(/\s*[-–،,]\s*/).filter(Boolean).pop() || p.id;
+            const pickLatest = (list) => { const out = [], seen = {}; for (const p of [...list].reverse()) { const k = homeKey(p); if ((seen[k] || 0) >= 2) continue; seen[k] = (seen[k] || 0) + 1; out.push(p); if (out.length >= HOME_LATEST_COUNT) break; } return out; };
+            const toShow = isHomeDefault ? pickLatest(filtered) : filtered;
             renderProperties(toShow);
             const viewAll = document.getElementById('home-view-all');
             if (viewAll) viewAll.classList.toggle('hidden', !isHomeDefault || filtered.length <= HOME_LATEST_COUNT);
