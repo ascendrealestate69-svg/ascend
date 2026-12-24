@@ -180,7 +180,7 @@ const ld = (o) => `<script type="application/ld+json">${JSON.stringify(o).replac
 
 // ---------- editorial content rendering ----------
 // Content strings may use {year} {count} {min} {max} {kinds} placeholders, **bold** and [link text](/path/) links.
-const fill = (s, ctx = {}) => String(s ?? '').replace(/\{(\w+)\}/g, (m, k) => (ctx[k] !== undefined ? String(ctx[k]) : m));
+const fill = (s, ctx = {}) => String(s ?? '').replace(/\{(\w+)\}/g, (m, k) => (ctx[k] !== undefined ? String(ctx[k]) : m)).replace(/(^|[^\d,.])(\d{1,2}) وحدة/g, (m, a, d) => a + (d === '1' ? 'وحدة واحدة' : d === '2' ? 'وحدتين' : +d >= 3 && +d <= 10 ? `${d} وحدات` : `${d} وحدة`));
 const inline = (s, ctx) => esc(fill(s, ctx)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[([^\]]+)\]\(((?:\/|https:\/\/)[^)\s]*)\)/g, (m, t, u) => `<a class="g hover:underline" href="${u}"${u.startsWith('http') ? ' rel="noopener" target="_blank"' : ''}>${t}</a>`);
 const textOnly = (s, ctx) => fill(s, ctx).replace(/\*\*(.+?)\*\*/g, '$1').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
 const sectionsHtml = (secs = [], ctx = {}, dir = 'rtl') => secs.map((s) => `<section class="leading-8 mt-10">
