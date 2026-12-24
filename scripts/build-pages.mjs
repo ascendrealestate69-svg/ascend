@@ -98,7 +98,7 @@ const daysAgo = (d) => (Date.parse(today) - Date.parse(d)) / 864e5;
 // Inventory gate: a category, filter or developer page needs at least this many listings to be indexed and listed in a sitemap.
 const MIN_INDEX = 3;
 // English pages are indexed only for areas with foreign / Gulf investment demand; the rest stay reachable as noindex,follow.
-const EN_INDEX_AREAS = new Set(['north-coast', 'new-cairo', 'sheikh-zayed', 'new-capital', '6th-of-october', 'mostakbal-city']);
+const EN_INDEX_AREAS = new Set(['north-coast', 'new-cairo', 'sheikh-zayed', 'new-capital', '6th-of-october', 'mostakbal-city', 'maadi']);
 
 // ---------- Ascend watermark on every WebP photo the site serves (originals in images/ stay untouched) ----------
 // assets/watermark.png = logo with white wordmark and a soft shadow. Changing the file (or the numbers in WM_SPEC) re-renders all WebP copies on the next build.
@@ -180,7 +180,8 @@ const ld = (o) => `<script type="application/ld+json">${JSON.stringify(o).replac
 
 // ---------- editorial content rendering ----------
 // Content strings may use {year} {count} {min} {max} {kinds} placeholders, **bold** and [link text](/path/) links.
-const fill = (s, ctx = {}) => String(s ?? '').replace(/\{(\w+)\}/g, (m, k) => (ctx[k] !== undefined ? String(ctx[k]) : m)).replace(/(^|[^\d,.])(\d{1,2}) وحدة/g, (m, a, d) => a + (d === '1' ? 'وحدة واحدة' : d === '2' ? 'وحدتين' : +d >= 3 && +d <= 10 ? `${d} وحدات` : `${d} وحدة`));
+const fill = (s, ctx = {}) => String(s ?? '').replace(/\{(\w+)\}/g, (m, k) => (ctx[k] !== undefined ? String(ctx[k]) : m)).replace(/(^|[^\d,.])1 (unit|listing|bedroom|office|shop|clinic)s\b/g, (m, a, w) => `${a}1 ${w}`).replace(/(^|[^\d,.])(\d{1,2}) وحدة/g, (m, a, d) => a + (d === '1' ? 'وحدة واحدة' : d === '2' ? 'وحدتين' : +d >= 3 && +d <= 10 ? `${d} وحدات` : `${d} وحدة`));
+const enN = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
 const inline = (s, ctx) => esc(fill(s, ctx)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[([^\]]+)\]\(((?:\/|https:\/\/)[^)\s]*)\)/g, (m, t, u) => `<a class="g hover:underline" href="${u}"${u.startsWith('http') ? ' rel="noopener" target="_blank"' : ''}>${t}</a>`);
 const textOnly = (s, ctx) => fill(s, ctx).replace(/\*\*(.+?)\*\*/g, '$1').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
 const sectionsHtml = (secs = [], ctx = {}, dir = 'rtl') => secs.map((s) => `<section class="leading-8 mt-10">
@@ -711,7 +712,7 @@ for (const p of props) {
     dlv ? { q: 'الاستلام إمتى؟', a: dlv === 'استلام فوري' ? 'الوحدة استلام فوري حسب عرض المطور.' : `${dlv} حسب عرض المطور.` } : null,
     fin ? { q: 'التشطيب إيه؟', a: `${fin} حسب بيانات العرض.` } : null,
     dn || yrs ? { q: 'المقدم والتقسيط كام؟', a: [dn ? `المقدم ${dn}` : '', yrs ? `والتقسيط لحد ${yrsTxt(yrs)}` : ''].filter(Boolean).join(' ') + '، وخطة السداد بالتفصيل مكتوبة في وصف الإعلان.' } : null,
-    c ? { q: `فين ${c.ar}؟`, a: `${c.ar} في ${a.ar}${d0 ? ` ومن تطوير ${d0.ar}` : ''}.` } : null,
+    c ? { q: `فين ${c.ar}؟`, a: `${c.ar} في ${a.ar}${d0 ? (/^تطوير/.test(d0.ar) ? ` ومن شركة ${d0.ar}` : ` ومن تطوير ${d0.ar}`) : ''}.` } : null,
   ].filter(Boolean);
   // A message that ends with a question gets sent (and answered) far more often than a bare link.
   const wa = `https://wa.me/${PHONE}?text=${encodeURIComponent(`مرحبًا Ascend، مهتم بـ ${seo} (كود ${p.id}) – السعر يبدأ من ${money(p.price)} جنيه.\nممكن آخر سعر وخطة السداد المتاحة دلوقتي؟\n${canonical}`)}`;
@@ -1818,7 +1819,7 @@ ${rel}`,
       h1: E?.h1 ? fill(E.h1, ctx) : `${kp} for Sale in ${areaEn(a)}, Egypt`,
       title: (E?.title ? cut(fill(E.title, ctx), 64) : ([`${kp} for Sale in ${areaEn(a)} – Installments`, `${kp} for Sale in ${areaEn(a)}`].find((t) => t.length <= 64) || `Property for Sale in ${areaEn(a)}`)) + ' | Ascend',
       desc: E?.desc ? cut(textOnly(E.desc, ctx), 158) : cut(`${list.length} ${kp.toLowerCase()} for sale in ${areaEn(a)}${cs.length ? ' in ' + cs.map(compEn).join(', ') : ''}, from EGP ${money(min)}${sd ? ` (price lists of ${monthEn(sd)})` : ''}. Developer payment plans and official photos.`, 158),
-      intro: E?.intro ? inline(E.intro, ctx) : `${list.length} listings for sale in ${esc(areaEn(a))}${cs.length ? ` across ${cs.length} compound${cs.length > 1 ? 's' : ''}` : ''}, starting from EGP ${money(min)}. Every listing shows the size, the developer's starting price, the payment plan and the source of the price${sd ? ` (latest price list: ${monthEn(sd)})` : ''}.`,
+      intro: E?.intro ? inline(E.intro, ctx) : `${enN(list.length, 'listing')} for sale in ${esc(areaEn(a))}${cs.length ? ` across ${cs.length} compound${cs.length > 1 ? 's' : ''}` : ''}, starting from EGP ${money(min)}. Every listing shows the size, the developer's starting price, the payment plan and the source of the price${sd ? ` (latest price list: ${monthEn(sd)})` : ''}.`,
       trail: [T0, T1, { name: `Properties for sale in ${areaEn(a)}`, href: `/${EN_DIR}/${a.en}/` }],
       links: cs.map((c) => chipEn(hrefEn('compounds', c), compEn(c))).join(''),
       extra: `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-3">${esc(areaEn(a))} property prices by unit type</h2>${tableEn('Unit type', priceRows(list, (p) => kEn(p)[0]))}</section>${K && E ? sourcesHtml(K.sources, 'Sources') : ''}`,
@@ -1846,8 +1847,8 @@ ${rel}`,
       bottom: E ? `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-lg font-bold mb-3">Related pages</h2><div class="flex flex-wrap gap-2">${[d0 ? chipEn(hrefEn('developers', d0), `All ${d0.enName} projects`) : '', chipEn(hrefEn('areas', c.area), `Property for sale in ${areaEn(c.area)}`), ...sameDev.map((o) => chipEn(hrefEn('compounds', o), compEn(o)))].join('')}</div></section>` : '',
       h1: E?.h1 ? fill(E.h1, ctx) : `${compEn(c)} – ${kp} for Sale${sd ? `, Prices ${monthEn(sd)}` : ''}`,
       title: (E?.title ? cut(fill(E.title, ctx), 64) : ([`${compEn(c)} Prices ${sd ? monthEn(sd) : YEAR} – ${kp} for Sale`, `${compEn(c)} – ${kp} for Sale`, `${compEn(c)} Prices ${sd ? monthEn(sd) : YEAR} – Property for Sale`, `${compEn(c)} – Property for Sale`, compEn(c)].find((t) => t.length <= 64) || compEn(c))) + ' | Ascend',
-      desc: E?.desc ? cut(textOnly(E.desc, ctx), 158) : cut(`${list.length} units for sale in ${compEn(c)}, ${areaEn(c.area)}${d0 ? ` by ${d0.enName}` : ''}, from EGP ${money(min)}${ppm ? `; price per m² from about EGP ${money(ppm)}` : ''}. Payment plans and official photos.`, 158),
-      intro: E?.intro ? inline(E.intro, ctx) : `${list.length} listings in ${esc(compEn(c))}, ${esc(areaEn(c.area))}${d0 ? ` by ${esc(d0.enName)}` : ''}, starting from EGP ${money(min)}${ppm ? ` – the lowest price per square metre among our listings is about EGP ${money(ppm)}` : ''}.${sd ? ` Prices follow the developer's price list of ${sd.d} ${MONTH_EN[sd.m]} ${sd.y} and are confirmed at booking.` : ''}`,
+      desc: E?.desc ? cut(textOnly(E.desc, ctx), 158) : cut(`${enN(list.length, 'unit')} for sale in ${compEn(c)}, ${areaEn(c.area)}${d0 ? ` by ${d0.enName}` : ''}, from EGP ${money(min)}${ppm ? `; price per m² from about EGP ${money(ppm)}` : ''}. Payment plans and official photos.`, 158),
+      intro: E?.intro ? inline(E.intro, ctx) : `${enN(list.length, 'listing')} in ${esc(compEn(c))}, ${esc(areaEn(c.area))}${d0 ? ` by ${esc(d0.enName)}` : ''}, starting from EGP ${money(min)}${ppm ? ` – the lowest price per square metre among our listings is about EGP ${money(ppm)}` : ''}.${sd ? ` Prices follow the developer's price list of ${sd.d} ${MONTH_EN[sd.m]} ${sd.y} and are confirmed at booking.` : ''}`,
       trail: [T0, T1, EN_ENTITY.areas(c.area).exists ? { name: `Properties for sale in ${areaEn(c.area)}`, href: `/${EN_DIR}/${c.area.en}/` } : null, { name: compEn(c), href: `/${EN_DIR}/${c.en}/` }].filter(Boolean),
       extra: `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-3">${esc(compEn(c))} prices by unit type</h2>${tableEn('Unit type', priceRows(list, (p) => kEn(p)[0] + (Number(p.beds) > 0 && !NO_ROOMS.includes(kindOf(p).en) ? ` – ${p.beds} bed` : '')))}</section>${K && E ? sourcesHtml(K.sources, 'Sources') : ''}`,
       ldExtra: E ? [{ '@context': 'https://schema.org', '@type': 'Place', name: compEn(c), alternateName: altNames(K, c.ar), url: `${SITE}/${EN_DIR}/${c.en}/`, geo: geoLd(GEO[c.en] || AREA_GEO[c.area.en]), address: { '@type': 'PostalAddress', addressLocality: areaEn(c.area), addressCountry: 'EG' }, containedInPlace: { '@type': 'Place', name: areaEn(c.area) } }] : [],
@@ -1885,8 +1886,8 @@ ${rel}`,
       top: factsHtml([['Arabic name', esc(d.ar)], ['Founded', esc(E.founded || '')], ['Parent company / group', esc(E.parent || '')], ['Headquarters', esc(E.hq || '')], aliasRow(K, 'en'), ['Official website', K.website ? `<a class="g hover:underline" href="${esc(K.website)}" rel="nofollow noopener" target="_blank">${esc(K.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</a>` : ''], ['Projects with our listings', linkListEn(cs.map((c) => [hrefEn('compounds', c), compEn(c)]))]], 'ltr') + sectionsHtml(E.sections, ctx, 'ltr'),
       h1: E.h1 ? fill(E.h1, ctx) : `${d.enName} – Projects and Units for Sale`,
       title: (E.title ? cut(fill(E.title, ctx), 64) : cut(`${d.enName} Projects ${YEAR} – Units for Sale`, 64)) + ' | Ascend',
-      desc: E.desc ? cut(textOnly(E.desc, ctx), 158) : cut(`${d.enName} projects in Egypt and ${list.length} units for sale from EGP ${ctx.min}.`, 158),
-      intro: E.intro ? inline(E.intro, ctx) : `${list.length} units for sale from ${esc(d.enName)}.`,
+      desc: E.desc ? cut(textOnly(E.desc, ctx), 158) : cut(`${d.enName} projects in Egypt and ${enN(list.length, 'unit')} for sale from EGP ${ctx.min}.`, 158),
+      intro: E.intro ? inline(E.intro, ctx) : `${enN(list.length, 'unit')} for sale from ${esc(d.enName)}.`,
       trail: [T0, T1, { name: 'Developers', href: `/${EN_DIR}/developers/` }, { name: d.enName, href: `/${EN_DIR}/developers/${d.en}/` }],
       links: cs.map((c) => chipEn(hrefEn('compounds', c), compEn(c))).join(''),
       extra: `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-3">${esc(d.enName)} prices by project</h2>${tableEn('Project', priceRows(list, (p) => { const c = compounds.get(compoundOf(p).en); return `<a class="g hover:underline" href="${hrefEn('compounds', c)}">${esc(compEn(c))}</a>`; }))}</section>${sourcesHtml(K.sources, 'Sources')}`,
@@ -1900,7 +1901,7 @@ ${rel}`,
       file: path.join(EN_DIR, 'developers', 'index.html'), canonical: `${SITE}/${EN_DIR}/developers/`, arUrl: `${SITE}/${OUT_DIR}/developers/`, image: img(props[0]?.img), noindex: !any,
       title: 'Real Estate Developers in Egypt – Projects and Units for Sale | Ascend', desc: `Profiles of ${enDevs.map((d) => d.enName).join(', ')} and the units we list from each, with prices and payment plans.`,
       trail: [T0, T1, { name: 'Developers', href: `/${EN_DIR}/developers/` }],
-      body: `<h1 class="text-2xl md:text-3xl font-bold mb-6">Real estate developers in Egypt</h1><div class="grid gap-4 md:grid-cols-2">${enDevs.map((d) => `<a href="/${EN_DIR}/developers/${d.en}/" class="block border border-white/10 rounded-xl p-5 hover:border-white/30"><h2 class="text-xl font-bold mb-1">${esc(d.enName)}</h2><p class="text-sm text-white/60">${esc(d.ar)} · ${d.list.length} listings</p>${C.developers[d.en]?.en?.short ? `<p class="text-sm text-white/70 mt-2 leading-7">${esc(textOnly(C.developers[d.en].en.short))}</p>` : ''}</a>`).join('\n')}</div>`,
+      body: `<h1 class="text-2xl md:text-3xl font-bold mb-6">Real estate developers in Egypt</h1><div class="grid gap-4 md:grid-cols-2">${enDevs.map((d) => `<a href="/${EN_DIR}/developers/${d.en}/" class="block border border-white/10 rounded-xl p-5 hover:border-white/30"><h2 class="text-xl font-bold mb-1">${esc(d.enName)}</h2><p class="text-sm text-white/60">${esc(d.ar)} · ${enN(d.list.length, 'listing')}</p>${C.developers[d.en]?.en?.short ? `<p class="text-sm text-white/70 mt-2 leading-7">${esc(textOnly(C.developers[d.en].en.short))}</p>` : ''}</a>`).join('\n')}</div>`,
     }));
   }
   // index
