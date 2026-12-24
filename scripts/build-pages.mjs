@@ -2254,7 +2254,7 @@ ${ld(ORG)}
 ${ld({ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#website`, url: `${SITE}/`, name: 'Ascend Real Estate', inLanguage: 'ar', publisher: { '@id': `${SITE}/#org` } })}
 `;
   home = between(home, 'seo-head', headTags, (h, b) => h.replace('</head>', `${b}\n</head>`));
-  const latest = [...props].reverse().slice(0, 10);
+  const latest = (() => { const out = [], seen = {}; for (const p of [...props].reverse()) { const k = String(p.location || p.title || '').split(/\s*[-–،,]\s*/).filter(Boolean).pop() || p.id; if ((seen[k] || 0) >= 2) continue; seen[k] = (seen[k] || 0) + 1; out.push(p); if (out.length >= 10) break; } return out; })(); // latest first, max 2 per compound
   const gridCards = latest.map((p) => `<a href="/${OUT_DIR}/${slugOf(p)}.html" class="block rounded-2xl overflow-hidden border border-ascend-cardBorder bg-ascend-card">
 <img src="${esc(img(p.img || (p.images || [])[0]))}" alt="${esc(seoTitleOf(p))}" class="w-full h-48 object-cover" loading="lazy" width="400" height="192">
 <div class="p-4 text-right"><h3 class="font-bold text-white text-sm leading-6">${esc(seoTitleOf(p))}</h3><p class="text-ascend-muted text-xs mt-1">${esc(p.location)}</p><p class="text-ascend-green font-bold mt-2">يبدأ من ${money(p.price)} جنيه</p></div></a>`).join('\n');
