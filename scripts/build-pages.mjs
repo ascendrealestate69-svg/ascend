@@ -832,6 +832,7 @@ const compoundStats = (list) => {
 };
 const nearOf = (c) => [...compounds.values()].filter((o) => o.en !== c.en && o.area.en === c.area.en).map((o) => ({ o, s: compoundStats(o.list) })).filter((x) => x.s.n);
 const plansOf = (list) => list.map((p) => ({ p, plan: payPlanOf(p, downOf(p), yearsOf(p)) })).filter((x) => x.plan);
+const nUnits = (n) => (n === 1 ? 'وحدة واحدة' : n === 2 ? 'وحدتين' : n >= 3 && n <= 10 ? `${n} وحدات` : `${n} وحدة`);
 const unitLink = (p) => `<a class="g hover:underline" href="/${OUT_DIR}/${slugOf(p)}.html">${esc(unitLabel(p))}${Number(p.area) > 0 ? ` ${p.area} م²` : ''}</a>`;
 const compoundExtra = (c) => {
   const name = c.ar, list = unitRowsOf(c.list), st = compoundStats(c.list), sd = latestSrc(c.list), when = sd ? monthAr(sd) : String(YEAR), parts = [];
@@ -848,6 +849,11 @@ const compoundExtra = (c) => {
   if (near.length) {
     const all = [{ o: c, s: st }, ...near].sort((a, b) => a.s.minP - b.s.minP);
     parts.push(`<h2 class="text-xl font-bold mb-3">${esc(name)} مقارنة بكمبوندات تانية في ${esc(c.area.ar)}</h2><div class="overflow-x-auto mb-8"><table class="w-full text-sm border border-white/10"><thead><tr class="bg-white/5"><th class="text-right p-3">الكمبوند</th><th class="text-right p-3">عدد العروض</th><th class="text-right p-3">أسعار تبدأ من</th><th class="text-right p-3">متوسط سعر المتر</th></tr></thead><tbody>${all.map(({ o, s }) => `<tr class="border-b border-white/10${o.en === c.en ? ' bg-white/10 font-bold' : ''}"><td class="p-3">${o.en === c.en ? esc(o.ar) : `<a class="g hover:underline" href="/${OUT_DIR}/${o.en}/">${esc(o.ar)}</a>`}</td><td class="p-3">${s.n}</td><td class="p-3">${money(s.minP)} جنيه</td><td class="p-3">${s.avgPpm ? money(s.avgPpm) : '–'}</td></tr>`).join('')}</tbody></table></div>`);
+  }
+  {
+    const seen = new Set(), pics = [];
+    for (const p of c.list) for (const u of [p.img, ...(p.images || [])]) { if (u && !seen.has(u) && pics.length < 8) { seen.add(u); pics.push({ u, p }); } }
+    if (pics.length >= 2) parts.push(`<h2 class="text-xl font-bold mb-3 mt-10">صور ${esc(name)} من الوحدات المتاحة</h2><div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">${pics.map(({ u, p }) => `<a href="/${OUT_DIR}/${slugOf(p)}.html"><img src="${esc(img(u))}" alt="${esc(seoTitleOf(p))} – صور ${esc(name)}" loading="lazy" width="400" height="267" class="w-full h-32 object-cover rounded-lg"></a>`).join('')}</div>`);
   }
   return `<section class="leading-8">${parts.join('\n')}</section>`;
 };
@@ -1076,7 +1082,7 @@ for (const c of compounds.values()) {
     h1: A?.h1 ? fill(A.h1, ctx) : `${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`,
     en: enI.index && arIndex ? enEntityUrl('compounds', c) : '',
     title: (A?.title ? cut(fill(A.title, ctx), 64) : (((sd) => [sd ? `${kp} للبيع في ${c.ar} – أسعار ${monthAr(sd)} بالتقسيط` : '', sd ? `${kp} للبيع في ${c.ar} – أسعار ${monthAr(sd)}` : '', sd ? `${pre(c)}${c.ar} ${c.area.ar} – أسعار ${monthAr(sd)} (${c.list.length} عرض)` : '', sd ? `${pre(c)}${c.ar} – أسعار ${monthAr(sd)} (${c.list.length} عرض)` : '', `${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`, `${kp} للبيع في ${pre(c)}${c.ar}`].find((t) => t && t.length <= 64) || `${pre(c)}${c.ar}`)(latestSrc(c.list)))) + ` | ${BRAND}`,
-    desc: A?.desc ? cut(textOnly(A.desc, ctx), 158) : cut(`أسعار ${kp} للبيع في ${c.ar} ${c.area.ar}${latestSrc(c.list) ? ` (${monthAr(latestSrc(c.list))})` : ''} تبدأ من ${money(min)} جنيه${minPpm(c.list) ? `، وسعر المتر من حوالي ${money(minPpm(c.list))} جنيه` : ''}. ${c.list.length} وحدة متاحة بالمساحات وخطط السداد والصور الرسمية.`, 158),
+    desc: A?.desc ? cut(textOnly(A.desc, ctx), 158) : cut(`أسعار ${kp} للبيع في ${c.ar} ${c.area.ar}${latestSrc(c.list) ? ` (${monthAr(latestSrc(c.list))})` : ''} تبدأ من ${money(min)} جنيه${minPpm(c.list) ? `، وسعر المتر من حوالي ${money(minPpm(c.list))} جنيه` : ''}. ${nUnits(c.list.length)} متاحة بالمساحات وخطط السداد والصور الرسمية.`, 158),
     intro: A?.intro ? inline(A.intro, ctx) : `${esc(kp)} للبيع في ${esc(c.ar)} (${c.list.length} عرض متاح) في <a class="g hover:underline" href="/${OUT_DIR}/${c.area.en}/">${esc(c.area.ar)}</a>${d ? ` من <a class="g hover:underline" href="${devHref(d)}">${esc(d.ar)}</a>` : ''}، الأسعار تبدأ من ${money(min)} جنيه. اختار الوحدة المناسبة واطلب عرض السعر الرسمي على واتساب.`,
     list: c.list,
     trail: [{ name: 'الرئيسية', href: '/' }, { name: 'عقارات للبيع', href: `/${OUT_DIR}/` }, { name: `عقارات للبيع في ${c.area.ar}`, href: `/${OUT_DIR}/${c.area.en}/` }, { name: c.ar, href: `/${OUT_DIR}/${c.en}/` }],
@@ -1154,15 +1160,15 @@ for (const dp of DOWN_PAGES) {
   const extra = `<section class="mt-10"><h2 class="text-xl font-bold mb-3">${esc(dp.ar)}: الوحدات مترتبة من أقل مقدم</h2><p class="text-white/80 leading-8 mb-4">المقدم محسوب من سعر الوحدة × نسبة المقدم المكتوبة في عرض المطور. الأقساط والسنين حسب خطة السداد الرسمية لكل وحدة.</p><div class="overflow-x-auto"><table class="w-full text-sm border border-white/10"><thead><tr class="bg-white/5"><th class="text-right p-3">الوحدة</th><th class="text-right p-3">المشروع</th><th class="text-right p-3">السعر يبدأ من</th><th class="text-right p-3">المقدم</th><th class="text-right p-3">التقسيط</th></tr></thead><tbody>${rows}</tbody></table></div></section>
 <section class="mt-10"><h2 class="text-xl font-bold mb-3">${esc(dp.ar)} حسب المنطقة</h2><div class="overflow-x-auto"><table class="w-full text-sm border border-white/10"><thead><tr class="bg-white/5"><th class="text-right p-3">المنطقة</th><th class="text-right p-3">عدد الوحدات</th><th class="text-right p-3">أقل مقدم</th></tr></thead><tbody>${byArea.map((x) => `<tr class="border-b border-white/10"><td class="p-3"><a class="g hover:underline" href="/${OUT_DIR}/${x.a.en}/">${esc(x.a.ar)}</a></td><td class="p-3">${x.n}</td><td class="p-3">${money(x.min)} جنيه</td></tr>`).join('')}</tbody></table></div><p class="text-sm mt-4"><a class="g hover:underline" href="/guides/installment-calculator/">احسب القسط الشهري ووديعة الصيانة لأي وحدة</a></p></section>`;
   const faq = [
-    { q: `فيه ${dp.kw} في مصر دلوقتي؟`, a: `أيوه، عندنا ${list.length} وحدة مقدمها ${money(dp.lim)} جنيه أو أقل، في ${byArea.length} ${byArea.length > 2 ? 'مناطق' : 'منطقة'}: ${byArea.slice(0, 5).map((x) => x.a.ar).join('، ')}.` },
+    { q: `فيه ${dp.kw} في مصر دلوقتي؟`, a: `أيوه، عندنا ${nUnits(list.length)} مقدمها ${money(dp.lim)} جنيه أو أقل، في ${byArea.length} ${byArea.length > 2 ? 'مناطق' : 'منطقة'}: ${byArea.slice(0, 5).map((x) => x.a.ar).join('، ')}.` },
     { q: `إيه أقل مقدم متاح؟`, a: `${seoTitleOf(cheapest)}: مقدم ${downOf(cheapest)} يعني حوالي ${money(downAmountOf(cheapest))} جنيه من سعر يبدأ من ${money(cheapest.price)} جنيه.` },
     { q: 'المقدم ده شامل وديعة الصيانة؟', a: 'لأ. وديعة الصيانة بتتدفع منفصلة حسب عقد كل مطور، وغالبًا قبل الاستلام أو معاه، فلازم تتحسب في الميزانية. الأسعار قابلة للتغيير.' },
   ];
   downPageLinks.push({ href, text: `${dp.kw} (${list.length})` });
   hubUrls.push(hub({
     dir: dp.dir, list, extra, faq, note: PRICE_NOTE_AR,
-    h1: `${dp.ar} – ${list.length} وحدة متاحة ${YEAR}`,
-    title: cut(`${dp.ar} ${YEAR} – ${list.length} وحدة بالتقسيط`, 64) + ` | ${BRAND}`,
+    h1: `${dp.ar} – ${nUnits(list.length)} متاحة ${YEAR}`,
+    title: cut(`${dp.ar} ${YEAR} – ${nUnits(list.length)} بالتقسيط`, 64) + ` | ${BRAND}`,
     desc: cut(`${list.length} ${dp.fam === 'apartment' ? 'شقة' : 'فيلا'} بمقدم ${money(dp.lim)} جنيه أو أقل في ${byArea.slice(0, 3).map((x) => x.a.ar).join(' و')}. أقل مقدم ${money(downAmountOf(cheapest))} جنيه، بخطط سداد رسمية من المطورين.`, 158),
     intro: `${list.length} ${dp.fam === 'apartment' ? 'شقة' : 'فيلا وتاون هاوس'} مقدمها ${money(dp.lim)} جنيه أو أقل، من عروض المطورين المتاحة عندنا دلوقتي. أقل مقدم حوالي ${money(downAmountOf(cheapest))} جنيه، والوحدات موزعة على ${byArea.map((x) => `<a class="g hover:underline" href="/${OUT_DIR}/${x.a.en}/">${esc(x.a.ar)}</a>`).join('، ')}.`,
     gridTitle: `${dp.ar} (${list.length})`,
