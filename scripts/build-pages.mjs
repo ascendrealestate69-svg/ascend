@@ -837,6 +837,15 @@ const nearOf = (c) => [...compounds.values()].filter((o) => o.en !== c.en && o.a
 const plansOf = (list) => list.map((p) => ({ p, plan: payPlanOf(p, downOf(p), yearsOf(p)) })).filter((x) => x.plan);
 const nUnits = (n) => (n === 1 ? 'وحدة واحدة' : n === 2 ? 'وحدتين' : n >= 3 && n <= 10 ? `${n} وحدات` : `${n} وحدة`);
 const unitLink = (p) => `<a class="g hover:underline" href="/${OUT_DIR}/${slugOf(p)}.html">${esc(unitLabel(p))}${Number(p.area) > 0 ? ` ${p.area} م²` : ''}</a>`;
+// Search phrases people use for a compound, one line per real unit type we list (type + bedrooms), so every keyword carries its own facts.
+const phraseGroups = (list, labelOf) => { const m = new Map(); for (const p of list) { const k = labelOf(p); if (!m.has(k)) m.set(k, []); m.get(k).push(p); } return [...m.entries()].map(([k, l]) => { const ar = l.map((p) => Number(p.area)).filter((n) => n > 0), pr = l.map((p) => Number(p.price)).filter((n) => n > 0), pc = l.map((p) => Number((String(downOf(p) || '').match(/([\d.]+)\s*%/) || [])[1])).filter((n) => n > 0), ys = l.map((p) => Math.max(Number(yearsOf(p)) || 0, Number((String(p.title).match(/(?:تقسيط|بالتقسيط)[^\d–]{0,12}(\d{1,2})\s*سن/) || [])[1]) || 0)).filter((n) => n > 0); return { k, l, amin: Math.min(...ar), amax: Math.max(...ar), hasArea: ar.length > 0, price: Math.min(...pr), hasPrice: pr.length > 0, pct: pc.length ? Math.min(...pc) : 0, y: ys.length ? Math.max(...ys) : 0 }; }).sort((x, y) => y.l.length - x.l.length || x.price - y.price).slice(0, 8); };
+const phrasesAr = (c) => {
+  const gs = phraseGroups(c.list, unitLabel); if (!gs.length) return '';
+  const ready = c.list.filter((p) => deliveryOf(p) === 'استلام فوري');
+  const li = gs.map((g) => `<li><b>${esc(g.k)} للبيع في ${esc(c.ar)}</b>: ${[g.l.length > 1 ? nUnits(g.l.length) : '', g.hasArea ? (g.amin === g.amax ? `مساحة ${g.amin} م²` : `مساحات من ${g.amin} لـ ${g.amax} م²`) : '', g.hasPrice ? `بسعر يبدأ من ${money(g.price)} جنيه` : '', g.pct ? `بمقدم ${g.pct}%` : '', g.y ? `وتقسيط لحد ${yrsTxt(g.y)}` : ''].filter(Boolean).join('، ').replace('، وتقسيط', ' وتقسيط')}.</li>`);
+  if (ready.length) li.push(`<li><b>وحدات استلام فوري في ${esc(c.ar)}</b>: ${ready.slice(0, 3).map(unitLink).join('، ')}.</li>`);
+  return `<section class="leading-8 mt-10"><h2 class="text-xl font-bold mb-3">بتدور على إيه في ${esc(c.ar)}؟</h2><ul class="list-disc pr-5 text-white/90 mb-6">${li.join('')}</ul></section>`;
+};
 const compoundExtra = (c) => {
   const name = c.ar, list = unitRowsOf(c.list), st = compoundStats(c.list), sd = latestSrc(c.list), when = sd ? monthAr(sd) : String(YEAR), parts = [];
   const cell = (s) => `<td class="p-3 whitespace-nowrap">${s}</td>`;
@@ -1078,7 +1087,7 @@ for (const c of compounds.values()) {
   ]) + sectionsHtml(A.sections, ctx) : '';
   const bottom = (sameDev.length || A) ? `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-lg font-bold mb-3">روابط مهمة عن ${esc(c.ar)}</h2><div class="flex flex-wrap gap-2">${[d ? chip(devHref(d), `كل مشروعات ${d.ar}`) : '', chip(`/${OUT_DIR}/${c.area.en}/`, `عقارات للبيع في ${c.area.ar}`), ...sameDev.map((o) => chip(`/${OUT_DIR}/${o.en}/`, o.ar))].join('')}</div></section>` : '';
   hubUrls.push(hub({
-    extra: (['sarai-mnhd', 'taj-city-mnhd'].includes(c.en) ? `<p class="mt-8"><a class="g hover:underline font-bold" href="/guides/sarai-vs-taj-city/">سراي ولا تاج سيتي؟ شوف المقارنة الكاملة بالأسعار والموقع ←</a></p>` : '') + cc.extra + compoundExtra(c) + (K ? sourcesHtml(K.sources) : ''), faq: mergeFaq(faqOf(A, ctx), cc.faq, compoundFaq(c)),
+    extra: (['sarai-mnhd', 'taj-city-mnhd'].includes(c.en) ? `<p class="mt-8"><a class="g hover:underline font-bold" href="/guides/sarai-vs-taj-city/">سراي ولا تاج سيتي؟ شوف المقارنة الكاملة بالأسعار والموقع ←</a></p>` : '') + cc.extra + phrasesAr(c) + compoundExtra(c) + (K ? sourcesHtml(K.sources) : ''), faq: mergeFaq(faqOf(A, ctx), cc.faq, compoundFaq(c)),
     top, bottom: bottom + relHtmlAr(relAr({ c, a: c.area, d, self: `/${OUT_DIR}/${c.en}/` })), note: PRICE_NOTE_AR, noindex: !arIndex, gridTitle: A ? `الوحدات المتاحة للبيع في ${c.ar} (${c.list.length})` : '',
     links: filters.filter((f) => f.compound && f.compound.en === c.en).map((f) => chip(`/${OUT_DIR}/${f.dir}/`, `${f.kw} (${f.list.length})`)).join(''),
     dir: c.en,
@@ -1696,6 +1705,10 @@ ${footer()}
 <div class="p-4"><h3 class="font-bold mb-1">${esc(ET.get(p.id))}</h3><p class="text-sm text-white/60">${esc(p.locationEn || '')}</p><p class="g font-bold mt-2">From EGP ${money(p.price)}</p>${planLineEn(p)}</div></a>`;
   const yrsEn = (n) => `${n} years`;
   // Related searches (English): keyword anchors to the indexable English page built for each keyword.
+  const phrasesEn = (c, list) => {
+    const gs = phraseGroups(list, (p) => { const k = kEn(p)[0], b = Number(p.beds) || 0; return b > 0 && !NO_ROOMS.includes(kindOf(p).en) ? `${b}-bedroom ${k.toLowerCase()}` : k; }); if (!gs.length) return '';
+    return `<section class="leading-8 mt-10"><h2 class="text-xl font-bold mb-3">What are you looking for in ${esc(compEn(c))}?</h2><ul class="list-disc pl-5 text-white/90 mb-6">${gs.map((g) => `<li><b>${esc(g.k[0].toUpperCase() + g.k.slice(1))} for sale in ${esc(compEn(c))}</b>: ${[g.l.length > 1 ? `${g.l.length} units` : '', g.hasArea ? (g.amin === g.amax ? `${g.amin} m²` : `${g.amin}–${g.amax} m²`) : '', g.hasPrice ? `from EGP ${money(g.price)}` : '', g.pct ? `${g.pct}% down payment` : '', g.y ? `installments up to ${g.y} year${g.y === 1 ? '' : 's'}` : ''].filter(Boolean).join(', ')}.</li>`).join('')}</ul></section>`;
+  };
   const FAMN = { apartments: 'Apartments', villas: 'Villas', chalets: 'Chalets', offices: 'Offices', shops: 'Shops & Clinics' };
   const enC = (c) => { const e = EN_ENTITY.compounds(c); return e.exists && e.index ? `/${EN_DIR}/${c.en}/` : ''; };
   const enA = (a) => { const e = EN_ENTITY.areas(a); return e.exists && e.index ? `/${EN_DIR}/${a.en}/` : ''; };
@@ -1845,7 +1858,7 @@ ${rel}`,
       dir: c.en, arDir: c.en, list, noindex: !e.index, faq, rel: relHtmlEn(relEn({ c, a: c.area, d: d0, self: `/${EN_DIR}/${c.en}/` })),
       links: famPagesEn(c).map(({ f, list: l }) => chipEn(`/${EN_DIR}/${c.en}/${f.fam.en}/`, `${FAM_EN[f.fam.en]} for sale in ${compEn(c)} (${l.length})`)).join(''),
       gridTitle: E ? `Units for sale in ${compEn(c)} (${list.length})` : '',
-      top: E ? factsHtml([['Developer', d0 ? `<a class="g hover:underline" href="${hrefEn('developers', d0)}">${esc(d0.enName)}</a>` : ''], ['District', `<a class="g hover:underline" href="${hrefEn('areas', c.area)}">${esc(areaEn(c.area))}</a>`], ['Development partners', linkListEn(partnersOf(c.en).map((s2) => [hrefEn('developers', devMeta(s2)), devMeta(s2).enName]))], ['Location', esc(E.where || '')], ['Project size', esc(E.size || '')], ['Delivery', esc(E.delivery || '')], aliasRow(K, 'en'), ...statRowsEn(list)], 'ltr') + sectionsHtml(E.sections, ctx, 'ltr') : '',
+      top: E ? factsHtml([['Developer', d0 ? `<a class="g hover:underline" href="${hrefEn('developers', d0)}">${esc(d0.enName)}</a>` : ''], ['District', `<a class="g hover:underline" href="${hrefEn('areas', c.area)}">${esc(areaEn(c.area))}</a>`], ['Development partners', linkListEn(partnersOf(c.en).map((s2) => [hrefEn('developers', devMeta(s2)), devMeta(s2).enName]))], ['Location', esc(E.where || '')], ['Project size', esc(E.size || '')], ['Delivery', esc(E.delivery || '')], aliasRow(K, 'en'), ...statRowsEn(list)], 'ltr') + sectionsHtml(E.sections, ctx, 'ltr') + phrasesEn(c, list) : '',
       bottom: E ? `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-lg font-bold mb-3">Related pages</h2><div class="flex flex-wrap gap-2">${[d0 ? chipEn(hrefEn('developers', d0), `All ${d0.enName} projects`) : '', chipEn(hrefEn('areas', c.area), `Property for sale in ${areaEn(c.area)}`), ...sameDev.map((o) => chipEn(hrefEn('compounds', o), compEn(o)))].join('')}</div></section>` : '',
       h1: E?.h1 ? fill(E.h1, ctx) : `${compEn(c)} – ${kp} for Sale${sd ? `, Prices ${monthEn(sd)}` : ''}`,
       title: (E?.title ? cut(fill(E.title, ctx), 64) : ([`${compEn(c)} Prices ${sd ? monthEn(sd) : YEAR} – ${kp} for Sale`, `${compEn(c)} – ${kp} for Sale`, `${compEn(c)} Prices ${sd ? monthEn(sd) : YEAR} – Property for Sale`, `${compEn(c)} – Property for Sale`, compEn(c)].find((t) => t.length <= 64) || compEn(c))) + ' | Ascend',
