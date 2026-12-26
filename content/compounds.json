@@ -134,6 +134,10 @@
       [
         "مواد تسويق ماونتن فيو (المذكورة في إعلانات الوحدات)",
         ""
+      ],
+      [
+        "Invest-Gate – Creek View launch",
+        "https://invest-gate.me/news/mountain-view-launches-creek-view-in-one-of-its-most-prominent-expansion-steps-in-the-heart-of-new-cairo/"
       ]
     ],
     "ar": {
@@ -161,6 +165,28 @@
           "p": [
             "المعروض شقق بمساحات مختلفة وآي فيلا بموديلاتها (جاردن وروف وسكاي جاردن)، وده بيخلي المشروع مناسب للي عايز شقة أول سكن وللي عايز وحدة بمساحة خارجية. الجدول تحت فيه كل وحدة بمساحتها وسعرها ومقدمها.",
             "المشروع تحت الإنشاء، فالميزة إنك بتدخل بسعر طرح ومقدم بسيط. لو محتاج استلام فوري في التجمع من نفس المطور، شوف [ماونتن فيو 1.1](/properties/mountain-view-1-1/)."
+          ]
+        },
+        {
+          "h": "مراحل ومناطق كريك فيو",
+          "p": [
+            "المشروع متقسم لـ 3 مناطق حسب الإعلان الرسمي:"
+          ],
+          "ul": [
+            "**Creekview Heights:** المنطقة الأعلى على المية، وفيها الجزء التجاري والمطاعم وThe Lighthouse.",
+            "**Creekview Valleys:** الشلالات والجزر ومنطقة The Hub.",
+            "**Creekview Islands:** الأهدى والأكتر خصوصية، وبتطل على المجرى المائي مباشرة."
+          ]
+        },
+        {
+          "h": "أماكن قريبة من ماونتن فيو كريك فيو",
+          "p": [
+            "كريك فيو على حوالي 120 فدان، وقريب من:"
+          ],
+          "ul": [
+            "شارع التسعين الجنوبي",
+            "الجامعة الأمريكية",
+            "فندق ويستن"
           ]
         }
       ],
@@ -198,6 +224,28 @@
             "Mountain View places Creek View in New Cairo's Golden Square near South 90th Street and the Middle Ring Road, opposite Hyde Park and close to AUC. The plan features creeks, islands and lakes, walking and cycling trails, pedestrian bridges, floating decks and The Lighthouse retail and leisure zone, plus a clubhouse, pools, gym, spa, restaurants, 24-hour security and electronic gates.",
             "Units are apartments and iVillas (garden, roof and sky garden). The project is off-plan, so you buy at launch prices with a small down payment; for ready homes from the same developer see [Mountain View 1.1](/en/properties/mountain-view-1-1/)."
           ]
+        },
+        {
+          "h": "Creek View zones",
+          "p": [
+            "The launch announcement divides the project into three zones:"
+          ],
+          "ul": [
+            "**Creekview Heights:** raised waterfront homes with the retail strip, restaurants and The Lighthouse.",
+            "**Creekview Valleys:** waterfalls, islands and The Hub.",
+            "**Creekview Islands:** the quieter, more private zone facing the creek."
+          ]
+        },
+        {
+          "h": "Places near Mountain View Creek View",
+          "p": [
+            "Creek View covers about 120 acres, close to:"
+          ],
+          "ul": [
+            "South 90th Street",
+            "American University in Cairo",
+            "The Westin Hotel"
+          ]
         }
       ],
       "faq": [
@@ -231,6 +279,10 @@
       [
         "Mountain View – MV 1.1 handover",
         "https://www.mountainviewegypt.com/media-room/news/amr-soliman-visits-mountain-view-projects-new-cairo"
+      ],
+      [
+        "Zawya – Mountain View 1.1 second phase (سبتمبر 2026)",
+        "https://www.zawya.com/en/press-release/companies-news/mountain-view-launches-the-ready-to-move-second-phase-of-mountain-view-1.1-in-the-core-of-new-cairo-558284"
       ]
     ],
     "ar": {
@@ -239,7 +291,7 @@
       "desc": "فيلات وآي فيلا وتاون هاوس للبيع في ماونتن فيو 1.1 بالتجمع الخامس، متشطبة واستلام فوري وبالتقسيط: {count} وحدة تبدأ من {min} جنيه.",
       "short": "كمبوند فيلات وآي فيلا متشطب من ماونتن فيو في قلب التجمع الخامس، فيه استلام فوري.",
       "where": "قلب التجمع الخامس أمام مكتب النائب العام، بين التسعين الشمالي والجنوبي",
-      "size": "حوالي 65 فدان (حسب المطور)",
+      "size": "حوالي 127 فدان (حسب المطور)",
       "delivery": "فيه وحدات استلام فوري، ومراحل زي كراون بالاس بتقسيط",
       "intro": "ماونتن فيو 1.1 من أشهر كمبوندات الفيلات في [التجمع الخامس](/properties/new-cairo/)، والميزة الكبيرة فيه إن فيه **فيلات استلام فوري متشطبة بالكامل** جوه كمبوند ساكن فعلًا. عندنا {count} وحدة ({kinds}) بأسعار تبدأ من {min} جنيه.",
       "sections": [
@@ -252,7 +304,7 @@
         {
           "h": "مميزات ماونتن فيو 1.1",
           "p": [
-            "الكمبوند على حوالي 65 فدان، أغلب مساحته مساحات خضرا وبحيرات، ومقسم لمناطق: الكورنيش وجراند فالي ورويال جاردن وبالاس آيلاند. والفيلات والآي فيلا بالطابع الأمريكي، وكل الوحدات متشطبة بالكامل حسب المطور.",
+            "الكمبوند على حوالي 127 فدان، أغلب مساحته مساحات خضرا وبحيرات، ومقسم لمناطق: الكورنيش وجراند فالي ورويال جاردن وبالاس آيلاند. والفيلات والآي فيلا بالطابع الأمريكي، وكل الوحدات متشطبة بالكامل حسب المطور.",
             "الخدمات فيها Lake Zone وEvent Lawn وملاعب أطفال وكلوب هاوس وحمام سباحة، ووديان خضرا ولاندسكيب واسع بيدي الفيلات فيو مفتوح."
           ]
         },
@@ -281,7 +333,7 @@
         },
         {
           "q": "ماونتن فيو 1.1 مساحته قد إيه؟",
-          "a": "حسب ماونتن فيو، حوالي 65 فدان أغلبها مساحات خضرا وبحيرات."
+          "a": "حسب ماونتن فيو، حوالي 127 فدان أغلبها مساحات خضرا وبحيرات."
         },
         {
           "q": "يعني إيه كراون بالاس؟",
@@ -300,7 +352,7 @@
       "desc": "Villas, iVillas and townhouses for sale in Mountain View 1.1, New Cairo: fully finished, ready to move and on installments. {count} units from EGP {min}.",
       "short": "Finished villa and iVilla compound by Mountain View in central New Cairo, with ready-to-move units.",
       "where": "Central Fifth Settlement, opposite the Public Prosecutor's office, between North and South 90th Street",
-      "size": "About 65 feddans (developer figure)",
+      "size": "About 127 feddans (developer figure)",
       "delivery": "Ready-to-move units, plus Crown Palace phase on installments",
       "intro": "Mountain View 1.1 is one of New Cairo's best-known villa compounds, and its big advantage is **fully finished, ready-to-move villas** in a community that is already lived in. We list {count} units ({kinds}) from EGP {min}.",
       "sections": [
@@ -308,7 +360,7 @@
           "h": "Location and community",
           "p": [
             "[Mountain View](/en/properties/developers/mountain-view/) places the compound in the heart of the Fifth Settlement opposite the Public Prosecutor's office, near North and South 90th Street and the Mohamed Bin Zayed Axis, about five minutes from El Rehab, ten from AUC and twenty from the New Capital.",
-            "About 65 feddans, mostly greenery and lakes, are divided into the Corniche, Grand Valley, Royal Garden and Palace Island zones. American-style villas and iVillas are delivered fully finished, with a Lake Zone, event lawn, play areas, clubhouse and pool."
+            "About 127 feddans, mostly greenery and lakes, are divided into the Corniche, Grand Valley, Royal Garden and Palace Island zones. American-style villas and iVillas are delivered fully finished, with a Lake Zone, event lawn, play areas, clubhouse and pool."
           ]
         },
         {
@@ -335,7 +387,7 @@
         },
         {
           "q": "How big is Mountain View 1.1?",
-          "a": "About 65 feddans, mostly green areas and lakes, according to Mountain View."
+          "a": "About 127 feddans, mostly green areas and lakes, according to Mountain View."
         }
       ],
       "aliases": [
@@ -1033,6 +1085,10 @@
       [
         "Emaar Misr – الموقع الرسمي",
         "https://www.emaarmisr.com/"
+      ],
+      [
+        "Emaar Misr – Mivida brochure",
+        "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-New-Cairo-Brochures-APR26-Blue-Views-Residences.pdf"
       ]
     ],
     "ar": {
@@ -1060,6 +1116,17 @@
           "h": "نصايح قبل ما تشتري عيادة أو مكتب",
           "p": [
             "اتأكد إن النشاط اللي ناوي عليه مسموح في الوحدة (طبي ولا إداري)، واسأل عن رسوم الخدمات والصيانة الشهرية للجزء التجاري لأنها بتختلف عن السكني. وشوف عدد أماكن الركن المتاحة للزوار، لأنها مهمة جدًا للعيادات."
+          ]
+        },
+        {
+          "h": "أماكن قريبة من ذا بليس ميفيدا",
+          "p": [
+            "ميفيدا على 890 فدان في منطقة الجولدن سكوير. والمدد دي من بروشور إعمار مصر:"
+          ],
+          "ul": [
+            "طريق السويس وطريق السخنة: 15 دقيقة",
+            "مطار القاهرة الدولي: 25 دقيقة",
+            "العاصمة الإدارية: 30 دقيقة"
           ]
         }
       ],
@@ -1097,6 +1164,17 @@
           "h": "Before you buy a clinic or office",
           "p": [
             "Confirm that your intended use (medical or administrative) is permitted for the unit, ask about monthly service charges for the commercial zone, which differ from residential, and check visitor parking, which matters a lot for clinics."
+          ]
+        },
+        {
+          "h": "Places near The Place Mivida",
+          "p": [
+            "Mivida covers 890 acres in the Golden Square area. Travel times from the Emaar Misr brochure:"
+          ],
+          "ul": [
+            "Suez and Sokhna roads: 15 minutes",
+            "Cairo International Airport: 25 minutes",
+            "New Administrative Capital: 30 minutes"
           ]
         }
       ],
@@ -1263,6 +1341,10 @@
       [
         "مواد تسويق بالم هيلز (المذكورة في إعلانات الوحدات)",
         ""
+      ],
+      [
+        "Daily News Egypt – Capital Gardens",
+        "https://dailynewsegypt.com/2018/03/28/palm-hills-direct-egp-2bn-investments-real-estate-projects/"
       ]
     ],
     "ar": {
@@ -1291,6 +1373,12 @@
           "h": "نصايح قبل الشراء",
           "p": [
             "الوحدة تحت الإنشاء باستلام 2028، فاحسب إن فلوسك هتفضل في الأقساط لحد الاستلام. اسأل عن مستوى التشطيب وقت التسليم، ونسبة وديعة الصيانة وميعادها، واستخدم [حاسبة التقسيط](/guides/installment-calculator/) عشان تشوف القسط الفعلي."
+          ]
+        },
+        {
+          "h": "كابيتال جاردنز بالم هيلز بالأرقام",
+          "p": [
+            "كابيتال جاردنز على 103 فدان وفيه حوالي 2,500 وحدة. والمباني على 21% بس من الأرض، والباقي حدائق ومسارات للمشي والعجل، حسب تصريحات بالم هيلز."
           ]
         }
       ],
@@ -1334,6 +1422,12 @@
           "p": [
             "The unit delivers in 2028, so your money stays in installments until then. Ask about the finishing level at handover and the maintenance deposit, and use the [installment calculator](/guides/installment-calculator/) to see the real installment."
           ]
+        },
+        {
+          "h": "Capital Gardens by Palm Hills in numbers",
+          "p": [
+            "Capital Gardens covers 103 feddans with about 2,500 units. Buildings take only 21% of the land; the rest is gardens, walkways and bicycle paths, according to Palm Hills."
+          ]
         }
       ],
       "faq": [
@@ -1360,6 +1454,10 @@
       [
         "Egyptian Streets – Privado within Madinaty",
         "https://egyptianstreets.com/?p=102689"
+      ],
+      [
+        "Talaat Moustafa Group – Privado Madinaty",
+        "https://talaatmoustafa.com/communities/privado-madinaty-new-cairo/"
       ]
     ],
     "ar": {
@@ -1388,6 +1486,23 @@
           "p": [
             "اسأل عن ميعاد تسليم العمارة أو المرحلة نفسها، وعن حالة التشطيب اللي هتستلم بيها، لأن ده بيفرق في التكلفة الفعلية. واحسب وديعة الصيانة ضمن الميزانية من الأول.",
             "وقارن السعر بالوحدات الريسيل في المراحل القديمة من مدينتي: لو الفرق صغير، الوحدة الجديدة في بريفادو بتديك مبنى أحدث وخصوصية أكبر. ولو الفرق كبير، فكّر في احتياجك الفعلي للخصوصية مقابل الفرق ده. واستخدم [حاسبة التقسيط](/guides/installment-calculator/) عشان تعرف القسط الحقيقي."
+          ]
+        },
+        {
+          "h": "مراحل ومكونات بريفادو مدينتي",
+          "p": [
+            "بريفادو على 276 فدان حسب مجموعة طلعت مصطفى، وفيه:"
+          ],
+          "ul": [
+            "حديقة مركزية خاصة بالسكان على 35 فدان",
+            "كلوب هاوس خاص",
+            "بحيرات ومساحات خضرا"
+          ]
+        },
+        {
+          "h": "أماكن قريبة من بريفادو مدينتي",
+          "p": [
+            "بريفادو قريب من مشروع The Spine، وسكانه بيستفيدوا من خدمات [مدينتي](/properties/madinaty/) كلها."
           ]
         }
       ],
@@ -1425,6 +1540,23 @@
           "h": "Before buying in Privado",
           "p": [
             "Ask for the delivery date of your specific building and the finishing level at handover, and budget for the maintenance deposit. Compare the price with resale units in older Madinaty phases: a small gap buys you a newer building and more privacy. Use the [installment calculator](/guides/installment-calculator/) to see the real installment."
+          ]
+        },
+        {
+          "h": "Privado Madinaty phases and layout",
+          "p": [
+            "Talaat Moustafa Group gives Privado 276 feddans, including:"
+          ],
+          "ul": [
+            "A 35-feddan central park for residents",
+            "A private clubhouse",
+            "Lakes and green areas"
+          ]
+        },
+        {
+          "h": "Places near Privado Madinaty",
+          "p": [
+            "Privado is close to The Spine, and residents use the services of [Madinaty](/en/properties/madinaty/) as a whole."
           ]
         }
       ],
@@ -2422,6 +2554,14 @@
       [
         "AGBI – Modon awards $200m contract for Wadi Yemm district (يونيو 2026)",
         "https://www.agbi.com/infrastructure/2026/06/modon-awards-200m-contract-for-ras-el-hekma-district/"
+      ],
+      [
+        "Modon – Montage at Wadi Yemm",
+        "https://www.modon.com/about-modon/media-centre/details/2026/05/17/modon-partners-with-montage-hotels-resorts-to-bring-ultra-luxury-hospitality-brand-to-egypts-ras-el-hekma"
+      ],
+      [
+        "Modon – Nammos Ras El Hekma",
+        "https://www.modon.com/about-modon/media-centre/details/2026/07/16/modon-holding-and-nammos-hotels-resorts-bring-nammos-ras-el-hekma-to-egypt-s-north-coast"
       ]
     ],
     "ar": {
@@ -2456,6 +2596,16 @@
           "h": "قبل ما تشتري في وادي يم",
           "p": [
             "الوحدات تحت الإنشاء، فالاستثمار هنا طويل: بتراهن على تطور مدينة رأس الحكمة كلها. اقرا [دليل الاستثمار في رأس الحكمة](/guides/ras-el-hekma-investment-2026/) عشان تعرف الأرقام الرسمية للصفقة وحجم الطلب، وقارن مع [هاسيندا رأس الحكمة](/properties/hacienda-ras-el-hekma/) و[ماونتن فيو رأس الحكمة](/properties/mountain-view-ras-el-hekma/)."
+          ]
+        },
+        {
+          "h": "مراحل ومكونات وادي يم رأس الحكمة – مدن",
+          "p": [
+            "وادي يم أول منطقة بتدخل مرحلة التنفيذ والتسليم من 17 منطقة مخططة في رأس الحكمة حسب مدن. ومن المشروعات الفندقية المعلنة فيه:"
+          ],
+          "ul": [
+            "**Montage:** منتجع ومعاه 96 فيلا.",
+            "**Nammos:** منتجع ووحدات سكنية ونادي شاطئي."
           ]
         }
       ],
@@ -2511,6 +2661,16 @@
           "p": [
             "Our listings span Boulevard (one- to three-bedroom apartments, some with terraces or gardens), Wadi East (three- to five-bedroom standalone villas among the lagoons, including Spanish-style designs), Wadi West (three-bedroom townhouses), Yemm Views (sea-view villas) and a golf-view Montage villa.",
             "Official offers we hold run to eight years with 5% down and a further 5% after three months, plus a maintenance deposit you need to budget for; see a real schedule in the [installment calculator](/guides/installment-calculator/) and read the [Ras El Hekma investment guide](/guides/ras-el-hekma-investment-2026/)."
+          ]
+        },
+        {
+          "h": "Wadi Yemm Ras El Hekma by Modon phases and layout",
+          "p": [
+            "Wadi Yemm is the first of 17 planned Ras El Hekma precincts to move into delivery, according to Modon. Announced hospitality projects include:"
+          ],
+          "ul": [
+            "**Montage:** a resort with 96 branded villas.",
+            "**Nammos:** a resort, residences and beach club."
           ]
         }
       ],
@@ -2648,6 +2808,10 @@
       [
         "مواد تسويق ماونتن فيو (المذكورة في إعلانات الوحدات)",
         ""
+      ],
+      [
+        "Zawya – Hotel Indigo residences",
+        "https://www.zawya.com/en/press-release/companies-news/ihg-hotels-resorts-signs-worlds-first-hotel-indigo-branded-residences-at-mountain-view-ras-el-hekma-459869"
       ]
     ],
     "ar": {
@@ -2670,6 +2834,12 @@
           "p": [
             "يعني إنك بتملك الوحدة، بس الخدمات (النضافة والصيانة والاستقبال وغيرها) بتديرها علامة فندقية عالمية. ده بيريحك من إدارة الوحدة لو مش هتقعد فيها طول السنة، وغالبًا بيرفع قيمتها في الإيجار والبيع.",
             "الوحدة المتاحة عندنا شاليه 72 م² بالتقسيط. قارن مع مشروعات رأس الحكمة التانية زي [وادي يم](/properties/wadi-yemm-modon-ras-el-hekma/)."
+          ]
+        },
+        {
+          "h": "هوتيل إنديجو رأس الحكمة – ماونتن فيو بالأرقام",
+          "p": [
+            "المشروع فيه فندق 100 غرفة، ومعاه وحدات سكنية هي الأولى في العالم اللي بتحمل اسم Hotel Indigo حسب IHG."
           ]
         }
       ],
@@ -2707,6 +2877,12 @@
           "p": [
             "[Mountain View](/en/properties/developers/mountain-view/) describes it as the world's first Hotel Indigo Branded Residences, managed by IHG, on 15 feddans with 200 metres of private beach, with all units fully finished and serviced, on its last beachfront plot in Ras El Hekma at km 200.",
             "Branded residences mean you own the unit while a hotel brand runs housekeeping, maintenance and reception, which helps if you will not live there year-round. The unit we list is a 72 m² chalet on installments."
+          ]
+        },
+        {
+          "h": "Hotel Indigo Residences, Mountain View Ras El Hekma in numbers",
+          "p": [
+            "The project combines a 100-room hotel with what IHG calls the world's first branded residences under the Hotel Indigo name."
           ]
         }
       ],
@@ -3120,6 +3296,10 @@
       [
         "Zawya Projects – Ghoneim Developments 2026 launches",
         "https://www.zawya.com/en/projects/construction/egypts-ghoniem-developments-targets-three-major-launches-in-2026-vjs7gfa8"
+      ],
+      [
+        "GDG – The Novelist",
+        "https://gdg-co.com/project/the-novelist/"
       ]
     ],
     "ar": {
@@ -3157,6 +3337,18 @@
           "p": [
             "العروض المتاحة عندنا فيها تقسيط لحد 9 سنين، وتفاصيل المقدم لكل وحدة مكتوبة في صفحتها. والشركة أعلنت إن المرحلة التالتة من المشروع هتنطرح في 2026، وده معناه إن المراحل الأولى سابقة في التنفيذ.",
             "سعر المتر في ذا نوفليست غالبًا أقل من كمبوندات التجمع الخامس، مع موقع أقرب لوسط القاهرة. شوف جدول المقارنة في [صفحة المقطم](/properties/mokattam/)."
+          ]
+        },
+        {
+          "h": "أماكن قريبة من ذا نوفليست",
+          "p": [
+            "حسب موقع الغنيم الرسمي، الوصول سهل من الكمبوند لـ:"
+          ],
+          "ul": [
+            "محور الشهيد وطريق الأوتوستراد",
+            "الطريق الدائري وطريق السويس",
+            "كايرو فستيفال سيتي",
+            "وسط البلد والتجمع"
           ]
         }
       ],
@@ -3212,6 +3404,18 @@
           "p": [
             "The 30-feddan compound has a 1,000-metre Corniche frontage, ground-plus-six buildings, four gates, a clubhouse, sports courts, an educational club, green areas and water features, centred on the 3-feddan Ain Moussa water creek. Its own commercial, office and medical zone is [The One](/en/properties/the-one-mall-mokattam/). The company says the project has 1,694 homes designed by Azure Architects.",
             "We list studios, two- and three-bedroom apartments of about 114–165 m², ground-floor garden units on the lagoon, Corniche-front apartments and a 176 m² garden duplex, on plans of up to nine years. GDG has announced Phase 3 for 2026."
+          ]
+        },
+        {
+          "h": "Places near The Novelist",
+          "p": [
+            "GDG's website lists easy access to:"
+          ],
+          "ul": [
+            "El Shaheed Axis and Autostrad Road",
+            "The Ring Road and Suez Road",
+            "Cairo Festival City",
+            "Downtown Cairo and New Cairo"
           ]
         }
       ],
@@ -4123,6 +4327,10 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
+      ],
+      [
+        "Invest-Gate – Marseilia Group",
+        "https://invest-gate.me/news/marseilia-group-announces-strong-business-results-for-2023/"
       ]
     ],
     "ar": {
@@ -4144,6 +4352,12 @@
           "h": "المرحلتين والأنظمة",
           "p": [
             "المرحلة الأولى استلام الشاليهات فيها ديسمبر 2026 والفيلات ديسمبر 2027، بمقدم 10% وتقسيط لحد 10 سنين. المرحلة التانية استلام ديسمبر 2029 بمقدم يبدأ من 250 ألف للشاليه و500 ألف للفيلا ومليون للمستقل، وتقسيط لحد 12 سنة، أو خصم لحد 25% على المدد الأقصر."
+          ]
+        },
+        {
+          "h": "مرسيليا بيتش 5 بالأرقام",
+          "p": [
+            "مرسيليا بيتش 5 على 140 فدان في رأس الحكمة، وهي أحدث حلقة في سلسلة قرى مرسيليا على الساحل الشمالي."
           ]
         }
       ],
@@ -4180,6 +4394,12 @@
           "h": "About Marseilia Beach 5",
           "p": [
             "At km 210, about 5 km from the Modon project per the developer, the resort offers direct beach access, many pools, a kids area, outdoor gym and yoga zones. Phase 1 chalets deliver in December 2026 and villas in December 2027; Phase 2 delivers in December 2029 with EGP 250K down on chalets and up to 12 years of installments."
+          ]
+        },
+        {
+          "h": "Marseilia Beach 5 in numbers",
+          "p": [
+            "Marseilia Beach 5 covers 140 feddans in Ras El Hekma and follows the earlier Marseilia Beach resorts on the North Coast."
           ]
         }
       ],
@@ -5144,7 +5364,7 @@
         {
           "h": "مراحل ومكونات زمرة إيست",
           "p": [
-            "زمرة إيست على 370 فدان. وجواها منطقة خدمات على 65 فدان بتطورها VIE Communities على 4 مراحل، وفيها محلات ومكاتب وفنادق وترفيه."
+            "زمرة إيست على 370 فدان. وجواها منطقة خدمات على 127 فدان بتطورها VIE Communities على 4 مراحل، وفيها محلات ومكاتب وفنادق وترفيه."
           ]
         },
         {
@@ -5492,6 +5712,18 @@
       [
         "Zawya (عربي) – PRE Group تطلق Collage داخل Ivoire East",
         "https://www.zawya.com/ar/بيانا-صحفية/أخبار-الشركات/pre-group-تطلق-مرحلة-جديدة-من-الشقق-الفندقية-collage-داخل-مشروع-ivoire-east-بالقاهرة-الجديدة-1460401"
+      ],
+      [
+        "Zawya – Ivoire East launch",
+        "https://www.zawya.com/en/projects/construction/egyptian-firm-launches-housing-project-in-new-cairo-qfu5mowh"
+      ],
+      [
+        "Invest-Gate – ZAG at Ivoire East",
+        "https://invest-gate.me/news/pre-group-launches-zag-the-commercial-and-administrative-hub-of-ivoire-east-in-new-cairo/"
+      ],
+      [
+        "Invest-Gate – Collage at Ivoire East",
+        "https://invest-gate.me/news/in-partnership-with-lemon-spaces-targeting-egp-12bn-in-sales-pre-group-launches-new-phase-of-collage-serviced-apartments-at-ivoire-east-in-new-cairo/"
       ]
     ],
     "ar": {
@@ -5512,6 +5744,16 @@
           "h": "الفيلات والدوبلكس",
           "p": [
             "جنب كولاج فيه مراحل استلام سنتين: تاون هاوس كورنر 266 م²، وسينيور فيلا 312 م²، وإكزكيوتيف فيلا 382 م²، وجاردن دوبلكس ولوفت وبنتهاوس من 225 م²، بمقدم 5% وتقسيط 10 سنين."
+          ]
+        },
+        {
+          "h": "مراحل ومكونات آيفوري إيست",
+          "p": [
+            "آيفوري إيست على 438,000 م² في الجولدن سكوير. ومن مكوناته:"
+          ],
+          "ul": [
+            "**ZAG:** المنطقة التجارية والإدارية، على 108,000 م² وبواجهة كيلومتر على التسعين الجنوبي.",
+            "**Collage:** 490 وحدة فندقية على 20 فدان بإدارة Lemon Spaces."
           ]
         }
       ],
@@ -5544,6 +5786,16 @@
           "h": "About Ivoire East",
           "p": [
             "Collage, run by Lemon Spaces, has G+6 smart-home buildings finished with ACs, underground parking and water features, delivering in 4 years. Alongside it, 2-year delivery townhouses, villas, garden duplexes, lofts and penthouses are on 5% down over 10 years."
+          ]
+        },
+        {
+          "h": "Ivoire East by PRE Group phases and layout",
+          "p": [
+            "Ivoire East covers 438,000 sqm in the Golden Square. Components include:"
+          ],
+          "ul": [
+            "**ZAG:** the retail and office hub, 108,000 sqm with one kilometre of South 90th Street frontage.",
+            "**Collage:** 490 serviced units on 20 feddans, run by Lemon Spaces."
           ]
         }
       ],
@@ -7872,6 +8124,10 @@
       [
         "Eleqtisade News – Al Marasem launches Mar Bay at km 191",
         "https://eleqtisadenews.com/?p=142751"
+      ],
+      [
+        "Invest-Gate – Mar Bay",
+        "https://invest-gate.me/news/al-marasem-development-unveils-its-latest-project-in-ras-el-hekma-mar-bay/"
       ]
     ],
     "ar": {
@@ -7893,6 +8149,12 @@
           "h": "المشروع",
           "p": [
             "المطور بيقول إن المشروع على 640 فدان بشاطئ رملي 1.2 كم ولاجونات للعوم على 220 ألف م² ونسبة بناء 16%. السداد مقدم 5% و5% وتقسيط لحد 10 سنين، والاستلام خلال 3.5 لـ 4 سنين."
+          ]
+        },
+        {
+          "h": "مار باي بالأرقام",
+          "p": [
+            "مار باي ليه شاطئ على البحر بطول 1,200 متر، ومعاه 1,050 متر شواطئ لاجون مفتوحة على البحر، وفيه فيلات وتوين وتاون هاوس وشاليهات وغرف فندقية."
           ]
         }
       ],
@@ -7925,6 +8187,12 @@
           "h": "About MarBay",
           "p": [
             "Eleqtisade News places it at km 191 on the Alexandria–Matrouh road, developed solely by Al Marasem. The developer cites 640 acres, a 1.2 km sandy beach, 220,000 sqm of lagoons and a 16% footprint; 5% + 5% down and up to 10 years; delivery in 3.5–4 years."
+          ]
+        },
+        {
+          "h": "MarBay in numbers",
+          "p": [
+            "Mar Bay has a 1,200-metre beachfront plus 1,050 metres of lagoon beaches that open to the sea, with villas, twin houses, townhouses, chalets and hotel rooms."
           ]
         }
       ],
@@ -8880,6 +9148,10 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
+      ],
+      [
+        "Amer Group – Golf Porto Marina",
+        "https://www.amer-group.com/business-segments/?fl=5"
       ]
     ],
     "ar": {
@@ -8894,6 +9166,16 @@
           "h": "القرية",
           "p": [
             "حسب المطور القرية على ملاعب الجولف والبحيرات الصناعية، والمتاح شاليهات غرفتين 60 م² في منطقة VIP جاهزة للاستلام، وفي Villa Zone استلام 2028."
+          ]
+        },
+        {
+          "h": "مراحل ومكونات بورتو جولف مارينا",
+          "p": [
+            "المشروع حوالين لاجون صناعي كبير. ومن خدماته حسب عامر جروب:"
+          ],
+          "ul": [
+            "ملعب جولف 18 حفرة",
+            "ممشى تجاري فيه أكتر من 180 محل"
           ]
         }
       ],
@@ -8921,6 +9203,16 @@
           "p": [
             "Per the developer, the resort sits on golf courses and artificial lakes; available are 60 sqm 2-bedroom chalets, ready in the VIP zone and delivering 2028 in the Villa Zone."
           ]
+        },
+        {
+          "h": "Porto Golf Marina phases and layout",
+          "p": [
+            "The project is built around a large man-made lagoon. Amenities, according to Amer Group:"
+          ],
+          "ul": [
+            "An 18-hole golf course",
+            "A promenade with more than 180 shops"
+          ]
         }
       ],
       "faq": [
@@ -8944,6 +9236,14 @@
       [
         "مواد المطور الرسمية ورسائل فريق مبيعاته (المذكورة في إعلانات الوحدات)",
         ""
+      ],
+      [
+        "Amer Group – Porto Sokhna",
+        "https://amer-group.com/index.php/our-projects/porto-sokhna/"
+      ],
+      [
+        "Zawya – Polotano phase",
+        "https://www.zawya.com/en/press-release/companies-news/amer-group-obtains-license-from-the-general-authority-for-tourism-development-fuswfd1k"
       ]
     ],
     "ar": {
@@ -8958,6 +9258,16 @@
           "h": "المرحلة",
           "p": [
             "حسب المطور كل وحدات South Beach بفيو بحر، والمتاح شاليه 70 م² بمقدم 10% وأقساط ربع سنوية (ديسمبر 2026)."
+          ]
+        },
+        {
+          "h": "مراحل ومكونات بورتو السخنة",
+          "p": [
+            "بورتو السخنة على 2.5 مليون م² وعلى ارتفاع 270 متر فوق البحر الأحمر، وشغال من 2007. ومن خدماته ومراحله:"
+          ],
+          "ul": [
+            "تلفريك وملعب جولف وأكوا بارك ومول تجاري وشاطئ خاص",
+            "**Polotano:** أحدث مرحلة، ومعلن فيها 2,086 وحدة سكنية وتجارية وملاعب بولو"
           ]
         }
       ],
@@ -8985,6 +9295,16 @@
           "h": "About South Beach",
           "p": [
             "Per the developer every South Beach unit has a sea view; available is a 70 sqm chalet with 10% down and quarterly installments (December 2026)."
+          ]
+        },
+        {
+          "h": "Porto Sokhna phases and layout",
+          "p": [
+            "Porto Sokhna covers 2.5 million sqm, rises 270 metres above the Red Sea and has operated since 2007. Amenities and phases:"
+          ],
+          "ul": [
+            "Cable car, golf course, aqua park, shopping mall and private beach",
+            "**Polotano:** the newest phase, announced with 2,086 residential and commercial units and polo fields"
           ]
         }
       ],
@@ -9264,6 +9584,10 @@
       [
         "Invest-Gate – Marakez launches Crescent Walk",
         "https://invest-gate.me/news/marakez-launches-crescent-walk-a-118-feddans-urban-oasis-in-new-cairo/"
+      ],
+      [
+        "Marakez – Crescent Walk",
+        "https://marakez.net/projects/crescent-walk"
       ]
     ],
     "ar": {
@@ -9279,6 +9603,17 @@
           "h": "المشروع",
           "p": [
             "حسب Invest-Gate مراكز أطلقت كريسنت ووك على 118 فدان في التجمع السادس باستثمارات أكتر من 12 مليار جنيه. الشقق بتتسلم متشطبة والفيلات نص تشطيب، والسداد مقدم 5% و5% بعد 3 شهور والباقي على 8 سنين."
+          ]
+        },
+        {
+          "h": "أماكن قريبة من كريسنت ووك",
+          "p": [
+            "حسب مراكز، المشروع ليه وصول سهل لـ:"
+          ],
+          "ul": [
+            "طريق العين السخنة",
+            "التسعين الجنوبي",
+            "الدائري الأوسطي"
           ]
         }
       ],
@@ -9307,6 +9642,17 @@
           "h": "About Crescent Walk",
           "p": [
             "Invest-Gate reports a 118-acre launch in the Sixth Settlement with over EGP 12bn of investment. Apartments come finished, villas semi-finished; 5% + 5% after 3 months, then 8 years."
+          ]
+        },
+        {
+          "h": "Places near Crescent Walk",
+          "p": [
+            "Marakez describes easy access to:"
+          ],
+          "ul": [
+            "Ain Sokhna Road",
+            "South 90th Street",
+            "The Middle Ring Road"
           ]
         }
       ],
@@ -9514,6 +9860,14 @@
       [
         "Amwal Al Ghad – Pyramids launches Paris Mall; 13-feddan La Capitale",
         "https://en.amwalalghad.com/?p=92289"
+      ],
+      [
+        "Daily News Egypt – La Capitale",
+        "https://www.dailynewsegypt.com/2019/08/06/pyramids-to-start-offering-units-of-nacs-paris-mall-soon-chairperson/"
+      ],
+      [
+        "Daily News Egypt – La Capitale units",
+        "https://dailynewsegypt.com/2018/12/03/pyramids-developments-invested-egp-450m-in-la-capitale-project-so-far/"
       ]
     ],
     "ar": {
@@ -9529,6 +9883,12 @@
           "h": "المشروع",
           "p": [
             "لا كابيتال أول مشروع سكني لبيراميدز في العاصمة، والمتاح استوديو 63 م² متشطب بمطبخ وشقة غرفة 75 م² جاهزة، بأنظمة تقسيط لحد 7 أو 10 سنين حسب الوحدة."
+          ]
+        },
+        {
+          "h": "لا كابيتال بالأرقام",
+          "p": [
+            "لا كابيتال على 12 فدان، وفيه 685 وحدة بمساحات من 67 لـ 241 م². والمباني على 22% من الأرض بالكتير حسب بيراميدز."
           ]
         }
       ],
@@ -9558,6 +9918,12 @@
           "p": [
             "Pyramids’ first residential project in the capital; available are a finished 63 sqm studio with kitchen and a ready 75 sqm 1-bedroom, with up to 7 or 10 years."
           ]
+        },
+        {
+          "h": "La Capitale in numbers",
+          "p": [
+            "La Capitale covers 12 feddans with 685 units of 67–241 sqm. Buildings take no more than 22% of the land, according to Pyramids Developments."
+          ]
         }
       ],
       "faq": [
@@ -9585,10 +9951,6 @@
       [
         "Daily News Egypt – Pyramids Developments launches Pyramids City",
         "https://www.dailynewsegypt.com/?p=770793"
-      ],
-      [
-        "Daily News Egypt – Pyramids City",
-        "https://www.dailynewsegypt.com/2021/12/12/pyramids-developments-launches-pyramids-city-with-egp-25bn-investments/"
       ]
     ],
     "ar": {
@@ -9610,12 +9972,6 @@
           "h": "الأسعار والأنظمة",
           "p": [
             "المتر التجاري من 340 لـ 480 ألف والإداري من 200 لـ 250 ألف جنيه، مع خصم إطلاق 10% وأنظمة تقسيط أو عائد على المقدم قبل الاستلام وتفويض إيجار بعده (حسب شروط المطور)."
-          ]
-        },
-        {
-          "h": "بيراميدز سيتي بالأرقام",
-          "p": [
-            "بيراميدز سيتي على 140 فدان، وفيه محلات ومكاتب ووحدات طبية وترفيه وفنادق حسب المطور."
           ]
         }
       ],
@@ -9649,12 +10005,6 @@
           "p": [
             "Daily News Egypt reports an EGP 25bn launch. Per the developer: 152 acres, 43 buildings, opposite Al-Fattah Al-Aleem Mosque on South Bin Zayed Axis; the new G+9 building is built to the fifth floor. Retail EGP 340–480K/sqm, offices EGP 200–250K/sqm, 10% launch discount, installment or return plans."
           ]
-        },
-        {
-          "h": "Pyramids City in numbers",
-          "p": [
-            "Pyramids City covers 140 feddans with shops, offices, medical units, entertainment and hotels, according to the developer."
-          ]
         }
       ],
       "faq": [
@@ -9682,6 +10032,14 @@
       [
         "Daily News Egypt – Pyramids Developments starts construction of Paris Mall (يوليو 2019)",
         "https://www.dailynewsegypt.com/2019/07/11/pyramids-developments-starts-construction-of-egp-2bn-paris-mall-in-nac/"
+      ],
+      [
+        "Pyramids Developments – Paris Mall",
+        "https://site.pyramidsdevelopments.com/paris-mall/"
+      ],
+      [
+        "Invest-Gate – Paris Mall construction",
+        "https://invest-gate.me/news/pyramids-developments-begins-constructing-egp-2-bn-paris-mall-in-nac/"
       ]
     ],
     "ar": {
@@ -9696,6 +10054,12 @@
           "h": "المشروع",
           "p": [
             "حسب المطور المول أرضي + 11 دور على حوالي 24 ألف م²، تجاري من الأرضي للتالت وإداري من الرابع، وفيه سينمات وفود كورت ومنطقة أطفال. المكاتب متشطبة بالتكييفات واستلامها خلال سنة، وفيه تفويض إيجار 5 سنين."
+          ]
+        },
+        {
+          "h": "أماكن قريبة من باريس مول",
+          "p": [
+            "باريس مول على حوالي 23,600 م²، وموقعه بين الحي السكني R2 وR3، يعني أقرب زباينه سكان الحيين دول."
           ]
         }
       ],
@@ -9722,6 +10086,12 @@
           "h": "About Paris Mall",
           "p": [
             "Per the developer, a G+11 mall of about 24,000 sqm with retail on the lower floors and offices above, cinemas, a food court and a kids area. Offices are finished with ACs, delivered in a year, with a 5-year rental mandate."
+          ]
+        },
+        {
+          "h": "Places near Paris Mall",
+          "p": [
+            "Paris Mall covers about 23,600 sqm between residential districts R2 and R3, so its closest customers are the residents of both."
           ]
         }
       ],
@@ -9934,7 +10304,7 @@
       "h1": "شقق ودوبلكس وفيلات للبيع في ذا ليكس سوديك إيست",
       "title": "ذا ليكس سوديك إيست {year} – مقدم 1.5%",
       "desc": "شقق ودوبلكس ولوفت وفيلات للبيع في ذا ليكس أحدث مراحل سوديك إيست بهليوبوليس الجديدة، مقدم 1.5% وتقسيط 10 سنين، {count} وحدة تبدأ من {min} جنيه.",
-      "short": "أحدث مراحل سوديك إيست على 65 فدان.",
+      "short": "أحدث مراحل سوديك إيست على 127 فدان.",
       "where": "سوديك إيست – هليوبوليس الجديدة",
       "intro": "ذا ليكس أقل مقدم ممكن تدخل بيه مشروع لسوديك (1.5%). عندنا {count} وحدة من [سوديك](/properties/developers/sodic/) في [هليوبوليس الجديدة](/properties/new-heliopolis/) بأسعار تبدأ من {min} جنيه.",
       "sections": [
@@ -10648,6 +11018,19 @@
             "المستثمر اللي بيدوّر على وحدة يأجرها في الصيف بفيو بحر أو لاجون.",
             "العائلة اللي عايزة فيلا أو تاون هاوس على البحر بدل الشاليه."
           ]
+        },
+        {
+          "h": "أماكن قريبة من مصياف رأس الحكمة",
+          "p": [
+            "المدد دي من موقع M squared:"
+          ],
+          "ul": [
+            "طريق فوكا: 10 كيلو",
+            "العلمين الجديدة: 40 دقيقة",
+            "مرسى مطروح: 55 دقيقة",
+            "الإسكندرية: ساعتين",
+            "القاهرة: 3 ساعات"
+          ]
         }
       ],
       "faq": [
@@ -10681,6 +11064,19 @@
           "h": "About Masyaf",
           "p": [
             "The resort mixes sea- and lagoon-view chalets with duplexes, townhouses, twin houses and villas, including a seafront zone. Zawya reports 1,546 units in total and about 41% construction progress as phase two began."
+          ]
+        },
+        {
+          "h": "Places near Masyaf Ras Alhekma",
+          "p": [
+            "Published by M squared:"
+          ],
+          "ul": [
+            "Fouka Road: 10 km",
+            "New Alamein: 40 minutes",
+            "Marsa Matrouh: 55 minutes",
+            "Alexandria: 2 hours",
+            "Cairo: 3 hours"
           ]
         }
       ],
@@ -10829,6 +11225,10 @@
       [
         "قوائم أسعار المطور الرسمية (ديسمبر 2026)",
         ""
+      ],
+      [
+        "Invest-Gate – Solana West",
+        "https://invest-gate.me/news/ora-developers-egypt-and-the-national-bank-of-egypt-nbe-have-signed-a-long-term-financing-agreement-worth-egp-3bn-to-fund-part-of-the-investment-cost-of-the-solana-west-development/"
       ]
     ],
     "ar": {
@@ -10853,6 +11253,12 @@
             "العيلة اللي عايزة تاون هاوس أو فيلا في زايد الجديدة بتقسيط طويل.",
             "اللي شغله في زايد أو أكتوبر وعايز يقرب من المحور والدائري الأوسطي.",
             "المستثمر اللي بيراهن على نمو الشيخ زايد الجديدة."
+          ]
+        },
+        {
+          "h": "سولانا الشيخ زايد الجديدة بالأرقام",
+          "p": [
+            "سولانا ويست على 316 فدان في زايد الجديدة، والبنك الأهلي المصري وقّع مع أورا تمويل طويل الأجل لتسريع إنشاءاته."
           ]
         }
       ],
@@ -10889,6 +11295,12 @@
           "h": "About Solana",
           "p": [
             "ORA’s site gives 316 feddans (about 1.33 million m²) with 870 villas and townhouses and 1,300 apartments, a 130,000 m² football club and a 10,000 m² clubhouse, plus schools, a nursery, clinics, a spa, F&B and serviced apartments."
+          ]
+        },
+        {
+          "h": "Solana New Zayed in numbers",
+          "p": [
+            "Solana West covers 316 feddans in New Zayed, and the National Bank of Egypt signed long-term financing with ORA to speed up construction."
           ]
         }
       ],
