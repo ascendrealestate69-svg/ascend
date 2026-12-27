@@ -54,7 +54,7 @@ const readContent = (f) => {
   try { const o = JSON.parse(fs.readFileSync(f, 'utf8')); return Object.fromEntries(Object.entries(o).filter(([k]) => !k.startsWith('_'))); }
   catch (e) { console.log(`::warning file=${f}::${f} is not valid JSON (${e.message}); its pages are built as placeholders.`); return {}; }
 };
-const C = { developers: readContent('content/developers.json'), compounds: readContent('content/compounds.json'), areas: readContent('content/areas.json') };
+const C = { developers: readContent('content/developers.json'), compounds: readContent('content/compounds.json'), areas: readContent('content/areas.json'), pages: readContent('content/pages.json') };
 // Search-result titles written from real search demand; every page not listed there keeps its generated title.
 const TITLES = readContent('content/titles.json'), TITLES_USED = new Set();
 // Sources must be developers, official bodies and news outlets, never competing listing portals.
@@ -654,6 +654,30 @@ const enEntityUrl = (kind, x) => `${SITE}/${EN_DIR}/${kind === 'developers' ? 'd
 
 // ---------- unique numbers for each unit: payment example + comparison with the other units in the same project ----------
 const pctOf = (dn) => { const s = String(dn || ''); const m = s.match(/(\d+(?:\.\d+)?)\s*%/); return m ? Number(m[1]) : (/بدون مقدم/.test(s) ? 0 : null); };
+const downAmountOf = (p) => { const pct = pctOf(downOf(p)); const price = Number(p.price) || 0; return pct !== null && pct > 0 && price ? Math.round(price * pct / 100) : null; };
+// Contextual links to key search pages, shown only where they are relevant: units and projects that qualify for a low down payment,
+// and pages about the same area, the same developer or the same kind of coast.
+const COAST = new Set(['ain-sokhna', 'north-coast', 'ras-el-hekma', 'galala']);
+const keyLinks = ({ list = [], areas: as = [], fam = null, self = '' }) => {
+  const out = [], add = (dir, text) => { const href = `/${OUT_DIR}/${dir}/`; if (href !== self && !out.some((x) => x.href === href)) out.push({ href, text }); };
+  const flats = list.filter((p) => p.type === 'apartment' && kindOf(p).en !== 'chalet').map(downAmountOf).filter((v) => v !== null);
+  if (flats.some((v) => v <= 300000)) add('apartments/down-payment-under-300k', 'شقق بمقدم 300 ألف');
+  if (flats.some((v) => v <= 500000)) add('apartments/down-payment-under-500k', 'شقق بمقدم 500 ألف');
+  if (as.some((a) => COAST.has(a)) && (!fam || fam === 'chalets') && fpage('ain-sokhna/chalets')) add('ain-sokhna/chalets', 'شاليهات للبيع في العين السخنة');
+  if (as.some((a) => ['sheikh-zayed', '6th-of-october'].includes(a))) {
+    if ((!fam || fam === 'apartments') && fpage('sheikh-zayed/apartments')) add('sheikh-zayed/apartments', 'شقق للبيع في الشيخ زايد');
+    if ((!fam || fam === 'villas') && fpage('sheikh-zayed/villas')) add('sheikh-zayed/villas', 'فيلات للبيع في الشيخ زايد');
+  }
+  return out;
+};
+const withKey = (items, o) => [...items, ...keyLinks(o).filter((x) => !items.some((y) => y.href === x.href))];
+// Budget table: how many of our units fall in each price (or monthly installment) band, and the cheapest one in it.
+const bandsHtml = ({ h, note = '', list, valOf, edges, unit, fmt }) => {
+  const bands = [...edges, Infinity].map((hi, i) => ({ lo: i ? edges[i - 1] : 0, hi, l: [] }));
+  for (const p of list) { const v = valOf(p); if (v) bands.find((b) => v <= b.hi).l.push(p); }
+  const rows = bands.filter((b) => b.l.length); if (rows.length < 2) return '';
+  return `<section class="leading-8 mt-10"><h2 class="text-xl font-bold mb-3">${esc(h)}</h2>${note ? `<p class="text-white/85 mb-4">${esc(note)}</p>` : ''}<div class="overflow-x-auto"><table class="w-full text-sm border border-white/10"><thead><tr class="bg-white/5"><th class="text-right p-3">${esc(unit)}</th><th class="text-right p-3">عدد الوحدات</th><th class="text-right p-3">أقل وحدة في الفئة دي</th></tr></thead><tbody>${rows.map((b) => { const m = [...b.l].sort((x, y) => valOf(x) - valOf(y))[0]; return `<tr class="border-b border-white/10"><td class="p-3 whitespace-nowrap">${b.hi === Infinity ? `أكتر من ${fmt(b.lo)}` : b.lo ? `من ${fmt(b.lo)} لـ ${fmt(b.hi)}` : `لحد ${fmt(b.hi)}`}</td><td class="p-3">${b.l.length}</td><td class="p-3"><a class="g hover:underline" href="/${OUT_DIR}/${slugOf(m)}.html">${esc(unitLabel(m))}${Number(m.area) > 0 ? ` ${m.area} م²` : ''} – ${esc(compoundOf(m)?.ar || areaOf(m).ar)}</a>: ${valOf(m) === Number(m.price) ? '' : 'حوالي '}${money(valOf(m))} جنيه</td></tr>`; }).join('')}</tbody></table></div></section>`;
+};
 const peersOf = (c, a) => (c ? compounds.get(c.en).list : areas.get(a.en).list);
 const payPlanOf = (p, dn, yrs) => {
   const price = Number(p.price) || 0, pct = pctOf(dn), y = Number(yrs) || 0;
@@ -815,7 +839,7 @@ ${(() => {
   if (d) ls.push(chip(`/${OUT_DIR}/developers/${d.en}/`, `مشروعات ${d.ar}`));
   return ls.length ? `<div class="flex flex-wrap gap-2 mt-6">${ls.join('')}</div>` : '';
 })()}
-${relHtmlAr(relAr({ c, a, d: d0, fam: familyOf(p), beds: p.beds, self: `/${OUT_DIR}/${slugOf(p)}.html` }))}
+${relHtmlAr(withKey(relAr({ c, a, d: d0, fam: familyOf(p), beds: p.beds, self: `/${OUT_DIR}/${slugOf(p)}.html` }), { list: [p], areas: [a.en], fam: familyOf(p).en }))}
 </main>
 ${footerCompact()}
 ${ld(listing)}
@@ -1059,7 +1083,7 @@ for (const a of areas.values()) {
   ]) + sectionsHtml(A.sections, ctx) : '';
   hubUrls.push(hub({
     extra: (cs.filter((c) => c.list.length).length >= 3 ? `<p class="mt-8"><a class="g hover:underline font-bold" href="/guides/best-compounds-${a.en}/">قارن كمبوندات ${esc(a.ar)}: الأسعار وسعر المتر والمقدم والتقسيط في جدول واحد ←</a></p>` : '') + guideHtml(a.en) + ac.extra + (K ? sourcesHtml(K.sources) : ''), faq: mergeFaq(faqOf(A, ctx), ac.faq),
-    bottom: relHtmlAr([...FAMILIES.map((g) => ({ href: fpage(`${a.en}/${g.en}`), text: `${g.pl} للبيع في ${a.ar}` })).filter((x) => x.href), ...relAr({ a, self: `/${OUT_DIR}/${a.en}/`, max: 14 })].filter((x, i, arr) => arr.findIndex((y) => y.text === x.text) === i).slice(0, 16)),
+    bottom: relHtmlAr(withKey([...FAMILIES.map((g) => ({ href: fpage(`${a.en}/${g.en}`), text: `${g.pl} للبيع في ${a.ar}` })).filter((x) => x.href), ...relAr({ a, self: `/${OUT_DIR}/${a.en}/`, max: 14 })].filter((x, i, arr) => arr.findIndex((y) => y.text === x.text) === i).slice(0, 16), { list: a.list, areas: [a.en] })),
     en: enI.index && arIndex ? enEntityUrl('areas', a) : '', noindex: !arIndex, top, note: PRICE_NOTE_AR,
     gridTitle: A ? `${kp} متاحة للبيع في ${a.ar} (${a.list.length})` : '',
     dir: a.en,
@@ -1091,7 +1115,7 @@ for (const c of compounds.values()) {
   const bottom = (sameDev.length || A) ? `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-lg font-bold mb-3">روابط مهمة عن ${esc(c.ar)}</h2><div class="flex flex-wrap gap-2">${[d ? chip(devHref(d), `كل مشروعات ${d.ar}`) : '', chip(`/${OUT_DIR}/${c.area.en}/`, `عقارات للبيع في ${c.area.ar}`), ...sameDev.map((o) => chip(`/${OUT_DIR}/${o.en}/`, o.ar))].join('')}</div></section>` : '';
   hubUrls.push(hub({
     extra: (['sarai-mnhd', 'taj-city-mnhd'].includes(c.en) ? `<p class="mt-8"><a class="g hover:underline font-bold" href="/guides/sarai-vs-taj-city/">سراي ولا تاج سيتي؟ شوف المقارنة الكاملة بالأسعار والموقع ←</a></p>` : '') + cc.extra + phrasesAr(c) + compoundExtra(c) + (K ? sourcesHtml(K.sources) : ''), faq: mergeFaq(faqOf(A, ctx), cc.faq, compoundFaq(c)),
-    top, bottom: bottom + relHtmlAr(relAr({ c, a: c.area, d, self: `/${OUT_DIR}/${c.en}/` })), note: PRICE_NOTE_AR, noindex: !arIndex, gridTitle: A ? `الوحدات المتاحة للبيع في ${c.ar} (${c.list.length})` : '',
+    top, bottom: bottom + relHtmlAr(withKey(relAr({ c, a: c.area, d, self: `/${OUT_DIR}/${c.en}/` }), { list: c.list, areas: [c.area.en] })), note: PRICE_NOTE_AR, noindex: !arIndex, gridTitle: A ? `الوحدات المتاحة للبيع في ${c.ar} (${c.list.length})` : '',
     links: filters.filter((f) => f.compound && f.compound.en === c.en).map((f) => chip(`/${OUT_DIR}/${f.dir}/`, `${f.kw} (${f.list.length})`)).join(''),
     dir: c.en,
     h1: A?.h1 ? fill(A.h1, ctx) : `${kp} للبيع في ${pre(c)}${c.ar} – ${c.area.ar}`,
@@ -1133,7 +1157,7 @@ ${sib.length ? `<h2 class="text-lg font-bold mt-8 mb-3">تصفح كمان</h2><d
   return { extra, faq, min, cs };
 };
 for (const f of filters) {
-  const fc = filterContent(f);
+  const fc = filterContent(f), PG = C.pages[f.dir], pctx = ctxOf(f.list);
   const trail = [{ name: 'الرئيسية', href: '/' }, { name: 'عقارات للبيع', href: `/${OUT_DIR}/` }];
   if (f.compound) trail.push({ name: `عقارات للبيع في ${f.compound.area.ar}`, href: `/${OUT_DIR}/${f.compound.area.en}/` }, f.parent);
   else if (f.area) trail.push(f.parent);
@@ -1142,11 +1166,11 @@ for (const f of filters) {
   const enTwin = f.compound && !f.noindex && EN_ENTITY.compounds(f.compound).index && (C.compounds[f.compound.en]?.en ? f.list : f.list.filter(hasEn)).length >= MIN_INDEX ? `${SITE}/${EN_DIR}/${f.dir}/` : '';
   const fu = (hub({
     noindex: f.noindex, en: enTwin,
-    extra: (f.guide ? guideHtml(f.guide) : '') + fc.extra + ((f.compound || f.area) ? relHtmlAr(relAr({ c: f.compound, a: f.area || f.compound.area, d: f.compound ? devOf(f.compound.list[0]) : null, fam: f.fam, self: `/${OUT_DIR}/${f.dir}/` })) : ''), faq: fc.faq, dir: f.dir, list: f.list, trail,
+    extra: (PG ? sectionsHtml(PG.ar.sections, pctx) + bandsHtml({ h: `${f.kw} حسب ميزانيتك`, list: f.list, valOf: (p) => Number(p.price) || 0, edges: PG.tiers.map((x) => x * 1e6), unit: 'السعر', fmt: (v) => `${v / 1e6} مليون` }) : '') + (f.guide ? guideHtml(f.guide) : '') + fc.extra + ((f.compound || f.area) ? relHtmlAr(withKey(relAr({ c: f.compound, a: f.area || f.compound.area, d: f.compound ? devOf(f.compound.list[0]) : null, fam: f.fam, self: `/${OUT_DIR}/${f.dir}/` }), { list: f.list, areas: [(f.area || f.compound.area).en], fam: f.fam?.en, self: `/${OUT_DIR}/${f.dir}/` })) : relHtmlAr(keyLinks({ list: f.list, areas: [...new Set(f.list.map((p) => areaOf(p).en))], fam: f.fam?.en, self: `/${OUT_DIR}/${f.dir}/` }))) + (PG ? sourcesHtml(PG.sources) : ''), faq: mergeFaq(faqOf(PG?.ar, pctx), fc.faq), dir: f.dir, list: f.list, trail,
     h1: `${f.kw}${(f.fam || f.sub) && !f.pay ? ' بالتقسيط' : ''}`,
     title: [`${f.kw} ${YEAR} – تبدأ من ${money(fc.min)} جنيه`, `${f.kw} ${YEAR} | الأسعار والتقسيط`, `${f.kw} ${YEAR}`, cut(f.kw, 64)].find((t) => t.length <= 64) + ` | ${BRAND}`,
     desc: cut(`${nOffers(f.list.length)} ${f.kw}${f.compound ? ' ' + f.compound.area.ar : ''}${payTxt ? ' ' + payTxt : ''}${fc.cs.length && !f.compound ? ' في ' + fc.cs.slice(0, 4).join(' و') : ''}، تبدأ من ${money(fc.min)} جنيه. أسعار ومساحات وخطط سداد رسمية من المطورين.`, 158),
-    intro: f.compound ? (() => {
+    intro: PG?.ar?.intro ? inline(PG.ar.intro, pctx) : f.compound ? (() => {
       const c = f.compound, d = devOf(c.list[0]), ar = f.list.map((p) => Number(p.area) || 0).filter(Boolean), mx = Math.max(...f.list.map((p) => Number(p.price) || 0)), sh = C.compounds[c.en]?.ar?.short;
       return `${nOffers(f.list.length)} ${esc(f.kw)} في ${esc(c.area.ar)}${d ? ` من تطوير <a class="g hover:underline" href="/${OUT_DIR}/developers/${d.en}/">${esc(d.ar)}</a>` : ''}${ar.length ? `، بمساحات من ${Math.min(...ar)} لـ ${Math.max(...ar)} م²` : ''}، والأسعار من ${money(fc.min)}${mx > fc.min ? ` لحد ${money(mx)}` : ''} جنيه بخطط سداد رسمية من المطور.${sh ? ' ' + esc(textOnly(sh, ctxOf(c.list))) : ''} <a class="g hover:underline" href="${f.parent.href}">كل وحدات ${esc(c.ar)}</a>`;
     })() : `${nOffers(f.list.length)} ${esc(f.kw)}${payTxt ? ' ' + payTxt : ''}، الأسعار تبدأ من ${money(fc.min)} جنيه. كل عرض فيه المساحة والسعر وخطة السداد وصور الوحدة الرسمية. <a class="g hover:underline" href="${f.parent.href}">${esc(f.parent.name)}</a>`,
@@ -1155,7 +1179,6 @@ for (const f of filters) {
 }
 
 // ---------- down-payment pages: "شقق بمقدم 200 ألف" etc. (amount = price × the listing's own down-payment %) ----------
-const downAmountOf = (p) => { const pct = pctOf(downOf(p)); const price = Number(p.price) || 0; return pct !== null && pct > 0 && price ? Math.round(price * pct / 100) : null; };
 const DOWN_PAGES = [
   { dir: 'apartments/down-payment-under-200k', fam: 'apartment', lim: 200000, ar: 'شقق بمقدم أقل من 200 ألف جنيه', kw: 'شقق بمقدم 200 ألف' },
   { dir: 'apartments/down-payment-under-300k', fam: 'apartment', lim: 300000, ar: 'شقق بمقدم أقل من 300 ألف جنيه', kw: 'شقق بمقدم 300 ألف' },
@@ -1179,9 +1202,16 @@ for (const dp of DOWN_PAGES) {
     { q: `إيه أقل مقدم متاح؟`, a: `${seoTitleOf(cheapest)}: مقدم ${downOf(cheapest)} يعني حوالي ${money(downAmountOf(cheapest))} جنيه من سعر يبدأ من ${money(cheapest.price)} جنيه.` },
     { q: 'المقدم ده شامل وديعة الصيانة؟', a: 'لأ. وديعة الصيانة بتتدفع منفصلة حسب عقد كل مطور، وغالبًا قبل الاستلام أو معاه، فلازم تتحسب في الميزانية. الأسعار قابلة للتغيير.' },
   ];
+  const PG = C.pages[dp.dir], pctx = ctxOf(list);
+  // Plans that ask for a second payment (e.g. "5% + 5% after 3 months") vs a single down payment.
+  const downTextOf = (p) => (String(p.description || '').split('\n').find((l) => l.includes('💳')) || '').split(/،?\s+أو\s+/)[0];
+  const second = (p) => /(?:%|ألف)\s*(?:\+|و)\s*\d+(?:\.\d+)?\s*(?:%|ألف)/.test(String(downTextOf(p)));
+  const over = PG?.over || 0, pool = list.filter((p) => downAmountOf(p) > over), single = pool.filter((p) => !second(p)), twice = pool.length - single.length;
+  const what = over ? `وحدات مقدمها بين ${over / 1000} و${dp.lim / 1000} ألف` : dp.kw;
+  const own = PG ? sectionsHtml(PG.ar.sections, pctx) + `<section class="leading-8 mt-10"><h2 class="text-xl font-bold mb-3">${esc(what)} من غير دفعة تانية معلنة</h2><p class="text-white/85 mb-4">${over ? `في الصفحة دي ${nUnits(pool.length)} مقدمها أعلى من ${over / 1000} ألف. منهم` : `من ${nUnits(list.length)} في الصفحة دي،`} ${nUnits(twice)} خطتها المكتوبة فيها أكتر من دفعة مقدم، و${nUnits(single.length)} مكتوب فيها مقدم واحد وبعده الأقساط. دي أقلهم مقدم:</p><ul class="list-disc pr-6 text-white/85">${single.slice(0, 8).map((p) => `<li><a class="g hover:underline" href="/${OUT_DIR}/${slugOf(p)}.html">${esc(unitLabel(p))}${Number(p.area) > 0 ? ` ${p.area} م²` : ''} – ${esc(compoundOf(p)?.ar || areaOf(p).ar)}</a>: مقدم حوالي ${money(downAmountOf(p))} جنيه${yearsOf(p) ? ` وتقسيط ${esc(yrsTxt(yearsOf(p)))}` : ''}</li>`).join('')}</ul></section>` + bandsHtml({ h: `${what} حسب القسط الشهري`, note: 'القسط هنا تقريبي: باقي السعر بعد المقدم مقسوم بالتساوي على مدة التقسيط. القسط الفعلي ممكن يكون ربع سنوي أو سنوي أو متدرج حسب خطة المطور.', list: pool, valOf: (p) => payPlanOf(p, downOf(p), yearsOf(p))?.monthly || 0, edges: PG.monthly, unit: 'القسط التقريبي', fmt: (v) => `${v / 1000} ألف` }) : '';
   downPageLinks.push({ href, text: `${dp.kw} (${list.length})` });
   hubUrls.push(hub({
-    dir: dp.dir, list, extra, faq, note: PRICE_NOTE_AR,
+    dir: dp.dir, list, extra: own + extra, faq: mergeFaq(faqOf(PG?.ar, pctx), faq), note: PRICE_NOTE_AR,
     h1: `${dp.ar} – ${nUnits(list.length)} متاحة ${YEAR}`,
     title: cut(`${dp.ar} ${YEAR} – ${nUnits(list.length)} بالتقسيط`, 64) + ` | ${BRAND}`,
     desc: cut(`${list.length} ${dp.fam === 'apartment' ? 'شقة' : 'فيلا'} بمقدم ${money(dp.lim)} جنيه أو أقل في ${byArea.slice(0, 3).map((x) => x.a.ar).join(' و')}. أقل مقدم ${money(downAmountOf(cheapest))} جنيه، بخطط سداد رسمية من المطورين.`, 158),
@@ -1222,7 +1252,7 @@ ${table('المشروع', rowsC)}
     ]) + sectionsHtml(A.sections, ctx) : '';
     const others = devGroups.filter((x) => x.en !== d.en);
     const devUrl = (hub({
-      noindex: !arIndex, extra: extra + relHtmlAr(cs.filter(idxC).flatMap((c) => { const g = famMain(c.list); return [{ href: fpage(`${c.en}/${g.en}`) || `/${OUT_DIR}/${c.en}/`, text: `${g.pl} للبيع في ${c.ar}` }, { href: `/${OUT_DIR}/${c.en}/`, text: `أسعار ${c.ar} ${YEAR}` }]; }).slice(0, 16)), faq: mergeFaq(faqOf(A, ctx), faq), dir, list: d.list, top, note: PRICE_NOTE_AR,
+      noindex: !arIndex, extra: extra + relHtmlAr(cs.filter(idxC).flatMap((c) => { const g = famMain(c.list); return [{ href: fpage(`${c.en}/${g.en}`) || `/${OUT_DIR}/${c.en}/`, text: `${g.pl} للبيع في ${c.ar}` }, { href: `/${OUT_DIR}/${c.en}/`, text: `أسعار ${c.ar} ${YEAR}` }]; }).slice(0, 16).concat(keyLinks({ list: d.list, areas: [...new Set(d.list.map((p) => areaOf(p).en))].filter((x) => ['ain-sokhna', 'sheikh-zayed'].includes(x)) }))), faq: mergeFaq(faqOf(A, ctx), faq), dir, list: d.list, top, note: PRICE_NOTE_AR,
       gridTitle: `وحداتنا المتاحة من ${d.ar} (${d.list.length})`,
       en: enI.index && arIndex ? enEntityUrl('developers', d) : '',
       h1: A?.h1 ? fill(A.h1, ctx) : `مشروعات ${d.ar} (${d.enName}) – ${kp} للبيع`,
@@ -1508,7 +1538,7 @@ ${src([['عرض الوحدة الرسمي WY-BO-19-A103 – Modon Ras El Hekma،
 <p class="text-sm text-white/60 mt-3">متوسط سعر المتر = سعر الوحدة ÷ مساحتها، متوسط على الوحدات المتاحة عندنا في كل كمبوند. ${PRICE_NOTE_AR}</p>
 <h2 class="text-xl font-bold mb-3 mt-8">نبذة عن كل كمبوند</h2>${cards}
 <section class="border border-[#22e584]/40 bg-white/5 rounded-2xl p-6 mt-8"><h2 class="text-lg font-bold mb-2">محتار بين كمبوندين؟</h2><p class="text-white/80 leading-8 mb-4">قولنا ميزانيتك والمساحة، ونبعتلك مقارنة بالوحدات المتاحة وخطط السداد على واتساب.</p><a href="https://wa.me/${PHONE}?text=${encodeURIComponent(`مرحبًا Ascend، عايز مقارنة بين كمبوندات ${a.ar}.\nميزانيتي حوالي: \nالمساحة: \n${SITE}/guides/best-compounds-${a.en}/`)}" data-asc="guide" class="bg-g text-black font-bold px-6 py-3 rounded-xl inline-block">اطلب مقارنة على واتساب</a></section>
-<p class="text-sm mt-6"><a class="g hover:underline" href="/guides/installment-calculator/">احسب المقدم والقسط ووديعة الصيانة</a> · <a class="g hover:underline" href="/${OUT_DIR}/${a.en}/">كل العقارات للبيع في ${esc(a.ar)}</a></p>
+<p class="text-sm mt-6"><a class="g hover:underline" href="/guides/installment-calculator/">احسب المقدم والقسط ووديعة الصيانة</a> · <a class="g hover:underline" href="/${OUT_DIR}/${a.en}/">كل العقارات للبيع في ${esc(a.ar)}</a>${keyLinks({ list: a.list, areas: [a.en] }).map((x) => ` · <a class="g hover:underline" href="${x.href}">${esc(x.text)}</a>`).join('')}</p>
 ${src([['أسعار وخطط سداد الوحدات: عروض المطورين الرسمية المنشورة على صفحات الوحدات في Ascend (تاريخ كل عرض مكتوب في صفحة الوحدة)', ''], ...((C.areas[a.en]?.sources) || []), ...rows.flatMap((r) => (C.compounds[r.c.en]?.sources || []).slice(0, 1))].filter((x, i, arr) => arr.findIndex((y) => y[0] === x[0]) === i).slice(0, 14))}`,
     });
   }
@@ -1544,7 +1574,7 @@ ${src([['أسعار وخطط سداد الوحدات: عروض المطورين 
 <p class="leading-8 text-white/85 mb-3">الجدول ده محسوب أوتوماتيك من عروض المطورين الرسمية المتاحة عندنا، وبيتحدّث مع كل تحديث للأسعار. سعر المتر هنا سعر المطور لمشاريع جديدة في كمبوندات، مش متوسط إعادة بيع لشقق جاهزة في المنطقة كلها:</p>
 <div class="overflow-x-auto"><table class="w-full text-sm border border-white/10"><thead><tr class="bg-white/5"><th class="text-right p-3">المنطقة</th><th class="text-right p-3">الوحدات</th><th class="text-right p-3">السعر يبدأ من</th><th class="text-right p-3">متوسط سعر المتر</th><th class="text-right p-3">أقل مقدم</th><th class="text-right p-3">أطول تقسيط</th></tr></thead><tbody>${invRows.map((r) => `<tr class="border-b border-white/10">${cell2(`<a class="g hover:underline" href="/${OUT_DIR}/${r.a.en}/">${esc(r.a.ar)}</a>`)}${cell2(r.s.n)}${cell2(`${money(r.s.minP)} جنيه`)}${cell2(r.ppm ? `${money(r.ppm)} جنيه` : '–')}${cell2(r.s.minDown !== null ? `${r.s.minDown}%` : '–')}${cell2(r.s.maxYears ? esc(yrsTxt(r.s.maxYears)) : '–')}</tr>`).join('')}</tbody></table></div>
 <p class="leading-8 text-white/85 mt-4">كمبوندات عليها طلب عالي دلوقتي: <a class="g hover:underline" href="/${OUT_DIR}/hyde-park-new-cairo/">شقق للبيع في هايد بارك التجمع الخامس</a> · <a class="g hover:underline" href="/${OUT_DIR}/mountain-view-icity/">ماونتن فيو آي سيتي التجمع</a> · <a class="g hover:underline" href="/${OUT_DIR}/badya-palm-hills/">شقق للبيع في بادية بالم هيلز</a> · <a class="g hover:underline" href="/${OUT_DIR}/mountain-view-ras-el-hekma/">شاليهات ماونتن فيو رأس الحكمة</a> · <a class="g hover:underline" href="/${OUT_DIR}/mokattam/apartments/">شقق للبيع في المقطم بالتقسيط</a></p>
-<p class="text-sm mt-3">شوف كمان: <a class="g hover:underline" href="/${OUT_DIR}/apartments/down-payment-under-500k/">شقق بمقدم أقل من 500 ألف</a> · <a class="g hover:underline" href="/guides/best-compounds-new-cairo/">مقارنة كمبوندات التجمع</a> · <a class="g hover:underline" href="/guides/ras-el-hekma-investment-2026/">الاستثمار في رأس الحكمة</a></p>
+<p class="text-sm mt-3">شوف كمان: <a class="g hover:underline" href="/${OUT_DIR}/apartments/down-payment-under-500k/">شقق بمقدم أقل من 500 ألف</a> · <a class="g hover:underline" href="/${OUT_DIR}/apartments/down-payment-under-300k/">شقق بمقدم أقل من 300 ألف</a> · <a class="g hover:underline" href="/guides/best-compounds-new-cairo/">مقارنة كمبوندات التجمع</a> · <a class="g hover:underline" href="/guides/ras-el-hekma-investment-2026/">الاستثمار في رأس الحكمة</a></p>
 <h2 class="text-xl font-bold mt-8 mb-3">3 طرق للاستثمار وأيهم يناسبك</h2>
 <ol class="list-decimal pr-6 leading-8 text-white/85">
 <li><b>شراء تحت الإنشاء بالتقسيط:</b> أقل مقدم وأطول سداد، والمكسب من فرق السعر لحد الاستلام. المخاطرة الأساسية هي التأخير في التسليم، والوحدة مش هتجيب إيجار قبل الاستلام [1].</li>
@@ -1934,6 +1964,7 @@ ${rel}`,
 <p class="text-white/80 leading-8 mb-6">${enProps.length} apartments, villas and chalets for sale from Egypt's developers, with each listing's starting price, payment plan and the date of the developer price list it comes from. Ascend Real Estate is a registered brokerage (Commercial Register ${BIZ.cr}) serving buyers in Egypt, the Gulf and abroad.</p>
 <div class="flex flex-wrap gap-2 mb-4">${enAreasAll.map((a) => chipEn(`/${EN_DIR}/${a.en}/`, `Property for sale in ${areaEn(a)}`)).join('')}</div>
 ${enDevs.length ? `<div class="flex flex-wrap gap-2 mb-8">${chipEn(`/${EN_DIR}/developers/`, 'Developers')}${enDevs.map((d) => chipEn(`/${EN_DIR}/developers/${d.en}/`, d.enName)).join('')}</div>` : ''}
+${(() => { const l = enProps.filter((p) => p.type === 'apartment' && kindOf(p).en !== 'chalet' && downAmountOf(p) !== null && downAmountOf(p) <= 500000).sort((x, y) => downAmountOf(x) - downAmountOf(y)), u3 = l.filter((p) => downAmountOf(p) <= 300000).length; return l.length < 5 ? '' : `<section class="mb-10 leading-8"><h2 class="text-xl font-bold mb-3">Apartments in Egypt with a low down payment</h2><p class="text-white/80 mb-4">We list ${l.length} apartments with a first payment of EGP 500,000 or less, ${u3} of them at EGP 300,000 or less. Many plans ask for a second payment after one to three months, and the maintenance deposit is separate, so check both before booking.</p><div class="overflow-x-auto"><table class="w-full text-sm border border-white/10"><thead><tr class="bg-white/5"><th class="p-3 text-left">Apartment</th><th class="p-3 text-left">Starting from</th><th class="p-3 text-left">First payment</th><th class="p-3 text-left">Plan</th></tr></thead><tbody>${l.slice(0, 12).map((p) => `<tr class="border-t border-white/10"><td class="p-3"><a class="g hover:underline" href="${enUrlOf(p).replace(SITE, '')}">${esc(Number(p.beds) > 0 ? `${p.beds}-bedroom ${kEn(p)[0].toLowerCase()}` : kEn(p)[0])}${Number(p.area) > 0 ? `, ${p.area} m²` : ''} – ${esc(compoundOf(p) ? compEn(compoundOf(p)) : areaEn(areaOf(p)))}</a></td><td class="p-3 whitespace-nowrap">EGP ${money(p.price)}</td><td class="p-3 whitespace-nowrap">${pctOf(downOf(p))}% = EGP ${money(downAmountOf(p))}</td><td class="p-3 whitespace-nowrap">${yearsOf(p) ? yrsEn(yearsOf(p)) : '–'}</td></tr>`).join('')}</tbody></table></div></section>`; })()}
 ${secs}`,
   }));
   // ---------- English About page (/en/about/) ----------

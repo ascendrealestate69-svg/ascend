@@ -476,7 +476,7 @@
       "desc": "شقق متشطبة للبيع في الشيخ زايد الجديدة بالتقسيط في مدينة جريان من ماونتن فيو وبالم هيلز: وحدات تبدأ من {min} جنيه، ودليل المنطقة والطرق.",
       "short": "من أرقى مناطق غرب القاهرة، والامتداد الجديد ليها الشيخ زايد الجديدة على محور 26 يوليو.",
       "governorate": "الجيزة",
-      "intro": "الشيخ زايد من أرقى مناطق غرب القاهرة وأهداها، والامتداد الجديد ليها **الشيخ زايد الجديدة** بقى عليه طلب كبير بسبب المشروعات الكبيرة اللي نزلت فيه. عندنا {count} وحدة متاحة للبيع ({kinds}) بأسعار تبدأ من {min} جنيه، كلها في مدينة جريان.",
+      "intro": "الشيخ زايد من أرقى مناطق غرب القاهرة وأهداها، والامتداد الجديد ليها **الشيخ زايد الجديدة** بقى عليه طلب كبير بسبب المشروعات الكبيرة اللي نزلت فيه. عندنا {count} وحدة متاحة للبيع ({kinds}) بأسعار تبدأ من {min} جنيه، في الشيخ زايد وسوديك ويست والشيخ زايد الجديدة.",
       "sections": [
         {
           "h": "موقع الشيخ زايد والشيخ زايد الجديدة",
@@ -492,9 +492,9 @@
           ]
         },
         {
-          "h": "جريان: المشروع اللي عندنا وحداته",
+          "h": "مدينة جريان في الشيخ زايد الجديدة",
           "p": [
-            "جريان مدينة متكاملة في الشيخ زايد الجديدة بالشراكة بين ماونتن فيو وبالم هيلز ونيشنز أوف سكاي، وفكرتها الأساسية الإطلالة على مسار النيل الجديد ومساحات خضرا ومائية ونادي ومدرسة، وكل الوحدات متشطبة حسب المطورين. الوحدات اللي عندنا موزعة على [جريان من بالم هيلز](/properties/jirian-palm-hills/) و[جريان من ماونتن فيو](/properties/jirian-mountain-view/)."
+            "جريان مدينة متكاملة في الشيخ زايد الجديدة بالشراكة بين ماونتن فيو وبالم هيلز ونيشنز أوف سكاي، وفكرتها الأساسية الإطلالة على مسار النيل الجديد ومساحات خضرا ومائية ونادي ومدرسة، وكل الوحدات متشطبة حسب المطورين. وحدات جريان عندنا موزعة على [جريان من بالم هيلز](/properties/jirian-palm-hills/) و[جريان من ماونتن فيو](/properties/jirian-mountain-view/)."
           ]
         },
         {
@@ -536,7 +536,7 @@
       "desc": "Finished apartments for sale in New Sheikh Zayed in the Jirian city by Mountain View and Palm Hills, from EGP {min}, with an area guide.",
       "short": "One of West Cairo's most upscale districts, now extending north into New Sheikh Zayed along the 26th of July Axis.",
       "governorate": "Giza",
-      "intro": "Sheikh Zayed is one of West Cairo's quietest upscale districts, and its northern extension, **New Sheikh Zayed**, has seen strong demand as major projects launched there. We list {count} units ({kinds}) from EGP {min}, all in the Jirian city.",
+      "intro": "Sheikh Zayed is one of West Cairo's quietest upscale districts, and its northern extension, **New Sheikh Zayed**, has seen strong demand as major projects launched there. We list {count} units ({kinds}) from EGP {min}, from finished apartments to townhouses and villas, mostly in New Sheikh Zayed.",
       "sections": [
         {
           "h": "Location and services",
@@ -548,7 +548,25 @@
         {
           "h": "Jirian",
           "p": [
-            "Jirian is an integrated city in New Sheikh Zayed developed in partnership by Mountain View, Palm Hills and Nations of Sky, planned around views of a new Nile waterway with green and water areas, a club and a school; the developers say all units are delivered finished. Our listings are split between [Jirian by Palm Hills](/en/properties/jirian-palm-hills/) and [Jirian by Mountain View](/en/properties/jirian-mountain-view/)."
+            "Jirian is an integrated city in New Sheikh Zayed developed in partnership by Mountain View, Palm Hills and Nations of Sky, planned around views of a new Nile waterway with green and water areas, a club and a school; the developers say all units are delivered finished. Our Jirian listings are split between [Jirian by Palm Hills](/en/properties/jirian-palm-hills/) and [Jirian by Mountain View](/en/properties/jirian-mountain-view/)."
+          ]
+        },
+        {
+          "h": "Apartments for sale in Sheikh Zayed: which compound?",
+          "ul": [
+            "**Lowest starting price:** [Mindset by LMD](/en/properties/mindset-lmd/). A finished 66 m² 1-bedroom, 5% down over 10 years with one installment at the end of each year.",
+            "**Earliest delivery:** [Orb](/en/properties/orb-nations-of-sky/), next to Mall of Arabia. Finished 2 and 3-bedroom apartments from 160 m², delivery within two years.",
+            "**Larger family apartments:** [Marville](/en/properties/marville-new-zayed/). 3 bedrooms at 166 m² and 4 bedrooms at 240 m², finished, with underground parking.",
+            "**Serviced apartments:** [Maresidence Signature](/en/properties/maresidence-rotana/). Furnished studios, 1 and 2 bedrooms managed by Rotana."
+          ]
+        },
+        {
+          "h": "Villas and townhouses for sale in Sheikh Zayed",
+          "ul": [
+            "**Finished, at the lowest price:** [Key of Greens](/en/properties/key-of-greens-tbk/) Gardens townhouses from 184 to 220 m², facing Sphinx Airport, 7% down over 5 years.",
+            "**Longest plan:** [Elora](/en/properties/elora-arabia/) townhouses, twin houses and standalone villas, 5% down over 10 years.",
+            "**Earliest delivery:** [VYE by SODIC](/en/properties/vye-sodic/), a 196 m² core-and-shell townhouse with delivery set for December 2026.",
+            "**Equestrian club and one-storey homes:** [Ranches by Dorra](/en/properties/ranches-dorra/), 5% down over 9 years."
           ]
         }
       ],
@@ -560,6 +578,14 @@
         {
           "q": "Who develops Jirian?",
           "a": "Jirian is a partnership between Mountain View, Palm Hills and Nations of Sky."
+        },
+        {
+          "q": "Are apartments in Sheikh Zayed delivered finished?",
+          "a": "Mindset, Marville, Orb and Jirian apartments are fully finished according to their developers, and Maresidence Signature units are finished and furnished."
+        },
+        {
+          "q": "What is the lowest down payment for a villa in Sheikh Zayed?",
+          "a": "5% at Elora, Ranches by Dorra and Jirian by Palm Hills."
         }
       ],
       "aliases": [
@@ -1133,12 +1159,53 @@
           "p": [
             "On the Gulf of Suez with mild winters, used for summers and weekends year-round. Available: new-phase chalets at La Vista 6 with 5% down over 8 years and ready, finished chalets at La Vista Topaz."
           ]
+        },
+        {
+          "h": "Which Ain Sokhna resort suits you?",
+          "p": [
+            "All three are on the sea. They differ in delivery date, payment plan and size:"
+          ],
+          "ul": [
+            "**Ready now:** [La Vista Topaz](/en/properties/la-vista-topaz/). A finished 150 m² ground-floor 3-bedroom chalet with a 60 m² garden, 10% down over 5 years.",
+            "**Lowest down payment, longest plan:** [La Vista 6](/en/properties/la-vista-6-sokhna/). A 130 m² 3-bedroom chalet with 5% down, 5% across the first two installments and the rest over 8 years, delivery January 2029.",
+            "**Lowest price with a direct sea view:** [Porto Sokhna](/en/properties/porto-sokhna-amer/). A 70 m² chalet in South Beach, 10% down and quarterly installments over about 5 years."
+          ]
+        },
+        {
+          "h": "Distances on the Ain Sokhna road",
+          "p": [
+            "According to the developers:"
+          ],
+          "ul": [
+            "**La Vista 6:** about 5 km past Porto Sokhna and 140 km from Cairo, on 325 feddans with a 1,300 m beachfront.",
+            "**La Vista Topaz:** about 11 km past Porto Sokhna, on 140 feddans with a 520 m beachfront.",
+            "**Porto Sokhna:** open since 2007, with a cable car, golf, an aqua park, a mall and a private beach."
+          ]
+        },
+        {
+          "h": "How much does the floor change the price?",
+          "p": [
+            "In the new phase of La Vista 6, the same 130 m² chalet is priced by floor (April 2026 list):"
+          ],
+          "ul": [
+            "**Second floor:** from EGP 9,350,000",
+            "**First floor:** from EGP 10,450,000",
+            "**Ground floor with a 40 m² garden:** from EGP 11,550,000"
+          ]
         }
       ],
       "faq": [
         {
           "q": "Are there ready units in Sokhna?",
-          "a": "Yes, at La Vista Topaz."
+          "a": "Yes, at La Vista Topaz: a finished 3-bedroom chalet with 10% down over 5 years."
+        },
+        {
+          "q": "What is the lowest down payment for a chalet in Ain Sokhna?",
+          "a": "5% at La Vista 6, plus 5% across the first two installments. Porto Sokhna and La Vista Topaz ask for 10%."
+        },
+        {
+          "q": "How far is Ain Sokhna from Cairo?",
+          "a": "La Vista places its La Vista 6 and Topaz resorts 140 km from Cairo."
         }
       ],
       "aliases": [

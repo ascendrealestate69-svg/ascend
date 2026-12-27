@@ -77,3 +77,7 @@
 - الـ title يفضل يكون أقل من 64 حرف بعد ما `{year}` تتحول لرقم السنة.
 - للمطور: `foundingDate` و`parentEn` و`hqEn` و`website` بيدخلوا في Organization schema، وما تكتبهمش غير لو متأكد.
 - ما تكررش أسئلة الأسعار والموقع وأنظمة السداد في `faq` بتاع الكمبوند، لأنها بتتولد أوتوماتيك. ركز على المطور والخدمات والتسليم ولمين يناسب.
+
+## pages.json
+
+Extra content for filter pages (`sheikh-zayed/apartments`) and down-payment pages, keyed by the page path under `/properties/`: `intro`, `sections`, `faq`, `sources`, plus `tiers` (price bands in millions), `monthly` (installment bands in EGP) and `over` (skip units already shown on a lower down-payment page). Titles are not set here.

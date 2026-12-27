@@ -1,0 +1,379 @@
+{
+ "_comment": "محتوى خاص بصفحات الفلاتر والمقدم. المفتاح = رابط الصفحة تحت /properties/. tiers = حدود الميزانية بالمليون، monthly = حدود القسط الشهري بالجنيه. الأرقام بتتحسب من properties.json.",
+ "ain-sokhna/chalets": {
+  "tiers": [
+   7,
+   12
+  ],
+  "sources": [
+   [
+    "عروض وقوائم أسعار المطورين (تاريخ كل عرض مكتوب في صفحة الوحدة)",
+    ""
+   ],
+   [
+    "La Vista – La Vista 6",
+    "https://lavista-developments.com/portfolio/lavista-6/"
+   ],
+   [
+    "La Vista – Topaz",
+    "https://lavista-developments.com/portfolio/topaz/"
+   ],
+   [
+    "La Vista – Topaz brochure",
+    "https://drive.google.com/file/d/1D2CoEOxlndSqhEBTutpYvhLfKvUr5ux5/view"
+   ],
+   [
+    "Amer Group – Porto Sokhna",
+    "https://amer-group.com/index.php/our-projects/porto-sokhna/"
+   ],
+   [
+    "Zawya – Polotano phase",
+    "https://www.zawya.com/en/press-release/companies-news/amer-group-obtains-license-from-the-general-authority-for-tourism-development-fuswfd1k"
+   ]
+  ],
+  "ar": {
+   "intro": "لو بتدور على شاليه في العين السخنة، عندنا {count} وحدة من مطورينها مباشرة، في [بورتو السخنة](/properties/porto-sokhna-amer/) و[لافيستا 6](/properties/la-vista-6-sokhna/) و[لافيستا توباز](/properties/la-vista-topaz/). الأسعار تبدأ من {min} جنيه، وفيهم شاليه استلام فوري وشاليه بمقدم 5%.",
+   "sections": [
+    {
+     "h": "أنهي قرية تناسبك في السخنة؟",
+     "p": [
+      "التلاتة على البحر، والفرق بينهم في ميعاد الاستلام ونظام السداد والمساحة:"
+     ],
+     "ul": [
+      "**عايز تستلم دلوقتي:** [لافيستا توباز](/properties/la-vista-topaz/). شاليه أرضي 3 غرف 150 م² بجاردن 60 م²، متشطب بالكامل واستلام فوري، بمقدم 10% وتقسيط 5 سنين.",
+      "**عايز أقل مقدم وأطول تقسيط:** [لافيستا 6](/properties/la-vista-6-sokhna/). شاليه 3 غرف 130 م² بمقدم 5% و5% على أول قسطين والباقي على 8 سنين، والاستلام يناير 2029.",
+      "**عايز أقل سعر وفيو بحر مباشر:** [بورتو السخنة](/properties/porto-sokhna-amer/). شاليه 70 م² في مرحلة ساوث بيتش، بمقدم 10% وأقساط كل 3 شهور على حوالي 5 سنين."
+     ]
+    },
+    {
+     "h": "الموقع والمسافات على طريق السخنة",
+     "p": [
+      "المسافات دي حسب المطورين:"
+     ],
+     "ul": [
+      "**لافيستا 6:** حوالي 5 كم بعد بورتو السخنة، وعلى بعد 140 كم من القاهرة. القرية على 325 فدان بواجهة شاطئ 1,300 متر.",
+      "**لافيستا توباز:** حوالي 11 كم بعد بورتو السخنة. القرية على 140 فدان بواجهة شاطئ 520 متر.",
+      "**بورتو السخنة:** شغال من 2007، وفيه تلفريك وجولف وأكوا بارك ومول وشاطئ خاص."
+     ]
+    },
+    {
+     "h": "الدور بيفرق كام في السعر؟",
+     "p": [
+      "في المرحلة الجديدة من لافيستا 6، نفس الشاليه الـ 130 م² سعره بيختلف حسب الدور (قائمة أبريل 2026):"
+     ],
+     "ul": [
+      "**الدور التاني:** من 9,350,000 جنيه",
+      "**الدور الأول:** من 10,450,000 جنيه",
+      "**الأرضي بجاردن 40 م²:** من 11,550,000 جنيه"
+     ]
+    },
+    {
+     "h": "اسأل عن إيه قبل ما تحجز شاليه؟",
+     "ul": [
+      "السعر المكتوب للدور والفيو اللي إنت عايزهم بالظبط، ولا سعر البداية؟",
+      "وديعة الصيانة كام، وبتتدفع إمتى؟",
+      "التشطيب كامل ولا نص تشطيب، ومكتوب كده في العقد؟",
+      "ميعاد الاستلام في العقد، وإيه اللي بيحصل لو اتأخر؟"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "فيه شاليهات استلام فوري في العين السخنة؟",
+     "a": "أيوه، عندنا شاليه 3 غرف 150 م² في لافيستا توباز متشطب واستلام فوري، بمقدم 10% وتقسيط 5 سنين."
+    },
+    {
+     "q": "فيه شاليه في العين السخنة بفيو بحر؟",
+     "a": "أيوه، شاليه 70 م² في مرحلة ساوث بيتش ببورتو السخنة، وحسب المطور كل وحدات المرحلة بفيو بحر."
+    },
+    {
+     "q": "أقل مقدم لشاليه في العين السخنة كام؟",
+     "a": "أقل نسبة مقدم عندنا 5% في لافيستا 6، ومعاها 5% كمان على أول قسطين. وبورتو السخنة ولافيستا توباز بمقدم 10%."
+    },
+    {
+     "q": "العين السخنة بعيدة عن القاهرة قد إيه؟",
+     "a": "حسب موقع لافيستا، قرى لافيستا 6 وتوباز على بعد 140 كم من القاهرة."
+    }
+   ]
+  }
+ },
+ "sheikh-zayed/apartments": {
+  "tiers": [
+   10,
+   15
+  ],
+  "sources": [
+   [
+    "عروض وقوائم أسعار المطورين (تاريخ كل عرض مكتوب في صفحة الوحدة)",
+    ""
+   ],
+   [
+    "Daily News Egypt – LMD unveils Being in New Zayed, partners with LA7 on Mindset",
+    "https://www.dailynewsegypt.com/?p=831939"
+   ],
+   [
+    "Daily News Egypt – LMD New Zayed project",
+    "https://www.dailynewsegypt.com/2024/12/29/lmd-egypt-to-launch-new-zayed-project-with-egp-10bn-investment/"
+   ],
+   [
+    "Daily News Egypt – AlMarasem launches Mar Ville in New Sheikh Zayed",
+    "https://www.dailynewsegypt.com/?p=845067"
+   ],
+   [
+    "AlMarasem – Mar Ville",
+    "https://www.almarasemdevelopment.com/projects/mar-ville---new-zayed"
+   ],
+   [
+    "Zawya – AlMarasem delivery plans",
+    "https://www.zawya.com/en/projects/construction/egyptian-developer-almarasem-to-open-120mln-hotel-apartments-project-in-new-cairo-f85innhh"
+   ],
+   [
+    "Arab Finance – Nations of Sky launches ORB in West Cairo",
+    "https://arabfinance.com/en/news/newdetails/48620"
+   ],
+   [
+    "Nations of Sky",
+    "https://nationsofsky.com/"
+   ],
+   [
+    "Enterprise – Palm Hills, Mountain View, Nations of Sky, Mostakbal Misr ink Jirian contract (يونيو 2025)",
+    "https://enterpriseam.com/egypt/2025/06/02/palm-hills-mountain-view-nations-of-sky-mostakbal-misr-ink-partnership-and-development-contract-for-jirian-project/"
+   ],
+   [
+    "Palm Hills Investor Relations – Palm Hills Jirian",
+    "https://ir.palmhillsdevelopments.com/en-us/newsevents/newsarticle/palm-hills-developments-unveils-palm-hills-jirian-a-transformative-residential-project-featuring-a-branch-of-the-nile-river-in-new-sheikh-zayed-spanning-361-feddan"
+   ],
+   [
+    "Mountain View – Jirian",
+    "https://www.mountainviewegypt.com/projects/jirian"
+   ],
+   [
+    "SODIC – The Estates Residences",
+    "https://www.sodic.com/our-developments/the-estates-residences"
+   ],
+   [
+    "SODIC – The Estates",
+    "https://www.sodic.com/our-developments/the-estates"
+   ],
+   [
+    "Aldar – The Estates Residences",
+    "https://www.aldar.com/properties/en/egp/egypt/estates-residences"
+   ]
+  ],
+  "ar": {
+   "intro": "شقق الشيخ زايد عندنا {count} وحدة تبدأ من {min} جنيه، من استوديو فندقي مفروش لحد شقة 4 غرف وبنتهاوس بروف. معظمها في الشيخ زايد الجديدة حوالين مطار سفنكس وجريان، والباقي في زايد نفسها جنب مول العرب وفي سوديك ويست.",
+   "sections": [
+    {
+     "h": "زايد القديمة ولا زايد الجديدة؟",
+     "p": [
+      "ده أول قرار، لأنه بيغير السعر وميعاد الاستلام والخدمات اللي حواليك:"
+     ],
+     "ul": [
+      "**جوه الشيخ زايد:** [أورب](/properties/orb-nations-of-sky/) على محور جمال عبد الناصر جنب مول العرب، ودقايق من مستشفى دار الفؤاد حسب المطور. الشقق متشطبة والاستلام خلال سنتين.",
+      "**سوديك ويست:** [ذا إستيتس ريزيدنسز](/properties/the-estates-sodic/) على طريق القاهرة إسكندرية الصحراوي، والتسليم 2030.",
+      "**الشيخ زايد الجديدة:** [مارفيل](/properties/marville-new-zayed/) عند الكيلو 46 الصحراوي، و[مايندست](/properties/mindset-lmd/) قدام مطار سفنكس، و[جريان](/properties/jirian-palm-hills/) على محور الشيخ زايد. دي منطقة لسه بتتبني، فاختارها لو مش مستعجل على السكن."
+     ]
+    },
+    {
+     "h": "تختار أنهي كمبوند حسب احتياجك؟",
+     "ul": [
+      "**أقل سعر بداية وتقسيط 10 سنين:** [مايندست LMD](/properties/mindset-lmd/). شقة غرفة 66 م² متشطبة بمقدم 5%، والقسط سنوي في آخر كل سنة.",
+      "**أقرب استلام:** [أورب](/properties/orb-nations-of-sky/). شقق غرفتين و3 غرف من 160 م²، استلام خلال سنتين.",
+      "**شقة عيلة كبيرة:** [مارفيل](/properties/marville-new-zayed/). 3 غرف 166 م² و4 غرف 240 م²، متشطبة وجراج تحت الأرض.",
+      "**شقة فندقية للإيجار:** [مارزيدنس سيجنتشر](/properties/maresidence-rotana/). استوديو وغرفة وغرفتين مفروشين بإدارة روتانا، والاستلام خلال 3.5 سنة.",
+      "**فيو نيل وجولف:** [جريان ماونتن فيو](/properties/jirian-mountain-view/) و[جريان بالم هيلز](/properties/jirian-palm-hills/)، شقق متشطبة على مسار النيل الجديد."
+     ]
+    },
+    {
+     "h": "مسافات مهمة من مارفيل في زايد الجديدة",
+     "p": [
+      "حسب موقع المراسم المطورة للمشروع:"
+     ],
+     "ul": [
+      "مطار سفنكس: 3 دقايق",
+      "القرية الذكية: 7 دقايق",
+      "المتحف المصري الكبير: 15 دقيقة",
+      "المهندسين: 25 دقيقة"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "فيه شقق في الشيخ زايد بمقدم 5%؟",
+     "a": "أيوه، أغلب الشقق اللي عندنا في زايد بمقدم 5%، زي مايندست ومارفيل وأورب وجريان. مارزيدنس سيجنتشر بمقدم 8%. وبعض المشروعات بتطلب 5% كمان بعد شهور، والتفاصيل في صفحة كل وحدة."
+    },
+    {
+     "q": "الشقق في الشيخ زايد متشطبة؟",
+     "a": "شقق مايندست ومارفيل وأورب وجريان متشطبة بالكامل حسب المطورين، ومارزيدنس سيجنتشر متشطبة ومفروشة."
+    },
+    {
+     "q": "أقرب استلام لشقة في الشيخ زايد إمتى؟",
+     "a": "أورب، والمطور بيقول الاستلام خلال سنتين (عرض نوفمبر 2026)."
+    }
+   ]
+  }
+ },
+ "sheikh-zayed/villas": {
+  "tiers": [
+   15,
+   25
+  ],
+  "sources": [
+   [
+    "عروض وقوائم أسعار المطورين (تاريخ كل عرض مكتوب في صفحة الوحدة)",
+    ""
+   ],
+   [
+    "Arabia Holding – Elora",
+    "https://arabia-holding.com/en/communities/residential/9-elora"
+   ],
+   [
+    "TBK Developments – Key of Greens",
+    "https://tbkdevelopments.com/three-major-projects/"
+   ],
+   [
+    "Dorra Developments – Ranches",
+    "https://dorra-developments.com/project/ranches/"
+   ],
+   [
+    "الموقع الرسمي – Solana by ORA",
+    "https://oradevelopers.com/properties/solana-by-ora"
+   ],
+   [
+    "Invest-Gate – Solana West",
+    "https://invest-gate.me/news/ora-developers-egypt-and-the-national-bank-of-egypt-nbe-have-signed-a-long-term-financing-agreement-worth-egp-3bn-to-fund-part-of-the-investment-cost-of-the-solana-west-development/"
+   ],
+   [
+    "SODIC – VYE",
+    "https://www.sodic.com/our-developments/undefined/vye"
+   ],
+   [
+    "Enterprise – Palm Hills, Mountain View, Nations of Sky, Mostakbal Misr ink Jirian contract (يونيو 2025)",
+    "https://enterpriseam.com/egypt/2025/06/02/palm-hills-mountain-view-nations-of-sky-mostakbal-misr-ink-partnership-and-development-contract-for-jirian-project/"
+   ],
+   [
+    "Palm Hills Investor Relations – Palm Hills Jirian",
+    "https://ir.palmhillsdevelopments.com/en-us/newsevents/newsarticle/palm-hills-developments-unveils-palm-hills-jirian-a-transformative-residential-project-featuring-a-branch-of-the-nile-river-in-new-sheikh-zayed-spanning-361-feddan"
+   ]
+  ],
+  "ar": {
+   "intro": "عندنا {count} فيلا وتاون هاوس وتوين هاوس للبيع في الشيخ زايد، تبدأ من {min} جنيه. كلها في الشيخ زايد الجديدة، من 6 مطورين: أرابيا وTBK ودرة وأورا وسوديك وبالم هيلز.",
+   "sections": [
+    {
+     "h": "تاون هاوس ولا توين ولا فيلا مستقلة؟",
+     "p": [
+      "الفرق الأساسي في الخصوصية والسعر:"
+     ],
+     "ul": [
+      "**تاون هاوس:** بيت في صف بيوت، وأقل سعر في زايد عندنا. في [كي أوف جرينز](/properties/key-of-greens-tbk/) من 184 لـ 220 م²، وفي [إيلورا](/properties/elora-arabia/) 174 و214 م²، وفي [سولانا](/properties/solana-new-zayed/) من 210 م².",
+      "**توين هاوس:** بيتين جنب بعض بحيطة واحدة مشتركة. عندنا توين 234 م² في [إيلورا](/properties/elora-arabia/).",
+      "**فيلا مستقلة:** أعلى خصوصية وسعر. عندنا 260 م² في [إيلورا](/properties/elora-arabia/)، وفيلا متشطبة 196 م² على أرض 268 م² في [جريان بالم هيلز](/properties/jirian-palm-hills/)."
+     ]
+    },
+    {
+     "h": "تختار أنهي كمبوند حسب احتياجك؟",
+     "ul": [
+      "**متشطب بالكامل وبأقل سعر:** [كي أوف جرينز](/properties/key-of-greens-tbk/) مرحلة Gardens، قدام مطار سفنكس. مقدم 7% وأقساط شهرية متدرجة على 5 سنين.",
+      "**أطول تقسيط:** [إيلورا](/properties/elora-arabia/) بمقدم 5% على 10 سنين، والمطور عنده فيلا مبنية للمعاينة.",
+      "**أقرب استلام:** [ڤاي سوديك](/properties/vye-sodic/)، تاون هاوس 196 م² من غير تشطيب داخلي (كور آند شل)، تسليم ديسمبر 2026.",
+      "**نادي فروسية وبيوت دور واحد:** [رانشيز درة](/properties/ranches-dorra/)، بمقدم 5% على 9 سنين واستلام بعد 4 سنين."
+     ]
+    },
+    {
+     "h": "موقع كمبوندات الفيلات في زايد الجديدة",
+     "p": [
+      "المشروعات متجمعة على محورين رئيسيين حسب المطورين:"
+     ],
+     "ul": [
+      "**طريق الضبعة والدائري الأوسطي:** إيلورا وسولانا وڤاي سوديك.",
+      "**طريق القاهرة إسكندرية الصحراوي ومطار سفنكس:** كي أوف جرينز عند الكيلو 47، وجريان قريبة من الصحراوي ومحور 26 يوليو."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "فيه تاون هاوس متشطب في الشيخ زايد؟",
+     "a": "أيوه، تاون هاوس مرحلة Gardens في كي أوف جرينز متشطب بالكامل حسب المطور."
+    },
+    {
+     "q": "فيه فيلات في الشيخ زايد قريبة الاستلام؟",
+     "a": "أيوه، تاون هاوس 196 م² في ڤاي سوديك، والتسليم المعلن ديسمبر 2026. الوحدة كور آند شل، يعني هتحتاج ميزانية تشطيب."
+    },
+    {
+     "q": "أقل مقدم لفيلا في الشيخ زايد كام؟",
+     "a": "5% في إيلورا ورانشيز درة وجريان بالم هيلز."
+    }
+   ]
+  }
+ },
+ "apartments/down-payment-under-300k": {
+  "monthly": [
+   25000,
+   50000
+  ],
+  "ar": {
+   "sections": [
+    {
+     "h": "إزاي تختار شقة بمقدم 300 ألف من غير مفاجآت؟",
+     "p": [
+      "المقدم القليل بيسهّل البداية، بس مش هو كل اللي هتدفعه في أول سنة. راجع التلات أرقام دول قبل الحجز:"
+     ],
+     "ul": [
+      "**الدفعة التانية:** مشروعات كتير بتطلب دفعة زي المقدم بعد شهر أو 3 شهور. مثلًا مقدم 5% + 5% بعد 3 شهور معناه إنك محتاج ضعف المبلغ جاهز.",
+      "**القسط:** كل ما المقدم يقل، القسط بيزيد أو المدة بتطول. اسأل القسط شهري ولا ربع سنوي ولا سنوي، وثابت ولا متدرج.",
+      "**وديعة الصيانة:** بتتدفع منفصلة، ومش داخلة في المقدم ولا في القسط المكتوب."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "المقدم القليل معناه إن السعر أغلى؟",
+     "a": "ممكن. مطورين كتير بيقدموا خصم على الكاش أو على مدة تقسيط أقصر، فقارن إجمالي السعر في كل نظام مش المقدم بس."
+    },
+    {
+     "q": "معايا 300 ألف بس، أحجز؟",
+     "a": "لو نظام الوحدة فيه دفعة تانية قريبة، خلي معاك الدفعتين قبل ما تحجز، واحسب القسط على دخلك. وشوف كمان صفحة شقق بمقدم 500 ألف للمقارنة."
+    }
+   ]
+  }
+ },
+ "apartments/down-payment-under-500k": {
+  "monthly": [
+   50000,
+   75000
+  ],
+  "over": 300000,
+  "ar": {
+   "sections": [
+    {
+     "h": "500 ألف مقدم: تاخد شقة أكبر ولا تقلل القسط؟",
+     "p": [
+      "لما المقدم اللي معاك يزيد من 300 لـ 500 ألف، بيبقى قدامك طريقين:"
+     ],
+     "ul": [
+      "**شقة أكبر أو منطقة أغلى:** هتلاقي هنا وحدات مقدمها بين 300 و500 ألف في التجمع الخامس والشيخ زايد و6 أكتوبر، منها شقق غرفتين و3 غرف. بس سعرها أعلى، فقسطها كمان أعلى.",
+      "**قسط أخف:** خد وحدة مقدمها أقل من [300 ألف](/properties/apartments/down-payment-under-300k/)، وخلي الفرق للدفعة التانية أو وديعة الصيانة أو التشطيب."
+     ]
+    },
+    {
+     "h": "مثال: مقدم 5% على شقة بـ 9 مليون",
+     "ul": [
+      "المقدم: 450,000 جنيه",
+      "لو فيه 5% كمان بعد 3 شهور: 450,000 جنيه تانية، يعني 900,000 جنيه في أول 3 شهور",
+      "الباقي 8,100,000 جنيه على 8 سنين: حوالي 84,375 جنيه في الشهر"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "500 ألف مقدم تكفي شقة في التجمع الخامس؟",
+     "a": "أيوه، فيه وحدات في التجمع مقدمها 500 ألف أو أقل في الجدول. الأهم إن القسط يناسب دخلك، لأن أغلبها سعرها فوق 6 مليون جنيه."
+    },
+    {
+     "q": "الأحسن مقدم أكبر ولا تقسيط أطول؟",
+     "a": "المقدم الأكبر بيقلل القسط، والمدة الأطول بتخفف القسط بس ممكن ترفع السعر الإجمالي عند بعض المطورين. قارن إجمالي السعر في كل نظام."
+    }
+   ]
+  }
+ }
+}
