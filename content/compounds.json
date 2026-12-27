@@ -3684,6 +3684,18 @@
             "مطار القاهرة وطريق السويس: 12 دقيقة",
             "وسط البلد: 15 دقيقة"
           ]
+        },
+        {
+          "h": "أنواع الوحدات والأدوار في ذا وان",
+          "p": [
+            "المساحات والتشطيب حسب بروشور الغنيم:"
+          ],
+          "ul": [
+            "**محلات:** تبدأ من 20 م²، كور آند شيل (هيكل من غير تشطيب)، في الأرضي والأول.",
+            "**عيادات:** تبدأ من 25 م²، وايت بوكس (نص تشطيب)، من التاني للرابع.",
+            "**مكاتب إدارية:** تبدأ من 25 م²، وايت بوكس، من التاني للرابع.",
+            "التصميم المعماري لمكتب Azure Architects."
+          ]
         }
       ],
       "faq": [
@@ -3740,6 +3752,18 @@
             "Heliopolis: 10 minutes",
             "Cairo Airport and Suez Road: 12 minutes",
             "Downtown Cairo: 15 minutes"
+          ]
+        },
+        {
+          "h": "Unit types and floors in The One",
+          "p": [
+            "Sizes and finishing from GDG's brochure:"
+          ],
+          "ul": [
+            "**Shops:** from 20 sqm, core and shell, on the ground and first floors.",
+            "**Clinics:** from 25 sqm, white box, on floors two to four.",
+            "**Offices:** from 25 sqm, white box, on floors two to four.",
+            "Architecture by Azure Architects."
           ]
         }
       ],
