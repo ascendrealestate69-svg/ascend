@@ -521,7 +521,9 @@ const FAMILIES = [
 ];
 const familyOf = (p) => FAMILIES.find((f) => f.kinds.includes(kindOf(p).en)) || FAMILIES[0];
 const textOf = (p) => `${p.title || ''} ${p.titleEn || ''} ${p.description || ''}`;
-const isRTM = (p) => /استلام فوري|ready to move|ready-to-move|\bRTM\b/i.test(textOf(p));
+// Ready to move: read from the title and the unit's own lines. Search-phrase lines (🔎), project blurbs ("ليه ...") and lists of other units
+// ("📋 المتاح في ...") mention "استلام فوري" for units that are not ready, so they are skipped.
+const isRTM = (p) => { const re = /استلام فوري|ready to move|ready-to-move|\bRTM\b/i; return re.test(`${p.title || ''} ${p.titleEn || ''}`) || String(p.description || '').split('\n').filter((l) => !/🔎|كلمات بحث|بيدور عليها|ليه |📋 المتاح في/.test(l)).some((l) => re.test(l)); };
 const isInst = (p) => /تقسيط|أقساط|قسط|installment|down ?payment|مقدم/i.test(textOf(p));
 const MIN_FILTER = 2;
 // Each filter page: { dir, list, h1, kw (main keyword), parent: {name, href}, kind }
@@ -668,6 +670,10 @@ const keyLinks = ({ list = [], areas: as = [], fam = null, self = '' }) => {
     if ((!fam || fam === 'apartments') && fpage('sheikh-zayed/apartments')) add('sheikh-zayed/apartments', 'شقق للبيع في الشيخ زايد');
     if ((!fam || fam === 'villas') && fpage('sheikh-zayed/villas')) add('sheikh-zayed/villas', 'فيلات للبيع في الشيخ زايد');
   }
+  if (as.includes('new-cairo')) {
+    if ((!fam || ['shops', 'offices'].includes(fam)) && list.some((p) => ['clinic', 'shop', 'office'].includes(kindOf(p).en)) && fpage('new-cairo/clinics')) add('new-cairo/clinics', 'عيادات للبيع في التجمع الخامس');
+    if (list.some(isRTM) && fpage('new-cairo/ready-to-move')) add('new-cairo/ready-to-move', 'شقق استلام فوري في التجمع الخامس');
+  }
   return out;
 };
 const withKey = (items, o) => [...items, ...keyLinks(o).filter((x) => !items.some((y) => y.href === x.href))];
@@ -678,6 +684,16 @@ const bandsHtml = ({ h, note = '', list, valOf, edges, unit, fmt }) => {
   const rows = bands.filter((b) => b.l.length); if (rows.length < 2) return '';
   return `<section class="leading-8 mt-10"><h2 class="text-xl font-bold mb-3">${esc(h)}</h2>${note ? `<p class="text-white/85 mb-4">${esc(note)}</p>` : ''}<div class="overflow-x-auto"><table class="w-full text-sm border border-white/10"><thead><tr class="bg-white/5"><th class="text-right p-3">${esc(unit)}</th><th class="text-right p-3">عدد الوحدات</th><th class="text-right p-3">أقل وحدة في الفئة دي</th></tr></thead><tbody>${rows.map((b) => { const m = [...b.l].sort((x, y) => valOf(x) - valOf(y))[0]; return `<tr class="border-b border-white/10"><td class="p-3 whitespace-nowrap">${b.hi === Infinity ? `أكتر من ${fmt(b.lo)}` : b.lo ? `من ${fmt(b.lo)} لـ ${fmt(b.hi)}` : `لحد ${fmt(b.hi)}`}</td><td class="p-3">${b.l.length}</td><td class="p-3"><a class="g hover:underline" href="/${OUT_DIR}/${slugOf(m)}.html">${esc(unitLabel(m))}${Number(m.area) > 0 ? ` ${m.area} م²` : ''} – ${esc(compoundOf(m)?.ar || areaOf(m).ar)}</a>: ${valOf(m) === Number(m.price) ? '' : 'حوالي '}${money(valOf(m))} جنيه</td></tr>`; }).join('')}</tbody></table></div></section>`;
 };
+// Price per m² by unit type: median of our own listings, so one outlier does not move it.
+const medianOf = (v) => { const a = [...v].sort((x, y) => x - y), m = a.length >> 1; return a.length ? Math.round(a.length % 2 ? a[m] : (a[m - 1] + a[m]) / 2) : 0; };
+const ppmRows = (list, keyOf) => { const m = new Map(); for (const p of list) { const v = ppmOf(p); if (v) (m.get(keyOf(p)) || m.set(keyOf(p), []).get(keyOf(p))).push(v); } return [...m.entries()].filter(([, v]) => v.length >= 2).map(([k, v]) => ({ k, n: v.length, med: medianOf(v), lo: Math.min(...v), hi: Math.max(...v) })).sort((x, y) => x.med - y.med); };
+// Unit types people search for by name inside a wider page (townhouse, twin house, duplex, penthouse, studio, serviced).
+const TYPE_BLOCKS = [
+  { ar: 'تاون هاوس', en: 'Townhouses', ok: (p) => kindOf(p).en === 'townhouse' }, { ar: 'توين هاوس', en: 'Twin houses', ok: (p) => kindOf(p).en === 'twin-house' },
+  { ar: 'دوبلكس', en: 'Duplexes', ok: (p) => kindOf(p).en === 'duplex' }, { ar: 'بنتهاوس', en: 'Penthouses', ok: (p) => kindOf(p).en === 'penthouse' },
+  { ar: 'شقق فندقية', en: 'Serviced apartments', ok: (p) => /فندقي/.test(String(p.title || '')) && familyOf(p).en === 'apartments' },
+];
+const typeBlocks = (list, max = 6) => TYPE_BLOCKS.map((t) => ({ t, l: list.filter(t.ok).sort((x, y) => (Number(x.price) || 9e12) - (Number(y.price) || 9e12)) })).filter((x) => x.l.length >= 2 && x.l.length < list.length).map((x) => ({ ...x, top: x.l.slice(0, max) }));
 const peersOf = (c, a) => (c ? compounds.get(c.en).list : areas.get(a.en).list);
 const payPlanOf = (p, dn, yrs) => {
   const price = Number(p.price) || 0, pct = pctOf(dn), y = Number(yrs) || 0;
@@ -1068,6 +1084,9 @@ const statRowsAr = (list) => { const s = lstats(list); return [
 ]; };
 const linkList = (items) => items.map(([href, t]) => `<a class="g hover:underline" href="${href}">${esc(t)}</a>`).join('، ');
 
+const ppmHtmlAr = (list, name) => { const rows = ppmRows(list, (p) => kindOf(p).ar); return rows.length < 2 ? '' : `<section class="leading-8 mt-10"><h2 class="text-xl font-bold mb-3">سعر المتر في ${esc(name)} ${YEAR} حسب نوع الوحدة</h2><p class="text-white/85 mb-4">الأرقام محسوبة من الوحدات المعروضة عندنا بس، مش متوسط السوق كله. الوسيط يعني نص الوحدات سعر مترها أقل من الرقم ده ونصها أعلى.</p><div class="overflow-x-auto"><table class="w-full text-sm border border-white/10"><thead><tr class="bg-white/5"><th class="text-right p-3">نوع الوحدة</th><th class="text-right p-3">وسيط سعر المتر</th><th class="text-right p-3">أقل وأعلى سعر متر</th><th class="text-right p-3">عدد الوحدات</th></tr></thead><tbody>${rows.map((x) => `<tr class="border-t border-white/10"><td class="p-3">${esc(x.k)}</td><td class="p-3 g font-bold whitespace-nowrap">${money(x.med)} جنيه</td><td class="p-3 whitespace-nowrap">${x.lo === x.hi ? money(x.lo) : `${money(x.lo)} – ${money(x.hi)}`}</td><td class="p-3">${x.n}</td></tr>`).join('')}</tbody></table></div><p class="text-sm text-white/60 mt-3">سعر المتر بيختلف حسب التشطيب والموقع وميعاد الاستلام ونظام السداد، فقارن وحدات شبه بعض.</p></section>`; };
+const typesHtmlAr = (list, where) => typeBlocks(list).map(({ t, l, top }) => { const s = lstats(l); return `<section class="leading-8 mt-10"><h2 class="text-xl font-bold mb-3">${t.ar} للبيع في ${esc(where)}</h2><p class="text-white/85 mb-3">عندنا ${nUnits(l.length)}، المساحات ${esc(rangeAr(s.minA, s.maxA, ' م²'))} والأسعار ${esc(rangeAr(s.minP, s.maxP, ' جنيه'))}.${l.length > top.length ? ` دي أقل ${top.length} وحدات سعر:` : ''}</p><ul class="list-disc pr-6 text-white/85">${top.map((p) => `<li><a class="g hover:underline" href="/${OUT_DIR}/${slugOf(p)}.html">${esc(unitLabel(p))}${Number(p.area) > 0 ? ` ${p.area} م²` : ''} – ${esc(compoundOf(p)?.ar || areaOf(p).ar)}</a>: ${money(p.price)} جنيه${downOf(p) && pctOf(downOf(p)) ? `، مقدم ${pctOf(downOf(p))}%` : ''}${yearsOf(p) ? ` وتقسيط ${esc(yrsTxt(yearsOf(p)))}` : ''}</li>`).join('')}</ul></section>`; }).join('');
+
 for (const a of areas.values()) {
   const kp = kindsPhrase(a.list);
   const cs = [...compounds.values()].filter((c) => c.area.en === a.en);
@@ -1082,7 +1101,7 @@ for (const a of areas.values()) {
     ['المطورين', linkList(devs.map((d) => [devHref(d), d.ar]))], aliasRow(K, 'ar'), ...statRowsAr(a.list),
   ]) + sectionsHtml(A.sections, ctx) : '';
   hubUrls.push(hub({
-    extra: (cs.filter((c) => c.list.length).length >= 3 ? `<p class="mt-8"><a class="g hover:underline font-bold" href="/guides/best-compounds-${a.en}/">قارن كمبوندات ${esc(a.ar)}: الأسعار وسعر المتر والمقدم والتقسيط في جدول واحد ←</a></p>` : '') + guideHtml(a.en) + ac.extra + (K ? sourcesHtml(K.sources) : ''), faq: mergeFaq(faqOf(A, ctx), ac.faq),
+    extra: ppmHtmlAr(a.list, a.ar) + (cs.filter((c) => c.list.length).length >= 3 ? `<p class="mt-8"><a class="g hover:underline font-bold" href="/guides/best-compounds-${a.en}/">قارن كمبوندات ${esc(a.ar)}: الأسعار وسعر المتر والمقدم والتقسيط في جدول واحد ←</a></p>` : '') + guideHtml(a.en) + ac.extra + (K ? sourcesHtml(K.sources) : ''), faq: mergeFaq(faqOf(A, ctx), ac.faq),
     bottom: relHtmlAr(withKey([...FAMILIES.map((g) => ({ href: fpage(`${a.en}/${g.en}`), text: `${g.pl} للبيع في ${a.ar}` })).filter((x) => x.href), ...relAr({ a, self: `/${OUT_DIR}/${a.en}/`, max: 14 })].filter((x, i, arr) => arr.findIndex((y) => y.text === x.text) === i).slice(0, 16), { list: a.list, areas: [a.en] })),
     en: enI.index && arIndex ? enEntityUrl('areas', a) : '', noindex: !arIndex, top, note: PRICE_NOTE_AR,
     gridTitle: A ? `${kp} متاحة للبيع في ${a.ar} (${a.list.length})` : '',
@@ -1166,7 +1185,7 @@ for (const f of filters) {
   const enTwin = f.compound && !f.noindex && EN_ENTITY.compounds(f.compound).index && (C.compounds[f.compound.en]?.en ? f.list : f.list.filter(hasEn)).length >= MIN_INDEX ? `${SITE}/${EN_DIR}/${f.dir}/` : '';
   const fu = (hub({
     noindex: f.noindex, en: enTwin,
-    extra: (PG ? sectionsHtml(PG.ar.sections, pctx) + bandsHtml({ h: `${f.kw} حسب ميزانيتك`, list: f.list, valOf: (p) => Number(p.price) || 0, edges: PG.tiers.map((x) => x * 1e6), unit: 'السعر', fmt: (v) => `${v / 1e6} مليون` }) : '') + (f.guide ? guideHtml(f.guide) : '') + fc.extra + ((f.compound || f.area) ? relHtmlAr(withKey(relAr({ c: f.compound, a: f.area || f.compound.area, d: f.compound ? devOf(f.compound.list[0]) : null, fam: f.fam, self: `/${OUT_DIR}/${f.dir}/` }), { list: f.list, areas: [(f.area || f.compound.area).en], fam: f.fam?.en, self: `/${OUT_DIR}/${f.dir}/` })) : relHtmlAr(keyLinks({ list: f.list, areas: [...new Set(f.list.map((p) => areaOf(p).en))], fam: f.fam?.en, self: `/${OUT_DIR}/${f.dir}/` }))) + (PG ? sourcesHtml(PG.sources) : ''), faq: mergeFaq(faqOf(PG?.ar, pctx), fc.faq), dir: f.dir, list: f.list, trail,
+    extra: (f.fam && !f.compound && !f.beds ? typesHtmlAr(f.list, f.area ? f.area.ar : 'مصر') : '') + (PG ? sectionsHtml(PG.ar.sections, pctx) + bandsHtml({ h: `${f.kw} حسب ميزانيتك`, list: f.list, valOf: (p) => Number(p.price) || 0, edges: PG.tiers.map((x) => x * 1e6), unit: 'السعر', fmt: (v) => `${v / 1e6} مليون` }) : '') + (f.guide ? guideHtml(f.guide) : '') + fc.extra + ((f.compound || f.area) ? relHtmlAr(withKey(relAr({ c: f.compound, a: f.area || f.compound.area, d: f.compound ? devOf(f.compound.list[0]) : null, fam: f.fam, self: `/${OUT_DIR}/${f.dir}/` }), { list: f.list, areas: [(f.area || f.compound.area).en], fam: f.fam?.en, self: `/${OUT_DIR}/${f.dir}/` })) : relHtmlAr(keyLinks({ list: f.list, areas: [...new Set(f.list.map((p) => areaOf(p).en))], fam: f.fam?.en, self: `/${OUT_DIR}/${f.dir}/` }))) + (PG ? sourcesHtml(PG.sources) : ''), faq: mergeFaq(faqOf(PG?.ar, pctx), fc.faq), dir: f.dir, list: f.list, trail,
     h1: `${f.kw}${(f.fam || f.sub) && !f.pay ? ' بالتقسيط' : ''}`,
     title: [`${f.kw} ${YEAR} – تبدأ من ${money(fc.min)} جنيه`, `${f.kw} ${YEAR} | الأسعار والتقسيط`, `${f.kw} ${YEAR}`, cut(f.kw, 64)].find((t) => t.length <= 64) + ` | ${BRAND}`,
     desc: cut(`${nOffers(f.list.length)} ${f.kw}${f.compound ? ' ' + f.compound.area.ar : ''}${payTxt ? ' ' + payTxt : ''}${fc.cs.length && !f.compound ? ' في ' + fc.cs.slice(0, 4).join(' و') : ''}، تبدأ من ${money(fc.min)} جنيه. أسعار ومساحات وخطط سداد رسمية من المطورين.`, 158),
@@ -1826,6 +1845,8 @@ ${relHtmlEn(relEn({ c, a, d: d0, fam: familyOf(p), self: `/${EN_DIR}/${slugOf(p)
 <div class="p-4"><h3 class="font-bold mb-1" lang="en">${esc(plain(p.titleEn) || seoTitleOf(p))}</h3><p class="text-sm text-white/60">${esc(p.locationEn || p.location || '')} · Arabic listing</p><p class="g font-bold mt-2">From EGP ${money(p.price)}</p>${planLineEn(p)}</div></a>`;
   const hrefEn = (kind, x) => (EN_ENTITY[kind](x).exists ? enEntityUrl(kind, x) : `${SITE}/${OUT_DIR}/${kind === 'developers' ? 'developers/' : ''}${x.en}/`).replace(SITE, '');
   const linkListEn = (items) => items.map(([href, t]) => `<a class="g hover:underline" href="${href}">${esc(t)}</a>`).join(', ');
+  const ppmHtmlEn = (list, name) => { const rows = ppmRows(list, (p) => kEn(p)[0]); return rows.length < 2 ? '' : `<section class="leading-8 mt-10"><h2 class="text-xl font-bold mb-3">Price per m² in ${esc(name)} ${YEAR} by unit type</h2><p class="text-white/85 mb-4">These figures come only from the units we list, not the whole market. The median means half of the units cost less per m² and half cost more.</p><div class="overflow-x-auto"><table class="w-full text-sm border border-white/10"><thead><tr class="bg-white/5"><th class="p-3 text-left">Unit type</th><th class="p-3 text-left">Median price per m²</th><th class="p-3 text-left">Lowest to highest</th><th class="p-3 text-left">Units</th></tr></thead><tbody>${rows.map((x) => `<tr class="border-t border-white/10"><td class="p-3">${esc(x.k)}</td><td class="p-3 g font-bold whitespace-nowrap">EGP ${money(x.med)}</td><td class="p-3 whitespace-nowrap">${x.lo === x.hi ? money(x.lo) : `${money(x.lo)} – ${money(x.hi)}`}</td><td class="p-3">${x.n}</td></tr>`).join('')}</tbody></table></div></section>`; };
+  const typesHtmlEn = (list, where) => typeBlocks(list.filter(hasEn), 5).map(({ t, l, top }) => { const s = lstats(l); return `<section class="leading-8 mt-10"><h2 class="text-xl font-bold mb-3">${t.en} for sale in ${esc(where)}</h2><p class="text-white/85 mb-3">${l.length} units, ${esc(rangeEn(s.minA, s.maxA, '', ' m²'))}, ${esc(rangeEn(s.minP, s.maxP, 'EGP '))}.${l.length > top.length ? ` The ${top.length} lowest-priced:` : ''}</p><ul class="list-disc pl-6 text-white/85">${top.map((p) => `<li><a class="g hover:underline" href="${enUrlOf(p).replace(SITE, '')}">${esc(Number(p.beds) > 0 ? `${p.beds}-bedroom ${kEn(p)[0].toLowerCase()}` : kEn(p)[0])}${Number(p.area) > 0 ? `, ${p.area} m²` : ''} – ${esc(compoundOf(p) ? compEn(compoundOf(p)) : areaEn(areaOf(p)))}</a>: EGP ${money(p.price)}${downOf(p) && pctOf(downOf(p)) ? `, ${pctOf(downOf(p))}% down` : ''}${yearsOf(p) ? ` over ${yrsEn(yearsOf(p))}` : ''}</li>`).join('')}</ul></section>`; }).join('');
   const rangeEn = (a, b, pre = '', u = '') => (a && b ? (a === b ? `${pre}${money(a)}${u}` : `${pre}${money(a)} – ${pre}${money(b)}${u}`) : '');
   const statRowsEn = (list) => { const s = lstats(list); return [
     ['Unit types we list', esc(priceRows(list, (p) => kEn(p)[0]).map(([k, r]) => `${k} (${r.n})`).join(', '))], ['Size range', esc(rangeEn(s.minA, s.maxA, '', ' m²'))], ['Price range', esc(rangeEn(s.minP, s.maxP, 'EGP '))],
@@ -1870,7 +1891,7 @@ ${rel}`,
       intro: E?.intro ? inline(E.intro, ctx) : `${enN(list.length, 'listing')} for sale in ${esc(areaEn(a))}${cs.length ? ` across ${cs.length} compound${cs.length > 1 ? 's' : ''}` : ''}, starting from EGP ${money(min)}. Every listing shows the size, the developer's starting price, the payment plan and the source of the price${sd ? ` (latest price list: ${monthEn(sd)})` : ''}.`,
       trail: [T0, T1, { name: `Properties for sale in ${areaEn(a)}`, href: `/${EN_DIR}/${a.en}/` }],
       links: cs.map((c) => chipEn(hrefEn('compounds', c), compEn(c))).join(''),
-      extra: `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-3">${esc(areaEn(a))} property prices by unit type</h2>${tableEn('Unit type', priceRows(list, (p) => kEn(p)[0]))}</section>${K && E ? sourcesHtml(K.sources, 'Sources') : ''}`,
+      extra: ppmHtmlEn(list, areaEn(a)) + typesHtmlEn(list, areaEn(a)) + `<section class="border-t border-white/10 pt-8 mt-10"><h2 class="text-xl font-bold mb-3">${esc(areaEn(a))} property prices by unit type</h2>${tableEn('Unit type', priceRows(list, (p) => kEn(p)[0]))}</section>${K && E ? sourcesHtml(K.sources, 'Sources') : ''}`,
       ldExtra: E ? [{ '@context': 'https://schema.org', '@type': 'Place', name: areaEn(a), alternateName: altNames(K, a.ar), url: `${SITE}/${EN_DIR}/${a.en}/`, geo: geoLd(AREA_GEO[a.en]), address: { '@type': 'PostalAddress', addressLocality: areaEn(a), addressCountry: 'EG' }, containedInPlace: { '@type': 'Country', name: 'Egypt' } }] : [],
     }));
   }

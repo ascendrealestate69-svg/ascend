@@ -375,5 +375,275 @@
     }
    ]
   }
+ },
+ "new-cairo/clinics": {
+  "tiers": [
+   5,
+   6
+  ],
+  "sources": [
+   [
+    "عروض وقوائم أسعار المطورين (تاريخ كل عرض مكتوب في صفحة الوحدة)",
+    ""
+   ],
+   [
+    "Zawya – Al-Bostany launches construction of Nova Square (9,124 m²)",
+    "https://www.zawya.com/en/press-release/companies-news/al-bostany-real-estate-development-launches-construction-of-nova-square-in-new-cairo-spanning-9-124-sqm-iaipjggg"
+   ],
+   [
+    "Zawya – Emaar Misr launches Mivida (فبراير 2009)",
+    "https://www.zawya.com/en/press-release/emaar-misr-launches-egp-575-billion-elegantly-designed-mivida-community-in-new-cairo-city-cjho7hur"
+   ],
+   [
+    "Emaar Misr – الموقع الرسمي",
+    "https://www.emaarmisr.com/"
+   ],
+   [
+    "Emaar Misr – Mivida brochure",
+    "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-New-Cairo-Brochures-APR26-Blue-Views-Residences.pdf"
+   ],
+   [
+    "Hyde Park Developments – الموقع الرسمي",
+    "https://www.hydeparkdevelopments.com/"
+   ],
+   [
+    "Daily News Egypt – Hyde Park projects at Cityscape",
+    "https://www.dailynewsegypt.com/2022/09/23/hyde-park-developments-showcases-projects-in-east-and-west-cairo-north-coast-at-cityscape-egypt-exhibition/"
+   ],
+   [
+    "Zawya – Hyde Park Developments sales and phases",
+    "https://www.zawya.com/en/business/real-estate/egypt-hyde-park-developments-achieves-323mln-in-sales-in-8-months-1473262"
+   ],
+   [
+    "Daily News Egypt – Hyde Out and project phases",
+    "https://www.dailynewsegypt.com/2020/11/04/hyde-park-showcases-competitively-priced-tawny-project-at-cityscape-exhibition/"
+   ],
+   [
+    "Zawya – Garden Residence financing",
+    "https://www.zawya.com/en/capital-markets/loans/banque-du-caire-signs-loan-agreement-to-fund-hyde-parks-garden-residence-project-tfg5abpq"
+   ]
+  ],
+  "ar": {
+   "intro": "عيادات للبيع في التجمع الخامس من المطور مباشرة: {count} عروض في [نوفا سكوير](/properties/nova-square/) و[ذا بليس ميفيدا](/properties/mivida-the-place/) و[هايد بارك](/properties/hyde-park-new-cairo/)، بمساحات من 34 لـ 54 م² وأسعار تبدأ من {min} جنيه.",
+   "sections": [
+    {
+     "h": "أنهي عيادة تناسبك في التجمع؟",
+     "ul": [
+      "**أقل مقدم وأطول تقسيط:** [نوفا سكوير](/properties/nova-square/) على محور جمال عبد الناصر. عيادات 34 و35 م² بمقدم 10%، والتقسيط بيوصل لـ 9 سنين مع مقدم أعلى، والاستلام خلال 3 سنين.",
+      "**أقرب استلام:** عيادة 40 م² في [هايد بارك نيو كايرو](/properties/hyde-park-new-cairo/)، استلام خلال سنة ونص وتقسيط على 8 سنين.",
+      "**أكبر مساحة:** 54 م² في [ذا بليس ميفيدا](/properties/mivida-the-place/) من إعمار مصر."
+     ]
+    },
+    {
+     "h": "اسأل عن إيه قبل ما تشتري عيادة؟",
+     "p": [
+      "العيادة مش زي المكتب، فراجع النقط دي مع المطور قبل الحجز:"
+     ],
+     "ul": [
+      "الوحدة مرخصة كنشاط طبي، ومكتوب ده في العقد؟",
+      "فيه تغذية ميه وصرف جوه الوحدة نفسها؟",
+      "التشطيب والتكييف داخلين في السعر؟",
+      "فيه أسانسير وجراج يناسبوا المرضى وكبار السن؟",
+      "مصاريف الصيانة والتشغيل كام، ومين بيدير المبنى؟"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "فيه عيادات بمقدم 10% في التجمع الخامس؟",
+     "a": "أيوه، عيادات نوفا سكوير بمقدم يبدأ من 10%."
+    },
+    {
+     "q": "أقرب استلام لعيادة في التجمع الخامس إمتى؟",
+     "a": "عيادة هايد بارك نيو كايرو، والاستلام خلال سنة ونص حسب عرض المطور."
+    }
+   ]
+  }
+ },
+ "new-cairo/ready-to-move": {
+  "tiers": [
+   15,
+   30
+  ],
+  "sources": [
+   [
+    "عروض وقوائم أسعار المطورين (تاريخ كل عرض مكتوب في صفحة الوحدة)",
+    ""
+   ],
+   [
+    "Arabia Holding – Moon Valley 1",
+    "https://arabia-holding.com/en/communities/residential/8-moon-valley-1"
+   ],
+   [
+    "Arabia Holding – Galleria Mall",
+    "https://www.arabia-holding.com/en/communities/commercial/17-galleria-mall"
+   ],
+   [
+    "Daily News Egypt – Galleria phases",
+    "https://www.dailynewsegypt.com/2018/10/29/arabia-holding-to-direct-egp1-5bn-in-sun-capital-galleria-projects-in-2019/"
+   ],
+   [
+    "Forbes Middle East – Dorra Developers",
+    "https://www.forbesmiddleeast.com/lists/top-real-estate-developers-in-mena/dorra-developers/"
+   ],
+   [
+    "Dorra Developments – Address East",
+    "https://dorra-developments.com/project/address-east/"
+   ],
+   [
+    "Dorra – Address East brochure (PDF)",
+    "https://dorra-developments.com/wp-content/uploads/2023/05/Dorra-Developments-Address-East.pdf"
+   ],
+   [
+    "Invest-Gate – Rock Developments offer on four projects",
+    "https://invest-gate.me/news/rock-developments-returning-old-prices-by-launching-units-cash-and-2-year-plans/"
+   ],
+   [
+    "Rock Developments – FAQ",
+    "https://rock-developments.com/faq/"
+   ],
+   [
+    "المال – المراسم تسلم المرحلة الأولى من فيفث سكوير (إطلاق 2017)",
+    "https://almalnews.com/904780/"
+   ],
+   [
+    "مصراوي – تسليم 42 عمارة و576 وحدة في فيفث سكوير",
+    "https://www.masrawy.com/news/news_egypt/details/2021/1/21/1955942/-المراسم-للتطوير-العمراني-تسلم-المرحلة-الأولى-من-فيفث-سكوير-التجمع-الخامس"
+   ],
+   [
+    "AlMarasem – Fifth Square",
+    "https://www.almarasemdevelopment.com/projects/fifth-square---new-cairo"
+   ],
+   [
+    "Daily News Egypt – AlMarasem expansion",
+    "https://www.dailynewsegypt.com/2025/05/06/al-marasem-international-commits-egp-8bn-to-fuel-real-estate-expansion-in-egypt/"
+   ],
+   [
+    "AlMarasem – Moon Residences",
+    "https://almarasemdevelopment.com/Projects/moon-residences/"
+   ],
+   [
+    "Mountain View – MV 1.1 second phase",
+    "https://www.mountainviewegypt.com/media-room/news/mountain-view-1-1-ready-to-move-second-phase-new-cairo"
+   ],
+   [
+    "Mountain View – MV 1.1 handover",
+    "https://www.mountainviewegypt.com/media-room/news/amr-soliman-visits-mountain-view-projects-new-cairo"
+   ],
+   [
+    "Zawya – Mountain View 1.1 second phase (سبتمبر 2026)",
+    "https://www.zawya.com/en/press-release/companies-news/mountain-view-launches-the-ready-to-move-second-phase-of-mountain-view-1.1-in-the-core-of-new-cairo-558284"
+   ]
+  ],
+  "ar": {
+   "intro": "وحدات استلام فوري في التجمع الخامس من المطورين: {count} عرض بين شقق وفيلات وتاون هاوس ومكاتب، تبدأ من {min} جنيه. منهم شقق بمقدم 2.5%، وشقق متشطبة كاش بسعر متر أقل.",
+   "sections": [
+    {
+     "h": "شقق استلام فوري في التجمع: كاش ولا تقسيط؟",
+     "p": [
+      "الفرق بين المشروعات في الاستلام الفوري هو نظام الدفع:"
+     ],
+     "ul": [
+      "**أقل مقدم:** [جاليريا مون فالي](/properties/galleria-moon-valley/). شقق 3 غرف من 133 لـ 168 م² بمقدم 2.5% وتقسيط على 8 سنين.",
+      "**تقسيط لحد 10 سنين:** [روك فيرا](/properties/rock-vera/). شقق 153 و234 م² بمقدم 8% على 8 سنين أو 15% على 10 سنين.",
+      "**أقل سعر متر، كاش:** [ذا أدرس إيست](/properties/address-east-dorra/). شقق متشطبة من 140 لـ 171 م²، والمتر بـ 50,000 جنيه حسب آخر طرح.",
+      "**شقة بجاردن:** [فيفث سكوير](/properties/fifth-square-marasem/). غرفة 115 م² و3 غرف 160 م² بجاردن، بمقدم 25% على 6 سنين."
+     ]
+    },
+    {
+     "h": "فيلات وتاون هاوس استلام فوري",
+     "p": [
+      "في [ماونتن فيو 1.1](/properties/mountain-view-1-1/) فيه تاون هاوس 210 م² وفيلات مستقلة من 255 لـ 455 م²، متشطبة وجاهزة خلال حوالي 3 شهور حسب المطور، بمقدم 20% + 5% والباقي على 7 سنين."
+     ]
+    },
+    {
+     "h": "يعني إيه استلام فوري؟ وتراجع إيه؟",
+     "ul": [
+      "ميعاد التسليم الفعلي مكتوب في العقد: فوري النهارده ولا خلال شهور؟",
+      "الوحدة متشطبة ولا نص تشطيب؟ التشطيب بياخد وقت وميزانية زيادة.",
+      "وديعة الصيانة مستحقة قبل الاستلام؟",
+      "عاين الوحدة نفسها مش العينة، وراجع العدادات والمرافق."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "فيه شقق استلام فوري بالتقسيط في التجمع الخامس؟",
+     "a": "أيوه، في جاليريا مون فالي بمقدم 2.5% على 8 سنين، وفي روك فيرا بمقدم 8% على 8 سنين، وفي فيفث سكوير بمقدم 25% على 6 سنين."
+    },
+    {
+     "q": "أرخص شقة استلام فوري في التجمع الخامس بكام؟",
+     "a": "أقل سعر عندنا {min} جنيه لشقة 140 م² متشطبة في ذا أدرس إيست، والدفع كاش."
+    }
+   ]
+  }
+ },
+ "mokattam/apartments": {
+  "tiers": [
+   6,
+   8
+  ],
+  "sources": [
+   [
+    "عروض وقوائم أسعار المطورين (تاريخ كل عرض مكتوب في صفحة الوحدة)",
+    ""
+   ],
+   [
+    "Daily News Egypt – GDG targets EGP 11bn in sales from The Novelist (فبراير 2026)",
+    "https://www.dailynewsegypt.com/2026/02/22/gdg-targets-egp-11bn-in-sales-from-the-novelist-project-by-2026-end/"
+   ],
+   [
+    "Zawya Projects – Ghoneim Developments 2026 launches",
+    "https://www.zawya.com/en/projects/construction/egypts-ghoniem-developments-targets-three-major-launches-in-2026-vjs7gfa8"
+   ],
+   [
+    "GDG – The Novelist",
+    "https://gdg-co.com/project/the-novelist/"
+   ]
+  ],
+  "ar": {
+   "intro": "شقق للبيع في المقطم بالتقسيط: {count} وحدة في [كمبوند ذا نوفليست](/properties/the-novelist/) على كورنيش المقطم الجديد، من استوديو 68 م² لحد دوبلكس 176 م²، تبدأ من {min} جنيه.",
+   "sections": [
+    {
+     "h": "شقق المقطم بالتقسيط: النظام ماشي إزاي؟",
+     "p": [
+      "حسب عرض الغنيم للتطوير العقاري (أغسطس 2026):"
+     ],
+     "ul": [
+      "10% مقدم و10% بعد سنة، والباقي أقساط ربع سنوية على 9 سنين.",
+      "خصم 30% للدفع الكاش.",
+      "الصيانة 10% بتتحسب لوحدها.",
+      "التسليم نص تشطيب خلال 3 لـ 4 سنين، فاحسب ميزانية التشطيب من الأول."
+     ]
+    },
+    {
+     "h": "تختار أنهي شقة في المقطم؟",
+     "ul": [
+      "**أول بيت أو استثمار صغير:** استوديو 68 م².",
+      "**أقل سعر لشقة:** 89 م² بفيو مفتوح على اللاند سكيب، من 3,834,000 جنيه.",
+      "**عيلة صغيرة:** غرفتين من 111 لـ 123 م²، ومنها شقة 111 م² بجاردن.",
+      "**عيلة أكبر:** 3 غرف من 128 لـ 134 م²، ومنها شقق على اللاجون وعلى الكورنيش.",
+      "**فيو عيون موسى والكورنيش:** شقة 165 م² في المرحلة التالتة.",
+      "**دورين بجاردن:** دوبلكس 176 م²."
+     ]
+    },
+    {
+     "h": "المقطم ولا التجمع الخامس؟",
+     "p": [
+      "المقطم أقرب لوسط البلد ومدينة نصر والمعادي، والمشروعات الجديدة فيه أقل. و[التجمع الخامس](/properties/new-cairo/apartments/) اختياراته أكتر وفيه وحدات استلام فوري. قارن السعر والاستلام على نفس المساحة قبل ما تقرر."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "فيه شقق في المقطم بالتقسيط على 9 سنين؟",
+     "a": "أيوه، شقق ذا نوفليست بمقدم 10% و10% بعد سنة والباقي على 9 سنين."
+    },
+    {
+     "q": "الشقق في المقطم متشطبة؟",
+     "a": "شقق ذا نوفليست بتتسلم نص تشطيب حسب المطور."
+    }
+   ]
+  }
  }
 }
