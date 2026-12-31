@@ -999,13 +999,13 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/chalet-for-sale-north-coast-fouka-bay-tatweer-80m-1797500000004.html": {
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/chalet-for-sale-north-coast-hacienda-blue-115m-1796530000033.html": {
   "verdict": "PASS",
@@ -1083,7 +1083,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/chalet-for-sale-north-coast-mountain-view-ras-el-hekma-130m-1796521296554.html": {
   "verdict": "PASS",
@@ -1155,7 +1155,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/chalet-for-sale-north-coast-solare-ras-el-hekma-114m-1797200000032.html": {
   "verdict": "PASS",
@@ -1215,7 +1215,7 @@
   "verdict": "NEUTRAL",
   "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2026-12-30"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/clinic-for-sale-new-cairo-nova-square-35m-1798000000001.html": {
   "verdict": "PASS",
@@ -1224,10 +1224,10 @@
   "checked": "2026-12-25"
  },
  "https://ascendrealestates.com/en/properties/clinic-for-sale-new-cairo-nova-square-35m-1798000000002.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-30",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/crescent-walk-marakez/": {
   "verdict": "PASS",
@@ -1419,7 +1419,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/developers/orascom-development/": {
   "verdict": "PASS",
@@ -1563,7 +1563,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/eastvale-sodic/": {
   "verdict": "PASS",
@@ -1605,7 +1605,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/galala/": {
   "verdict": "PASS",
@@ -1863,7 +1863,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/marbay-ras-el-hekma/": {
   "verdict": "PASS",
@@ -1911,7 +1911,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/mayan-el-shorouk/": {
   "verdict": "PASS",
@@ -2127,19 +2127,19 @@
   "verdict": "NEUTRAL",
   "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2026-12-30"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/office-for-sale-new-cairo-nova-square-38m-1798000000006.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-30",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/office-for-sale-new-cairo-nova-square-52m-1798000000005.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-30",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/office-for-sale-new-cairo-one-ninety-lmd-101m-1797100000021.html": {
   "verdict": "PASS",
@@ -2437,33 +2437,33 @@
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-ladera-hub-28m-1798000000022.html": {
   "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2026-12-30"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-ladera-hub-32m-1798000000015.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-30",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-ladera-hub-32m-1798000000017.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-30",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-ladera-hub-33m-1798000000018.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-31",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-ladera-hub-33m-1798000000024.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-31",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-ladera-hub-42m-1798000000019.html": {
   "verdict": "PASS",
@@ -2473,9 +2473,9 @@
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-ladera-hub-44m-1798000000016.html": {
   "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
   "lastCrawl": "",
-  "checked": "2026-12-30"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-ladera-hub-44m-1798000000023.html": {
   "verdict": "PASS",
@@ -2487,19 +2487,19 @@
   "verdict": "NEUTRAL",
   "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2026-12-30"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-ladera-hub-45m-1798000000021.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-31",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-ladera-hub-85m-1798000000020.html": {
   "verdict": "NEUTRAL",
   "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2026-12-30"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-nova-square-20m-1798000000009.html": {
   "verdict": "PASS",
@@ -2508,10 +2508,10 @@
   "checked": "2026-12-30"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-nova-square-21m-1798000000008.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-30",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-nova-square-26m-1798000000012.html": {
   "verdict": "PASS",
@@ -2521,21 +2521,21 @@
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-nova-square-29m-1798000000010.html": {
   "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
   "lastCrawl": "",
-  "checked": "2026-12-30"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-nova-square-32m-1798000000013.html": {
   "verdict": "NEUTRAL",
   "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2026-12-30"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-nova-square-39m-1798000000011.html": {
   "verdict": "NEUTRAL",
   "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2026-12-30"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-nova-square-42m-1798000000014.html": {
   "verdict": "PASS",
@@ -2577,7 +2577,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-17",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/sky-city-galala/": {
   "verdict": "PASS",
@@ -2595,7 +2595,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/solare-ras-el-hekma/": {
   "verdict": "PASS",
@@ -2805,7 +2805,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/townhouse-for-sale-6th-of-october-sun-capital-arabia-210m-1797200000005.html": {
   "verdict": "PASS",
@@ -2954,8 +2954,8 @@
  "https://ascendrealestates.com/en/properties/townhouse-for-sale-north-coast-masyaf-ras-el-hekma-165m-1797500000003.html": {
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
-  "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "lastCrawl": "2026-12-17",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/townhouse-for-sale-north-coast-ramla-marakez-173m-1797300000057.html": {
   "verdict": "PASS",
@@ -3033,7 +3033,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/townhouse-for-sale-sheikh-zayed-vye-sodic-196m-1797300000087.html": {
   "verdict": "PASS",
@@ -3339,7 +3339,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/en/properties/villa-for-sale-north-coast-marbay-ras-el-hekma-420m-1797200000080.html": {
   "verdict": "PASS",
@@ -3897,7 +3897,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/apartment-for-sale-madinaty-privado-madinaty-83m-1796522803667.html": {
   "verdict": "PASS",
@@ -4839,13 +4839,13 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-fouka-bay-tatweer-80m-1797500000004.html": {
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-hacienda-blue-115m-1796530000033.html": {
   "verdict": "PASS",
@@ -4920,10 +4920,10 @@
   "checked": "2026-12-26"
  },
  "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-masyaf-ras-el-hekma-110m-1797500000001.html": {
-  "verdict": "PASS",
-  "coverage": "تم إرسال الصفحة وتمت فهرستها",
-  "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "verdict": "NEUTRAL",
+  "coverage": "تم الزحف إلى الصفحة - لم تتم فهرستها حاليًا",
+  "lastCrawl": "2026-12-17",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-mountain-view-ras-el-hekma-130m-1796521296554.html": {
   "verdict": "PASS",
@@ -4995,7 +4995,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/chalet-for-sale-north-coast-solare-ras-el-hekma-114m-1797200000032.html": {
   "verdict": "PASS",
@@ -5065,21 +5065,21 @@
  },
  "https://ascendrealestates.com/properties/clinic-for-sale-new-cairo-nova-square-34m-1798000000003.html": {
   "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
   "lastCrawl": "",
-  "checked": "2026-12-30"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/clinic-for-sale-new-cairo-nova-square-35m-1798000000001.html": {
   "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
   "lastCrawl": "",
-  "checked": "2026-12-30"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/clinic-for-sale-new-cairo-nova-square-35m-1798000000002.html": {
   "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2026-12-30"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/crescent-walk-marakez/": {
   "verdict": "PASS",
@@ -5205,7 +5205,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-17",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/developers/madaar/": {
   "verdict": "PASS",
@@ -5271,7 +5271,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/developers/orascom-development/": {
   "verdict": "PASS",
@@ -5439,7 +5439,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/eastvale-sodic/": {
   "verdict": "PASS",
@@ -5493,7 +5493,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/galala/": {
   "verdict": "PASS",
@@ -5793,7 +5793,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/marbay-ras-el-hekma/": {
   "verdict": "PASS",
@@ -5841,7 +5841,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/mayan-el-shorouk/": {
   "verdict": "PASS",
@@ -6348,10 +6348,10 @@
   "checked": "2026-12-26"
  },
  "https://ascendrealestates.com/properties/office-for-sale-new-cairo-nova-square-35m-1798000000004.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-31",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/office-for-sale-new-cairo-nova-square-38m-1798000000006.html": {
   "verdict": "PASS",
@@ -6360,10 +6360,10 @@
   "checked": "2026-12-25"
  },
  "https://ascendrealestates.com/properties/office-for-sale-new-cairo-nova-square-52m-1798000000005.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-31",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/office-for-sale-new-cairo-one-ninety-lmd-101m-1797100000021.html": {
   "verdict": "PASS",
@@ -6579,7 +6579,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-17",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/pyramids-city-capital/": {
   "verdict": "PASS",
@@ -6768,22 +6768,22 @@
   "checked": "2026-12-30"
  },
  "https://ascendrealestates.com/properties/shop-for-sale-new-cairo-ladera-hub-32m-1798000000015.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-30",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/shop-for-sale-new-cairo-ladera-hub-32m-1798000000017.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-30",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/shop-for-sale-new-cairo-ladera-hub-33m-1798000000018.html": {
   "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2026-12-30"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/shop-for-sale-new-cairo-ladera-hub-33m-1798000000024.html": {
   "verdict": "PASS",
@@ -6804,10 +6804,10 @@
   "checked": "2026-12-30"
  },
  "https://ascendrealestates.com/properties/shop-for-sale-new-cairo-ladera-hub-44m-1798000000023.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-30",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/shop-for-sale-new-cairo-ladera-hub-44m-1798000000025.html": {
   "verdict": "PASS",
@@ -6822,22 +6822,22 @@
   "checked": "2026-12-30"
  },
  "https://ascendrealestates.com/properties/shop-for-sale-new-cairo-ladera-hub-85m-1798000000020.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-30",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/shop-for-sale-new-cairo-nova-square-20m-1798000000009.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-31",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/shop-for-sale-new-cairo-nova-square-21m-1798000000008.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-30",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/shop-for-sale-new-cairo-nova-square-26m-1798000000012.html": {
   "verdict": "PASS",
@@ -6846,16 +6846,16 @@
   "checked": "2026-12-30"
  },
  "https://ascendrealestates.com/properties/shop-for-sale-new-cairo-nova-square-29m-1798000000010.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-31",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/shop-for-sale-new-cairo-nova-square-32m-1798000000013.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2026-12-30"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2026-12-30",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/shop-for-sale-new-cairo-nova-square-39m-1798000000011.html": {
   "verdict": "PASS",
@@ -6867,7 +6867,7 @@
   "verdict": "NEUTRAL",
   "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2026-12-30"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/shop-for-sale-new-cairo-one-ninety-lmd-110m-1797100000022.html": {
   "verdict": "PASS",
@@ -6909,7 +6909,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/sky-city-galala/": {
   "verdict": "PASS",
@@ -7143,7 +7143,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/townhouse-for-sale-6th-of-october-sun-capital-arabia-210m-1797200000005.html": {
   "verdict": "PASS",
@@ -7310,8 +7310,8 @@
  "https://ascendrealestates.com/properties/townhouse-for-sale-north-coast-masyaf-ras-el-hekma-165m-1797500000003.html": {
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
-  "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "lastCrawl": "2026-12-17",
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/townhouse-for-sale-north-coast-ramla-marakez-173m-1797300000057.html": {
   "verdict": "PASS",
@@ -7389,7 +7389,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-16",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/townhouse-for-sale-sheikh-zayed-vye-sodic-196m-1797300000087.html": {
   "verdict": "PASS",
@@ -7719,7 +7719,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-17",
-  "checked": "2026-12-17"
+  "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/villa-for-sale-north-coast-marbay-ras-el-hekma-420m-1797200000080.html": {
   "verdict": "PASS",
