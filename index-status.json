@@ -1215,7 +1215,7 @@
   "verdict": "NEUTRAL",
   "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
   "lastCrawl": "",
-  "checked": "2027-01-01"
+  "checked": "2027-01-02"
  },
  "https://ascendrealestates.com/en/properties/clinic-for-sale-new-cairo-nova-square-35m-1798000000001.html": {
   "verdict": "PASS",
@@ -1353,7 +1353,7 @@
   "verdict": "PASS",
   "coverage": "تم إرسال الصفحة وتمت فهرستها",
   "lastCrawl": "2026-12-18",
-  "checked": "2026-12-19"
+  "checked": "2027-01-02"
  },
  "https://ascendrealestates.com/en/properties/developers/madaar/": {
   "verdict": "PASS",
@@ -2124,10 +2124,10 @@
   "checked": "2026-12-26"
  },
  "https://ascendrealestates.com/en/properties/office-for-sale-new-cairo-nova-square-35m-1798000000004.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2027-01-01"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2027-01-02",
+  "checked": "2027-01-02"
  },
  "https://ascendrealestates.com/en/properties/office-for-sale-new-cairo-nova-square-38m-1798000000006.html": {
   "verdict": "PASS",
@@ -2439,7 +2439,7 @@
   "verdict": "NEUTRAL",
   "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2027-01-01"
+  "checked": "2027-01-02"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-ladera-hub-32m-1798000000015.html": {
   "verdict": "PASS",
@@ -2472,10 +2472,10 @@
   "checked": "2026-12-30"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-ladera-hub-44m-1798000000016.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2027-01-01"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2027-01-01",
+  "checked": "2027-01-02"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-ladera-hub-44m-1798000000023.html": {
   "verdict": "PASS",
@@ -2487,7 +2487,7 @@
   "verdict": "NEUTRAL",
   "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2027-01-01"
+  "checked": "2027-01-02"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-ladera-hub-45m-1798000000021.html": {
   "verdict": "PASS",
@@ -2497,9 +2497,9 @@
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-ladera-hub-85m-1798000000020.html": {
   "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
   "lastCrawl": "",
-  "checked": "2027-01-01"
+  "checked": "2027-01-02"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-nova-square-20m-1798000000009.html": {
   "verdict": "PASS",
@@ -2521,9 +2521,9 @@
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-nova-square-29m-1798000000010.html": {
   "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
   "lastCrawl": "",
-  "checked": "2027-01-01"
+  "checked": "2027-01-02"
  },
  "https://ascendrealestates.com/en/properties/shop-for-sale-new-cairo-nova-square-32m-1798000000013.html": {
   "verdict": "PASS",
@@ -5070,10 +5070,10 @@
   "checked": "2027-01-01"
  },
  "https://ascendrealestates.com/properties/clinic-for-sale-new-cairo-nova-square-35m-1798000000001.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
-  "lastCrawl": "",
-  "checked": "2027-01-01"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2027-01-01",
+  "checked": "2027-01-02"
  },
  "https://ascendrealestates.com/properties/clinic-for-sale-new-cairo-nova-square-35m-1798000000002.html": {
   "verdict": "PASS",
@@ -6780,10 +6780,10 @@
   "checked": "2026-12-31"
  },
  "https://ascendrealestates.com/properties/shop-for-sale-new-cairo-ladera-hub-33m-1798000000018.html": {
-  "verdict": "NEUTRAL",
-  "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
-  "lastCrawl": "",
-  "checked": "2027-01-01"
+  "verdict": "PASS",
+  "coverage": "تم إرسال الصفحة وتمت فهرستها",
+  "lastCrawl": "2027-01-02",
+  "checked": "2027-01-02"
  },
  "https://ascendrealestates.com/properties/shop-for-sale-new-cairo-ladera-hub-33m-1798000000024.html": {
   "verdict": "PASS",
